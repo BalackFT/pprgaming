@@ -1,12 +1,11 @@
 ---
 // Evergreen guide: Star Citizen beginner's guide. Facts come from RSI pages (KB, store, Spectrum patch notes, status page) and our own patch stories.
 // UPDATE CHECKLIST when a new Live patch lands: bump UPDATED, the "Version" callout, and the Live/PTU lines in section 1.
-// ONE-SHOT: delete the Free Fly / IAE 2956 callout after Nov 27, 2026 (event ends that day).
 import GuideLayout from '../../components/GuideLayout.astro';
 import { SITE } from '../../site.js';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-11-26T07:33:00-05:00';
-const UPDATED_TEXT = 'Nov 26, 2026';
+const UPDATED = '2026-11-28T09:05:00-05:00';
+const UPDATED_TEXT = 'Nov 28, 2026';
 const TITLE = "Star Citizen Beginner's Guide (2026): Your First Hours";
 const DESC = "How to start Star Citizen on Live 4.10.3: what to buy, the referral code, spawning, your hab, claiming your ship and your first aUEC. Checked Nov 25, 2026.";
 const KB = 'https://support.robertsspaceindustries.com/hc/en-us/articles';
@@ -36,10 +35,6 @@ const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy 
 <p>I've been backing Star Citizen since 2013, and I'll be straight with you: day one can be a mess. The game doesn't explain itself. So here's a plain walk-through for the patch that's live right now, from the download to your first paycheck. Facts come from RSI's own pages and patch notes wherever I could, I flag the few spots where I'm leaning on third-party guides, and everything is linked at the bottom.</p>
 
 <div class="guide-toc"><b>In this guide</b><ol>{toc.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ol></div>
-
-<div class="callout warn">
-  <p><b>Free Fly is running right now.</b> RSI says Star Citizen is free to play during IAE 2956, with over 200 ships and ground vehicles to try, <b>until November 27</b>. Our <a href="/news/star-citizen-iae-2956-faq-stock-limited-waves-prospector-price/">IAE 2956 FAQ</a> has the details. When the event ends, you'll need a game package to keep playing. (We'll remove this box after the event.)</p>
-</div>
 
 <h2 id="version">Which version you are playing</h2>
 <p><b>Live is Alpha 4.10.3.</b> It went live on November 12, and RSI's patch notes say Long Term Persistence is preserved and the starting aUEC is 20,000. Two hotfixes have followed. A server one on November 16 and a client one on November 19, which RSI says fixes the top three client crashes, including the number one Vulkan crash. Our <a href="/news/star-citizen-alpha-4-10-3-live-vanduul-incursion-galaxy-liberator-iae/">4.10.3 Live story</a> has the full rundown.</p>

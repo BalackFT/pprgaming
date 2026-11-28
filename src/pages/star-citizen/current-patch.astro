@@ -8,18 +8,18 @@
 // Only list things RSI has said (Spectrum patch notes, Comm-Links, status page, Release View). Mark anything else as unconfirmed.
 import GuideLayout from '../../components/GuideLayout.astro';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-11-26T07:33:00-05:00';
-const UPDATED_TEXT = 'Nov 26, 2026';
+const UPDATED = '2026-11-28T09:05:00-05:00';
+const UPDATED_TEXT = 'Nov 28, 2026';
 const TITLE = "Star Citizen Current Patch: What's in 4.10.3 and 5.0 PTU";
 const DESC = "What's in Star Citizen's current patch: Live Alpha 4.10.3, the Alpha 5.0 PTU, hotfixes and past versions. One page, updated every release.";
 const LOG = [
+  ['Nov 28, 2026', 'IAE 2956 and Free Fly ended Nov 27; event row removed.'],
   ['Nov 26, 2026', 'PTU opened to all backers with 5.0 build 13284307.'],
   ['Nov 25, 2026', 'Page created. Live is 4.10.3 (client hotfix 13220821). PTU is 5.0 build 13273298.'],
 ];
 const glance = [
   ['Live', 'Alpha 4.10.3', 'Live since Nov 12. Client hotfix 13220821 on Nov 19.'],
   ['PTU', 'Alpha 5.0, build 13284307', 'All backers, US-only. Committed for Q4 2026, no Live date yet.'],
-  ['Event', 'IAE 2956', 'In New Babbage through Nov 27, with Free Fly the whole time.'],
 ];
 const ptuBuilds = [
   ['13119881', 'Nov 6', 'Wave 1', 'First 5.0 PTU: Guild Halls and mission boards on Nyx I, environment and weather pass.', '/news/star-citizen-alpha-5-0-ptu-13119881-nyx-guild-halls-mission-boards/'],
@@ -85,7 +85,6 @@ const src = [
   <li><b>LBCO Skarnov rifle.</b> A new FPS energy weapon whose shots chain electricity between targets.</li>
   <li><b>Salvage ship buffer increase.</b> Listed under gameplay in RSI's notes.</li>
   <li><b>New ships for aUEC in game.</b> RSI's post says the RSI Galaxy and Anvil Liberator are flyable now.</li>
-  <li><b>Intergalactic Aerospace Expo.</b> IAE 2956 runs in New Babbage through November 27.</li>
   <li><b>129 issues closed,</b> including multiple exploits and 36 from Issue Council reports. Fourteen fixes aim squarely at hangar and ASOP terminal flow.</li>
 </ul>
 <p><b>Hotfixes since Live (from RSI's Hotfix Central).</b></p>
