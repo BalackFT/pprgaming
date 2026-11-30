@@ -6,7 +6,7 @@ const latestShot = (await getCollection('shots')).sort((a,b)=>b.data.date-a.data
 const sc = all.filter(p=>p.data.starCitizen); const other = all.filter(p=>!p.data.starCitizen);
 ---
 <Base>
-<section class="hero"><h1>News from the <em>Perpetual Realm</em></h1><p>{SITE.desc}</p></section>
+<section class="hero hero-home" style="text-align:center"><h1>News from the <em>Perpetual Realm</em></h1><p>{SITE.desc}</p></section>
 <nav class="hub-pin" aria-label="Pinned hubs">
   <a class="hub-pin-sc" href="/category/star-citizen/"><small>Pinned hub</small><b>Star Citizen Hub →</b><span>Patches, events and every Star Citizen story</span></a>
   <a class="hub-pin-gta" href="/gta-6/"><small>Pinned hub</small><b>GTA 6 Hub →</b><span>Launch facts, Tips &amp; Tricks and every GTA 6 story</span></a>
