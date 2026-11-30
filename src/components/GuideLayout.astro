@@ -3,7 +3,7 @@
 // Guides are "Article" (not NewsArticle) because they are updated in place, not dated news.
 import Base from '../layouts/Base.astro'; import Ad from './Ad.astro'; import Newsletter from './Newsletter.astro';
 import { SITE } from '../site.js';
-const { title, description, path, published, modified, crumbs = [], section = 'Guides', image, imageAlt, imageWidth, imageHeight, keywords = [], sc = false } = Astro.props;
+const { title, description, path, published, modified, crumbs = [], section = 'Guides', image, imageAlt, imageWidth, imageHeight, keywords = [], sc = false, author } = Astro.props;
 const url = `${SITE.url}${path}`;
 const imgUrl = new URL(image || '/og.png', SITE.url).href;
 const ld = {
@@ -11,7 +11,7 @@ const ld = {
   mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   headline: title, description, image: [imgUrl],
   datePublished: new Date(published).toISOString(), dateModified: new Date(modified).toISOString(),
-  author: { '@type': 'Organization', name: 'PPRGaming', url: SITE.url + '/' },
+  author: author ? { '@type': 'Person', name: author } : { '@type': 'Organization', name: 'PPRGaming', url: SITE.url + '/' },
   publisher: { '@type': 'Organization', name: 'PPRGaming', url: SITE.url + '/', logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png' } },
   articleSection: section,
   ...(keywords.length ? { keywords: keywords.join(', ') } : {}),

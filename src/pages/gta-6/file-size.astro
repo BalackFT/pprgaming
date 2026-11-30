@@ -1,0 +1,95 @@
+---
+// Evergreen GTA 6 guide: official file size and storage requirements. Spoiler-free and sourced.
+// Same rules as /gta-6/tips/: sourced, no story or mission content, James has NOT played GTA 6, GTA 6 is not on PC.
+// Rockstar's official figure is "up to 212 GB depending on your device." Do not invent per-console sizes. If Rockstar updates the figure, bump UPDATED and add a line to LOG.
+import GuideLayout from '../../components/GuideLayout.astro';
+const PUBLISHED = '2026-11-30T10:00:00-05:00';
+const UPDATED = '2026-11-30T10:00:00-05:00';
+const UPDATED_TEXT = 'Nov 30, 2026';
+const TITLE = 'GTA 6 File Size and Storage Requirements';
+const DESC = 'GTA 6 needs up to 212GB of free space, depending on your device, according to Rockstar. How to check storage, where the game can be installed, and how to keep it updated.';
+const LOG = [['Nov 30, 2026', 'Page created from Rockstar Support installation requirements and pre-load FAQ, PlayStation Support, Xbox storage guidance, and official post-launch update notes.']];
+const RS_SIZE = 'https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements';
+const RS_PRE = 'https://support.rockstargames.com/articles/7nPqOA2uCbpEQHXx7KVrYd/grand-theft-auto-vi-pre-load-faq';
+const RS_LAUNCH = 'https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/';
+const RS_TU = 'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s';
+const PS_SUP = 'https://www.playstation.com/en-us/support/games/gta-vi-support/';
+const src = [
+  { name: 'Rockstar Support: Grand Theft Auto VI installation requirements (updated Nov 3, 2026)', url: RS_SIZE },
+  { name: 'Rockstar Support: Grand Theft Auto VI Pre-Load FAQ (updated Nov 3, 2026)', url: RS_PRE },
+  { name: 'The Verge: GTA VI\'s download will need up to 212GB of hard drive space (Nov 3, 2026)', url: 'https://www.theverge.com/games/1025271/gta-vi-storage-space-rockstar-games' },
+  { name: 'PlayStation Support: Grand Theft Auto VI support', url: PS_SUP },
+  { name: 'PlayStation: Grand Theft Auto VI (pre-load guidance, minimum 212GB)', url: 'https://www.playstation.com/en-us/games/grand-theft-auto-vi/' },
+  { name: 'PlayStation Support: Check for games updates on PS5 consoles', url: 'https://www.playstation.com/en-us/support/games/' },
+  { name: 'PlayStation Support: Install or upgrade to an M.2 SSD on PS5', url: 'https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/' },
+  { name: 'PlayStation Support: Use USB extended storage on PS5', url: 'https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/' },
+  { name: 'Xbox Support: Manage storage', url: 'https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage' },
+  { name: 'Xbox Support: Use a storage expansion card on Xbox Series X|S', url: 'https://support.xbox.com/en-US/help/hardware-network/storage/use-storage-expansion-card-xbox-series-x-s' },
+  { name: 'Rockstar Support: Grand Theft Auto VI Launch Updates (updated Nov 23, 2026)', url: RS_LAUNCH },
+  { name: 'Rockstar Support: GTAVI Title Update 930.087.001 Notes (updated Nov 30, 2026)', url: RS_TU },
+  { name: 'VICE: GTA 6 Update 1.003.000 is live, November 30 patch notes', url: 'https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/' },
+];
+---
+<GuideLayout title={TITLE} description={DESC} path="/gta-6/file-size/" published={PUBLISHED} modified={UPDATED} author="Ron Carter Jr."
+  image="/og-gta6.jpg" imageWidth={1200} imageHeight={630} imageAlt="Grand Theft Auto VI official key art with the text GTA 6 Launch Week, PPRGaming"
+  crumbs={[{ name: 'GTA 6', href: '/gta-6/' }, { name: 'Tips & Tricks', href: '/gta-6/tips/' }]} section="GTA 6"
+  keywords={['gta 6 file size', 'gta 6 storage', 'gta 6 download size', 'how much space does gta 6 take', 'gta 6 212gb']}>
+<Fragment slot="head">
+  <section class="gta" id="gta-6-file-size">
+    <p class="gta-kicker"><a href="/gta-6/">GTA 6 hub</a> · <a href="/gta-6/tips/">Tips &amp; Tricks</a> · File size</p>
+    <h1>GTA 6 File Size and <em>Storage</em> Requirements</h1>
+    <p class="meta">By Ron Carter Jr. · November 30, 2026</p>
+    <p class="gta-lede"><b>Heads up: I haven't played GTA 6.</b> I'm not guessing at a number from my own install. This is Rockstar's official storage figure, how to check the space on your console, and how to keep the game updated. No story, no spoilers.</p>
+    <p class="small gta-asof">Last updated {UPDATED_TEXT}. Rockstar's official size figure was last updated November 3, 2026. We will change this if Rockstar posts a new number.</p>
+  </section>
+</Fragment>
+
+<h2 class="sec">The short answer</h2>
+<ul>
+  <li><b>Rockstar says Grand Theft Auto VI requires up to 212 GB of available space, depending on your device.</b> That is the official installation requirement, and the pre-load FAQ uses the same wording.</li>
+  <li><b>PlayStation's own GTA VI page told players to clear a minimum of 212GB</b> before pre-load. Same ceiling, from the platform holder.</li>
+  <li><b>Rockstar has not published a separate official size for PS5, PS5 Pro, Series X or Series S,</b> and it has not posted a new figure since launch. Your console's storage screen is the live number for your copy, including whatever patches have been applied.</li>
+  <li><b>There is no official PC file size,</b> because Rockstar has not announced a PC version. That's on the <a href="/gta-6/pc-release-date/">PC release date page</a>.</li>
+</ul>
+<p>212GB is a lot of drive for one game. Check the free space before you start the download, not after it fails halfway.</p>
+
+<h2 class="sec">What "up to 212 GB" actually means</h2>
+<p>Rockstar Support's installation-requirements article, last updated November 3, 2026, answers the question "How much space will I need on my console to install and play Grand Theft Auto VI?" with one sentence: it "will require up to 212 GB of available space depending on your device." The pre-load FAQ repeats that line for the pre-load itself. <a href="https://www.theverge.com/games/1025271/gta-vi-storage-space-rockstar-games" rel="noopener" target="_blank">The Verge</a> reported the same figure when Rockstar posted it, ahead of the November 10 pre-load.</p>
+<p>A few things that sentence does not do:</p>
+<ul>
+  <li>It does not give a different official number for each console.</li>
+  <li>It does not promise that every installed copy will measure exactly 212 GB after later updates.</li>
+  <li>It is a free-space requirement, so you need that room available, not just a console whose box says it has more storage than that in total.</li>
+</ul>
+<p>Unofficial store listings with other figures have been floating around. I'm not treating those as official. Until Rockstar updates its own pages, 212 GB is the number we use, and your console is the authority for what your copy actually occupies right now.</p>
+<p class="small">Sources: <a href={RS_SIZE} rel="noopener" target="_blank">Rockstar Support, installation requirements</a>, <a href={RS_PRE} rel="noopener" target="_blank">Rockstar Support, pre-load FAQ</a>, <a href="https://www.playstation.com/en-us/games/grand-theft-auto-vi/" rel="noopener" target="_blank">PlayStation</a>.</p>
+
+<h2 class="sec">How to check your free space</h2>
+<p>On PS5, PlayStation Support says to go to the home screen and select <b>Settings, then Storage</b>. If you need to make room, it says to delete existing data or move data to a different storage device, and it warned people to do that before pre-load started.</p>
+<p>On Xbox Series X|S, check the free space on the storage device you plan to install to. Microsoft's <a href="https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage" rel="noopener" target="_blank">manage storage</a> guide is the official walkthrough for inspecting a drive and moving or removing games.</p>
+<p>A boxed copy still needs this space. Physical editions are a download code in the box, with no disc, so the install is a download either way. That's covered on the <a href="/gta-6/release-date/">release date, platforms and editions page</a>.</p>
+
+<h2 class="sec">Where you can install it, and where you can't play from</h2>
+<p>These are the console makers' storage rules, not a test I ran with GTA 6 itself.</p>
+<h3>PlayStation 5</h3>
+<p>PS5 games can be played from the console's internal storage or from a supported internal M.2 SSD. Sony has a specific list of M.2 requirements, including the interface and physical fit, so a drive that just says "SSD" on the box is not automatically compatible. PlayStation Support also says all data for a particular game has to be stored in one place, so you can't split one game across two drives to make the numbers add up.</p>
+<p>A USB extended-storage drive is for archiving PS5 games, not for playing them from that drive. You copy the game back to the console storage or a supported M.2 SSD before you play. Details are on PlayStation's <a href="https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/" rel="noopener" target="_blank">M.2</a> and <a href="https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/" rel="noopener" target="_blank">USB extended storage</a> pages.</p>
+<h3>Xbox Series X|S</h3>
+<p>On Xbox Series X|S, games made for those consoles play from the internal SSD or a compatible storage expansion card in the console's expansion slot. An ordinary USB hard drive or SSD is for archiving those games. You move them back to the internal SSD or a compatible expansion card before playing. Microsoft's <a href="https://support.xbox.com/en-US/help/hardware-network/storage/use-storage-expansion-card-xbox-series-x-s" rel="noopener" target="_blank">storage expansion card</a> and <a href="https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage" rel="noopener" target="_blank">manage storage</a> pages cover that distinction.</p>
+
+<h2 class="sec">Updates, and how to make sure you have the latest one</h2>
+<p>The 212 GB figure is still the official installation requirement. Patches can add a little more on top of the base install, and Rockstar has not published a revised storage number since November 3. Check your console after an update if you need the current footprint.</p>
+<p>Two official post-launch updates are out so far:</p>
+<ul>
+  <li><b>November 23:</b> Rockstar's first post-launch update, with official notes for crash, weather, autosave, phone-call, Wanted Level and other fixes. We covered it in <a href="/news/gta-6-first-post-launch-patch-01-002-002-ps5-xbox-no-patch-notes/">this story</a>. Full list: <a href={RS_LAUNCH} rel="noopener" target="_blank">Rockstar Support, Launch Updates</a>.</li>
+  <li><b>November 30:</b> Title Update 930.087.001, which shows as version 1.003.000 on PS5, with a long official list of fixes, including progress blockers, weather, crashes, black screens, audio, an Xbox frame-rate issue after resuming, and BuckMe interest payments. We covered it in <a href="/news/gta-6-title-update-930-087-001-ps5-1-003-progress-blockers-weather-crashes-fixed/">this story</a>. Full list: <a href={RS_TU} rel="noopener" target="_blank">Rockstar Support, Title Update 930.087.001</a>.</li>
+</ul>
+<p>VICE, reporting on the November 30 update, put the download at about 1.18 GB on PS5 and 2.34 GB on Xbox. Those sizes are from VICE, not from Rockstar's notes, which do not list a download size. Either way, it's a patch, not a second 212 GB install.</p>
+<p>On PS5, PlayStation Support says a game updates to the newest version when you start it, if an update is available. To check manually, highlight the game on the home screen, press the Options button, and select <b>Check for Update</b>. Rockstar's pre-load FAQ also pointed Xbox players to automatic updates, with the console powered on or in Sleep mode. Leave automatic updates on and you'll usually get these as they roll out.</p>
+<p class="small">Sources: <a href={RS_LAUNCH} rel="noopener" target="_blank">Rockstar Support, Launch Updates</a>, <a href={RS_TU} rel="noopener" target="_blank">Rockstar Support, Title Update 930.087.001</a>, <a href="https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/" rel="noopener" target="_blank">VICE</a>, <a href="https://www.playstation.com/en-us/support/games/" rel="noopener" target="_blank">PlayStation Support</a>, <a href={RS_PRE} rel="noopener" target="_blank">Rockstar Support, pre-load FAQ</a>.</p>
+
+<p class="small">Editions, prices and official platforms are on the <a href="/gta-6/release-date/">release date, platforms and editions page</a>. The PC question is on the <a href="/gta-6/pc-release-date/">PC release date page</a>. For how the game actually runs on each console, see <a href="/gta-6/ps5-vs-ps5-pro/">PS5 vs PS5 Pro</a>. More sourced, spoiler-free tips are on the <a href="/gta-6/tips/">Tips &amp; Tricks page</a>, and launch facts live on the <a href="/gta-6/">GTA 6 hub</a>.</p>
+<h2 class="sec">Update log</h2>
+<ul>{LOG.map(([d, t]) => <li><b>{d}:</b> {t}</li>)}</ul>
+<div class="sources"><strong>Sources</strong><ul>{src.map(s => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>
+</GuideLayout>
