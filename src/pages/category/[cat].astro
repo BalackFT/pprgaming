@@ -7,6 +7,7 @@ const CAT_DESC = {
   'squadron-42': 'Squadron 42 news from PPRGaming: release updates, development progress and what Cloud Imperium has actually shown so far.',
   'releases': 'Game release news from PPRGaming: new launches, dates, updates, patches and delistings across PC, console and Switch 2.',
   'industry': 'Gaming industry news from PPRGaming: studio changes, business deals, platform news and what they mean for players.',
+  'screen': 'Select sci-fi and fantasy movies and shows on PPRGaming: teasers, release dates and casting news, with no spoilers.',
 };
 const { cat } = Astro.params; const name = CATEGORIES[cat];
 const posts = (await getCollection('posts', p=>!p.data.draft && p.data.category===cat)).sort((a,b)=>b.data.date-a.data.date);
@@ -14,6 +15,7 @@ const posts = (await getCollection('posts', p=>!p.data.draft && p.data.category=
 <Base title={name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
 <section class="hero"><h1>{name}</h1></section>
 {cat==="star-citizen" && <div class="callout cyan guide-box"><p><b>Guides:</b> <a href="/star-citizen/beginners-guide/">Star Citizen Beginner's Guide (2026)</a> · <a href="/star-citizen/current-patch/">Current patch: what's in 4.10.3 and the 5.0 PTU</a></p></div>}
+{cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}
 <Ad unit="category"/>
 </Base>
