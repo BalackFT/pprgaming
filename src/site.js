@@ -17,4 +17,4 @@ export const SITE = {
     cover: '/images/ashen-vampire-cover.jpg',
   },
 };
-export const CATEGORIES = { 'star-citizen': 'Star Citizen', 'squadron-42': 'Squadron 42', 'releases': 'Releases', 'industry': 'Industry' };
+export const CATEGORIES = { 'star-citizen': 'Star Citizen', 'squadron-42': 'Squadron 42', 'screen': 'Screen', 'releases': 'Releases', 'industry': 'Industry' };

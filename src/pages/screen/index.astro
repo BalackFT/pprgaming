@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro'; import Card from '../../components/Card.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro';
+import { getCollection } from 'astro:content';
+import { isScreen } from '../../screen.js';
+const posts = (await getCollection('posts', p => !p.data.draft && isScreen(p))).sort((a,b)=>b.data.date-a.data.date);
+const latest = posts.slice(0,3); const rest = posts.slice(3);
+const L = (href, text) => ({ href, text });
+const confirmed = [
+  { fact: 'Lucasfilm released the first official teaser trailer and poster for Star Wars: Starfighter on Monday, November 30, 2026. Before that, the only footage had been a D23 showing in August that Lucasfilm kept offline.', src: [L('https://www.starwars.com/news/star-wars-starfighter-trailer','StarWars.com'), L('https://www.youtube.com/watch?v=-2--8j4JRcI','Star Wars on YouTube')] },
+  { fact: 'Star Wars: Starfighter opens in theaters on May 28, 2027, the 50th anniversary weekend of the original Star Wars. Lucasfilm says it is a standalone adventure set in a new era, with all-new characters and locations.', src: [L('https://www.starwars.com/news/star-wars-starfighter-trailer','StarWars.com'), L('https://www.starwars.com/films/star-wars-starfighter','Star Wars: Starfighter film page')] },
+  { fact: 'Ryan Gosling stars as Kade Auberon. Shawn Levy directs and produces with Kathleen Kennedy. Jonathan Tropper wrote the script. The billed cast also includes Matt Smith, Mia Goth, Aaron Pierre, Jamael Westman, Daniel Ings, Flynn Gray and Amy Adams.', src: [L('https://www.starwars.com/films/star-wars-starfighter','Star Wars: Starfighter film page'), L('https://www.starwars.com/databank/kade-auberon','Star Wars Databank: Kade Auberon')] },
+  { fact: 'Lucasfilm says the film was filmed for IMAX and shot with IMAX-certified film cameras, and that it will play in a wide variety of formats, including IMAX 70mm in a select number of IMAX film locations.', src: [L('https://www.starwars.com/news/star-wars-starfighter-trailer','StarWars.com'), L('https://www.starwars.com/news/star-wars-50-imax','StarWars.com: IMAX 70mm')] },
+  { fact: 'StarWars.com says the new teaser will also play on the big screen ahead of theatrical showings of Avengers: Doomsday in December.', src: [L('https://www.starwars.com/news/star-wars-starfighter-trailer','StarWars.com')] },
+  { fact: 'Star Wars: Ahsoka Season 2 arrives on Disney+ on January 20, 2027. Lucasfilm revealed the date and a teaser at D23 on August 15, 2026.', src: [L('https://www.starwars.com/news/ahsoka-season-2','StarWars.com: Ahsoka Season 2')] },
+];
+const official = [
+  L('https://www.starwars.com/','StarWars.com'),
+  L('https://www.starwars.com/films/star-wars-starfighter','Star Wars: Starfighter'),
+  L('https://www.youtube.com/@StarWars','Star Wars on YouTube'),
+  L('https://x.com/starwars','@starwars'),
+  L('https://www.starwars.com/news/ahsoka-season-2','Ahsoka Season 2'),
+];
+---
+<Base title="Screen" image="/og-screen.jpg" imageWidth={1200} imageHeight={630} imageAlt="Official Star Wars: Starfighter teaser poster art with the text Screen, PPRGaming" description="PPRGaming's Screen hub: select sci-fi and fantasy movies and shows, starting with Star Wars: Starfighter. Teasers, release dates and casting news only, with no spoilers.">
+<section class="screen" id="screen">
+  <p class="gta-kicker">Sci-fi &amp; fantasy · movies and shows</p>
+  <h1>Screen</h1>
+  <p class="gta-lede">A home for the sci-fi and fantasy movies and shows that fit PPRGaming, Star Wars and Star Trek included. We are not trying to cover everything out there. Teasers, release dates and casting news only, and we stay out of spoilers. The facts up top are only things the studios have put in writing.</p>
+  <div class="status screen-status">
+    <div><b>Starfighter teaser is out</b><span>Official trailer and poster, Nov 30, 2026</span></div>
+    <div><b>May 28, 2027</b><span>Star Wars: Starfighter, in theaters</span></div>
+    <div><b>Jan 20, 2027</b><span>Ahsoka Season 2, on Disney+</span></div>
+  </div>
+  <p class="small gta-asof">Facts checked Nov 30, 2026, against StarWars.com and the official Star Wars YouTube teaser. We will keep this page updated as studios confirm more.</p>
+</section>
+
+{latest.length>0 && <><h2 class="sec">Latest Screen stories</h2><div class="grid">{latest.map(p=><Card post={p}/>)}</div></>}
+
+<div class="gta-two">
+  <section><h2 class="sec">Confirmed</h2><ul class="gta-list">{confirmed.map(c=><li>{c.fact} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul></section>
+  <section>
+    <h2 class="sec">On this hub</h2>
+    <p>Screen is for the movies and shows we actually want to write about, not a complete TV guide. If a teaser, date or casting announcement is official and it fits, it goes here.</p>
+    <h3 class="gta-h3">Official sources</h3><ul class="gta-links">{official.map(s=><li><a href={s.href} rel="noopener" target="_blank">{s.text}</a></li>)}</ul>
+    <p class="small">PPRGaming is not affiliated with Lucasfilm, Disney, Paramount or their studios.</p>
+  </section>
+</div>
+
+{rest.length>0 && <><h2 class="sec">More Screen coverage</h2><div class="grid">{rest.map(p=><Card post={p}/>)}</div></>}
+<Ad unit="category"/>
+<Newsletter/>
+</Base>

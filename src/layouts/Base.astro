@@ -37,7 +37,8 @@ const bookHref = SITE.amazonTag
 <nav>
 <a href="/category/star-citizen/">Star Citizen</a>
 <a href="/gta-6/" class="nav-gta">GTA 6</a>
-{Object.entries(CATEGORIES).filter(([k])=>k!=='star-citizen').map(([k,v])=><a href={`/category/${k}/`}>{v}</a>)}
+<a href="/screen/" class="nav-screen">Screen</a>
+{Object.entries(CATEGORIES).filter(([k])=>k!=='star-citizen' && k!=='screen').map(([k,v])=><a href={`/category/${k}/`}>{v}</a>)}
 <a href="/screenshots/">Screenshots</a><a href="/gear/">Gear</a><a href="/about/">About</a><a class="btn" href="/support/">Support</a>
 </nav></div></header>
 <main class="wrap"><slot/></main>
