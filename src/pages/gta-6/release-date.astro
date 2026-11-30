@@ -1,0 +1,131 @@
+---
+// Evergreen GTA 6 guide: official release date, platforms, editions and prices. Spoiler-free and sourced.
+// Same rules as /gta-6/tips/: sourced, no story or mission content, James has NOT played GTA 6 (nothing first-person), GTA 6 is not on PC.
+// When Rockstar announces a new platform, edition or price, update the facts, bump UPDATED, and add a line to LOG.
+import GuideLayout from '../../components/GuideLayout.astro';
+const PUBLISHED = '2026-11-30T10:00:00-05:00';
+const UPDATED = '2026-11-30T10:00:00-05:00';
+const UPDATED_TEXT = 'Nov 30, 2026';
+const TITLE = 'GTA 6 Release Date, Platforms, and Editions';
+const DESC = 'GTA 6 is out now: November 19, 2026 on PS5 and Xbox Series X|S, $79.99 Standard and $99.99 Ultimate, plus what Rockstar still has not announced.';
+const LOG = [['Nov 30, 2026', 'Page created from Rockstar Support, Take-Two, PlayStation Support, PlayStation Blog and Xbox Wire.']];
+const RS_PLAT = 'https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions';
+const T2_PRE = 'https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-pre-orders-grand-theft-auto-vi/';
+const T2_NOW = 'https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-grand-theft-auto-vi-now-available/';
+const PS_SUP = 'https://www.playstation.com/en-us/support/games/gta-vi-support/';
+const unlock = [
+  ['New Zealand', '12:00 AM NZDT, Nov 19', '6:00 AM ET, Wed Nov 18'],
+  ['Australia (Melbourne)', '12:00 AM AEDT, Nov 19', '8:00 AM ET, Wed Nov 18'],
+  ['Japan, South Korea', '12:00 AM JST/KST, Nov 19', '10:00 AM ET, Wed Nov 18'],
+  ['India', '12:00 AM IST, Nov 19', '1:30 PM ET, Wed Nov 18'],
+  ['Central Europe', '12:00 AM CET, Nov 19', '6:00 PM ET, Wed Nov 18'],
+  ['UK, Ireland', '12:00 AM GMT, Nov 19', '7:00 PM ET, Wed Nov 18'],
+  ['Brazil', '12:00 AM BRT, Nov 19', '10:00 PM ET, Wed Nov 18'],
+  ['US and Canada', '12:00 AM EST, Nov 19 (9:00 PM PT, Nov 18)', '12:00 AM ET, Thu Nov 19'],
+  ['Mexico', '12:00 AM CST, Nov 19', '1:00 AM ET, Thu Nov 19'],
+];
+const ultimate = [
+  "'95 Grotti Cheetah",
+  'Hawk & Little Morgan Revolvers',
+  'Personalized Weapon Variants',
+  'Vice City Style',
+  "Jason's Safehouse Vehicles",
+  'Ganado Retro Build',
+  'Rideout Customs Mod Shop',
+  "Sara's Unisex Salon",
+  'Shitzu Squalo',
+  'Stock 305 Clothing Store',
+  "'67 Vapid Dominator Buggy",
+  'Electric Fang Tattoo Parlor',
+  "One-Eyed Willie's Mod Shop",
+  'Goodtime Gear',
+  'PTT Youngin$ Compound',
+  'Classic Car Collection',
+];
+const src = [
+  { name: 'Rockstar Games: Grand Theft Auto VI', url: 'https://www.rockstargames.com/VI' },
+  { name: 'Rockstar Games: Grand Theft Auto VI, Out Now', url: 'https://www.rockstargames.com/VI/out-now' },
+  { name: 'Rockstar Support: Grand Theft Auto VI Platforms, Editions, and Versions (updated Nov 18, 2026)', url: RS_PLAT },
+  { name: 'Take-Two: Rockstar Games announces pre-orders for Grand Theft Auto VI (June 24, 2026)', url: T2_PRE },
+  { name: 'Take-Two: Rockstar Games announces Grand Theft Auto VI now available (Nov 19, 2026)', url: T2_NOW },
+  { name: 'PlayStation Support: Grand Theft Auto VI support', url: PS_SUP },
+  { name: 'PlayStation Blog: Pre-load Grand Theft Auto VI on PS5 starting today (Nov 10, 2026)', url: 'https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/' },
+  { name: 'PlayStation: Grand Theft Auto VI', url: 'https://www.playstation.com/en-us/games/grand-theft-auto-vi/' },
+  { name: 'Xbox Wire: Grand Theft Auto VI comes to Xbox Cloud Gaming on November 19 (Nov 10, 2026)', url: 'https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/' },
+  { name: "IGN: GTA 6 preload times and install size confirmed, relaying Rockstar's list", url: 'https://in.ign.com/grand-theft-auto-vi/276047/gta-6-preload-times-and-install-size-confirmed-rockstar-announces-physical-cover-art-poster-and-map' },
+];
+---
+<GuideLayout title={TITLE} description={DESC} path="/gta-6/release-date/" published={PUBLISHED} modified={UPDATED} author="Ron Carter Jr."
+  image="/og-gta6.jpg" imageWidth={1200} imageHeight={630} imageAlt="Grand Theft Auto VI official key art with the text GTA 6 Launch Week, PPRGaming"
+  crumbs={[{ name: 'GTA 6', href: '/gta-6/' }, { name: 'Tips & Tricks', href: '/gta-6/tips/' }]} section="GTA 6"
+  keywords={['gta 6 release date', 'gta 6 platforms', 'gta 6 editions', 'gta 6 price', 'gta 6 ultimate edition']}>
+<Fragment slot="head">
+  <section class="gta" id="gta-6-release-date">
+    <p class="gta-kicker"><a href="/gta-6/">GTA 6 hub</a> · <a href="/gta-6/tips/">Tips &amp; Tricks</a> · Release date</p>
+    <h1>GTA 6 Release Date, <em>Platforms</em> and Editions</h1>
+    <p class="meta">By Ron Carter Jr. · November 30, 2026</p>
+    <p class="gta-lede"><b>Heads up: I haven't played GTA 6.</b> This is the official picture on when it came out, what you can play it on, and what each edition includes. No story, no spoilers.</p>
+    <p class="small gta-asof">Last updated {UPDATED_TEXT}. We update this if Rockstar adds a platform, changes a price or announces a new edition.</p>
+  </section>
+</Fragment>
+
+<h2 class="sec">The short answer</h2>
+<ul>
+  <li><b>Grand Theft Auto VI has been out since Thursday, November 19, 2026,</b> on PlayStation 5 and Xbox Series X|S. That's from Rockstar and Take-Two.</li>
+  <li><b>It unlocked at midnight local time, country by country.</b> In the US that was one moment for everyone: 12:00 AM ET Thursday, November 19 (9:00 PM PT Wednesday).</li>
+  <li><b>Standard Edition is $79.99. The digital-only Ultimate Edition is $99.99.</b> Boxed copies are a download code in the box, with no disc, and there is no physical Ultimate Edition.</li>
+  <li><b>Xbox Cloud Gaming is live</b> on Xbox One and Series X|S, at Series S settings. You still have to buy the game.</li>
+  <li><b>Rockstar has not announced a PC version, and it has not announced an online mode.</b> Take-Two still describes GTA VI as a single-player experience.</li>
+</ul>
+
+<h2 class="sec">When did GTA 6 come out?</h2>
+<p>Rockstar's own site and Take-Two's launch release both say the same thing: Grand Theft Auto VI became available worldwide on November 19, 2026, for PlayStation 5 and Xbox Series X|S. PlayStation Support is just as plain about the clock: it released at midnight local time on November 19 on PS5. PlayStation Blog, writing when pre-load opened, called that a rolling midnight launch by country, starting at 12:00 AM NZDT in New Zealand.</p>
+<p>The Eastern times below are converted from that midnight-local schedule, via <a href="https://in.ign.com/grand-theft-auto-vi/276047/gta-6-preload-times-and-install-size-confirmed-rockstar-announces-physical-cover-art-poster-and-map" rel="noopener" target="_blank">IGN's rundown of Rockstar's list</a>. The US unlock was one nationwide time, 12:00 AM ET, so the West Coast started at 9:00 PM PT on Wednesday, November 18.</p>
+<table class="guide-tbl"><thead><tr><th>Region</th><th>Local unlock</th><th>Eastern Time</th></tr></thead><tbody>
+{unlock.map(([a, b, c]) => <tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>)}
+</tbody></table>
+<p class="small">Sources: <a href={PS_SUP} rel="noopener" target="_blank">PlayStation Support</a>, <a href="https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/" rel="noopener" target="_blank">PlayStation Blog</a>, <a href="https://in.ign.com/grand-theft-auto-vi/276047/gta-6-preload-times-and-install-size-confirmed-rockstar-announces-physical-cover-art-poster-and-map" rel="noopener" target="_blank">IGN</a>.</p>
+
+<h2 class="sec">What platforms can you play it on?</h2>
+<p>The official list is short. Rockstar's site, Rockstar Support and Take-Two all name PlayStation 5 and Xbox Series X|S. PlayStation's game page also marks it PS5 Pro Enhanced. That's the native game.</p>
+<p>Two other official ways to play are not a second version of the game:</p>
+<ul>
+  <li><b>Xbox Cloud Gaming.</b> Xbox Wire said streaming started at 1:00 AM ET on November 19, on Xbox One and Series X|S, at Xbox Series S graphics settings. The game has to be purchased separately. Rockstar Support says the same about Cloud Gaming and those Series S settings.</li>
+  <li><b>Remote Play.</b> Rockstar Support says GTA VI fully supports Remote Play on PlayStation and Xbox consoles, and that connection speeds can affect how it plays compared with playing on the console itself. PlayStation's store page also lists Remote Play, plus PS5 and PS Portal cloud streaming with a Premium subscription.</li>
+</ul>
+<p>Rockstar has not listed a PS4, Nintendo Switch or PC version. If you want the longer answer on computers, that's on our <a href="/gta-6/pc-release-date/">GTA 6 PC release date page</a>.</p>
+<p class="small">Sources: <a href="https://www.rockstargames.com/VI" rel="noopener" target="_blank">Rockstar</a>, <a href={RS_PLAT} rel="noopener" target="_blank">Rockstar Support</a>, <a href="https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/" rel="noopener" target="_blank">Xbox Wire</a>, <a href="https://www.playstation.com/en-us/games/grand-theft-auto-vi/" rel="noopener" target="_blank">PlayStation</a>.</p>
+
+<h2 class="sec">Editions and prices</h2>
+<p>Take-Two set the US prices in its pre-order announcement, and those are the figures we still use: <b>$79.99</b> for Standard and <b>$99.99</b> for Ultimate. Rockstar Support is the official breakdown of what each one includes.</p>
+<table class="guide-tbl"><thead><tr><th></th><th>Standard Edition</th><th>Ultimate Edition</th></tr></thead><tbody>
+<tr><td><b>US price</b></td><td>$79.99</td><td>$99.99</td></tr>
+<tr><td><b>What you get</b></td><td>The game</td><td>The game plus the Ultimate extras listed below</td></tr>
+<tr><td><b>Digital</b></td><td>Yes</td><td>Yes, digital only</td></tr>
+<tr><td><b>Physical (code-in-box)</b></td><td>Yes. A download code, no disc.</td><td>No physical Ultimate Edition</td></tr>
+<tr><td><b>Upgrade later</b></td><td>Yes. The Ultimate Edition Upgrade is sold separately in the PlayStation and Microsoft stores, after a Standard code has been redeemed.</td><td>Already included</td></tr>
+</tbody></table>
+<p>The boxed Standard Edition started reaching retailers on November 12 so people could redeem the code and pre-load. PlayStation Support and Rockstar Support both say a disc is not in the box. If a code is missing or unreadable, PlayStation says to contact the retailer.</p>
+<h3>What the Ultimate Edition adds</h3>
+<p>Take-Two describes it as an exclusive collection of premium vehicles, weapons, apparel and other extras. Rockstar Support lists the following, in addition to the game itself and the Ultimate Edition Upgrade:</p>
+<ul>{ultimate.map((i) => <li>{i}</li>)}</ul>
+<p class="small">That's the official item list, not a hands-on. I haven't opened these in the game. Source: <a href={RS_PLAT} rel="noopener" target="_blank">Rockstar Support</a>, <a href={T2_PRE} rel="noopener" target="_blank">Take-Two</a>.</p>
+<h3>The Vintage Vice City Pack is closed</h3>
+<p>Anything bought before November 20, 2026, included the Vintage Vice City Pack: the '55 Vapid Stanier sedan and garage, outfits and hairstyles, and an exclusive weapon pattern. Digital purchases in that window also included one month of GTA+. That offer is over. If you buy the game now, don't expect those bonuses to be attached unless a store page still lists them for your copy.</p>
+<p class="small">Sources: <a href={T2_PRE} rel="noopener" target="_blank">Take-Two</a>, <a href={RS_PLAT} rel="noopener" target="_blank">Rockstar Support</a>.</p>
+
+<h2 class="sec">Codes, regions and languages</h2>
+<p>Rockstar Support says to buy and play from a retailer in the country of your platform account. PlayStation download codes are tied to the region on the PlayStation account. A code bought in a different region has to match that account region, and Japan product codes expire 170 days after the issuance date, which Rockstar gives as the November 19, 2026 launch date, because of regional regulations. Xbox codes, per the same article, are not region-locked. The full country list is on <a href={RS_PLAT} rel="noopener" target="_blank">Rockstar's Support page</a>.</p>
+<p>PlayStation Support also publishes the official language list. English is the only language with voice and text. Text-only support is listed for French, German, Italian, Korean, Polish, Portuguese (Brazil), Russian, Simplified Chinese, Spanish (Mexico), Spanish (Spain) and Traditional Chinese.</p>
+<p>Take-Two's launch release rates the game M for Mature in the US.</p>
+
+<h2 class="sec">What still isn't official</h2>
+<ul>
+  <li><b>A PC version.</b> Not announced. Details, and the reports that are going around, are on the <a href="/gta-6/pc-release-date/">PC release date page</a>.</li>
+  <li><b>An online mode.</b> Take-Two's pre-order announcement calls GTA VI a single-player experience, and PlayStation's store page lists it as 1 player with offline play enabled. Rockstar has not announced a GTA VI online mode. GTA Online in GTA V is a separate game and keeps running.</li>
+</ul>
+<p>Need the file size before you install? That's on the <a href="/gta-6/file-size/">GTA 6 file size and storage page</a>. Performance differences between consoles are on <a href="/gta-6/ps5-vs-ps5-pro/">PS5 vs PS5 Pro</a>, and more sourced, spoiler-free tips are on the <a href="/gta-6/tips/">Tips &amp; Tricks page</a>. Sales numbers, patches and the free poster live on the <a href="/gta-6/">GTA 6 hub</a>.</p>
+<h2 class="sec">Update log</h2>
+<ul>{LOG.map(([d, t]) => <li><b>{d}:</b> {t}</li>)}</ul>
+<div class="sources"><strong>Sources</strong><ul>{src.map(s => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>
+</GuideLayout>
