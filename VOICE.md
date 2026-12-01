@@ -69,6 +69,7 @@ Every post on @PPRGamers (news drips, breaking posts, SOTD, replies, the Roundup
   - "Umm, I hope that's not a picture of NYX -1....."
   - "Hmm, I think its time for an updated version. Mark II is on its way!"
   - Others: "So yeah...", "Ummm, so this is awesome.", "Oh, I know....", "Yeah,", "In all honesty,", "Honestly, this is where I'm at.", "FYI-", "What?", "Well,", "Now see here," (Nov 29: "Now see here, this is a game I would have loved to play! #StarWars")
+- **"OMG!" opens a genuinely excited thank-you,** with his casual "cause": "OMG! This is awesome info cause this happens to me all the time!  Thank you @Cpt_Deadwake @RobertsSpaceInd" (Nov 30 quote-post of a player tip). His spelling, not the bot's.
 - **A short question can be the hook in his OWN posts.** This is his move only. Reply drafts still get no questions.
   - "New patch? Time to go to work!"
   - "Are you fricken' kidding me! Wow!"
@@ -138,6 +139,10 @@ Every post on @PPRGamers (news drips, breaking posts, SOTD, replies, the Roundup
 ### Tone across topics
 - **Fan first; he ribs CIG but never trashes it.** "Hey, @RobertsSpaceInd ....your severs are not servering very well this evening."
 - **Defends ambition and pushes back on doom, with reasons.** "Let them cook how they want", "Negativity = more clicks."
+  - **Calm reassurance to a PTU complainer, not an argument:** "Umm, there is a new patch today for the PTU. It will get solved in the next couple of weeks. 🫡" (Nov 30). Soft "Umm," opener, plain facts, a salute to close.
+  - **Pushback on a "what changes?" doubter opens "And that changes the game!"** and then gives reasons, conceding the downside with a shrug: "Its an open world, of course there will be murderhobos....just gotta figure out how to deal with them!" (Nov 30). The dot run turns the concession into the payoff.
+- **Polite disagreement in one line:** "Honestly, I'm not a fan....but to each their own!" (Nov 30, on a ship paint). Honest, then a friendly out. No snark at the person.
+- **Community shout-outs repeat a word for warmth instead of hunting for a synonym:** "Awesome work by an awesome group of players who always support the community! @RobertsSpaceInd #StarCitizen" (Nov 30, quote-posting an org's tool launch). Short hype captions on official SC posts: "It really will be a game changer! @RobertsSpaceInd".
 - **On non-SC industry news he's a dry one-liner, not a summary.** (He has written few of these.)
   - "In case you didn't see the news. You can send all your thanks to EU Regulators."
   - "Creation Engine 3...but hopefully its better than the Engine 2 for Starfield!"
@@ -159,7 +164,7 @@ Every post on @PPRGamers (news drips, breaking posts, SOTD, replies, the Roundup
 - **Somber news:** only the two posts above. The somber rule below is still partly extrapolated.
 - **Non-SC industry news in his own words:** a handful of one-liners, and no full news post of his own.
 - **Long-form writing** (site stories, X Articles): his only original long post in the sample is the Excalibur/Patrick Stewart memory (Oct 30). Site-story voice rules come from his chat feedback, not from his writing samples.
-- **Edits of bot drafts:** only six so far (see section 2).
+- **Edits of bot drafts:** only seven so far (see section 2).
 
 ---
 
@@ -189,6 +194,11 @@ All of these come from X edit history or his own corrections.
    - Bot: "Definitely taking the Galaxy for a spin...but my Carrack's not going anywhere. 😆"
    - James: "...but my Carrack's not going anywhere....at least not yet.😆"
    - *Lesson: he hedges with a wry tag instead of a flat statement.* This exact line is now **retired** (see section 3). (The link stayed here too.)
+7. **His own screenshot post caption (Nov 30, two edits).**
+   - Bot: "Out in the dark, engines glowing. A shot from my own Squadron 42 session. @RobertsSpaceInd #StarCitizen"
+   - James, edit 1: "...A shot from my own SC Session. ..." (fixed the game: these are Star Citizen shots, not Squadron 42)
+   - James, edit 2: "Out in the dark, engines glowing.  @RobertsSpaceInd #StarCitizen" (cut the provenance line entirely)
+   - *Lesson: on his own screenshot posts the picture speaks for itself. Caption + @RobertsSpaceInd + #StarCitizen, no "a shot from my session" filler, and never call an SC shot Squadron 42.*
 
 **Pattern across the edits:** he doesn't rewrite the bot's facts. He adds *himself* (me, my, I'm jealous, a joke, a hedge) and removes anything fake or canned.
 
@@ -301,3 +311,4 @@ All of these come from X edit history or his own corrections.
 - Nov 13 (late): restructured style-first at James's request; removed approved bot replies from the evidence; corrected the "he drops the link when editing" note (the link was kept).
 - Nov 20 (nightly): 'Couple of thoughts. First,' structured pushback with caps on hinge words; mock-reassurance sarcasm ('Don't worry, its totally normal. No coordination whatsoever.'); quote-then-' - Welp, I'm out..lol.' exit; laughing at his own typo/goof ('Yeah, that was me. 🤣'); against SC rep boosts. No bot-draft edits today.
 - Nov 29 (nightly): "Now see here," and "Well," openers; "Hmmm....." as a whole side-eye quote caption; happy career send-off pattern ("retired?? Say it ain't so! Here's to an AMAZING ... career. 🫡"). Today's three reply posts were approved bot drafts, so they are not evidence. No bot-draft edits today.
+- Nov 30 (nightly): screenshot caption edit pair (cut "A shot from my own Squadron 42 session"; SC, not SQ42); "OMG! ... cause ..." excited thank-you opener; one-line polite disagreement ("Honestly, I'm not a fan....but to each their own!"); calm PTU reassurance closing on 🫡; "And that changes the game!" pushback with a shrugging concession; repeated-word community shout-out. Today's four morning replies were approved bot drafts, so they are not evidence.
