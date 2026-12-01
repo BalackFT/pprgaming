@@ -388,3 +388,4 @@ ROUNDUP 2026-11-30
 SOTD 2026-12-01 | @irmdall | https://x.com/PPRGamers/status/2127742429482594624
 https://pprgaming.com/news/star-citizen-alpha-5-0-ptu-13320575-starchitect-tints-mining-courier-contracts-nyx-biomes/ | Star Citizen Alpha 5.0 PTU build 13320575: faction tints for Starchitect sites, ground mining that stops shattering rocks, and no more biome swapping on Nyx I | https://x.com/PPRGamers/status/2127755270411387262
 https://pprgaming.com/news/crimson-desert-hotfix-2-06-01-yellow-tint-wall-climbing-blurry-ui/ | Crimson Desert hotfix 2.06.01 clears the yellow tint in shaded areas and fixes wall climbing for players without the DLC | https://x.com/PPRGamers/status/2127772249608626544
+https://pprgaming.com/news/voltron-official-teaser-trailer-prime-video-may-5-2027/ | Voltron official teaser trailer: Prime Video May 5, 2027 | https://x.com/PPRGamers/status/2127788611462402178
