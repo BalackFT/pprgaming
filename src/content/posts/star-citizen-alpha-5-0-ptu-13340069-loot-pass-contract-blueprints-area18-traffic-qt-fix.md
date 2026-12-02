@@ -4,7 +4,7 @@ imageAlt: "Official Star Citizen image of a Guild Contracts board showing the Un
 imageCredit: "Image: Cloud Imperium Games (via X)"
 title: "Star Citizen Alpha 5.0 PTU build 13340069: another loot pass for Starchitect locations, more contract blueprint rewards, Area18 traffic with sound, and a crew-wide quantum abort fix"
 description: "CIG pushed Alpha 5.0 PTU build 13340069 to all backers on December 2, a day after 13329268. It reworks loot at Starchitect locations, adds more contract blueprint rewards, cleans up Genesis fog and rain lighting, gives Area18 background traffic audio, and targets quantum travel aborting for a whole crew."
-date: 2026-12-02T16:45:00-05:00
+date: 2026-12-02T16:30:00-05:00
 author: "Ron Carter Jr."
 category: star-citizen
 tags: [star-citizen, alpha 5.0, ptu, patch notes, genesis, nyx i, starchitect, contracts, quantum travel, area18]
