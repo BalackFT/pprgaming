@@ -6,6 +6,8 @@ Built Dec 4, 2026. Primary sources are RSI: the Galactapedia, the Ship Matrix JS
 
 ---
 
+> **SHAPE FIRST, NEVER PAINT (James, Dec 4, 2026):** Always identify ships by matching their shape (silhouette, hull layout, engine placement, cockpit, wings, landing gear) against official RSI art. SC has many in-game paints that can go on any ship, so color and paint are never evidence of which ship it is. Paint colors listed below only describe how James's ships looked in specific shots.
+
 ## 1. How to identify before captioning (do this every time)
 
 1. **Look at the full-resolution original**, not the X thumbnail. Get it from Drive. The files are 5120x1440 ultrawide with black side bars, so crop the ship, any text, and any structures, then zoom in.
