@@ -8,18 +8,19 @@
 // Only list things RSI has said (Spectrum patch notes, Comm-Links, status page, Release View). Mark anything else as unconfirmed.
 import GuideLayout from '../../components/GuideLayout.astro';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-11-28T09:05:00-05:00';
-const UPDATED_TEXT = 'Nov 28, 2026';
+const UPDATED = '2026-12-04T07:55:00-05:00';
+const UPDATED_TEXT = 'Dec 4, 2026';
 const TITLE = "Star Citizen Current Patch: What's in 4.10.3 and 5.0 PTU";
 const DESC = "What's in Star Citizen's current patch: Live Alpha 4.10.3, the Alpha 5.0 PTU, hotfixes and past versions. One page, updated every release.";
 const LOG = [
+  ['Dec 4, 2026', 'PTU builds 13320575 (Nov 30), 13329268 (Dec 1), 13340069 (Dec 2) and 13350365 (Dec 3) added. Live unchanged at 4.10.3.'],
   ['Nov 28, 2026', 'IAE 2956 and Free Fly ended Nov 27; event row removed.'],
   ['Nov 26, 2026', 'PTU opened to all backers with 5.0 build 13284307.'],
   ['Nov 25, 2026', 'Page created. Live is 4.10.3 (client hotfix 13220821). PTU is 5.0 build 13273298.'],
 ];
 const glance = [
   ['Live', 'Alpha 4.10.3', 'Live since Nov 12. Client hotfix 13220821 on Nov 19.'],
-  ['PTU', 'Alpha 5.0, build 13284307', 'All backers, US-only. Committed for Q4 2026, no Live date yet.'],
+  ['PTU', 'Alpha 5.0, build 13350365', 'All backers, US-only. Committed for Q4 2026, no Live date yet.'],
 ];
 const ptuBuilds = [
   ['13119881', 'Nov 6', 'Wave 1', 'First 5.0 PTU: Guild Halls and mission boards on Nyx I, environment and weather pass.', '/news/star-citizen-alpha-5-0-ptu-13119881-nyx-guild-halls-mission-boards/'],
@@ -30,9 +31,14 @@ const ptuBuilds = [
   ['13260598', 'Nov 23', 'Wave 3', 'Ship armor on the engineering MFD, wet terrain reflections, Very Hard and Super bounties return.', '/news/star-citizen-alpha-5-0-ptu-13260598-ship-armor-mfd-wet-terrain-bounty-contracts/'],
   ['13273298', 'Nov 24', 'Wave 3', 'Starchitect lighting and fog pass, Nyx biome audio fix, 3D weapon customization in VR.', '/news/star-citizen-alpha-5-0-ptu-13273298-starchitect-lighting-biome-audio-vr-weapon-customization/'],
   ['13284307', 'Nov 25', 'All Waves', 'PTU opens to all backers. Guild rank names, Starchitect and Genesis weather lighting, Arena Commander armor fix.', '/news/star-citizen-alpha-5-0-ptu-all-backers-13284307-guild-ranks-nyx-lighting-arena-commander-armor/'],
+  ['13320575', 'Nov 30', 'All Waves', 'Faction tints for Starchitect sites, ground mining that stops shattering rocks, no more biome swapping on Nyx I.', '/news/star-citizen-alpha-5-0-ptu-13320575-starchitect-tints-mining-courier-contracts-nyx-biomes/'],
+  ['13329268', 'Dec 1', 'All Waves', 'Starmap zoom into Nyx I, forests that hold up at distance, lost hangar and quantum dropout fixes.', '/news/star-citizen-alpha-5-0-ptu-13329268-starmap-zoom-nyx-forests-hangar-quantum-fixes/'],
+  ['13340069', 'Dec 2', 'All Waves', 'Starchitect loot pass, more contract blueprint rewards, Area18 traffic audio, crew-wide quantum abort fix.', '/news/star-citizen-alpha-5-0-ptu-13340069-loot-pass-contract-blueprints-area18-traffic-qt-fix/'],
+  ['13350365', 'Dec 3', 'All Waves', 'Nyx I creature herds by biome, ground vehicle mineables back on the surface, respawn-with-no-gear fix.', '/news/star-citizen-alpha-5-0-ptu-13350365-nyx-creature-herds-ground-mining-respawn-loadout-fix/'],
 ];
 const SPEC = 'https://robertsspaceindustries.com/spectrum/community/SC/forum';
 const src = [
+  { name: 'RSI Spectrum: [All Waves] Alpha 5.0 PTU Patch Notes 13350365', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes15` },
   { name: 'RSI Spectrum: [All Waves] Alpha 5.0 PTU Patch Notes 13284307', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6-1` },
   { name: 'RSI Spectrum: [Wave 3] Alpha 5.0 PTU Patch Notes 13273298', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6` },
   { name: 'RSI Spectrum: Alpha 4.10.3 LIVE Release Notes', url: `${SPEC}/190048/thread/star-citizen-alpha-4-10-3-live-release-notes/9226201` },
@@ -60,7 +66,7 @@ const src = [
 <div class="ver">
 <h3 id="ptu-5-0">Alpha 5.0 <span class="stat ptu">PTU only</span></h3>
 <p><b>What it is.</b> CIG renamed Alpha 4.11 to Alpha 5.0 on November 4, saying the number reflects "the significance of the new technologies and features coming together." It's the first release where the Genesis technologies come together, with <b>Nyx I</b> going first. Our <a href="/news/star-citizen-alpha-4-11-renamed-alpha-5-0-genesis-nyx-i/">rename story</a> has the full list.</p>
-<p><b>Where it stands.</b> The latest PTU build is <b>13284307</b> (VERSION 5.0.0-PTU.13284307), pushed November 25 and open to all backers on the US-only PTU channel. Long Term Persistence is on, and RSI says a 50x reputation reward multiplier is active on the PTU. The test focus list: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
+<p><b>Where it stands.</b> The latest PTU build is <b>13350365</b> (VERSION 5.0.0-PTU.13350365), pushed December 3 and open to all backers on the US-only PTU channel. Long Term Persistence is on, and RSI says a 50x reputation reward multiplier is active on the PTU. The test focus list: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
 <p><b>What CIG has committed for 5.0 (per RSI's Release View, as covered in our rename story).</b></p>
 <ul>
   <li><b>Starchitect:</b> procedural, faction-owned ground locations built from modular tiles, plus a mission pack meant to keep players planetside longer.</li>
