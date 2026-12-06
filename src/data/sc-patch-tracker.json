@@ -1,0 +1,136 @@
+{
+  "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md.",
+  "checked": "2026-12-06",
+  "status": {
+    "live": {
+      "version": "Alpha 4.10.3",
+      "note": "Live since Nov 12. Latest client hotfix 13220821 (Nov 19), latest server build 13165946."
+    },
+    "roadmap": {
+      "label": "Committed, Q4 2026",
+      "note": "RSI's Release View lists Alpha 5.0 as Committed for Q4 2026. RSI has not given a Live date."
+    }
+  },
+  "builds": [
+    {
+      "build": "13359551",
+      "published": "2026-12-04T19:01:15+00:00",
+      "audience": "All Backers",
+      "summary": "Enemy AI accuracy set per experience tier, Drake Golem mining modules fixed, Nyx I performance and texture memory pass. CIG says not to spawn at Checkmate or around Pyro.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-16",
+      "story": "star-citizen-alpha-5-0-ptu-13359551-ai-accuracy-tiers-golem-mining-modules-nyx-performance"
+    },
+    {
+      "build": "13350365",
+      "published": "2026-12-03T18:47:30+00:00",
+      "audience": "All Backers",
+      "summary": "Nyx I creature herds by biome, ground vehicle mineables back on the surface, respawn-with-no-gear fix.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes15",
+      "story": "star-citizen-alpha-5-0-ptu-13350365-nyx-creature-herds-ground-mining-respawn-loadout-fix"
+    },
+    {
+      "build": "13340069",
+      "published": "2026-12-02T17:20:19+00:00",
+      "audience": "All Backers",
+      "summary": "Starchitect loot pass, more contract blueprint rewards, Area18 traffic audio, crew-wide quantum abort fix.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-7",
+      "story": "star-citizen-alpha-5-0-ptu-13340069-loot-pass-contract-blueprints-area18-traffic-qt-fix"
+    },
+    {
+      "build": "13329268",
+      "published": "2026-12-01T19:24:31+00:00",
+      "audience": "All Backers",
+      "summary": "Starmap zoom into Nyx I, forests that hold up at distance, lost hangar and quantum dropout fixes.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes13",
+      "story": "star-citizen-alpha-5-0-ptu-13329268-starmap-zoom-nyx-forests-hangar-quantum-fixes"
+    },
+    {
+      "build": "13320575",
+      "published": "2026-11-30T17:37:08+00:00",
+      "audience": "All Backers",
+      "summary": "Faction tints for Starchitect sites, ground mining that stops shattering rocks, no more biome swapping on Nyx I.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes11",
+      "story": "star-citizen-alpha-5-0-ptu-13320575-starchitect-tints-mining-courier-contracts-nyx-biomes"
+    },
+    {
+      "build": "13284307",
+      "published": "2026-11-25T19:20:52+00:00",
+      "audience": "All Backers",
+      "summary": "PTU opens to all backers. Guild rank names, Starchitect and Genesis weather lighting, Arena Commander armor fix.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6-1",
+      "story": "star-citizen-alpha-5-0-ptu-all-backers-13284307-guild-ranks-nyx-lighting-arena-commander-armor"
+    },
+    {
+      "build": "13273298",
+      "published": "2026-11-24T17:48:23+00:00",
+      "audience": "Wave 3 testers",
+      "summary": "Starchitect lighting and fog pass, Nyx biome audio fix, 3D weapon customization in VR.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6",
+      "story": "star-citizen-alpha-5-0-ptu-13273298-starchitect-lighting-biome-audio-vr-weapon-customization"
+    },
+    {
+      "build": "13260598",
+      "published": "2026-11-23T17:54:08+00:00",
+      "audience": "Wave 3 testers",
+      "summary": "Ship armor on the engineering MFD, wet terrain reflections, Very Hard and Super bounties return.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-5",
+      "story": "star-citizen-alpha-5-0-ptu-13260598-ship-armor-mfd-wet-terrain-bounty-contracts"
+    },
+    {
+      "build": "13248297",
+      "published": "2026-11-20T22:34:57+00:00",
+      "audience": "Wave 3 testers",
+      "summary": "Lightning follows cloud cover, new Nyx I settlements, rain audible inside ships, VOIP fix.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-4",
+      "story": "star-citizen-alpha-5-0-ptu-13248297-lightning-rework-nyx-settlements-rain-audio-voip"
+    },
+    {
+      "build": "13238477",
+      "published": "2026-11-19T16:53:54+00:00",
+      "audience": "Wave 3 testers",
+      "summary": "Rebuilt freight elevators at Starchitect pads, loot tuning, planet scatter stops snagging ships.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-3",
+      "story": "star-citizen-alpha-5-0-ptu-13238477-freight-elevators-loot-scatter-collision"
+    },
+    {
+      "build": "13228337",
+      "published": "2026-11-18T18:21:51+00:00",
+      "audience": "Wave 3 testers",
+      "summary": "Contract scope icons on mission boards, freight elevator markers for hauling, reeds on Nyx I, ship takeoff and landing audio heard from outside.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-2",
+      "story": null
+    },
+    {
+      "build": "13215521",
+      "published": "2026-11-17T16:56:24+00:00",
+      "audience": "Wave 1 testers",
+      "summary": "Traversal pass on Starchitect locations, Nyx I Lagrange point moved, Tactical Strike Group interactions fully implemented, server crash fixes.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1",
+      "story": null
+    },
+    {
+      "build": "13201184",
+      "published": "2026-11-16T17:17:25+00:00",
+      "audience": "Wave 1 testers",
+      "summary": "Inventory volume rework (armor and magazines), VR theater mode rebuild, guild reputation setup on Nyx I.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1",
+      "story": "star-citizen-alpha-5-0-ptu-13201184-inventory-overhaul-vr-theater-mode"
+    },
+    {
+      "build": "13189690",
+      "published": "2026-11-13T18:53:54+00:00",
+      "audience": "Wave 1 testers",
+      "summary": "Time-to-kill ship balance pass and the missile lock interface update.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes",
+      "story": "star-citizen-alpha-5-0-ptu-13189690-ttk-balance-missile-lock-squadron-42"
+    },
+    {
+      "build": "13119881",
+      "published": "2026-11-05T19:59:50+00:00",
+      "audience": "Wave 1 testers",
+      "summary": "First 5.0 PTU: Nyx I environment pass, new guild halls with mission boards, more contract work.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec",
+      "story": "star-citizen-alpha-5-0-ptu-13119881-nyx-guild-halls-mission-boards"
+    }
+  ]
+}

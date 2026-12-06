@@ -18,7 +18,7 @@ const isGta = post.data.tags.some(t=>/^(gta[- ]?6|gta[- ]?vi|grand-theft-auto-vi
 const isModSpotlight = post.data.series === MOD_SERIES;
 const hubs = [
   ...(isModSpotlight ? [{ href: MOD_HUB, label: 'More Mod Spotlights' }] : post.data.tags.some(t=>t.toLowerCase()==='starfield') ? [{ href: MOD_HUB, label: 'Starfield Mod Spotlight' }] : []),
-  ...(post.data.starCitizen ? [{ href: '/category/star-citizen/', label: 'Star Citizen Hub' }, { href: '/star-citizen/current-patch/', label: 'Current Patch' }, { href: '/star-citizen/beginners-guide/', label: 'Beginner\'s Guide' }] : []),
+  ...(post.data.starCitizen ? [{ href: '/category/star-citizen/', label: 'Star Citizen Hub' }, { href: '/star-citizen/current-patch/', label: 'Patch Notes Tracker' }, { href: '/star-citizen/beginners-guide/', label: 'Beginner\'s Guide' }] : []),
   ...(isGta ? [{ href: '/gta-6/', label: 'GTA 6 Hub' }, { href: '/gta-6/tips/', label: 'GTA 6 Tips & Tricks (No Spoilers)' }, { href: '/gta-6/release-date/', label: 'Release Date, Platforms & Editions' }, { href: '/gta-6/pc-release-date/', label: 'PC Release Date' }, { href: '/gta-6/file-size/', label: 'File Size & Storage' }, { href: '/gta-6/ps5-vs-ps5-pro/', label: 'PS5 vs PS5 Pro' }, { href: '/gta-6/controls-accessibility/', label: 'Controls & Accessibility' }] : []),
   ...(isScreen(post) ? [{ href: '/screen/', label: 'Screen Hub' }] : []),
 ];

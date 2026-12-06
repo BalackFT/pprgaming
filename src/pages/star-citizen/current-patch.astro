@@ -1,46 +1,43 @@
 ---
-// RUNNING PAGE: one stable URL, updated in place with every Star Citizen release. Do NOT create a new page per patch.
-// UPDATE CHECKLIST for each Live patch / new PTU build / hotfix:
+// RUNNING PAGE: one stable URL (/star-citizen/current-patch/), updated in place. Do NOT create a new page per patch.
+// The Alpha 5.0 build list and status come from src/data/sc-patch-tracker.json. To add a PTU build, add ONE entry there
+// (see /workspace/pprgaming-notes/patch-tracker.md), then:
 //   1) bump UPDATED + UPDATED_TEXT and add a line to LOG (newest first)
-//   2) refresh the `glance` rows (Live, PTU, next) and the TITLE if the Live version changed (keep <= 58 chars; the site adds " | PPRGaming")
-//   3) when a new version goes Live: move the old "Live" block to a "Previous" block and add a new top block
-//   4) add the new PTU build row to `ptuBuilds` and link our story for it
+//   2) when 5.0 goes Live: move the "Alpha 5.0" block's story into a "Live" block and retitle the page
+//   3) if the Live version changes, update status.live in the JSON and the 4.10.3 block below
 // Only list things RSI has said (Spectrum patch notes, Comm-Links, status page, Release View). Mark anything else as unconfirmed.
 import GuideLayout from '../../components/GuideLayout.astro';
+import { getCollection } from 'astro:content';
+import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-04T07:55:00-05:00';
-const UPDATED_TEXT = 'Dec 4, 2026';
-const TITLE = "Star Citizen Current Patch: What's in 4.10.3 and 5.0 PTU";
-const DESC = "What's in Star Citizen's current patch: Live Alpha 4.10.3, the Alpha 5.0 PTU, hotfixes and past versions. One page, updated every release.";
+const UPDATED = '2026-12-06T11:30:00-05:00';
+const UPDATED_TEXT = 'Dec 6, 2026';
+const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
+const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
+for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
+const latest = builds[0];
+const et = (iso, o) => new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', ...o }).format(new Date(iso));
+const dayET = (iso) => et(iso, { month: 'short', day: 'numeric' });
+const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
+const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
+const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 6, 2026', `Page rebuilt as the Alpha 5.0 patch notes tracker. All ${builds.length} PTU builds listed from RSI Spectrum, including 13359551 (Dec 4), with RSI's own post dates.`],
   ['Dec 4, 2026', 'PTU builds 13320575 (Nov 30), 13329268 (Dec 1), 13340069 (Dec 2) and 13350365 (Dec 3) added. Live unchanged at 4.10.3.'],
   ['Nov 28, 2026', 'IAE 2956 and Free Fly ended Nov 27; event row removed.'],
   ['Nov 26, 2026', 'PTU opened to all backers with 5.0 build 13284307.'],
   ['Nov 25, 2026', 'Page created. Live is 4.10.3 (client hotfix 13220821). PTU is 5.0 build 13273298.'],
 ];
 const glance = [
-  ['Live', 'Alpha 4.10.3', 'Live since Nov 12. Client hotfix 13220821 on Nov 19.'],
-  ['PTU', 'Alpha 5.0, build 13350365', 'All backers, US-only. Committed for Q4 2026, no Live date yet.'],
-];
-const ptuBuilds = [
-  ['13119881', 'Nov 6', 'Wave 1', 'First 5.0 PTU: Guild Halls and mission boards on Nyx I, environment and weather pass.', '/news/star-citizen-alpha-5-0-ptu-13119881-nyx-guild-halls-mission-boards/'],
-  ['13189690', 'Nov 15', 'Wave 1', 'Weekend TTK balance pass and the Squadron 42 missile lock interface.', '/news/star-citizen-alpha-5-0-ptu-13189690-ttk-balance-missile-lock-squadron-42/'],
-  ['13201184', 'Nov 16', 'Wave 1', 'Inventory volume rework (armor and magazines), VR theater mode rebuild, Nyx I guild reputation setup.', '/news/star-citizen-alpha-5-0-ptu-13201184-inventory-overhaul-vr-theater-mode/'],
-  ['13238477', 'Nov 19', 'Wave 3', 'Rebuilt freight elevators at Starchitect pads, loot tuning, planet scatter stops snagging ships.', '/news/star-citizen-alpha-5-0-ptu-13238477-freight-elevators-loot-scatter-collision/'],
-  ['13248297', 'Nov 20', 'Wave 3', 'Lightning follows cloud cover, new Nyx I settlements, rain audible inside ships, VOIP fix.', '/news/star-citizen-alpha-5-0-ptu-13248297-lightning-rework-nyx-settlements-rain-audio-voip/'],
-  ['13260598', 'Nov 23', 'Wave 3', 'Ship armor on the engineering MFD, wet terrain reflections, Very Hard and Super bounties return.', '/news/star-citizen-alpha-5-0-ptu-13260598-ship-armor-mfd-wet-terrain-bounty-contracts/'],
-  ['13273298', 'Nov 24', 'Wave 3', 'Starchitect lighting and fog pass, Nyx biome audio fix, 3D weapon customization in VR.', '/news/star-citizen-alpha-5-0-ptu-13273298-starchitect-lighting-biome-audio-vr-weapon-customization/'],
-  ['13284307', 'Nov 25', 'All Waves', 'PTU opens to all backers. Guild rank names, Starchitect and Genesis weather lighting, Arena Commander armor fix.', '/news/star-citizen-alpha-5-0-ptu-all-backers-13284307-guild-ranks-nyx-lighting-arena-commander-armor/'],
-  ['13320575', 'Nov 30', 'All Waves', 'Faction tints for Starchitect sites, ground mining that stops shattering rocks, no more biome swapping on Nyx I.', '/news/star-citizen-alpha-5-0-ptu-13320575-starchitect-tints-mining-courier-contracts-nyx-biomes/'],
-  ['13329268', 'Dec 1', 'All Waves', 'Starmap zoom into Nyx I, forests that hold up at distance, lost hangar and quantum dropout fixes.', '/news/star-citizen-alpha-5-0-ptu-13329268-starmap-zoom-nyx-forests-hangar-quantum-fixes/'],
-  ['13340069', 'Dec 2', 'All Waves', 'Starchitect loot pass, more contract blueprint rewards, Area18 traffic audio, crew-wide quantum abort fix.', '/news/star-citizen-alpha-5-0-ptu-13340069-loot-pass-contract-blueprints-area18-traffic-qt-fix/'],
-  ['13350365', 'Dec 3', 'All Waves', 'Nyx I creature herds by biome, ground vehicle mineables back on the surface, respawn-with-no-gear fix.', '/news/star-citizen-alpha-5-0-ptu-13350365-nyx-creature-herds-ground-mining-respawn-loadout-fix/'],
+  ['Live', tracker.status.live.version, tracker.status.live.note],
+  ['PTU (latest)', `Alpha 5.0, build ${latest.build}`, `Posted ${dayET(latest.published)}, ${timeET(latest.published)} ET. ${latest.audience}, US-only PTU channel.`],
+  ['Alpha 5.0 on RSI\'s roadmap', tracker.status.roadmap.label, tracker.status.roadmap.note],
 ];
 const SPEC = 'https://robertsspaceindustries.com/spectrum/community/SC/forum';
 const src = [
-  { name: 'RSI Spectrum: [All Waves] Alpha 5.0 PTU Patch Notes 13350365', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes15` },
-  { name: 'RSI Spectrum: [All Waves] Alpha 5.0 PTU Patch Notes 13284307', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6-1` },
-  { name: 'RSI Spectrum: [Wave 3] Alpha 5.0 PTU Patch Notes 13273298', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6` },
+  { name: 'RSI Spectrum: Patch Notes forum (every 5.0 PTU build thread)', url: `${SPEC}/190048` },
+  { name: `RSI Spectrum: Alpha 5.0 PTU Patch Notes ${latest.build} (latest)`, url: latest.spectrum },
+  { name: 'RSI Comm-Link: Roadmap Roundup, December 2, 2026', url: 'https://robertsspaceindustries.com/en/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026' },
   { name: 'RSI Spectrum: Alpha 4.10.3 LIVE Release Notes', url: `${SPEC}/190048/thread/star-citizen-alpha-4-10-3-live-release-notes/9226201` },
   { name: 'RSI Spectrum: 4.10.3 LIVE Hotfix Central (updated Nov 19, 2026)', url: `${SPEC}/190048/thread/star-citizen-alpha-4-10-live-hotfix-central` },
   { name: 'RSI Comm-Link: Star Citizen Alpha 4.10.3: Vanduul Incursion', url: 'https://robertsspaceindustries.com/en/comm-link/transmission/21420-Star-Citizen-Alpha-4103-Vanduul-Incursion' },
@@ -51,36 +48,42 @@ const src = [
 ---
 <GuideLayout title={TITLE} description={DESC} path="/star-citizen/current-patch/" published={PUBLISHED} modified={UPDATED} sc={true}
   crumbs={[{ name: 'Star Citizen', href: '/category/star-citizen/' }]} section="Star Citizen"
-  keywords={['star citizen current patch', 'star citizen alpha 4.10.3', 'star citizen alpha 5.0 ptu', 'star citizen patch notes', 'star citizen live version']}>
+  keywords={['star citizen patch notes', 'star citizen 5.0 patch notes', 'star citizen alpha 5.0 ptu', 'star citizen current patch', 'star citizen alpha 4.10.3', 'star citizen live version']}>
 <Fragment slot="head">
-  <h1>Star Citizen Current Patch: What's in 4.10.3 and the 5.0 PTU</h1>
-  <p class="guide-meta">By PPRGaming · <b>Last updated {UPDATED_TEXT}</b> · One page, updated with every release</p>
+  <h1>Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker</h1>
+  <p class="guide-meta">By PPRGaming · <b>Last updated {UPDATED_TEXT}</b> · One page, updated with every build</p>
 </Fragment>
 
-<p>"What's in the current patch?" is the question that never goes away, and the answer changes every few weeks. So instead of a new post every time, this is the one page I keep current. Same link, new facts. Everything below comes from RSI's patch notes, status page and Release View, and each version links to the stories where we dug into the details. Starting out? The <a href="/star-citizen/beginners-guide/">beginner's guide</a> covers your first hours.</p>
+<p>"What's in the current patch?" never goes away, and with 5.0 on the PTU the answer moves almost every day. So this is the one page I keep current: every Alpha 5.0 PTU build, newest first, with RSI's own patch notes linked and our story where we wrote one. Same link, new builds. Everything here comes from RSI's Spectrum patch notes, status page and Release View. Starting out? The <a href="/star-citizen/beginners-guide/">beginner's guide</a> covers your first hours.</p>
 
-<table class="guide-tbl"><thead><tr><th>Channel</th><th>Version</th><th>Status</th></tr></thead><tbody>
+<table class="guide-tbl"><thead><tr><th>Status</th><th>Version</th><th>Details</th></tr></thead><tbody>
 {glance.map(([a, b, c]) => <tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>)}
 </tbody></table>
+<p class="small">Checked against RSI on {et(tracker.checked + 'T12:00:00Z', { month: 'short', day: 'numeric', year: 'numeric' })}. Times are Eastern.</p>
 
 <div class="ver">
-<h3 id="ptu-5-0">Alpha 5.0 <span class="stat ptu">PTU only</span></h3>
+<h2 id="builds">Alpha 5.0 PTU patch notes by build</h2>
+<p>{builds.length} builds so far, newest first. The date is when CIG posted the notes on Spectrum. "Wave 1" and "Wave 3" were limited tester groups. "All Backers" means anyone with PTU access. Every build ran on the US-only PTU channel.</p>
+<table class="guide-tbl"><thead><tr><th>Build</th><th>Posted (ET)</th><th>Who could test</th><th>What changed</th><th>Links</th></tr></thead><tbody>
+{builds.map(b => <tr id={`build-${b.build}`}><td><b>{b.build}</b></td><td>{dayET(b.published)}</td><td>{b.audience.replace(' testers', '')}</td><td>{b.summary}</td><td><a href={b.spectrum} rel="noopener" target="_blank">RSI notes</a>{b.story ? <> · <a href={`/news/${b.story}/`}>Our story</a></> : ''}</td></tr>)}
+</tbody></table>
+<p class="small">This follows the patch notes threads CIG has posted on Spectrum. If CIG pushes a build without a thread, it won't show here. Where a row has no "Our story" link, we haven't written one for that build.</p>
+</div>
+
+<div class="ver">
+<h3 id="ptu-5-0">What Alpha 5.0 is <span class="stat ptu">PTU only</span></h3>
 <p><b>What it is.</b> CIG renamed Alpha 4.11 to Alpha 5.0 on November 4, saying the number reflects "the significance of the new technologies and features coming together." It's the first release where the Genesis technologies come together, with <b>Nyx I</b> going first. Our <a href="/news/star-citizen-alpha-4-11-renamed-alpha-5-0-genesis-nyx-i/">rename story</a> has the full list.</p>
-<p><b>Where it stands.</b> The latest PTU build is <b>13350365</b> (VERSION 5.0.0-PTU.13350365), pushed December 3 and open to all backers on the US-only PTU channel. Long Term Persistence is on, and RSI says a 50x reputation reward multiplier is active on the PTU. The test focus list: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
-<p><b>What CIG has committed for 5.0 (per RSI's Release View, as covered in our rename story).</b></p>
+<p><b>Where it stands.</b> The latest PTU build is <b>{latest.build}</b> (VERSION 5.0.0-PTU.{latest.build}), posted {dayET(latest.published)}. Long Term Persistence is on. The test focus list in the latest notes: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
+<p><b>What CIG has committed for 5.0 (per RSI's Release View).</b></p>
 <ul>
   <li><b>Starchitect:</b> procedural, faction-owned ground locations built from modular tiles, plus a mission pack meant to keep players planetside longer.</li>
   <li><b>Planet Tech V5:</b> a rework of how planets are built, populated and rendered.</li>
   <li><b>Contract Boards:</b> Guild Halls at regional hubs where you browse contracts and build reputation with guilds.</li>
   <li><b>Population Manager and DGS Planet Subdivision:</b> server-side work to load balance populations and split planets into smaller server territories.</li>
+  <li><b>Wikelo's Emporium ship rewards and an executive Origin M80:</b> RSI's December 2 Roadmap Roundup set five new Wikelo ship cards (Aegis Tiburon, Drake Pitbull, Drake Ironclad, Drake Ironclad Assault, MISC Starlite) and the Contested Zone M80 card to Committed for 5.0.</li>
 </ul>
 <p><b>Not 5.0:</b> Nyx II and Nyx III slid to Alpha 5.1, tentatively Q1 2027.</p>
 <p><b>Unconfirmed, so take it with salt:</b> RSI hasn't said whether 5.0 comes with a wipe, and it hasn't given a Live date beyond Q4 2026. A list of subscriber perks (Centurion and Imperator) surfaced from the PTU files, and CIG's Big T-O answered on Spectrum that there are no plans to introduce them. Our <a href="/news/star-citizen-cig-no-plans-subscriber-perks-reputation-boost-claim-discount/">story on that</a> has the quote.</p>
-<h4>5.0 PTU builds so far</h4>
-<table class="guide-tbl"><thead><tr><th>Build</th><th>Covered (ET)</th><th>Wave</th><th>What changed</th></tr></thead><tbody>
-{ptuBuilds.slice().reverse().map(([b, d, w, t, u]) => <tr><td><a href={u}>{b}</a></td><td>{d}</td><td>{w}</td><td>{t}</td></tr>)}
-</tbody></table>
-<p class="small">This lists the builds we've covered, and the day is when we covered each one. It may skip a build.</p>
 </div>
 
 <div class="ver">
