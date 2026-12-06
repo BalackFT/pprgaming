@@ -7,6 +7,9 @@ description: "EagleFour's free Player Voice mod for Starfield on PC adds a spoke
 date: 2026-11-25T09:30:00-05:00
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, nexus mods, pc]
+series: "starfield-mod-spotlight"
+mod: "Player Voice"
+modAuthor: "EagleFour"
 sources:
   - { name: "Nexus Mods — Player Voice - Male And Female - English And German by EagleFour", url: "https://www.nexusmods.com/starfield/mods/18804" }
   - { name: "Nexus Mods — Player Voice files (plugin and voice packs)", url: "https://www.nexusmods.com/starfield/mods/18804?tab=files" }

@@ -7,6 +7,9 @@ description: "checker90, the modder behind New Atlantis Awaits, is back with New
 date: 2026-11-11T09:40:00-05:00
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, creations, nexus mods, pc, xbox, new atlantis]
+series: "starfield-mod-spotlight"
+mod: "New Atlantis: A Living Capital"
+modAuthor: "checker90"
 sources:
   - { name: "Nexus Mods — New Atlantis - A Living Capital by checker90", url: "https://www.nexusmods.com/starfield/mods/18748" }
   - { name: "Nexus Mods — New Atlantis - A Living Capital image gallery", url: "https://www.nexusmods.com/starfield/mods/18748?tab=images" }

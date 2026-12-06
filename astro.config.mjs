@@ -18,11 +18,13 @@ const posts = new Map();
 const gtaTags = /^tags:.*\b(gta-6|gta 6|gta vi|grand theft auto vi)\b/im;
 const gtaDates = [];
 const screenDates = [];
+const modDates = [];
 for (const f of fs.readdirSync(POSTS_DIR).filter((f) => /\.mdx?$/.test(f))) {
   const fm = frontmatter(path.join(POSTS_DIR, f));
   if (/^draft:\s*true/m.test(fm)) continue;
   const date = toDate(field(fm, 'updatedDate')) || toDate(field(fm, 'pubDate')) || toDate(field(fm, 'date'));
   if (date && (gtaTags.test(fm) || /^title:.*\b(gta\s?(6|vi)|grand theft auto\s?(6|vi))\b/im.test(fm))) gtaDates.push(date);
+  if (date && field(fm, 'series') === 'starfield-mod-spotlight') modDates.push(date);
   if (date && (field(fm, 'category') === 'screen' || /^tags:.*\bscreen\b/im.test(fm))) screenDates.push(date);
   if (date) posts.set(f.replace(/\.mdx?$/, ''), { date, category: field(fm, 'category') });
 }
@@ -54,6 +56,7 @@ function lastmodFor(url) {
   if (GUIDES[p]) return gitDate(...GUIDES[p]);
   if (p === '/gta-6/tips/') return gitDate(...GTA_TIPS);
   if (p === '/gta-6/') return newest(gtaDates);
+  if (p === '/starfield/mod-spotlights/') return newest(modDates) || gitDate('src/pages/starfield/mod-spotlights.astro');
   if (p === '/screen/') return newest(screenDates) || gitDate('src/pages/screen/index.astro');
   if ((m = p.match(/^\/category\/([^/]+)\/$/))) return newest(allPosts.filter((x) => x.category === m[1]).map((x) => x.date));
   if (p === '/screenshots/') return newestShot;

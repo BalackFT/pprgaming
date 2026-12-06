@@ -7,6 +7,9 @@ description: "For Fallout Day, Bethesda put six Fallout-inspired Creations into 
 date: 2026-10-25T07:54:00-04:00
 category: industry
 tags: [starfield, creations, mods, mod spotlight, fallout, fallout day, bethesda]
+series: "starfield-mod-spotlight"
+mod: "Into the Wasteland (six-Creation bundle)"
+modAuthor: "Tank_Girl444, Harra_ and KaoruSatou"
 starCitizen: false
 sources:
   - { name: "Starfield on X — Into the Wasteland bundle announcement", url: "https://x.com/StarfieldGame/status/2113705905069895968" }

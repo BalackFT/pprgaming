@@ -8,6 +8,9 @@ date: 2026-12-02T09:28:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, nexus mods, pc]
+series: "starfield-mod-spotlight"
+mod: "Cinematic Conversation Camera"
+modAuthor: "chosti"
 sources:
   - { name: "Nexus Mods — Cinematic Conversation Camera for Starfield by chosti", url: "https://www.nexusmods.com/starfield/mods/18926" }
   - { name: "Nexus Mods — Cinematic Conversation Camera image gallery", url: "https://www.nexusmods.com/starfield/mods/18926?tab=images" }

@@ -7,6 +7,9 @@ description: "ScarecroOw's free Holsters SFSE beta for Starfield on PC shows you
 date: 2026-10-28T09:35:00-04:00
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, nexus mods, pc]
+series: "starfield-mod-spotlight"
+mod: "Holsters SFSE"
+modAuthor: "ScarecroOw"
 sources:
   - { name: "Nexus Mods — Holsters SFSE (Beta) by ScarecroOw", url: "https://www.nexusmods.com/starfield/mods/18542" }
   - { name: "Nexus Mods — Holsters SFSE image gallery", url: "https://www.nexusmods.com/starfield/mods/18542?tab=images" }

@@ -7,6 +7,9 @@ description: "Schniet's free Ultima Vestigia mod for Starfield on PC scatters ru
 date: 2026-11-04T09:38:00-05:00
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, nexus mods, pc]
+series: "starfield-mod-spotlight"
+mod: "Ultima Vestigia"
+modAuthor: "Schniet"
 sources:
   - { name: "Nexus Mods — Ultima Vestigia (brings the ruins of cities to Earth) by Schniet", url: "https://www.nexusmods.com/starfield/mods/18693" }
   - { name: "Nexus Mods — Ultima Vestigia image gallery", url: "https://www.nexusmods.com/starfield/mods/18693?tab=images" }

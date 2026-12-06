@@ -7,6 +7,9 @@ description: "0xBobby's free Seamless Planet Takeoffs SFSE mod for Starfield on 
 date: 2026-10-21T09:36:00-04:00
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, nexus mods, pc]
+series: "starfield-mod-spotlight"
+mod: "Seamless Planet Takeoffs SFSE"
+modAuthor: "0xBobby"
 sources:
   - { name: "Nexus Mods — Seamless Planet Takeoffs SFSE by 0xBobby", url: "https://www.nexusmods.com/starfield/mods/17719" }
   - { name: "Nexus Mods — Seamless Planet Takeoffs SFSE comments and update notes", url: "https://www.nexusmods.com/starfield/mods/17719?tab=posts" }

@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro';
+import { getCollection } from 'astro:content'; import { SITE, MOD_SERIES } from '../../site.js';
+const posts = (await getCollection('posts', p => !p.data.draft && p.data.series === MOD_SERIES)).sort((a,b)=>b.data.date-a.data.date);
+const fmt = (d) => d.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'America/New_York'});
+const latest = posts[0];
+const url = `${SITE.url}/starfield/mod-spotlights/`;
+const ld = { '@context':'https://schema.org','@type':'CollectionPage', name:'Starfield Mod Spotlight', url,
+  description:'Weekly Starfield mod spotlights from PPRGaming.',
+  isPartOf:{'@id':`${SITE.url}/#website`},
+  mainEntity:{'@type':'ItemList', numberOfItems:posts.length, itemListOrder:'https://schema.org/ItemListOrderDescending',
+    itemListElement: posts.map((p,i)=>({'@type':'ListItem', position:i+1, url:`${SITE.url}/news/${p.slug}/`, name:p.data.mod ?? p.data.title})) } };
+const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList', itemListElement:[
+  {'@type':'ListItem',position:1,name:'Home',item:SITE.url+'/'},
+  {'@type':'ListItem',position:2,name:'Starfield Mod Spotlight',item:url} ]};
+---
+<Base title="Starfield Mod Spotlight: Best Starfield Mods, Every Week" description={`A new Starfield mod spotlight every week from PPRGaming. ${posts.length} mods covered so far, each with the author credited and the official mod page linked.`} image={latest?.data.image} imageAlt={latest?.data.imageAlt}>
+<script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+<script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
+<section class="screen sf-hub" id="starfield-mod-spotlights">
+  <p class="gta-kicker">Starfield · a new mod every week</p>
+  <h1>Starfield Mod Spotlight</h1>
+  <p class="gta-lede">Starfield's modders are doing some seriously cool work....so every week I'm putting one mod in the spotlight. Each one gets the same treatment: what it does, what it needs, who made it, and a link to the official page so you download it from the source.</p>
+  <p class="gta-lede">{posts.length} spotlights so far, newest first. If you're hunting for the best Starfield mods to try next, start here.</p>
+</section>
+
+<div class="ref sf-note"><div><strong>Heading back into Starfield?</strong> Xbox lists <a href="/news/starfield-shattered-space-xbox-game-pass-december-17-bethesda-40th-dlc/">Starfield: Shattered Space coming to Game Pass on December 17</a> (Ultimate, Premium and PC Game Pass), so it's a good time to pick a mod or two.</div></div>
+
+<h2 class="sec">All Starfield mod spotlights</h2>
+<ol class="sf-list">
+{posts.map(p=>(
+  <li>
+    <a class="sf-item" href={`/news/${p.slug}/`}>
+      <div class="thumb">{p.data.image ? <img src={p.data.image} alt={p.data.imageAlt ?? p.data.title} loading="lazy" decoding="async" width="1600" height="900"/> : <div class="thumb-fallback"><span>Starfield</span></div>}</div>
+      <div class="sf-text">
+        <span class="sf-mod">{p.data.mod ?? p.data.title}</span>
+        <h3>{p.data.title}</h3>
+        <span class="sf-meta">{p.data.modAuthor && <>By {p.data.modAuthor} · </>}<time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></span>
+      </div>
+    </a>
+  </li>
+))}
+</ol>
+
+<section class="gta-two">
+  <section>
+    <h2 class="sec">How we pick</h2>
+    <p>One mod a week, usually Wednesday morning. We look at what's popular or climbing on Nexus Mods and Bethesda Creations, skip anything we've already covered, and only write down details we can check on the official mod page. The mod's author is always credited.</p>
+  </section>
+  <section>
+    <h2 class="sec">Where to get mods</h2>
+    <ul class="gta-links">
+      <li><a href="https://www.nexusmods.com/games/starfield" rel="noopener" target="_blank">Nexus Mods: Starfield</a></li>
+      <li><a href="https://creations.bethesda.net/en/starfield/all" rel="noopener" target="_blank">Bethesda Creations: Starfield</a></li>
+    </ul>
+    <p class="small">PPRGaming is not affiliated with Bethesda Game Studios, Microsoft or Nexus Mods. Mods can break after game updates, so check the mod page for version notes before you install.</p>
+  </section>
+</section>
+<Ad unit="category"/>
+<Newsletter/>
+</Base>

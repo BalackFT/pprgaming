@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro'; import Card from '../../components/Card.astro';
-import { getCollection } from 'astro:content'; import { CATEGORIES, SITE } from '../../site.js';
+import { getCollection } from 'astro:content'; import { CATEGORIES, SITE, MOD_SERIES, MOD_HUB } from '../../site.js';
 import { isScreen } from '../../screen.js';
 export async function getStaticPaths(){ const ps = await getCollection('posts', p=>!p.data.draft); return ps.map(p=>({params:{slug:p.slug},props:{post:p}})); }
 const { post } = Astro.props; const { Content } = await post.render();
@@ -15,7 +15,9 @@ const url = `${SITE.url}/news/${post.slug}/`;
 const imgUrl = new URL(post.data.image || '/og.png', SITE.url).href;
 const catName = CATEGORIES[post.data.category] ?? post.data.category;
 const isGta = post.data.tags.some(t=>/^(gta[- ]?6|gta[- ]?vi|grand-theft-auto-vi)$/i.test(t)) || /\b(gta\s?(6|vi)|grand theft auto\s?(6|vi))\b/i.test(post.data.title);
+const isModSpotlight = post.data.series === MOD_SERIES;
 const hubs = [
+  ...(isModSpotlight ? [{ href: MOD_HUB, label: 'More Mod Spotlights' }] : post.data.tags.some(t=>t.toLowerCase()==='starfield') ? [{ href: MOD_HUB, label: 'Starfield Mod Spotlight' }] : []),
   ...(post.data.starCitizen ? [{ href: '/category/star-citizen/', label: 'Star Citizen Hub' }, { href: '/star-citizen/current-patch/', label: 'Current Patch' }, { href: '/star-citizen/beginners-guide/', label: 'Beginner\'s Guide' }] : []),
   ...(isGta ? [{ href: '/gta-6/', label: 'GTA 6 Hub' }, { href: '/gta-6/tips/', label: 'GTA 6 Tips & Tricks (No Spoilers)' }, { href: '/gta-6/release-date/', label: 'Release Date, Platforms & Editions' }, { href: '/gta-6/pc-release-date/', label: 'PC Release Date' }, { href: '/gta-6/file-size/', label: 'File Size & Storage' }, { href: '/gta-6/ps5-vs-ps5-pro/', label: 'PS5 vs PS5 Pro' }, { href: '/gta-6/controls-accessibility/', label: 'Controls & Accessibility' }] : []),
   ...(isScreen(post) ? [{ href: '/screen/', label: 'Screen Hub' }] : []),
@@ -53,6 +55,7 @@ const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemLi
 {post.data.starCitizen && <div class="ref"><div>Starting Star Citizen? Referral code <code>{SITE.rsiReferral}</code> gets you bonus starting credits.</div><a class="btn" href="https://robertsspaceindustries.com/enlist?referral=STAR-KRBQ-RNS9" rel="nofollow">Enlist →</a></div>}
 {post.data.sources.length>0 && <div class="sources"><strong>Sources</strong><ul>{post.data.sources.map(s=><li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>}
 <section class="more-stories"><h2>More stories</h2><div class="grid grid-sm">{more.map(p=><Card post={p} compact/>)}</div><p class="small"><a href="/news/">All news →</a>{hubs.map(h=><> · <a href={h.href}>{h.label} →</a></>)}</p></section>
+{isModSpotlight && <div class="ref series-link"><div><strong>Starfield Mod Spotlight</strong> is a weekly series. See every mod we've covered so far.</div><a class="btn" href={MOD_HUB}>More Mod Spotlights →</a></div>}
 <Ad unit="article-bottom"/><Newsletter/>
 </article>
 <aside class="side"><Ad unit="sidebar" /><h3>Related</h3>{related.map(p=><Card post={p}/>)}</aside></div>

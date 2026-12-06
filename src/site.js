@@ -18,3 +18,6 @@ export const SITE = {
   },
 };
 export const CATEGORIES = { 'star-citizen': 'Star Citizen', 'squadron-42': 'Squadron 42', 'screen': 'Screen', 'releases': 'Releases', 'industry': 'Industry' };
+// Starfield Mod Spotlight series: a post belongs to it when its frontmatter has series: "starfield-mod-spotlight".
+export const MOD_SERIES = 'starfield-mod-spotlight';
+export const MOD_HUB = '/starfield/mod-spotlights/';

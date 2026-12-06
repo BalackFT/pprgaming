@@ -7,6 +7,9 @@ description: "AhayOziel's free Seamless Immersive Navigation mod for Starfield o
 date: 2026-11-18T09:27:00-05:00
 category: industry
 tags: [starfield, mods, mod spotlight, bethesda, nexus mods, pc]
+series: "starfield-mod-spotlight"
+mod: "Seamless Immersive Navigation"
+modAuthor: "AhayOziel"
 sources:
   - { name: "Nexus Mods — Seamless Immersive Navigation - No More Menus by AhayOziel", url: "https://www.nexusmods.com/starfield/mods/18779" }
   - { name: "Nexus Mods — Seamless Immersive Navigation comments and update notes", url: "https://www.nexusmods.com/starfield/mods/18779?tab=posts" }
