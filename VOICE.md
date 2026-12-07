@@ -296,6 +296,8 @@ All of these come from X edit history or his own corrections.
 7. If it's a reply draft: is it free of questions, and not aimed at a blocked account?
 - X card image check (James, Nov 19; revised same day): before posting ANY @PPRGamers post, confirm the page's og:image/twitter:image tags are set and the page and image return 200. X's composer preview is unreliable (often blank or a spinner even when the live card works), so a blank composer preview does NOT block posting. After posting, open the live post, wait ~30s, reload, and confirm the card image renders. If the live card is imageless or a grey placeholder, delete that post and repost with a fresh query on the URL (?v=2, ?v=3, ...) to bust X's cache; report if it still fails after two tries.
 
+- No teasers, no nothing burgers (James, Dec 7): we still want X to drive site traffic, but never with curiosity-gap teasers like Screen Rant's "Depp revealed his perspective on..." plus a quote and link. Every story post states the core news itself (who, what happened or was said, why it matters) plus James's take, so it stands on its own. The article the click lands on must pay off with clearly more than the post: the full context and background, the specifics (dates, platforms, prices, who said it and where), and the full PPR take. An article that only repeats the post is a nothing burger; add depth or don't publish it.
+
 ---
 
 ## 5. Reference facts (secondary)
@@ -343,3 +345,4 @@ All of these come from X edit history or his own corrections.
 - Dec 3 (nightly): screenshot caption edit (cut "Blue hull down at the bottom" because the blue was station-cloud sunlight, not the hull color: never guess at colors/details lighting could cause); short quote-posts "Lets go!", "Its a good read. 😎"; "And now I want that jacket!"; "....lol." callback reply; likes indie space games. Today's four morning replies were approved bot drafts, so they are not evidence.
 - Dec 5 (nightly): one post of his own, a multi-photo SC night recap that laughs off a failed run ("...but ends in great failure. Still, it was FUN!"). Today's screenshot captions, replies and drips were bot-drafted (approved or logged), so they are not evidence. No bot-draft edits today.
 - Dec 6 (nightly): long SC session-recap arc from his Siege of Orison post (scene-setting opener, "How smooth?" self-asked hinge, "tram, run, tram, run" repetition, "Anywho," turn, "glorious defeat... I'll take it every time!" close). Deadpan one-liner reply "It should have pushed the button..." fits the existing pattern. Today's three screenshot captions were bot-drafted (logged), so they are not evidence.
+- Dec 7: no-teaser rule for posts plus a depth payoff rule for articles ("when they click in it should not be a nothing burger").
