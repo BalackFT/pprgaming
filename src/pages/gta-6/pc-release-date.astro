@@ -4,20 +4,57 @@
 // If Rockstar or Take-Two announces a PC version or date, rewrite the short answer, bump UPDATED, and add a line to LOG.
 import GuideLayout from '../../components/GuideLayout.astro';
 const PUBLISHED = '2026-11-30T10:00:00-05:00';
-const UPDATED = '2026-11-30T10:00:00-05:00';
-const UPDATED_TEXT = 'Nov 30, 2026';
+const UPDATED = '2026-12-07T09:30:00-05:00';
+const UPDATED_TEXT = 'Dec 7, 2026';
 const TITLE = 'Is GTA 6 on PC? Release Date Status';
-const DESC = 'Rockstar has not announced a PC version of GTA 6. Here is what is official, what has only been reported, and why a GTA 6 PC download today is not from Rockstar.';
-const LOG = [['Nov 30, 2026', 'Page created from Rockstar and Take-Two official pages, plus clearly labeled reports from GamesBeat and USA Today.']];
+const DESC = 'Rockstar has not announced a PC version of GTA 6. Here is what is official as of December 7, 2026, what has only been reported, and answers to common PC questions.';
+const LOG = [
+  ['Dec 7, 2026', 'Rechecked official Rockstar and Take-Two pages, added Take-Two\'s November earnings comments and the May Bloomberg interview, and added an FAQ.'],
+  ['Nov 30, 2026', 'Page created from Rockstar and Take-Two official pages, plus clearly labeled reports from GamesBeat and USA Today.'],
+];
 const RS_PLAT = 'https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions';
 const GB = 'https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/';
 const USAT = 'https://www.usatoday.com/story/tech/gaming/2026/11/16/gta-6-everything-to-know-preorder-story-actors-cost/92711409007/';
+const TT_Q2 = 'https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/take-two-interactive-software-inc-reports-results-fiscal-4/';
+const FOOL = 'https://www.fool.com/earnings/call-transcripts/2026/11/10/take-two-ttwo-q2-2027-earnings-call-transcript/';
+const VARIETY = 'https://variety.com/2026/gaming/news/gta-6-preorders-expectations-launch-1236943278/';
+const GS_BLOOM = 'https://www.gamespot.com/articles/why-gta-6-is-not-coming-to-pc-at-launch-and-its-not-due-to-a-playstation-deal/1100-6539775/';
+const FAQ = [
+  {
+    q: 'Is GTA 6 coming to PC?',
+    a: 'Rockstar has not announced a PC version of Grand Theft Auto VI. Take-Two\'s official lineup still lists the game only for PlayStation 5 and Xbox Series X|S.',
+  },
+  {
+    q: 'When is GTA 6 coming out on PC?',
+    a: 'There is no official PC release date. A GamesBeat report in October 2026, citing unnamed sources, pointed to the first quarter of 2027, but Rockstar has not confirmed that window.',
+  },
+  {
+    q: 'Why does Rockstar release PC later?',
+    a: 'Take-Two CEO Strauss Zelnick told Bloomberg in May 2026 that Rockstar starts on console because it wants to serve its core audience first, and that this is a historical pattern rather than a PlayStation exclusivity deal. He did not announce a PC date for GTA 6.',
+  },
+  {
+    q: 'Will GTA 6 PC be on Steam?',
+    a: 'Rockstar has not announced a PC version, so there is no official listing on Steam, the Epic Games Store or the Rockstar Games Launcher. A store page or key offering a GTA 6 PC download today did not come from Rockstar\'s official GTA VI pages.',
+  },
+  {
+    q: 'Can I play GTA 6 on PC right now?',
+    a: 'No. The official platforms are PlayStation 5 and Xbox Series X|S, with Xbox Cloud Gaming on Xbox One and Series consoles. That cloud option is not a PC release.',
+  },
+  {
+    q: 'Are there official GTA 6 PC system requirements?',
+    a: 'No. Rockstar has not published PC system requirements, because it has not announced a PC version.',
+  },
+];
 const src = [
   { name: 'Rockstar Games: Grand Theft Auto VI', url: 'https://www.rockstargames.com/VI' },
   { name: 'Rockstar Games: Grand Theft Auto VI, Out Now', url: 'https://www.rockstargames.com/VI/out-now' },
   { name: 'Rockstar Support: Grand Theft Auto VI Platforms, Editions, and Versions (updated Nov 18, 2026)', url: RS_PLAT },
   { name: 'Take-Two: Rockstar Games announces Grand Theft Auto VI now available (Nov 19, 2026)', url: 'https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-grand-theft-auto-vi-now-available/' },
   { name: 'Take-Two: Rockstar Games announces pre-orders for Grand Theft Auto VI (June 24, 2026)', url: 'https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-pre-orders-grand-theft-auto-vi/' },
+  { name: 'Take-Two: Reports results for fiscal second quarter 2027 (Nov 9, 2026)', url: TT_Q2 },
+  { name: 'Motley Fool: Take-Two (TTWO) Q2 2027 earnings call transcript (Nov 9, 2026)', url: FOOL },
+  { name: 'Variety: GTA 6 presales far in excess of expectations, Take-Two CEO says (Nov 9, 2026)', url: VARIETY },
+  { name: 'GameSpot: Why GTA 6 is not coming to PC at launch (May 4, 2026, reporting a Bloomberg interview)', url: GS_BLOOM },
   { name: 'GamesBeat: Grand Theft Auto VI\'s PC release is slated for Q1 2027 (Oct 13, 2026, updated Nov 18)', url: GB },
   { name: 'USA Today: GTA 6 releases this week (updated Nov 18, 2026)', url: USAT },
 ];
@@ -25,7 +62,8 @@ const src = [
 <GuideLayout title={TITLE} description={DESC} path="/gta-6/pc-release-date/" published={PUBLISHED} modified={UPDATED} author="Ron Carter Jr."
   image="/og-gta6.jpg" imageWidth={1200} imageHeight={630} imageAlt="Grand Theft Auto VI official key art with the text GTA 6 Launch Week, PPRGaming"
   crumbs={[{ name: 'GTA 6', href: '/gta-6/' }, { name: 'Tips & Tricks', href: '/gta-6/tips/' }]} section="GTA 6"
-  keywords={['gta 6 pc release date', 'is gta 6 on pc', 'gta 6 steam', 'gta 6 pc system requirements', 'gta 6 pc']}>
+  keywords={['gta 6 pc release date', 'is gta 6 on pc', 'is gta 6 coming to pc', 'when is gta 6 coming out on pc', 'gta 6 steam', 'gta 6 pc system requirements', 'gta 6 pc']}
+  faq={FAQ}>
 <Fragment slot="head">
   <section class="gta" id="gta-6-pc-release-date">
     <p class="gta-kicker"><a href="/gta-6/">GTA 6 hub</a> · <a href="/gta-6/tips/">Tips &amp; Tricks</a> · PC</p>
@@ -39,17 +77,24 @@ const src = [
 <h2 class="sec">The short answer</h2>
 <ul>
   <li><b>GTA 6 is not on PC right now.</b> Rockstar has not announced a PC version, and it has not announced a PC release date.</li>
-  <li><b>The official platforms are PlayStation 5 and Xbox Series X|S,</b> with Xbox Cloud Gaming on Xbox One and Series consoles. That's it, from Rockstar's own site and Support pages.</li>
+  <li><b>The official platforms are PlayStation 5 and Xbox Series X|S,</b> with Xbox Cloud Gaming on Xbox One and Series consoles. That's it, from Rockstar's own site and Support pages, rechecked December 7, 2026.</li>
   <li><b>There are no official PC system requirements,</b> and there is no official listing on Steam, the Epic Games Store or the Rockstar Games Launcher.</li>
+  <li><b>On Take-Two's November 9 earnings call,</b> CEO Strauss Zelnick was asked about expanding to platforms like PC or streaming and said any news about new versions would come from Rockstar. That was not a confirmation, and it was not a date.</li>
   <li><b>A GamesBeat report in October pointed to the first quarter of 2027,</b> citing four unnamed sources. Rockstar did not confirm it. That is still not an announcement.</li>
 </ul>
 <p>I know that's not the answer anyone searching this wants....but it's the only honest one until Rockstar talks.</p>
 
 <h2 class="sec">What Rockstar and Take-Two have actually said</h2>
-<p>Rockstar's Grand Theft Auto VI site still lists the game as out now, worldwide, for PlayStation 5 and Xbox Series X|S. The "Out Now" page uses that same line. Rockstar Support's article on platforms, editions and versions, last updated November 18, 2026, names those two console families and does not mention PC. Take-Two's launch release on November 19 says the same: it's available for PS5 and Xbox Series X|S.</p>
+<p>Rockstar's Grand Theft Auto VI site still lists the game as out now, worldwide, for PlayStation 5 and Xbox Series X|S. The "Out Now" page uses that same line. Rockstar Support's article on platforms, editions and versions, last updated November 18, 2026, names those two console families and does not mention PC. Take-Two's launch release on November 19 says the same: it's available for PS5 and Xbox Series X|S. We rechecked those official pages on December 7, 2026. Nothing on them has added a PC version or a PC date.</p>
 <p>Take-Two's earlier pre-order announcement, from June 24, also framed the November 19 launch as a PS5 and Xbox Series X|S release. No PC date was attached then either.</p>
+<p>Take-Two's fiscal second-quarter 2027 earnings release, dated November 9, listed Grand Theft Auto VI in its future lineup for PlayStation 5 and Xbox Series X|S, with a November 19, 2026 date. Other titles in the same tables, including Judas, were listed with PC. GTA 6 was not.</p>
+<p>On the earnings call that same day, an analyst asked whether rising console prices might change the timing of bringing a franchise like GTA to other platforms, such as PC or streaming. Zelnick said, "any information about new SKUs and the like will always come from our labels." In a <a href={VARIETY} rel="noopener" target="_blank">Variety interview</a> the same day, he used that same line about news on other platforms, including PC, coming from Rockstar. That is not a yes, and it is not a date.</p>
 <p>Until one of those official pages changes, a PC version is not confirmed. We will not invent a window to fill the gap.</p>
-<p class="small">Sources: <a href="https://www.rockstargames.com/VI" rel="noopener" target="_blank">Rockstar</a>, <a href="https://www.rockstargames.com/VI/out-now" rel="noopener" target="_blank">Rockstar, Out Now</a>, <a href={RS_PLAT} rel="noopener" target="_blank">Rockstar Support</a>, <a href="https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-grand-theft-auto-vi-now-available/" rel="noopener" target="_blank">Take-Two</a>.</p>
+<p class="small">Sources: <a href="https://www.rockstargames.com/VI" rel="noopener" target="_blank">Rockstar</a>, <a href="https://www.rockstargames.com/VI/out-now" rel="noopener" target="_blank">Rockstar, Out Now</a>, <a href={RS_PLAT} rel="noopener" target="_blank">Rockstar Support</a>, <a href="https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-grand-theft-auto-vi-now-available/" rel="noopener" target="_blank">Take-Two, launch</a>, <a href={TT_Q2} rel="noopener" target="_blank">Take-Two, Q2 FY27</a>, <a href={FOOL} rel="noopener" target="_blank">earnings call transcript</a>, <a href={VARIETY} rel="noopener" target="_blank">Variety</a>.</p>
+
+<h2 class="sec">Why there's no day-one PC version</h2>
+<p>In a May 2026 Bloomberg interview, reported by <a href={GS_BLOOM} rel="noopener" target="_blank">GameSpot</a>, Zelnick was asked why GTA 6 was not launching on PC alongside the consoles. He said Rockstar "always starts on console" because "you're judged by serving the core" audience first. Asked whether a PlayStation marketing deal was the reason, he said no, and that historically Rockstar has gone to console first. He also noted that for a big title, PC can be 45 to 50 percent of sales. None of that is a PC release date for GTA 6.</p>
+<p class="small">Source: <a href={GS_BLOOM} rel="noopener" target="_blank">GameSpot, reporting the Bloomberg interview</a>.</p>
 
 <h2 class="sec">What has been reported, but not confirmed</h2>
 <p>On October 13, 2026, <a href={GB} rel="noopener" target="_blank">GamesBeat reported</a> that Rockstar planned to release a PC version in the first quarter of 2027. It said that came from four industry sources familiar with the studio's plans, all of whom asked not to be named, and that a Rockstar representative did not respond to a request for comment. GamesBeat updated the same story on November 18. Rockstar still has not confirmed the window, and Take-Two has not put a PC date on its own releases.</p>
@@ -66,6 +111,15 @@ const src = [
 <p>If a site, store page or file is offering a GTA 6 PC download, a Steam key or PC system requirements today, it did not come from Rockstar's official GTA VI pages. Skip it.</p>
 
 <p class="small">The official release date, editions and prices are on the <a href="/gta-6/release-date/">release date, platforms and editions page</a>. Console storage is on the <a href="/gta-6/file-size/">file size page</a>. Performance on PS5 and PS5 Pro is on the <a href="/gta-6/ps5-vs-ps5-pro/">PS5 vs PS5 Pro guide</a>, and launch facts live on the <a href="/gta-6/">GTA 6 hub</a>.</p>
+
+<h2 class="sec" id="faq">FAQ</h2>
+{FAQ.map(({ q, a }) => (
+  <Fragment>
+    <h3>{q}</h3>
+    <p>{a}</p>
+  </Fragment>
+))}
+
 <h2 class="sec">Update log</h2>
 <ul>{LOG.map(([d, t]) => <li><b>{d}:</b> {t}</li>)}</ul>
 <div class="sources"><strong>Sources</strong><ul>{src.map(s => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>

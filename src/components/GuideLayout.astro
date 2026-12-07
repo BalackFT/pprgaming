@@ -1,9 +1,10 @@
 ---
 // Evergreen guide wrapper: Base layout + Article and BreadcrumbList JSON-LD (same publisher/logo/image rules as stories).
+// Optional faq=[{q,a},...] also emits FAQPage JSON-LD; the visible Q&As must match those strings exactly.
 // Guides are "Article" (not NewsArticle) because they are updated in place, not dated news.
 import Base from '../layouts/Base.astro'; import Ad from './Ad.astro'; import Newsletter from './Newsletter.astro';
 import { SITE } from '../site.js';
-const { title, description, path, published, modified, crumbs = [], section = 'Guides', image, imageAlt, imageWidth, imageHeight, keywords = [], sc = false, author } = Astro.props;
+const { title, description, path, published, modified, crumbs = [], section = 'Guides', image, imageAlt, imageWidth, imageHeight, keywords = [], sc = false, author, faq = [] } = Astro.props;
 const url = `${SITE.url}${path}`;
 const imgUrl = new URL(image || '/og.png', SITE.url).href;
 const ld = {
@@ -21,10 +22,18 @@ const crumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', i
   ...crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 2, name: c.name, item: SITE.url + c.href })),
   { '@type': 'ListItem', position: crumbs.length + 2, name: title, item: url },
 ] };
+const faqLd = faq.length ? {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faq.map(({ q, a }) => ({
+    '@type': 'Question', name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+} : null;
 ---
 <Base title={title} description={description} type="article" image={image} imageAlt={imageAlt} imageWidth={imageWidth} imageHeight={imageHeight} publishedTime={new Date(published).toISOString()} modifiedTime={new Date(modified).toISOString()} section={section}>
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
 <script type="application/ld+json" set:html={JSON.stringify(crumbLd)}></script>
+{faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>}
 <article class={`post guide ${sc ? 'guide-sc' : ''}`}>
   <p class="tag guide-crumbs"><a href="/">Home</a>{crumbs.map(c => <> · <a href={c.href}>{c.name}</a></>)}</p>
   <slot name="head"/>
