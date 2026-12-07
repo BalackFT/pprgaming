@@ -4,7 +4,7 @@ imageAlt: "A printed script titled Dispatch Season 2, Written and Developed by A
 imageCredit: "Image: AdHoc Studio"
 title: "Dispatch Season 2 is officially in development, with Aaron Paul back as Robert Robertson III and your Season 1 choices carrying over"
 description: "AdHoc Studio confirmed Dispatch Season 2 on December 3 when Aaron Paul announced it on stage at the Dispatch: Night Shift concert in Los Angeles. The story continues, Season 1 choices carry over, and AdHoc self-publishes again. No date, platforms or release format yet."
-date: 2026-12-07T12:50:00-05:00
+date: 2026-12-07T12:28:00-05:00
 category: news
 tags: [dispatch, adhoc studio, aaron paul, season 2, narrative games]
 starCitizen: false

@@ -4,7 +4,7 @@ imageAlt: "Official World of Warcraft: Forever logo in a bronze and blue emblem 
 imageCredit: "Image: Blizzard Entertainment"
 title: "WoW Forever still has removed talents hidden off-screen, and a macro can buy them on live servers two days before raids open"
 description: "YouTuber Dave on Dev showed that WoW: Forever's removed Improved Serpent Sting and duplicate copies of Lightning Reflexes and Holy Specialization still sit in the talent trees, pushed off-screen, and a macro can buy them on live servers. Blizzard hasn't commented, and it's an exploit."
-date: 2026-12-07T12:52:00-05:00
+date: 2026-12-07T12:29:00-05:00
 category: news
 tags: [world of warcraft, wow forever, blizzard, mmorpg, talents, bug]
 games: ["world-of-warcraft"]
