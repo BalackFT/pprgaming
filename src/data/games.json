@@ -232,5 +232,23 @@
         "url": "https://atlus.com/"
       }
     ]
+  },
+  {
+    "slug": "the-expanse-osiris-reborn",
+    "name": "The Expanse: Osiris Reborn",
+    "developer": "Owlcat Games",
+    "publisher": "Owlcat Games",
+    "platforms": "PC (Steam, Epic Games Store, and GOG), Xbox Series X|S, and PlayStation 5; day-one Xbox Game Pass",
+    "blurb": "A third-person sci-fi action RPG from Owlcat Games, set in The Expanse universe. It is planned for spring 2027. We cover official news on the game as it heads toward launch.",
+    "sources": [
+      {
+        "name": "The Expanse: Osiris Reborn official site",
+        "url": "https://osirisreborn.owlcat.games/"
+      },
+      {
+        "name": "The Expanse: Osiris Reborn on Steam",
+        "url": "https://store.steampowered.com/app/3727390/The_Expanse_Osiris_Reborn/"
+      }
+    ]
   }
 ]
