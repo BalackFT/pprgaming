@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro'; import Card from '../../components/Card.astro'; import Ad from '../../components/Ad.astro';
+import { getCollection } from 'astro:content';
+import { pageGames, storiesFor } from '../../games.js';
+import { SITE } from '../../site.js';
+export function getStaticPaths() { return pageGames().map((g) => ({ params: { slug: g.slug }, props: { g } })); }
+const { g } = Astro.props;
+const posts = storiesFor(g.slug, await getCollection('posts', (p) => !p.data.draft));
+const latest = posts[0];
+const url = `${SITE.url}/games/${g.slug}/`;
+const facts = [['Developer', g.developer], ['Publisher', g.publisher], ['Platforms', g.platforms], ['Released', g.released]].filter(([, v]) => v);
+const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+  { '@type': 'ListItem', position: 2, name: 'Games', item: SITE.url + '/games/' },
+  { '@type': 'ListItem', position: 3, name: g.name, item: url },
+] };
+const desc = `${g.name} news and coverage from PPRGaming: ${posts.length} ${posts.length === 1 ? 'story' : 'stories'}, newest first. ${g.blurb}`;
+---
+<Base title={`${g.name} news and coverage`} description={desc.length > 300 ? desc.slice(0, 297).replace(/\s+\S*$/, '') + '…' : desc} image={latest?.data.image} imageAlt={latest?.data.imageAlt}>
+<script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
+<p class="tag guide-crumbs"><a href="/">Home</a> · <a href="/games/">Games</a></p>
+<section class="hero"><h1>{g.name}</h1></section>
+<div class="game-facts">
+  <p>{g.blurb}</p>
+  <dl>{facts.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
+  {g.sources?.length > 0 && <p class="small">Facts from {g.sources.map((s, i) => <>{i > 0 && ', '}<a href={s.url} rel="noopener" target="_blank">{s.name}</a></>)}.</p>}
+</div>
+<h2 class="sec">Our {g.name} stories</h2>
+{posts.length ? <div class="grid">{posts.map((p) => <Card post={p}/>)}</div> : <p>No stories yet. Check back soon.</p>}
+<Ad unit="category"/>
+<p class="small"><a href="/games/">← All games we cover</a></p>
+</Base>

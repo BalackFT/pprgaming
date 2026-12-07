@@ -8,6 +8,7 @@ date: 2026-12-03T13:28:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [the game awards, tga 2026, players voice, crimson-desert, pearl-abyss, gta 6, game of the year]
+games: ["crimson-desert"]
 starCitizen: false
 sources:
   - { name: "The Game Awards — Players' Voice Round 2 ballot", url: "https://thegameawards.com/brackets/players-voice-2" }

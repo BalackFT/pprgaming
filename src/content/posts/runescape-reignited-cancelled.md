@@ -7,6 +7,7 @@ description: "Less than two weeks after RuneFest, Mod Ryan says Jagex 'missed th
 date: 2026-10-16T07:53:28-04:00
 category: industry
 tags: [runescape, jagex, mmo]
+games: ["runescape"]
 starCitizen: false
 sources:
   - { name: "Jagex — Reignited: An Update From Mod Ryan", url: "https://secure.runescape.com/m=news/reignited-an-update-from-mod-ryan" }

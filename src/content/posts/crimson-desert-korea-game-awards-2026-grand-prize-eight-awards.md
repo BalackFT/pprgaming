@@ -7,6 +7,7 @@ description: "Pearl Abyss's open-world action game won the Presidential Award at
 date: 2026-11-18T12:36:00-05:00
 category: industry
 tags: [crimson-desert, pearl-abyss, korea-game-awards, awards, goty, g-star, the-game-awards]
+games: ["crimson-desert"]
 starCitizen: false
 sources:
   - { name: "Korea JoongAng Daily: Crimson Desert takes top honor at 2026 Korea Game Awards", url: "https://www.koreajoongangdaily.com/business/pearl-abysss-crimson-desert-takes-top-honor-at-2026-korea-game-awards/12980170" }

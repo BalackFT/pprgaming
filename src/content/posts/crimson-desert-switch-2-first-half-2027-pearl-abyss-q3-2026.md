@@ -8,6 +8,7 @@ date: 2026-11-13T07:27:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [crimson-desert, pearl-abyss, nintendo switch 2, earnings, q3 2026, black desert, dokev]
+games: ["crimson-desert"]
 sources:
   - { name: "Seoul Economic Daily - Pearl Abyss to Launch 'Crimson Desert' on Switch 2 in Early 2027", url: "https://en.sedaily.com/business/2026/11/12/pearl-abyss-to-launch-crimson-desert-on-switch-2-in-early" }
   - { name: "Aju Press - Pearl Abyss Q3 operating profit falls 9% on higher costs", url: "https://www.ajupress.com/view/20261112172557365" }

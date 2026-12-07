@@ -7,6 +7,7 @@ description: "Reviews for S-GAME's Kungfupunk action RPG landed ahead of its Oct
 date: 2026-10-26T10:34:00-04:00
 category: releases
 tags: [phantom-blade-zero, s-game, ps5, pc, action rpg, reviews]
+games: ["phantom-blade-zero"]
 starCitizen: false
 sources:
   - { name: "OpenCritic — Phantom Blade Zero critic reviews", url: "https://opencritic.com/game/19914/phantom-blade-zero/charts" }

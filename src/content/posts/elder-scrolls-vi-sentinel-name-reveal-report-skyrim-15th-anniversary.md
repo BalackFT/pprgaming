@@ -7,6 +7,7 @@ description: "The Verge's Tom Warren reports that Bethesda is about to officiall
 date: 2026-10-30T10:31:00-04:00
 category: industry
 tags: [the elder scrolls vi, bethesda, xbox, rumor]
+games: ["elder-scrolls-vi"]
 sources:
   - { name: "The Verge (Notepad by Tom Warren) — Microsoft's AI future has fewer jobs", url: "https://www.theverge.com/tech/1022023/microsoft-exit-offer-layoffs-notepad" }
   - { name: "Gematsu — Report: The Elder Scrolls VI subtitled Sentinel", url: "https://www.gematsu.com/2026/10/report-the-elder-scrolls-vi-subtitled-sentinel" }

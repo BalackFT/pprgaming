@@ -8,6 +8,7 @@ date: 2026-12-03T10:41:55-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [arc-raiders, embark studios, xbox game pass, shadow drop, extraction shooter, xbox, pc]
+games: ["arc-raiders"]
 starCitizen: false
 sources:
   - { name: "Xbox Wire - ARC Raiders Drops Into Xbox Game Pass on December 3", url: "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/" }

@@ -7,6 +7,7 @@ description: "S-Game's version 1.0304629 update fixes an Earthshaking Slam bug t
 date: 2026-11-29T07:58:00-05:00
 category: releases
 tags: [phantom blade zero, s-game, patch notes, ps5, pc]
+games: ["phantom-blade-zero"]
 sources:
   - { name: "S-GAME — Phantom Blade Zero Patch Notes (Version 1.0304629)", url: "https://pbz.s-game.com/en-US/news/patch-notes-1-0304629/" }
   - { name: "Steam News — Phantom Blade Zero Patch Notes (Version 1.0304629)", url: "https://store.steampowered.com/news/app/4115450/view/698782503191709241" }

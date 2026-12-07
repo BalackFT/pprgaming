@@ -8,6 +8,7 @@ date: 2026-11-26T16:34:00-05:00
 author: "Ron Carter Jr."
 category: releases
 tags: [crimson-desert, pearl abyss, patch notes, housing]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert - Patch Notes Version 2.06.00", url: "https://crimsondesert.pearlabyss.com/EN-US/News/Notice/Detail?_boardNo=163" }
   - { name: "VULKK - Crimson Desert Update 2.06 Changes Overview", url: "https://vulkk.com/2026/11/26/crimson-desert-update-2-06-changes-overview/" }

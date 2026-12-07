@@ -7,6 +7,7 @@ description: "Capcom's first-half results show net sales up 49% to ¥120.9 billi
 date: 2026-10-27T07:51:00-04:00
 category: industry
 tags: [capcom, resident evil requiem, resident evil, pragmata, onimusha, earnings, sales]
+games: ["resident-evil"]
 starCitizen: false
 sources:
   - { name: "Capcom IR — Consolidated results for the six months ended September 30, 2026 (PDF)", url: "https://www.capcom.co.jp/ir/english/news/pdf/e261027b.pdf" }

@@ -7,6 +7,7 @@ description: "Pearl Abyss's Will Powers says Crimson Desert will stop getting we
 date: 2026-10-27T19:25:00-04:00
 category: industry
 tags: [crimson-desert, pearl abyss, dlc, charting the unknown, updates]
+games: ["crimson-desert"]
 sources:
   - { name: "GamesRadar+ — Charting the Unknown is \"effectively an epilogue\" for everyone", url: "https://www.gamesradar.com/games/open-world/crimson-desert-dlc-charting-the-unknown-is-effectively-an-epilogue-for-everyone-so-you-have-to-beat-the-main-game-to-access-the-new-story-but-not-to-explore-new-areas/" }
   - { name: "Wccftech — Crimson Desert sunsets weekly patches", url: "https://wccftech.com/crimson-desert-weekly-patches-charting-the-unknown-forges-damiane-oongka-main-characters/" }

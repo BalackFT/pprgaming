@@ -7,6 +7,7 @@ description: "Jagex teased an unnamed new RuneScape MMO, dated RuneScape Reignit
 date: 2026-10-15T12:38:18-04:00
 category: industry
 tags: [runescape, jagex, mmo]
+games: ["runescape"]
 sources:
   - { name: "Jagex — RuneFest 2026 announcements", url: "https://www.jagex.com/news/runefest-2026-jagex-unveils-fourth-mmo-in-the-runescape-franchise-plus-runescape-reignited-old-school-menaphos-and-more-at-biggest-runefest-ever" }
 ---

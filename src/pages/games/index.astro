@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { GAMES, gameHref, storiesFor } from '../../games.js';
+import { SITE } from '../../site.js';
+const posts = await getCollection('posts', p => !p.data.draft);
+const isGta = (p) => p.data.tags.some(t => /^(gta[- ]?6|gta[- ]?vi|grand-theft-auto-vi)$/i.test(t)) || /\b(gta\s?(6|vi)|grand theft auto\s?(6|vi))\b/i.test(p.data.title);
+// Hub games count stories the same way their hubs do; the rest use the `games` frontmatter field.
+const hubCount = {
+  'star-citizen': (p) => p.data.starCitizen,
+  'squadron-42': (p) => p.data.category === 'squadron-42',
+  'gta-6': isGta,
+  'starfield': (p) => p.data.tags.some(t => t.toLowerCase() === 'starfield'),
+};
+const rows = GAMES.map((g) => {
+  const list = g.hub ? posts.filter(hubCount[g.slug] ?? (() => false)) : storiesFor(g.slug, posts);
+  const newest = list.reduce((a, p) => (!a || p.data.date > a ? p.data.date : a), null);
+  return { g, count: list.length, newest };
+});
+const hubs = rows.filter(r => r.g.hub);
+const pages = rows.filter(r => !r.g.hub).sort((a, b) => (b.newest ?? 0) - (a.newest ?? 0));
+const fmt = (d) => d ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Games we cover', url: `${SITE.url}/games/`, isPartOf: { '@id': `${SITE.url}/#website` },
+  mainEntity: { '@type': 'ItemList', itemListElement: rows.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.g.name, url: SITE.url + gameHref(r.g) })) } };
+---
+<Base title="Games we cover" description="Every game PPRGaming covers, with a short fact sheet and all of our stories on each one: Star Citizen, GTA 6, Starfield, Crimson Desert, Call of Duty, Fortnite and more.">
+<script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+<section class="hero"><h1>Games we <em>cover</em></h1></section>
+<p class="games-lede">Each game below collects our stories on it, newest first. The big hubs have their own pages with guides and trackers.</p>
+<h2 class="sec">Hubs</h2>
+<div class="grid games-grid" data-pagefind-ignore>{hubs.map(({ g, count }) => <a class="card game-card" href={gameHref(g)}><span class="tag">Hub</span><h3>{g.name}</h3><p>{g.blurb}</p><span class="game-count">{count} stories · {g.hubLabel} →</span></a>)}</div>
+<h2 class="sec">More games</h2>
+<div class="grid games-grid" data-pagefind-ignore>{pages.map(({ g, count, newest }) => <a class="card game-card" href={gameHref(g)}><h3>{g.name}</h3><p>{g.blurb}</p><span class="game-count">{count} {count === 1 ? 'story' : 'stories'}{newest && <> · latest {fmt(newest)}</>} →</span></a>)}</div>
+<p class="small">Don't see a game you follow? <a href="/search/">Search the site</a> or check the <a href="/news/">full news list</a>.</p>
+</Base>

@@ -8,6 +8,7 @@ date: 2026-12-06T12:52:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [resident evil veronica, resident evil, capcom, the game awards, tga 2026, geoff keighley, remake]
+games: ["resident-evil"]
 starCitizen: false
 sources:
   - { name: "Geoff Keighley on X - Rockfort Island tease", url: "https://x.com/geoffkeighley/status/2129270081301667927" }

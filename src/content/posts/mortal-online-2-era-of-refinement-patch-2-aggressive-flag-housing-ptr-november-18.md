@@ -7,6 +7,7 @@ description: "Star Vault's Into the Vault #163 previews Era of Refinement Patch 
 date: 2026-10-31T07:51:00-04:00
 category: releases
 tags: [mortal online 2, star vault, era of refinement, ptr, into the vault]
+games: ["mortal-online-2"]
 starCitizen: false
 sources:
   - { name: "Mortal Online 2 — Into the Vault #163 | Era of Refinement Patch 2", url: "https://www.mortalonline2.com/into-the-vault-163-era-of-refinement-patch-2" }

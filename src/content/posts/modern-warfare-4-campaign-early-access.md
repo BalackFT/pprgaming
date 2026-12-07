@@ -7,6 +7,7 @@ description: "Digital pre-order holders can play the full Modern Warfare 4 campa
 date: 2026-10-16T10:29:59-04:00
 category: releases
 tags: [call-of-duty, modern-warfare-4, activision, infinity-ward]
+games: ["call-of-duty-modern-warfare-4"]
 starCitizen: false
 sources:
   - { name: "Call of Duty — Campaign Early Access Confirmed", url: "https://www.callofduty.com/blog/2026/06/call-of-duty-modern-warfare-4-campaign-early-access" }

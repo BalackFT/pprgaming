@@ -7,6 +7,7 @@ description: "Pearl Abyss released a Features Overview video for Crimson Desert 
 date: 2026-10-21T08:02:00-04:00
 category: industry
 tags: [crimson-desert, pearl abyss, dlc, charting the unknown]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert on Steam — Charting the Unknown DLC Features Overview", url: "https://store.steampowered.com/news/app/3321460/view/687519694976977072" }
   - { name: "Crimson Desert — Charting the Unknown Features Overview video (YouTube)", url: "https://youtu.be/k9WnZqkAFis" }

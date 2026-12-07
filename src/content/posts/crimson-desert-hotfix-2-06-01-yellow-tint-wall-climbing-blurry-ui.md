@@ -8,6 +8,7 @@ date: 2026-12-01T07:56:00-05:00
 author: "Ron Carter Jr."
 category: releases
 tags: [crimson-desert, pearl abyss, patch notes, hotfix]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert - Patch Notes Version 2.06.01 (All Platforms Hotfix)", url: "https://crimsondesert.pearlabyss.com/en-us/News/Notice/Detail?_boardNo=164" }
   - { name: "Crimson Desert - Patch Notes Version 2.06.00", url: "https://crimsondesert.pearlabyss.com/EN-US/News/Notice/Detail?_boardNo=163" }

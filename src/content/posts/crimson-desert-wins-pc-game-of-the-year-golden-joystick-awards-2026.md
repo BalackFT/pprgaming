@@ -7,6 +7,7 @@ description: "Pearl Abyss's open-world action game topped the public vote for PC
 date: 2026-11-11T17:28:00-05:00
 category: industry
 tags: [crimson-desert, pearl-abyss, golden-joysticks, awards, goty, pc-game-of-the-year, resident-evil-requiem]
+games: ["crimson-desert"]
 starCitizen: false
 sources:
   - { name: "Golden Joysticks on X — Crimson Desert wins PC Game of the Year", url: "https://x.com/GoldenJoysticks/status/2120603022070030594" }

@@ -7,6 +7,7 @@ description: "Star Vault invites everyone to a hosted attackers-vs-defenders kee
 date: 2026-10-16T07:53:28-04:00
 category: industry
 tags: [mortal-online-2, star-vault, mmo, ptr]
+games: ["mortal-online-2"]
 starCitizen: false
 sources:
   - { name: "Star Vault — PTR Event This Weekend – Keep Siege", url: "https://www.mortalonline2.com/eor-patch-1-ptr-event-keep-siege" }

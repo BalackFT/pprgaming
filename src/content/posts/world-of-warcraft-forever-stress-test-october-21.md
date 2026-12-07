@@ -7,6 +7,7 @@ description: "Blizzard's Forever stress test needs no subscription, Game Time, i
 date: 2026-10-17T10:32:00-04:00
 category: releases
 tags: [world-of-warcraft, wow-forever, blizzard, mmorpg, stress-test, beta]
+games: ["world-of-warcraft"]
 starCitizen: false
 sources:
   - { name: "Blizzard News — Join the World of Warcraft: Forever Stress Test", url: "https://news.blizzard.com/en-gb/article/24302072/updated-16-oct-join-the-world-of-warcraft-forever-stress-test" }

@@ -7,6 +7,7 @@ description: "The biggest YouTuber on the planet is going back to his Call of Du
 date: 2026-10-19T10:31:00-04:00
 category: industry
 tags: [call-of-duty, modern-warfare-4, dmz, mrbeast, youtube, activision]
+games: ["call-of-duty-modern-warfare-4"]
 starCitizen: false
 sources:
   - { name: "MrBeast on X — COD video announcement", url: "https://x.com/MrBeast/status/2111860420692803970" }

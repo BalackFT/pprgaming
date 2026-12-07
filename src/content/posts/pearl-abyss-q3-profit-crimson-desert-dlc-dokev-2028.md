@@ -7,6 +7,7 @@ description: "Analysts expect Pearl Abyss's third-quarter operating profit to dr
 date: 2026-10-19T14:30:00-04:00
 category: industry
 tags: [crimson-desert, pearl-abyss, charting-the-unknown, dokev, earnings, dlc]
+games: ["crimson-desert"]
 starCitizen: false
 sources:
   - { name: "The Elec — Pearl Abyss' Third-Quarter Operating Profit Seen Halving as Crimson Desert Sales Slow", url: "https://www.thelec.net/news/articleView.html?idxno=14622" }

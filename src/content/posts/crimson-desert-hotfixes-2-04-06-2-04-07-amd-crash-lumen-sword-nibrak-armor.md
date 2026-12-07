@@ -7,6 +7,7 @@ description: "Pearl Abyss pushed two more Crimson Desert hotfixes on November 4.
 date: 2026-11-05T07:51:00-05:00
 category: releases
 tags: [crimson-desert, pearl abyss, charting the unknown, hotfix, patch notes]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert — Patch Notes Version 2.04.06 (All Platforms Hotfix)", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=150" }
   - { name: "Crimson Desert — Patch Notes Version 2.04.07 (All Platforms Hotfix)", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=151" }

@@ -7,6 +7,7 @@ description: "Pearl Abyss's second hotfix since Charting the Unknown, version 2.
 date: 2026-10-30T14:33:00-04:00
 category: releases
 tags: [crimson-desert, pearl abyss, charting the unknown, hotfix, patch notes]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert — Patch Notes Version 2.04.02 (All Platforms Hotfix)", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=146" }
   - { name: "Steam — Crimson Desert Enhanced community hub (Patch Notes Version 2.04.02)", url: "https://steamcommunity.com/app/3321460/" }

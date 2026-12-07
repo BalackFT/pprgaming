@@ -8,6 +8,7 @@ date: 2026-11-30T12:50:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [fortnite, fortnite infinite, epic games, out of time, live event]
+games: ["fortnite"]
 sources:
   - { name: "Fortnite.com — Out of Time Chapter Finale Event | December 5", url: "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5" }
   - { name: "The Game Awards on X — A first look at Fortnite Infinite", url: "https://x.com/thegameawards/status/2127410369551634718" }

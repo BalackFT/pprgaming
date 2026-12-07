@@ -7,6 +7,7 @@ description: "In a Washington Post interview for Bethesda's 40th anniversary, To
 date: 2026-11-29T16:55:00-05:00
 category: industry
 tags: [the elder scrolls vi, bethesda, todd howard, rpg]
+games: ["elder-scrolls-vi"]
 sources:
   - { name: "The Washington Post — Inside the legendary studio working 'every day' on 'Elder Scrolls VI'", url: "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/" }
   - { name: "GamesRadar+ — The Elder Scrolls 6: Sentinel is progressing 'at a really good clip,' Todd Howard says", url: "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/" }

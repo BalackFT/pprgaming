@@ -7,6 +7,7 @@ description: "Pearl Abyss pushed a hotfix for Crimson Desert patch 2.04.00 a few
 date: 2026-10-30T08:03:00-04:00
 category: releases
 tags: [crimson-desert, pearl abyss, charting the unknown, hotfix, patch notes]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert — Patch Notes Version 2.04.00 (All Platforms Hotfix)", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=145" }
   - { name: "Crimson Desert — Known Issues", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=68" }

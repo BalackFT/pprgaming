@@ -8,6 +8,7 @@ date: 2026-12-05T16:50:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [fortnite, fortnite infinite, epic games, battle royale, barrier bay, first-person]
+games: ["fortnite"]
 sources:
   - { name: "Fortnite.com - Fortnite Infinite: Victory Is Only the Beginning", url: "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning" }
   - { name: "The Verge - Fortnite launches its 'next era' with a new way to play", url: "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person" }

@@ -7,6 +7,7 @@ description: "Pearl Abyss has announced a two-week Crimson Desert Twitch Drops e
 date: 2026-10-22T08:02:00-04:00
 category: industry
 tags: [crimson-desert, pearl-abyss, charting the unknown, dlc, twitch drops, events]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert on X — Charting the Unknown Twitch Drops announcement", url: "https://x.com/CrimsonDesert_/status/2113104697360035990" }
   - { name: "GamingBible — Crimson Desert confirms free DLC for players to claim ahead of Charting The Unknown launch", url: "https://www.gamingbible.com/news/crimson-desert-free-dlc-players-claim-charting-the-unknown-836601-20261022" }

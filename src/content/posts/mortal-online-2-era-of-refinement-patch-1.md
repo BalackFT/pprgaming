@@ -7,6 +7,7 @@ description: "Star Vault previewed a combat-focused update with hold-to-parry bl
 date: 2026-10-15T13:12:43-04:00
 category: industry
 tags: [mortal-online-2, star-vault, mmo]
+games: ["mortal-online-2"]
 sources:
   - { name: "Star Vault on Steam: Into the Vault #162 | Era of Refinement Patch 1", url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067924661" }
   - { name: "Star Vault on Steam: Into the Vault #161 | Era of Refinement", url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498224811" }

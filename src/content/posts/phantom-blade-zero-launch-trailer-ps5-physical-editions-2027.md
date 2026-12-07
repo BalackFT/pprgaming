@@ -7,6 +7,7 @@ description: "S-GAME has released the launch trailer for Phantom Blade Zero, its
 date: 2026-10-22T08:03:00-04:00
 category: releases
 tags: [phantom-blade-zero, s-game, ps5, pc, action rpg, trailers, release dates]
+games: ["phantom-blade-zero"]
 sources:
   - { name: "YouTube — Phantom Blade Zero Official Launch Trailer", url: "https://www.youtube.com/watch?v=qgJBFa952mY" }
   - { name: "Phantom Blade Zero — Official site (S-GAME)", url: "https://pbz.s-game.com/en-US/" }

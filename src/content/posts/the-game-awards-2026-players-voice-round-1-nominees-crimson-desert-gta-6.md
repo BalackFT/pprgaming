@@ -8,6 +8,7 @@ date: 2026-11-30T12:52:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [the game awards, tga 2026, players voice, crimson-desert, gta 6, game of the year]
+games: ["crimson-desert"]
 sources:
   - { name: "The Game Awards — Players' Voice Round 1 ballot", url: "https://thegameawards.com/brackets/players-voice-1" }
   - { name: "Geoff Keighley on X — Players' Voice Round 1 nominees", url: "https://x.com/geoffkeighley/status/2127453589652062677" }

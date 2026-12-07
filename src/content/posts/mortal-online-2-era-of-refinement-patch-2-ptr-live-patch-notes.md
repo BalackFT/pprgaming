@@ -7,6 +7,7 @@ description: "Star Vault opened the Public Test Realm for Mortal Online 2's seco
 date: 2026-11-18T07:51:00-05:00
 category: releases
 tags: [mortal online 2, star vault, era of refinement, ptr, patch notes]
+games: ["mortal-online-2"]
 starCitizen: false
 sources:
   - { name: "Mortal Online 2 - Era of Refinement Patch 2 PTR Opens Today: Patch Notes", url: "https://www.mortalonline2.com/era-of-refinement-patch-2-ptr-opens-today-patch-notes" }

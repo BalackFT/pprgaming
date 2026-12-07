@@ -10,8 +10,12 @@ const ogAlt = imageAlt || (image ? t : 'PPRGaming: Star Citizen and gaming news'
 const canonical = new URL(Astro.url.pathname, SITE.url);
 const orgLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, alternateName: SITE.full, url: `${SITE.url}/`, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo.png` }, sameAs: [SITE.x] },
-  { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/`, publisher: { '@id': `${SITE.url}/#org` } },
+  { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/`, publisher: { '@id': `${SITE.url}/#org` },
+    potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
 ] };
+// Site search (Pagefind) indexes the <main> of every page except these.
+const NO_SEARCH = ['/search/', '/404/', '/privacy/', '/terms/', '/contact/', '/support/'];
+const indexed = !NO_SEARCH.includes(Astro.url.pathname) && !noindex;
 const bookHref = SITE.amazonTag
   ? `${SITE.book.url}${SITE.book.url.includes('?') ? '&' : '?'}tag=${SITE.amazonTag}`
   : SITE.book.url;
@@ -33,18 +37,20 @@ const bookHref = SITE.amazonTag
 </head><body>
 <header class="top"><div class="wrap nav">
 <a class="logo" href="/"><img src="/logo.png" alt="PPRGaming" height="40" width="62"/></a>
+<form class="nav-search" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search PPRGaming" autocomplete="off" enterkeyhint="search"/><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
 <input type="checkbox" id="m" hidden/><label for="m" class="burger">☰</label>
 <nav>
 <a href="/category/star-citizen/">Star Citizen</a>
 <a href="/gta-6/" class="nav-gta">GTA 6</a>
 <a href="/screen/" class="nav-screen">Screen</a>
 {Object.entries(CATEGORIES).filter(([k])=>k!=='star-citizen' && k!=='screen').map(([k,v])=><a href={`/category/${k}/`}>{v}</a>)}
+<a href="/games/">Games</a>
 <a href="/screenshots/">Screenshots</a><a href="/gear/">Gear</a><a href="/about/">About</a><a class="btn" href="/support/">Support</a>
 </nav></div></header>
-<main class="wrap"><slot/></main>
+<main class="wrap" data-pagefind-body={indexed ? "" : undefined}><slot/></main>
 <footer class="foot"><div class="wrap">
 <p><strong>PPRGaming</strong> — {SITE.full}. Independent gaming news. Not affiliated with Cloud Imperium Games or Roberts Space Industries.</p>
-<p><a href="/gear/">Gear</a> · <a href="/starfield/mod-spotlights/">Starfield Mod Spotlight</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/editorial/">Editorial &amp; Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/rss.xml">RSS</a> · <a href={SITE.x}>X @PPRGamers</a></p>
+<p><a href="/games/">Games</a> · <a href="/search/">Search</a> · <a href="/gear/">Gear</a> · <a href="/starfield/mod-spotlights/">Starfield Mod Spotlight</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/editorial/">Editorial &amp; Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/rss.xml">RSS</a> · <a href={SITE.x}>X @PPRGamers</a></p>
 <p class="foot-book">New dark fantasy book: <a href={bookHref} target="_blank" rel="noopener sponsored">The Ashen Vampire by J.R. Carter</a></p>
 <p class="small">As an Amazon Associate I earn from qualifying purchases. © {new Date().getFullYear()} PPRGaming</p>
 </div></footer></body></html>

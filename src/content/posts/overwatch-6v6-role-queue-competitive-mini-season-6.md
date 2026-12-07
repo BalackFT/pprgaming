@@ -7,6 +7,7 @@ description: "Game director Aaron Keller says Season 6 launches with three Compe
 date: 2026-11-11T12:39:00-05:00
 category: industry
 tags: [overwatch, blizzard, 6v6, role queue, competitive, aaron keller, season 6]
+games: ["overwatch"]
 sources:
   - { name: "Overwatch News - Director's Take: 5v5 and 6v6, Better Together", url: "https://overwatch.blizzard.com/en-us/news/24316733/directors-take-5v5-and-6v6-better-together/" }
   - { name: "VGC - Overwatch brings back 6v6 role-queue following player feedback", url: "https://www.videogameschronicle.com/news/overwatch-brings-back-6v6-role-queue-following-player-feedback/" }

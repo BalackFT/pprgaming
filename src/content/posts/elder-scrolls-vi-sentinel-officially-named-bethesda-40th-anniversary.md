@@ -7,6 +7,7 @@ description: "Bethesda Game Studios has officially named the next Elder Scrolls 
 date: 2026-11-03T10:25:00-05:00
 category: industry
 tags: [the elder scrolls vi, bethesda, xbox, breaking]
+games: ["elder-scrolls-vi"]
 starCitizen: false
 author: "Ron Carter Jr."
 sources:

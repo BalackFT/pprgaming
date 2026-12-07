@@ -7,6 +7,7 @@ description: "Star Vault has released Patch 3.1.20.29, the first Era of Refineme
 date: 2026-10-21T08:01:00-04:00
 category: industry
 tags: [mortal-online-2, star-vault, mmo, patch notes, era of refinement]
+games: ["mortal-online-2"]
 sources:
   - { name: "Mortal Online 2 — Patch Notes 3.1.20.29 (October 21, 2026)", url: "https://www.mortalonline2.com/era-of-refinement-patch-1-patch-notes" }
   - { name: "Mortal Online 2 — News", url: "https://www.mortalonline2.com/news/" }

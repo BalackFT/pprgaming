@@ -7,6 +7,7 @@ description: "Pearl Abyss's Crimson Desert hotfix 2.04.08 improves framerate dro
 date: 2026-11-06T07:31:00-05:00
 category: releases
 tags: [crimson-desert, pearl abyss, charting the unknown, hotfix, patch notes]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert — Patch Notes Version 2.04.08", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=152" }
 ---

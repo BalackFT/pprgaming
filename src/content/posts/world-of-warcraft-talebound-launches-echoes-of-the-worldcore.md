@@ -8,6 +8,7 @@ date: 2026-12-01T12:36:00-05:00
 author: "Ron Carter Jr."
 category: releases
 tags: [releases, world of warcraft, talebound, blizzard, midnight, mmo]
+games: ["world-of-warcraft"]
 starCitizen: false
 sources:
   - { name: "Blizzard — Talebound's Twisted Tales and Deadly Fates Arrive December 1", url: "https://news.blizzard.com/en-us/article/24316569/talebounds-twisted-tales-and-deadly-fates-arrive-december-1" }

@@ -17,6 +17,8 @@ const toDate = (v) => { if (!v) return null; const d = new Date(v); return isNaN
 const posts = new Map();
 const gtaTags = /^tags:.*\b(gta-6|gta 6|gta vi|grand theft auto vi)\b/im;
 const gtaDates = [];
+const gameDates = new Map(); // game slug -> story dates (frontmatter `games: [...]`)
+const allGameDates = [];
 const screenDates = [];
 const modDates = [];
 for (const f of fs.readdirSync(POSTS_DIR).filter((f) => /\.mdx?$/.test(f))) {
@@ -26,6 +28,7 @@ for (const f of fs.readdirSync(POSTS_DIR).filter((f) => /\.mdx?$/.test(f))) {
   if (date && (gtaTags.test(fm) || /^title:.*\b(gta\s?(6|vi)|grand theft auto\s?(6|vi))\b/im.test(fm))) gtaDates.push(date);
   if (date && field(fm, 'series') === 'starfield-mod-spotlight') modDates.push(date);
   if (date && (field(fm, 'category') === 'screen' || /^tags:.*\bscreen\b/im.test(fm))) screenDates.push(date);
+  if (date) { const gm = fm.match(/^games:\s*\[(.*)\]/m); if (gm) for (const sl of gm[1].split(',').map((x) => x.replace(/["'\s]/g, '')).filter(Boolean)) { (gameDates.get(sl) ?? gameDates.set(sl, []).get(sl)).push(date); allGameDates.push(date); } }
   if (date) posts.set(f.replace(/\.mdx?$/, ''), { date, category: field(fm, 'category') });
 }
 const newest = (dates) => dates.filter(Boolean).reduce((a, b) => (!a || b > a ? b : a), null);
@@ -53,6 +56,8 @@ function lastmodFor(url) {
   if ((m = p.match(/^\/news\/([^/]+)\/$/))) return posts.get(m[1])?.date ?? null;
   if (p === '/') return newest([newestPost, newestShot]);
   if (p === '/news/') return newestPost;
+  if (p === '/games/') return newest(allGameDates);
+  if ((m = p.match(/^\/games\/([^/]+)\/$/))) return newest(gameDates.get(m[1]) ?? []);
   if (GUIDES[p]) return gitDate(...GUIDES[p]);
   if (p === '/gta-6/tips/') return gitDate(...GTA_TIPS);
   if (p === '/gta-6/') return newest(gtaDates);
@@ -67,6 +72,7 @@ function lastmodFor(url) {
 export default defineConfig({
   site: SITE_URL,
   integrations: [sitemap({
+    filter: (page) => !page.endsWith('/search/'),
     serialize(item) {
       const d = lastmodFor(item.url);
       if (d) item.lastmod = d.toISOString(); else delete item.lastmod;

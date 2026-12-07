@@ -7,6 +7,7 @@ description: "Jagex says someone got unauthorized access to its systems on Novem
 date: 2026-11-29T12:55:00-05:00
 category: industry
 tags: [runescape, jagex, security, mmo]
+games: ["runescape"]
 sources:
   - { name: "RuneScape — November 28 Downtime: Act & Keep Your Account Safe", url: "https://secure.runescape.com/m=news/november-28-downtime" }
   - { name: "Polygon — RuneScape hack potentially exposes player account emails", url: "https://www.polygon.com/runescape-hack-exposes/" }

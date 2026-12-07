@@ -21,3 +21,6 @@ export const CATEGORIES = { 'star-citizen': 'Star Citizen', 'squadron-42': 'Squa
 // Starfield Mod Spotlight series: a post belongs to it when its frontmatter has series: "starfield-mod-spotlight".
 export const MOD_SERIES = 'starfield-mod-spotlight';
 export const MOD_HUB = '/starfield/mod-spotlights/';
+// Site-wide byline. Every story, guide and Roundup shows BYLINE.display and uses AUTHOR_LD in its JSON-LD (the post frontmatter `author` field is no longer shown).
+export const BYLINE = { name: 'Ron Carter Jr.', title: 'Editor in Chief', display: 'Editor in Chief - Ron Carter Jr.', url: '/about/' };
+export const authorLd = { '@type': 'Person', name: BYLINE.name, jobTitle: BYLINE.title, url: `${SITE.url}${BYLINE.url}` };

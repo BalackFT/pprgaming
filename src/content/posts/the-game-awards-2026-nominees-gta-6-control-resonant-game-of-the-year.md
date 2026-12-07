@@ -8,6 +8,7 @@ date: 2026-11-17T12:31:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [the game awards, tga 2026, game of the year, gta 6, control resonant, resident evil requiem, crimson desert, geoff keighley]
+games: ["resident-evil", "crimson-desert"]
 sources:
   - { name: "Polygon - The Game Awards announces Game of the Year 2026 nominees", url: "https://www.polygon.com/game-awards-2026-nominees-list-game-of-the-year/" }
   - { name: "Variety - Game Awards Nominations: 2026 List Revealed", url: "https://variety.com/2026/gaming/news/game-awards-nominations-2026-list-1236949480/" }

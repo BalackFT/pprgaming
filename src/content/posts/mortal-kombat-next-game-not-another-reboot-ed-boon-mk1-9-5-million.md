@@ -8,6 +8,7 @@ date: 2026-12-06T16:45:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [mortal kombat, mortal kombat 1, netherrealm, ed boon, warner bros games, fighting games]
+games: ["mortal-kombat"]
 starCitizen: false
 sources:
   - { name: "Ed Boon on X - \"Next MK not another reboot.\" (December 5, 2026)", url: "https://x.com/noobde/status/2129291379977400382" }

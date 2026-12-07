@@ -7,6 +7,7 @@ description: "Circana's October 2026 US chart puts Call of Duty: Modern Warfare 
 date: 2026-11-19T16:35:00-05:00
 category: industry
 tags: [call of duty, modern warfare 4, circana, sales, gears of war, xbox, playstation, switch 2]
+games: ["call-of-duty-modern-warfare-4"]
 starCitizen: false
 sources:
   - { name: "Push Square - Call of Duty's influence is fading fast as Modern Warfare 4 fails to make US top 10 (quotes Mat Piscatella's Circana thread)", url: "https://www.pushsquare.com/news/2026/11/call-of-dutys-influence-is-fading-fast-as-modern-warfare-4-fails-to-make-us-top-10" }

@@ -7,6 +7,7 @@ description: "EAC Linux v2 skips a kernel driver and instead requires Secure Boo
 date: 2026-10-17T07:54:00-04:00
 category: industry
 tags: [epic-games, fortnite, linux, anti-cheat, easy-anti-cheat, pc-gaming]
+games: ["fortnite"]
 starCitizen: false
 sources:
   - { name: "Epic Online Services — Awesome Gaming on Linux Without Cheating", url: "https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2" }

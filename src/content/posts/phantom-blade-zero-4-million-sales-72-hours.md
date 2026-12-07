@@ -7,6 +7,7 @@ description: "S-Game says Phantom Blade Zero passed 4 million copies sold across
 date: 2026-11-02T12:46:00-05:00
 category: industry
 tags: [phantom blade zero, s-game, sales, steam, ps5]
+games: ["phantom-blade-zero"]
 sources:
   - { name: "Gematsu — Phantom Blade Zero sales top four million in 72 hours", url: "https://www.gematsu.com/2026/11/phantom-blade-zero-sales-top-four-million-in-72-hours" }
   - { name: "GameSpot — Phantom Blade Zero put up some massive sales numbers", url: "https://www.gamespot.com/articles/phantom-blade-zero-put-up-some-massive-sales-numbers/" }

@@ -8,6 +8,7 @@ date: 2026-12-03T14:58:00-05:00
 author: "Ron Carter Jr."
 category: industry
 tags: [playstation, playstation partner awards, arc raiders, crimson-desert, resident evil requiem, capcom, pearl-abyss, awards, ps5 pro]
+games: ["arc-raiders", "resident-evil", "crimson-desert"]
 starCitizen: false
 sources:
   - { name: "PlayStation Blog - PlayStation Partner Awards 2026 Japan Asia winners announced", url: "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/" }

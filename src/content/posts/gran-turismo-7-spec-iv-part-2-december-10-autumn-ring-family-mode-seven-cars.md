@@ -7,6 +7,7 @@ description: "Polyphony Digital revealed the trailer for Gran Turismo 7's free S
 date: 2026-12-07T07:56:00-05:00
 category: releases
 tags: [gran turismo 7, gran turismo, polyphony digital, playstation, ps5, ps4, racing]
+games: ["gran-turismo-7"]
 starCitizen: false
 sources:
   - { name: "Gran Turismo - Gran Turismo 7 Spec IV – Part 2 Update Trailer Revealed at the World Finals in Tokyo (December 5, 2026)", url: "https://www.gran-turismo.com/us/news/00_4671388.html" }

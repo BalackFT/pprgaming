@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Search" description="Search every PPRGaming story, guide and hub." noindex={true}>
+<section class="hero"><h1>Search</h1></section>
+<form class="search-page-form" action="/search/" method="get" role="search">
+  <input id="sq" type="search" name="q" placeholder="Search stories, guides and games" aria-label="Search PPRGaming" autocomplete="off" autofocus/>
+  <button type="submit" class="btn">Search</button>
+</form>
+<p id="s-status" class="small" aria-live="polite"></p>
+<div id="s-results" class="s-results"></div>
+<p><button id="s-more" class="btn" hidden>Show more results</button></p>
+<noscript><p>Search needs JavaScript. You can browse the <a href="/news/">full news list</a> or <a href="/games/">games we cover</a> instead.</p></noscript>
+<script is:inline>
+(function () {
+  var input = document.getElementById('sq'), status = document.getElementById('s-status'), box = document.getElementById('s-results'), more = document.getElementById('s-more');
+  var pf = null, token = 0, hits = [], shown = 0, PAGE = 10;
+  function load() {
+    if (!pf) pf = import('/pagefind/pagefind.js').then(function (m) { return m.init ? m.init().then(function () { return m; }) : m; });
+    return pf;
+  }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function render(r) {
+    var a = el('a', 's-item'); a.href = r.url;
+    a.appendChild(el('h3', null, (r.meta && r.meta.title) || r.url));
+    var ex = el('p'); ex.innerHTML = r.excerpt; a.appendChild(ex); // pagefind escapes content and wraps matches in <mark>
+    var d = r.meta && r.meta.date ? new Date(r.meta.date + 'T12:00:00') : null;
+    if (d && !isNaN(d)) a.appendChild(el('time', null, d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })));
+    box.appendChild(a);
+  }
+  function showMore(t) {
+    var batch = hits.slice(shown, shown + PAGE); shown += batch.length;
+    Promise.all(batch.map(function (h) { return h.data(); })).then(function (rows) {
+      if (t !== token) return; rows.forEach(render); more.hidden = shown >= hits.length;
+    });
+  }
+  function run(q) {
+    var t = ++token; box.textContent = ''; more.hidden = true;
+    if (!q.trim()) { status.textContent = ''; return; }
+    status.textContent = 'Searching…';
+    load().then(function (m) { return m.search(q); }).then(function (s) {
+      if (t !== token) return;
+      hits = s.results; shown = 0;
+      status.textContent = hits.length ? hits.length + (hits.length === 1 ? ' result' : ' results') + ' for “' + q.trim() + '”' : 'No results for “' + q.trim() + '”. Try fewer or different words.';
+      showMore(t);
+    }).catch(function () { if (t === token) status.textContent = 'Search is not available right now. Try the full news list instead.'; });
+  }
+  var timer;
+  input.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      var q = input.value; var u = new URL(location.href);
+      if (q.trim()) u.searchParams.set('q', q); else u.searchParams.delete('q');
+      history.replaceState(null, '', u); run(q);
+    }, 200);
+  });
+  more.addEventListener('click', function () { showMore(token); });
+  var q0 = new URLSearchParams(location.search).get('q') || '';
+  input.value = q0; if (q0) run(q0);
+})();
+</script>
+</Base>

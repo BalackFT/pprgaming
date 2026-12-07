@@ -7,6 +7,7 @@ description: "Pearl Abyss pushed a weekend hotfix for Crimson Desert's Charting 
 date: 2026-10-31T10:25:00-04:00
 category: releases
 tags: [crimson-desert, pearl abyss, charting the unknown, hotfix, patch notes]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert — Patch Notes Version 2.04.03 (All Platforms Hotfix)", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=147" }
   - { name: "MP1st — Crimson Desert Hotfix 2.04.03 Released on October 31 as Update 1.000.679", url: "https://mp1st.com/title-updates-and-patches/crimson-desert-hotfix-2-04-03-released-on-october-31-update-1-000-679" }

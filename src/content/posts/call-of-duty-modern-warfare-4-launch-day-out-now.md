@@ -7,6 +7,7 @@ description: "Infinity Ward's Modern Warfare 4 has fully launched worldwide, add
 date: 2026-10-23T10:29:00-04:00
 category: releases
 tags: [call-of-duty, modern-warfare-4, activision, infinity-ward, launch, switch 2]
+games: ["call-of-duty-modern-warfare-4"]
 starCitizen: false
 sources:
   - { name: "Call of Duty — Modern Warfare 4 official site", url: "https://www.callofduty.com/modernwarfare4" }

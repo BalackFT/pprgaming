@@ -7,6 +7,7 @@ description: "Star Vault's first hotfix after the Era of Refinement patch fixes 
 date: 2026-10-29T08:03:00-04:00
 category: releases
 tags: [mortal online 2, star vault, hotfix, patch notes, era of refinement]
+games: ["mortal-online-2"]
 sources:
   - { name: "Steam — Mortal Online 2 Hotfix 3.1.20.32", url: "https://store.steampowered.com/news/app/1170950/view/1847920302229934" }
   - { name: "SteamDB — Hotfix 3.1.20.32 patch notes", url: "https://steamdb.info/patchnotes/26236003/" }

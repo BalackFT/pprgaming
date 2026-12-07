@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro'; import Card from '../../components/Card.astro';
-import { getCollection } from 'astro:content'; import { CATEGORIES, SITE, MOD_SERIES, MOD_HUB } from '../../site.js';
+import { getCollection } from 'astro:content'; import { CATEGORIES, SITE, MOD_SERIES, MOD_HUB, BYLINE, authorLd } from '../../site.js';
+import { gamesForPost, gameHref } from '../../games.js';
 import { isScreen } from '../../screen.js';
 export async function getStaticPaths(){ const ps = await getCollection('posts', p=>!p.data.draft); return ps.map(p=>({params:{slug:p.slug},props:{post:p}})); }
 const { post } = Astro.props; const { Content } = await post.render();
@@ -22,6 +23,7 @@ const hubs = [
   ...(isGta ? [{ href: '/gta-6/', label: 'GTA 6 Hub' }, { href: '/gta-6/tips/', label: 'GTA 6 Tips & Tricks (No Spoilers)' }, { href: '/gta-6/release-date/', label: 'Release Date, Platforms & Editions' }, { href: '/gta-6/pc-release-date/', label: 'PC Release Date' }, { href: '/gta-6/file-size/', label: 'File Size & Storage' }, { href: '/gta-6/ps5-vs-ps5-pro/', label: 'PS5 vs PS5 Pro' }, { href: '/gta-6/controls-accessibility/', label: 'Controls & Accessibility' }] : []),
   ...(isScreen(post) ? [{ href: '/screen/', label: 'Screen Hub' }] : []),
 ];
+const gamePages = gamesForPost(post);
 const ld = {
   '@context':'https://schema.org','@type':'NewsArticle',
   mainEntityOfPage:{'@type':'WebPage','@id':url},
@@ -29,7 +31,7 @@ const ld = {
   description:post.data.description,
   image:[imgUrl],
   datePublished:post.data.date.toISOString(), dateModified:modified.toISOString(),
-  author:post.data.author?{'@type':'Person',name:post.data.author}:{'@type':'Organization',name:'PPRGaming',url:SITE.url+'/'},
+  author:authorLd,
   publisher:{'@type':'Organization',name:'PPRGaming',url:SITE.url+'/',logo:{'@type':'ImageObject',url:SITE.url+'/logo.png'}},
   articleSection:catName,
   ...(post.data.tags.length?{keywords:post.data.tags.join(', ')}:{}),
@@ -44,19 +46,20 @@ const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemLi
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
 <script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
 <div class="layout"><article class="post">
-<a class="tag" href={post.data.category==='screen' ? '/screen/' : `/category/${post.data.category}/`}>{CATEGORIES[post.data.category] ?? post.data.category}</a>
+<a class="tag" data-pagefind-ignore href={post.data.category==='screen' ? '/screen/' : `/category/${post.data.category}/`}>{CATEGORIES[post.data.category] ?? post.data.category}</a>
 <h1>{post.data.title}</h1>
-<p class="meta">By {post.data.author ?? 'PPRGaming'} · {post.data.date.toLocaleDateString('en-US',{dateStyle:'long',timeZone:'America/New_York'})}</p>
+<p class="meta" data-pagefind-meta={`date:${post.data.date.toISOString().slice(0,10)}`}><span data-pagefind-ignore>By <a href={BYLINE.url}>{BYLINE.display}</a> · {post.data.date.toLocaleDateString('en-US',{dateStyle:'long',timeZone:'America/New_York'})}</span></p>
 {post.data.image
   ? <figure class="hero"><img src={post.data.image} alt={post.data.imageAlt ?? post.data.title} width="1600" height="900" fetchpriority="high"/>{post.data.imageCredit && <figcaption>{post.data.imageCredit}</figcaption>}</figure>
   : <div class={`hero hero-fallback ${post.data.starCitizen ? 'sc' : ''}`}><span>{CATEGORIES[post.data.category]}</span></div>}
 <Ad unit="article-top"/>
 <div class="post-body"><Content/></div>
-{post.data.starCitizen && <div class="ref"><div>Starting Star Citizen? Referral code <code>{SITE.rsiReferral}</code> gets you bonus starting credits.</div><a class="btn" href="https://robertsspaceindustries.com/enlist?referral=STAR-KRBQ-RNS9" rel="nofollow">Enlist →</a></div>}
+{gamePages.length>0 && <div class="callout cyan guide-box game-more" data-pagefind-ignore><p>{gamePages.map((g,i)=><>{i>0 && ' · '}<a href={gameHref(g)}><b>More {g.name} coverage →</b></a></>)}</p></div>}
+{post.data.starCitizen && <div class="ref" data-pagefind-ignore><div>Starting Star Citizen? Referral code <code>{SITE.rsiReferral}</code> gets you bonus starting credits.</div><a class="btn" href="https://robertsspaceindustries.com/enlist?referral=STAR-KRBQ-RNS9" rel="nofollow">Enlist →</a></div>}
 {post.data.sources.length>0 && <div class="sources"><strong>Sources</strong><ul>{post.data.sources.map(s=><li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>}
-<section class="more-stories"><h2>More stories</h2><div class="grid grid-sm">{more.map(p=><Card post={p} compact/>)}</div><p class="small"><a href="/news/">All news →</a>{hubs.map(h=><> · <a href={h.href}>{h.label} →</a></>)}</p></section>
+<section class="more-stories" data-pagefind-ignore><h2>More stories</h2><div class="grid grid-sm">{more.map(p=><Card post={p} compact/>)}</div><p class="small"><a href="/news/">All news →</a>{hubs.map(h=><> · <a href={h.href}>{h.label} →</a></>)}</p></section>
 {isModSpotlight && <div class="ref series-link"><div><strong>Starfield Mod Spotlight</strong> is a weekly series. See every mod we've covered so far.</div><a class="btn" href={MOD_HUB}>More Mod Spotlights →</a></div>}
 <Ad unit="article-bottom"/><Newsletter/>
 </article>
-<aside class="side"><Ad unit="sidebar" /><h3>Related</h3>{related.map(p=><Card post={p}/>)}</aside></div>
+<aside class="side" data-pagefind-ignore><Ad unit="sidebar" /><h3>Related</h3>{related.map(p=><Card post={p}/>)}</aside></div>
 </Base>

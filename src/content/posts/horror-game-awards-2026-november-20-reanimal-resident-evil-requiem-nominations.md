@@ -8,6 +8,7 @@ date: 2026-11-14T16:30:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [horror game awards, reanimal, resident evil requiem, silent hill townfall, hellraiser revival, ill, sally face 2, sker the bleeding veil, awards]
+games: ["resident-evil"]
 sources:
   - { name: "Games Press - One Week to Go: The Horror Game Awards 2026 Streams Live Worldwide on November 20th", url: "https://www.gamespress.com/One-Week-to-Go-The-Horror-Game-Awards-2026-Streams-Live-Worldwide-on-N" }
   - { name: "The Horror Game Awards - Your Nominees for 2026", url: "https://www.thehorrorgameawards.com/news/vote-2026" }

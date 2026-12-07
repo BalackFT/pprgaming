@@ -7,6 +7,7 @@ description: "The 44th Golden Joystick Awards' public vote ends October 23. Crim
 date: 2026-10-18T19:28:00-04:00
 category: industry
 tags: [golden-joysticks, awards, crimson-desert, pearl-abyss, goty, resident-evil-requiem, 007-first-light]
+games: ["crimson-desert"]
 starCitizen: false
 sources:
   - { name: "Golden Joysticks on X — Console Game of the Year nominees", url: "https://x.com/GoldenJoysticks/status/2111804599627833488" }

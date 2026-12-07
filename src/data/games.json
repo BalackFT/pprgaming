@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "star-citizen",
+    "name": "Star Citizen",
+    "hub": "/category/star-citizen/",
+    "hubLabel": "Star Citizen Hub",
+    "developer": "Cloud Imperium Games",
+    "platforms": "PC",
+    "blurb": "Cloud Imperium Games' space sim, still in alpha. Our Star Citizen hub has every story, plus the patch notes tracker and a beginner's guide."
+  },
+  {
+    "slug": "squadron-42",
+    "name": "Squadron 42",
+    "hub": "/category/squadron-42/",
+    "hubLabel": "Squadron 42 coverage",
+    "developer": "Cloud Imperium Games",
+    "platforms": "PC",
+    "blurb": "The single-player game from Cloud Imperium Games, set in the Star Citizen universe. Our coverage sticks to what has actually been shown."
+  },
+  {
+    "slug": "gta-6",
+    "name": "GTA 6",
+    "hub": "/gta-6/",
+    "hubLabel": "GTA 6 Hub",
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "blurb": "Rockstar Games' Grand Theft Auto VI. The GTA 6 hub collects our news plus guides on release dates, file size, PS5 vs PS5 Pro, controls and tips, all without spoilers."
+  },
+  {
+    "slug": "starfield",
+    "name": "Starfield",
+    "hub": "/starfield/mod-spotlights/",
+    "hubLabel": "Starfield Mod Spotlight",
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "blurb": "Bethesda's space RPG. Our Starfield hub is the weekly Mod Spotlight series, with the mod author credited and the official mod page linked."
+  },
+  {
+    "slug": "crimson-desert",
+    "name": "Crimson Desert",
+    "developer": "Pearl Abyss",
+    "publisher": "Pearl Abyss",
+    "platforms": "PC, Mac, PS5 and Xbox Series X|S (a Switch 2 version is targeted for the first half of 2027, per Pearl Abyss)",
+    "released": "March 19, 2026",
+    "blurb": "An open-world action-adventure from Pearl Abyss. We cover its patches and hotfixes, the Charting the Unknown update, and its award nominations and wins.",
+    "sources": [
+      {
+        "name": "Pearl Abyss: Crimson Desert launches worldwide",
+        "url": "https://www.pearlabyss.com/en-us/Board/Detail?_boardNo=14684"
+      }
+    ]
+  },
+  {
+    "slug": "call-of-duty-modern-warfare-4",
+    "name": "Call of Duty: Modern Warfare 4",
+    "developer": "Infinity Ward",
+    "publisher": "Activision",
+    "platforms": "PS5, Xbox Series X|S, PC and Nintendo Switch 2",
+    "released": "October 23, 2026",
+    "blurb": "The latest Call of Duty, with a campaign, 6v6 multiplayer and the DMZ extraction mode. We cover seasons, sales numbers and the news around the game.",
+    "sources": [
+      {
+        "name": "Call of Duty: Modern Warfare 4 official site",
+        "url": "https://www.callofduty.com/modernwarfare4"
+      }
+    ]
+  },
+  {
+    "slug": "mortal-online-2",
+    "name": "Mortal Online 2",
+    "developer": "Star Vault",
+    "publisher": "Star Vault",
+    "platforms": "PC",
+    "released": "January 25, 2022 (Steam; early access began November 23, 2021)",
+    "blurb": "A first-person sandbox MMORPG with full-loot PvP, set in the world of Nave. We follow its Era of Refinement patches, PTR tests and hotfixes.",
+    "sources": [
+      {
+        "name": "Mortal Online 2 on Steam",
+        "url": "https://store.steampowered.com/app/1170950/Mortal_Online_2/"
+      }
+    ]
+  },
+  {
+    "slug": "fortnite",
+    "name": "Fortnite",
+    "developer": "Epic Games",
+    "publisher": "Epic Games",
+    "blurb": "Epic Games' free-to-play battle royale and creative platform. We cover its seasons, Fortnite Infinite and crossovers.",
+    "sources": [
+      {
+        "name": "Fortnite official site",
+        "url": "https://www.fortnite.com/"
+      }
+    ]
+  },
+  {
+    "slug": "phantom-blade-zero",
+    "name": "Phantom Blade Zero",
+    "developer": "S-Game",
+    "platforms": "PS5 and PC (Steam and Epic Games Store)",
+    "released": "October 28, 2026 at 7 PM PT (October 29 in most of the world)",
+    "blurb": "An action RPG from S-Game, billed as \"Kungfupunk\" wuxia. We cover its launch, sales, reviews and patches.",
+    "sources": [
+      {
+        "name": "Phantom Blade Zero official site",
+        "url": "https://pbz.s-game.com/en-US/"
+      }
+    ]
+  },
+  {
+    "slug": "resident-evil",
+    "name": "Resident Evil",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "blurb": "Capcom's survival horror series. The latest mainline entry, Resident Evil Requiem, is the ninth, and launched on PS5, Xbox Series X|S, Switch 2 and PC on February 27, 2026. We cover sales, awards and what Capcom shows next.",
+    "sources": [
+      {
+        "name": "Capcom: Resident Evil Requiem release announcement",
+        "url": "https://www.capcom.co.jp/ir/english/news/html/e250916.html"
+      }
+    ]
+  },
+  {
+    "slug": "elder-scrolls-vi",
+    "name": "The Elder Scrolls VI",
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "blurb": "The next Elder Scrolls game, officially titled The Elder Scrolls VI: Sentinel. It has no announced release date or platforms yet.",
+    "sources": [
+      {
+        "name": "Xbox Wire: The Elder Scrolls VI Official Name Reveal",
+        "url": "https://news.xbox.com/en-us/2026/11/03/the-elder-scrolls-vi-official-name-reveal/"
+      }
+    ]
+  },
+  {
+    "slug": "overwatch",
+    "name": "Overwatch",
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "platforms": "PC, PlayStation, Xbox and Nintendo Switch",
+    "blurb": "Blizzard's free-to-play team-based hero shooter. We cover its seasons, new heroes and competitive changes.",
+    "sources": [
+      {
+        "name": "Overwatch official site",
+        "url": "https://overwatch.blizzard.com/en-us/"
+      }
+    ]
+  },
+  {
+    "slug": "world-of-warcraft",
+    "name": "World of Warcraft",
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "platforms": "PC",
+    "released": "November 23, 2004",
+    "blurb": "Blizzard's long-running MMORPG. We cover its new releases and modes, including World of Warcraft: Forever, which went live globally on November 4, 2026.",
+    "sources": [
+      {
+        "name": "Blizzard News: World of Warcraft: Forever Goes Live Globally November 4",
+        "url": "https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-goes-live-globally-november-4"
+      }
+    ]
+  },
+  {
+    "slug": "arc-raiders",
+    "name": "ARC Raiders",
+    "developer": "Embark Studios",
+    "publisher": "Embark Studios (a Nexon subsidiary)",
+    "platforms": "PC (Steam and Epic Games Store), PS5 and Xbox Series X|S",
+    "released": "October 30, 2025",
+    "blurb": "A multiplayer extraction shooter from Embark Studios. We cover its updates, game modes and awards.",
+    "sources": [
+      {
+        "name": "Embark Studios: ARC Raiders launches October 30, 2025",
+        "url": "https://indigo-pearl.prezly.com/arc-raidersr-launches-on-october-30-2025"
+      }
+    ]
+  },
+  {
+    "slug": "runescape",
+    "name": "RuneScape",
+    "developer": "Jagex",
+    "publisher": "Jagex",
+    "released": "January 4, 2001 (beta)",
+    "blurb": "Jagex's fantasy MMO and the family of games around it, including Old School RuneScape and RuneScape: Dragonwilds. We cover updates, announcements and security news.",
+    "sources": [
+      {
+        "name": "Jagex: who we are",
+        "url": "https://www.jagex.com/who-we-are"
+      }
+    ]
+  },
+  {
+    "slug": "gran-turismo-7",
+    "name": "Gran Turismo 7",
+    "developer": "Polyphony Digital",
+    "publisher": "Sony Interactive Entertainment",
+    "platforms": "PS5 and PS4",
+    "released": "March 4, 2022",
+    "blurb": "The racing sim from Polyphony Digital, updated regularly with new cars and tracks. We cover the big updates.",
+    "sources": [
+      {
+        "name": "PlayStation: Gran Turismo 7",
+        "url": "https://www.playstation.com/en-us/games/gran-turismo-7/"
+      }
+    ]
+  },
+  {
+    "slug": "mortal-kombat",
+    "name": "Mortal Kombat",
+    "developer": "NetherRealm Studios (Mortal Kombat 1)",
+    "publisher": "Warner Bros. Games (Mortal Kombat 1)",
+    "platforms": "Mortal Kombat 1: PS5, Xbox Series X|S, Nintendo Switch and PC",
+    "released": "Mortal Kombat 1: September 19, 2023",
+    "blurb": "The fighting game series. Its latest entry, Mortal Kombat 1, comes from NetherRealm Studios. We cover news from the studio and the series.",
+    "sources": [
+      {
+        "name": "Mortal Kombat 1 FAQ (Warner Bros. Games)",
+        "url": "https://www.mortalkombat.com/en-us/faq"
+      }
+    ]
+  },
+  {
+    "slug": "persona",
+    "name": "Persona",
+    "developer": "Atlus",
+    "blurb": "Atlus's JRPG series, from Sega. We cover news on the series, including sales milestones and what the team says about future games and remakes.",
+    "sources": [
+      {
+        "name": "Atlus",
+        "url": "https://atlus.com/"
+      }
+    ]
+  }
+]

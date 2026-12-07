@@ -7,6 +7,7 @@ description: "The 44th Golden Joystick Awards revealed its 12 Ultimate Game of t
 date: 2026-10-26T14:32:00-04:00
 category: industry
 tags: [golden-joysticks, awards, goty, crimson-desert, pearl-abyss, phantom-blade-zero, 007-first-light]
+games: ["crimson-desert"]
 starCitizen: false
 sources:
   - { name: "GamesRadar+ — Alix Wilton Regan announced as host as Ultimate Game of the Year voting goes live", url: "https://www.gamesradar.com/games/events-conferences/alix-wilton-regan-announced-as-golden-joystick-awards-host-as-ultimate-game-of-the-year-voting-goes-live/" }

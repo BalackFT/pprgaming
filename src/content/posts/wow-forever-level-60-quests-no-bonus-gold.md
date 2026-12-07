@@ -8,6 +8,7 @@ date: 2026-11-08T07:41:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [world of warcraft, wow forever, blizzard, mmorpg, gold, level 60]
+games: ["world-of-warcraft"]
 starCitizen: false
 sources:
   - { name: "Wowhead - Quests give no gold at level 60 in WoW: Forever", url: "https://www.wowhead.com/forever/news/quests-give-no-gold-at-level-60-in-wow-forever-intentional-change-according-to-383803" }

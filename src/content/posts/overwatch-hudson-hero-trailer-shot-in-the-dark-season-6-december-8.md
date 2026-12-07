@@ -8,6 +8,7 @@ date: 2026-12-03T12:28:59-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [overwatch, blizzard, hudson, new hero, season 6, hero shooter]
+games: ["overwatch"]
 starCitizen: false
 sources:
   - { name: "Polygon - Overwatch officially reveals new hero Hudson in first trailer", url: "https://www.polygon.com/overwatch-hudson-reveal-trailer-hero-55-season-6-2026/" }

@@ -8,6 +8,7 @@ date: 2026-11-23T13:18:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [steam awards, steam, crimson desert, pearl abyss, awards, goty, valve]
+games: ["crimson-desert"]
 draft: false
 sources:
   - { name: "Steam News - Nominations are open for the 2026 Steam Awards!", url: "https://steamcommunity.com/ogg/593110/announcements/detail/685271070563893998" }

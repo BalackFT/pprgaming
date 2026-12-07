@@ -7,7 +7,7 @@ const href = `/news/${post.slug}/`;
 const words = (post.data.description ?? '').replace(/<[^>]*>/g, '').replace(/[*_`#>\[\]]/g, '').trim().split(/\s+/).filter(Boolean);
 const excerpt = words.length > 60 ? words.slice(0, 60).join(' ').replace(/[,;:.!?\-–—]+$/, '') + '…' : words.join(' ');
 ---
-<a class={`card${compact ? ' card-sm' : ''}`} href={href}>
+<a class={`card${compact ? ' card-sm' : ''}`} href={href} data-pagefind-ignore>
   <div class="thumb">
     {post.data.image
       ? <img src={post.data.image} alt={post.data.imageAlt ?? post.data.title} loading="lazy" decoding="async" width="1600" height="900"/>

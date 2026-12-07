@@ -7,6 +7,7 @@ description: "Xbox CEO Asha Sharma says Call of Duty has earned $40 billion in l
 date: 2026-10-27T19:27:00-04:00
 category: industry
 tags: [call of duty, activision, xbox, microsoft, modern warfare 4, revenue]
+games: ["call-of-duty-modern-warfare-4"]
 sources:
   - { name: "GameSpot — Call of Duty lifetime revenue surges past $40 billion", url: "https://www.gamespot.com/articles/call-of-duty-lifetime-revenue-surges-past-40-billion-microsoft-confirms/" }
   - { name: "PC Gamer — Call of Duty passes $40 billion in lifetime revenue", url: "https://www.pcgamer.com/games/call-of-duty/call-of-duty-passes-usd40-billion-in-lifetime-revenue-making-it-one-of-the-most-lucrative-videogame-franchise-ever/" }

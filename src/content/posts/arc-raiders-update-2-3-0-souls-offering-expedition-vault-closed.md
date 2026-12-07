@@ -7,6 +7,7 @@ description: "Embark's Live Update 2.3.0 adds the Souls Offering community proje
 date: 2026-10-27T07:50:00-04:00
 category: releases
 tags: [arc-raiders, embark studios, update, patch-notes, extraction shooter, pc, ps5, xbox]
+games: ["arc-raiders"]
 starCitizen: false
 sources:
   - { name: "ARC Raiders — Live Update 2.3.0 patch notes", url: "https://arcraiders.com/news/live-update-2-3-0" }

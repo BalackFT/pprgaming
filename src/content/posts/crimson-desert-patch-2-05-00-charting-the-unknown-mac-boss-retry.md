@@ -8,6 +8,7 @@ date: 2026-11-16T12:50:00-05:00
 author: "Ron Carter Jr."
 category: releases
 tags: [crimson-desert, pearl abyss, charting the unknown, patch notes, mac]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert - Patch Notes Version 2.05.00", url: "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=157" }
   - { name: "PPRGaming - Crimson Desert hotfix 2.04.08", url: "https://pprgaming.com/news/crimson-desert-hotfix-2-04-08-framerate-ship-wheel-leviakan/" }

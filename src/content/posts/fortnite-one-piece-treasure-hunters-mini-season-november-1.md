@@ -7,6 +7,7 @@ description: "Epic confirmed the long-rumored One Piece crossover with a teaser 
 date: 2026-10-25T07:53:00-04:00
 category: industry
 tags: [fortnite, one piece, epic games, crossover, treasure hunters, anime]
+games: ["fortnite"]
 starCitizen: false
 sources:
   - { name: "Fortnite on X — One Piece teaser (Oct 24)", url: "https://x.com/Fortnite/status/2114055025161064570" }

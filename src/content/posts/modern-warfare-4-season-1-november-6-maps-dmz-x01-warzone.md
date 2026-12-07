@@ -8,6 +8,7 @@ date: 2026-10-29T14:50:00-04:00
 category: releases
 author: "Ron Carter Jr."
 tags: [call of duty, modern warfare 4, warzone, dmz, activision, season 1]
+games: ["call-of-duty-modern-warfare-4"]
 sources:
   - { name: "PlayStation.Blog — Modern Warfare 4 Season 1: Everything you need to know for November 6 launch (Activision)", url: "https://blog.playstation.com/2026/10/28/modern-warfare-4-season-1-everything-you-need-to-know-for-november-6-launch/" }
 ---

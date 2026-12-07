@@ -7,6 +7,7 @@ description: "Modern Warfare 4's opening sequence used real news footage from th
 date: 2026-10-31T10:27:00-04:00
 category: industry
 tags: [call of duty, modern warfare 4, activision, itaewon, south korea]
+games: ["call-of-duty-modern-warfare-4"]
 sources:
   - { name: "The Korea Herald — 'Call of Duty' publisher apologizes, says will remove Itaewon crowd crush footage", url: "https://www.koreaherald.com/article/10920719" }
   - { name: "BBC News — Seoul crush scene to be removed from Call of Duty after backlash", url: "https://www.bbc.com/news/articles/cr1ex26lgqlqo" }

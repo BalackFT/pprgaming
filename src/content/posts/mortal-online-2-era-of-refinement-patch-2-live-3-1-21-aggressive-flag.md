@@ -7,6 +7,7 @@ description: "Star Vault has pushed Patch 3.1.21, the second Era of Refinement u
 date: 2026-11-25T07:35:00-05:00
 category: releases
 tags: [mortal-online-2, mortal online 2, star vault, mmo, era of refinement, patch notes]
+games: ["mortal-online-2"]
 starCitizen: false
 sources:
   - { name: "Steam - Mortal Online 2 Patch Notes 3.1.21 (November 25, 2026)", url: "https://store.steampowered.com/news/app/1170950/view/1850460852980278" }

@@ -7,6 +7,7 @@ description: "S-Game's wuxia action game launched on PC and PS5 overnight and hi
 date: 2026-10-29T08:01:00-04:00
 category: releases
 tags: [phantom blade zero, s-game, steam, ps5, launch, nvidia]
+games: ["phantom-blade-zero"]
 sources:
   - { name: "SteamDB — Phantom Blade Zero charts", url: "https://steamdb.info/app/4115450/charts/" }
   - { name: "Steam — Reason and Madness (Soulframe Liang's launch letter)", url: "https://store.steampowered.com/news/app/4115450/view/1847920302231212" }

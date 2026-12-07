@@ -7,6 +7,7 @@ description: "Blizzard's reimagined original Azeroth goes live globally on Novem
 date: 2026-11-04T12:38:00-05:00
 category: releases
 tags: [world-of-warcraft, wow-forever, blizzard, mmorpg, launch]
+games: ["world-of-warcraft"]
 starCitizen: false
 sources:
   - { name: "Blizzard News — World of Warcraft: Forever Goes Live Globally November 4!", url: "https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-goes-live-globally-november-4" }

@@ -8,6 +8,7 @@ date: 2026-11-23T12:45:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [horror game awards, hellraiser revival, resident evil requiem, reanimal, silent hill townfall, silent hill, tenebris somnia, awards]
+games: ["resident-evil"]
 sources:
   - { name: "The Horror Game Awards - Your Winners for The Horror Game Awards 2026", url: "https://www.thehorrorgameawards.com/news/your-winners-for-the-horror-game-awards-2026" }
   - { name: "Bloody Disgusting - Hellraiser: Revival Wins Game of the Year at The Horror Game Awards 2026", url: "https://bloody-disgusting.com/video-games/3976498/hellraiser-revival-wins-game-of-the-year-at-the-horror-game-awards-2026/" }

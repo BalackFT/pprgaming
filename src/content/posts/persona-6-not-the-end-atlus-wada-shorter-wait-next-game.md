@@ -8,6 +8,7 @@ date: 2026-11-21T16:46:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [persona 6, atlus, sega, jrpg]
+games: ["persona"]
 sources:
   - { name: "Sega Sammy - SegaSammyMania interview series (Kazuhisa Wada, part 2)", url: "https://www.segasammy.co.jp/ja/ir/individual/interviews/segasammania002_part2/" }
   - { name: "Persona Central - Persona General Producer on reducing time between mainline releases", url: "https://personacentral.com/persona-reducing-time-releases/" }

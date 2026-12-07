@@ -7,6 +7,7 @@ description: "Pearl Abyss has launched Crimson Desert Enhanced: Charting the Unk
 date: 2026-10-29T19:30:00-04:00
 category: releases
 tags: [crimson-desert, pearl abyss, dlc, charting the unknown, patch notes]
+games: ["crimson-desert"]
 sources:
   - { name: "Crimson Desert on Steam — Charting the Unknown Is Now Available", url: "https://store.steampowered.com/news/app/3321460/view/694275728822239242" }
   - { name: "Crimson Desert on Steam — Patch Notes Version 2.04.00", url: "https://store.steampowered.com/news/app/3321460/view/694276363007297346" }

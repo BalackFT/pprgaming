@@ -7,6 +7,7 @@ description: "Overwatch game director Aaron Keller told a press roundtable that 
 date: 2026-11-01T07:51:00-05:00
 category: industry
 tags: [overwatch, blizzard, pve, aaron keller]
+games: ["overwatch"]
 sources:
   - { name: "TheGamer — Could Overwatch's PvE Missions Ever Come Back? Blizzard Has An Answer", url: "https://www.thegamer.com/overwatch-pve-missions-future-explained/" }
   - { name: "PC Gamer — Blizzard is scrapping Overwatch 2 hero missions and progression", url: "https://www.pcgamer.com/blizzard-is-scrapping-overwatch-2-co-op-missions-and-hero-progression-its-clear-that-we-cant-deliver-on-the-original-vision-for-pve/" }

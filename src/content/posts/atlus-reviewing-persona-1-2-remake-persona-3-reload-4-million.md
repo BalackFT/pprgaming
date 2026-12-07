@@ -8,6 +8,7 @@ date: 2026-12-06T16:50:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [persona, persona 3 reload, persona 4 revival, atlus, sega, jrpg, remake]
+games: ["persona"]
 starCitizen: false
 sources:
   - { name: "Persona Central - Persona 3 Reload surpasses 4 million, P4 Revival development, remake thoughts (This is Game interview)", url: "https://personacentral.com/p3r-sales-4-million-p4r-dev/" }
