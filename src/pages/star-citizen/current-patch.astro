@@ -10,8 +10,8 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-06T11:30:00-05:00';
-const UPDATED_TEXT = 'Dec 6, 2026';
+const UPDATED = '2026-12-08T08:50:00-05:00';
+const UPDATED_TEXT = 'Dec 8, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
@@ -22,6 +22,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 8, 2026', 'PTU build 13371922 (Dec 7) added. Live unchanged at 4.10.3.'],
   ['Dec 6, 2026', `Page rebuilt as the Alpha 5.0 patch notes tracker. All ${builds.length} PTU builds listed from RSI Spectrum, including 13359551 (Dec 4), with RSI's own post dates.`],
   ['Dec 4, 2026', 'PTU builds 13320575 (Nov 30), 13329268 (Dec 1), 13340069 (Dec 2) and 13350365 (Dec 3) added. Live unchanged at 4.10.3.'],
   ['Nov 28, 2026', 'IAE 2956 and Free Fly ended Nov 27; event row removed.'],

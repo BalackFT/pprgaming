@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md.",
-  "checked": "2026-12-06",
+  "checked": "2026-12-08",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -12,6 +12,14 @@
     }
   },
   "builds": [
+    {
+      "build": "13371922",
+      "published": "2026-12-07T17:48:20+00:00",
+      "audience": "All Backers",
+      "summary": "Arena Commander spawn screen reworked, Starchitect tint and detail pass with a potential fix for missing armistice zones inside buildings, Shubin mining contract quantities greatly reduced, and Nyx I surface temperature that no longer counts the day and night swing twice.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-8",
+      "story": "star-citizen-alpha-5-0-ptu-13371922-arena-commander-spawn-rework-nyx-temperature-fix-starchitect-armistice"
+    },
     {
       "build": "13359551",
       "published": "2026-12-04T19:01:15+00:00",
