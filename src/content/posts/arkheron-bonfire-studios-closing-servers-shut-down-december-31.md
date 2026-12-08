@@ -29,13 +29,13 @@ He also takes the blame himself. "There are many decisions I wish I'd made diffe
 
 ## The studio behind it
 
-Bonfire Studios came out of a lot of big-name experience. [PC Gamer reported in January 2025](https://www.pcgamer.com/games/action/9-years-after-launching-his-own-studio-former-world-of-warcraft-lead-designer-rob-pardo-finally-reveals-what-hes-doing-with-it/) that Pardo, the former World of Warcraft lead designer, announced the studio in 2016 with former Blizzard colleagues and former Nexon CEO Min Kim. Arkheron, a team-based PvP game set in a dark fantasy world, was its first project, and when it was finally revealed, it had been in development since 2018.
+[PC Gamer reported in January 2025](https://www.pcgamer.com/games/action/9-years-after-launching-his-own-studio-former-world-of-warcraft-lead-designer-rob-pardo-finally-reveals-what-hes-doing-with-it/) that Pardo, the former World of Warcraft lead designer, announced the studio in 2016 with former Blizzard colleagues and former Nexon CEO Min Kim. Arkheron, a team-based PvP game set in a dark fantasy world, was its first project. Pardo told PC Gamer the game had been in proper development since 2018.
 
 Pardo explains the studio's name in the farewell. The fire is the games, and the people gathered around it are the players. "We spent years building our first bonfire, Arkheron, looking forward to the day when players would gather around it and make the game their own."
 
 ## What Arkheron is
 
-Arkheron is a competitive PvP game built for teams of three, climbing a mysterious Tower. There are no fixed heroes or roles. You build your loadout on the fly from items you loot, and those items unlock your abilities, so your build can change from floor to floor. Completing a full set turns you into one of the game's Eternals. It launched with two main modes: **Ascension**, the tower climb, and **Spires**, plus custom games.
+Arkheron is a competitive PvP game built for teams of three, climbing a mysterious Tower. There are no fixed heroes or roles. You build your loadout on the fly from items you loot, and those items unlock your abilities, so your build can change from floor to floor. It launched with two main modes: **Ascension**, the tower climb, and **Spires**, plus custom games.
 
 At Early Access launch it cost $24.99 for the Standard Edition, with a $49.99 Supporter Edition that added two cosmetic packs, according to Bonfire's [pricing announcement](https://www.arkheron.com/en_US/news/pricing-announcement/).
 
