@@ -13,6 +13,14 @@
   },
   "builds": [
     {
+      "build": "13381898",
+      "published": "2026-12-08T18:02:49+00:00",
+      "audience": "All Backers",
+      "summary": "Reputation multipliers set to 2x and claim timers set to 4x faster for testing, landing pad lighting reworked at Starchitect sites, notice board capacity raised to 40 so campsite contracts appear, and blueprint rewards removed from some Eckhart and Northrock contracts.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-19",
+      "story": null
+    },
+    {
       "build": "13371922",
       "published": "2026-12-07T17:48:20+00:00",
       "audience": "All Backers",
