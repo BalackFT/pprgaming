@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md.",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -18,7 +18,7 @@
       "audience": "All Backers",
       "summary": "Reputation multipliers set to 2x and claim timers set to 4x faster for testing, landing pad lighting reworked at Starchitect sites, notice board capacity raised to 40 so campsite contracts appear, and blueprint rewards removed from some Eckhart and Northrock contracts.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-19",
-      "story": null
+      "story": "star-citizen-alpha-5-0-ptu-13381898-campsite-contracts-faction-reputation-munition-caches"
     },
     {
       "build": "13371922",
