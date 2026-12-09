@@ -13,6 +13,14 @@
   },
   "builds": [
     {
+      "build": "13392454",
+      "published": "2026-12-09T19:21:41+00:00",
+      "audience": "All Backers",
+      "summary": "Anvil Auxilia ground vehicle added for the top 50% of 5.0 PTU players by play time, water simulation reworked so waves and foam follow movement and ground vehicle wheels, and bricked items can now be deleted from inventory and freight elevator kiosks.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9",
+      "story": null
+    },
+    {
       "build": "13381898",
       "published": "2026-12-08T18:02:49+00:00",
       "audience": "All Backers",
