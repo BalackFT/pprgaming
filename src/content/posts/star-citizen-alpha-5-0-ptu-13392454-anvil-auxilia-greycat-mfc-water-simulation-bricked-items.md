@@ -1,0 +1,36 @@
+---
+image: "/images/posts/star-citizen-alpha-5-0-ptu-13392454-anvil-auxilia-greycat-mfc-water-simulation-bricked-items.webp"
+imageAlt: "Official Behind the Ships thumbnail for Ground Vehicles in Alpha 5.0: a large multi-wheeled armored ground vehicle with a roof turret firing, rolling through trees on dirt ground, with a person in armor running alongside"
+imageCredit: "Image: Cloud Imperium Games / YouTube"
+title: "Star Citizen Alpha 5.0 PTU build 13392454: the Anvil Auxilia and Greycat MFC reach the top half of PTU players, water reacts to wheels, and bricked items can finally be deleted"
+description: "CIG pushed Alpha 5.0 PTU build 13392454 to all backers on December 9. The Anvil Auxilia and Greycat MFC are in the build for the top 50% of 5.0 PTU players by play time, water now throws waves and foam from moving vehicles, and bricked items can be deleted from inventory and freight elevator kiosks."
+date: 2026-12-10T07:50:00-05:00
+category: star-citizen
+tags: [star-citizen, alpha 5.0, ptu, patch notes, anvil auxilia, greycat mfc, water simulation, bricked items, ground vehicles]
+starCitizen: true
+sources:
+  - { name: "RSI Spectrum - [All Waves] Star Citizen Alpha 5.0 PTU Patch Notes 13392454", url: "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9" }
+  - { name: "RSI Spectrum - [All Waves] Star Citizen Alpha 5.0 PTU Patch Notes 13381898", url: "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-19" }
+  - { name: "RSI Comm-Link - Behind the Ships - Ground Vehicles in Alpha 5.0", url: "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships" }
+  - { name: "RSI Status", url: "https://status.robertsspaceindustries.com/" }
+  - { name: "PPRGaming - Behind the Ships: Ground Vehicles in Alpha 5.0", url: "https://pprgaming.com/news/star-citizen-behind-the-ships-ground-vehicles-alpha-5-0/" }
+  - { name: "PPRGaming - Alpha 5.0 PTU build 13381898", url: "https://pprgaming.com/news/star-citizen-alpha-5-0-ptu-13381898-campsite-contracts-faction-reputation-munition-caches/" }
+  - { name: "PPRGaming - Star Citizen patch notes tracker", url: "https://pprgaming.com/star-citizen/current-patch/" }
+---
+**New patch? Time to go to work!** CIG posted [Alpha 5.0 PTU build 13392454](https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9) on Spectrum at 2:21 PM ET Wednesday, a day after [build 13381898](/news/star-citizen-alpha-5-0-ptu-13381898-campsite-contracts-faction-reputation-munition-caches/). The headline for me is the two new ground vehicles we heard about in [Behind the Ships](/news/star-citizen-behind-the-ships-ground-vehicles-alpha-5-0/): the Anvil Auxilia and the Greycat MFC are in this build, but only for part of the PTU.
+
+Access is still all backers, **PTU channel, US only**, with long-term persistence on. The testing settings didn't change either: **reputation multipliers are 2x** and **claim timers are 4x faster**. Live is still Alpha 4.10.3 on the [RSI status page](https://status.robertsspaceindustries.com/). Every PTU build is on our [patch notes tracker](/star-citizen/current-patch/).
+
+## The parts worth knowing about
+
+**Auxilia and MFC, for the top half.** CIG's note at the top of the patch says the top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC. The feature section spells out the Auxilia: if you qualify, it shows up in your vehicle list, and you keep it for the rest of the PTU cycle. From Behind the Ships, the Auxilia is the HM6 variant with a Tier 2 med bed and a fabricator, and the MFC is the Greycat Mobile Fabrication Center with a fabricator in the back. So this is the first PTU build where a chunk of testers can actually drive them.
+
+**Water that reacts to you.** Water now reacts to things moving through it, with waves and foam spreading out from the point of contact. CIG says the game only runs a limited number of simulation areas at once, and this build changes how those areas are picked and how long they last. Nearby and on-screen water gets the detail. A vehicle that slows down keeps its larger area instead of dropping to a smaller one. Wave decay now runs once per simulation step, so waves fade on a consistent timer. Ground vehicle wheels now throw up foam when you drive through water, and that wheel contact no longer runs a frame ahead of the vehicle. Foam lines along the edge where simulated water meets the open ocean are gone too.
+
+**Bricked items can be deleted.** Before this, an item that became bricked couldn't be removed, so it just sat in inventory taking up space. CIG calls out vehicle modules, which are big enough that a handful of bricked ones could push a location inventory over its capacity. There's now a delete option in the personal inventory item menu, and another at the freight elevator kiosk, in the Warehouse view and inside any container opened from it, with multi-select. A bricked container can only be deleted once it's empty.
+
+**A few contract and combat fixes.** Mercenary Guild reputation no longer appears to stall at Veteran Contractor. CIG says the two ranks above it were not reachable and have been removed from the ladder. AI at Siege of Orison no longer abandon their defend areas and chase the player indefinitely on sight. Enemy AI now resume combat after you quantum away and come back, instead of only fighting if you attack them again. Automated turrets at hostile outposts on Genesis and Nyx I can no longer shoot players through hills and mountains.
+
+On the technical side, the MISC Hull A no longer spawns with its cargo spindles partly retracted after being stored with them extended, which had left them stuck. Quantum travel to a point of interest no longer halts shortly after spooling completes. The [full patch notes](https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9) have the rest, including Arena Commander loadout defaults and audio echo fixes. More on the [Star Citizen hub](/category/star-citizen/).
+
+**PPR take:** I've been waiting to see the Auxilia in players' hands, and this is the first time CIG has put her in a PTU build, even if it's only the top 50% by play time. That's a pretty specific gate. If you've been living in the PTU, you might already be in. If you've only dipped in, you might open the vehicle list and not see her. I'll be curious how that split feels once people start comparing notes. The water work is the quieter change, but it's the one you notice when you're actually driving. Wheels kicking up foam, and waves that fade on a steady timer, is the kind of surface detail that makes a ground vehicle feel like it's on the planet instead of sliding over a texture. And being able to delete bricked items is overdue. A bricked vehicle module eating inventory space is annoying in a way that doesn't show up in a trailer, but you feel it every time you try to store something. Luminalia starts today, so there's a holiday stretch ahead to poke around the PTU and see whether these two new vehicles earn a spot in the garage.
