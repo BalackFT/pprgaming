@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md.",
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -12,6 +12,14 @@
     }
   },
   "builds": [
+    {
+      "build": "13405004",
+      "published": "2026-12-10T20:19:02+00:00",
+      "audience": "All Backers",
+      "summary": "Testing focus lists a special referral reward vehicle for players with the referral rank and a new Hockrow faction board mission, Tools stolen from Teach's, with a redacted reward; Glacosite and Feynmaline now appear on the Nyx I surface for ground vehicle mining, and the anti-cheat library was rolled back after some clients quit with error 30033.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-20",
+      "story": null
+    },
     {
       "build": "13392454",
       "published": "2026-12-09T19:21:41+00:00",

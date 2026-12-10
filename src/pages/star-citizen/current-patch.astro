@@ -10,8 +10,8 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-09T17:40:00-05:00';
-const UPDATED_TEXT = 'Dec 9, 2026';
+const UPDATED = '2026-12-10T17:40:00-05:00';
+const UPDATED_TEXT = 'Dec 10, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
@@ -22,6 +22,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 10, 2026', 'PTU build 13405004 (Dec 10) added. Live unchanged at 4.10.3.'],
   ['Dec 9, 2026', 'PTU build 13392454 (Dec 9) added. Live unchanged at 4.10.3.'],
   ['Dec 8, 2026', 'PTU build 13381898 (Dec 8) added. Live unchanged at 4.10.3.'],
   ['Dec 8, 2026', 'PTU build 13371922 (Dec 7) added. Live unchanged at 4.10.3.'],
