@@ -45,7 +45,7 @@ The developers say they'll be in game with the community until the lights go out
 
 ## The PPR take
 
-I'm rooting for these folks. It's a long shot, and the team knows it....they say themselves it may not be enough to save the Tower. But a studio that already announced it's closing, then turns around and says "we're not giving up," earns a lot of respect from me. They could have quietly packed up. Instead they're logging in and playing with their community.
+I'm rooting for these folks. It's a long shot, and the team knows it. They say themselves it may not be enough to save the Tower. But a studio that already announced it's closing, then turns around and says "we're not giving up," earns a lot of respect from me. They could have quietly packed up. Instead they're logging in and playing with their community.
 
 The sad part is Kim saying the shutdown brought them more attention than they've ever gotten. Pardo wrote in the farewell letter that they're "clearly much better at making games than we are at marketing them," and this push is trying to fix that in three days. That's a tall order.
 
