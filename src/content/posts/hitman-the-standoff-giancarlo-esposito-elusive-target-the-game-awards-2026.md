@@ -11,6 +11,7 @@ starCitizen: false
 sources:
   - { name: "HITMAN on X - \"Your next assignment is coming in The Standoff.\" (December 10, 2026, 9:20 PM ET)", url: "https://x.com/Hitman/status/2131212519159029763" }
   - { name: "HITMAN - Official Website (HITMAN World of Assassination)", url: "https://ioi.dk/hitman" }
+  - { name: "IO Interactive on X - \"Your next assignment is coming.\" with the 38-second The Standoff video (December 10, 2026, 9:22 PM ET)", url: "https://x.com/IOInteractive/status/2131213016376983576" }
   - { name: "IO Interactive news - Lenny Kravitz stars in the latest Elusive Target mission (November 26, 2026)", url: "https://ioi.dk/hitman/news/2026/lenny-kravitz-stars-in-the-latest-elusive-target-mission" }
   - { name: "IO Interactive news - Jacksepticeye joins HITMAN WOA as The Host (October 2026)", url: "https://ioi.dk/hitman/news/2026/jacksepticeye-joins-hitman-woa-as-the-host" }
   - { name: "IO Interactive news - Snoop Dogg joins the World of Assassination on August 27th (August 25, 2026)", url: "https://ioi.dk/hitman/news/2026/snoop-dogg-joins-the-world-of-assassination" }
@@ -35,7 +36,23 @@ The announcement came with official key art showing Agent 47 and Esposito facing
 
 The platform logos along the bottom of the art are PS5, PS4, PlayStation VR2, Xbox, Steam, Epic Games Store, Nintendo Switch 2 and the App Store and Mac App Store.
 
-IOI has not posted a news article about The Standoff yet, and no official trailer for it is up on the IO Interactive YouTube channel as of this writing. So the character Esposito plays, the location, the mission setup, the exact February date and how long the mission will stay available have not been officially detailed. A specific day in February hasn't been given, and no time was stated.
+IOI has not posted a news article about The Standoff yet. So the character Esposito plays, the location, the mission setup, the exact February date and how long the mission will stay available have not been officially detailed. A specific day in February hasn't been given, and no time was stated.
+
+## What the video shows
+
+Two minutes after the HITMAN post, [IO Interactive shared a 38-second video](https://x.com/IOInteractive/status/2131213016376983576) on X with the same message: **"Your next assignment is coming. 🎯 Giancarlo Esposito joins HITMAN World of Assassination as the next Celebrity Elusive Target."**
+
+The video is mostly mood and shadows, and it doesn't give away the mission. Here's what's on screen:
+- It opens on a wall of security monitors showing camera feeds of a loading dock area and backstage corridors, with small collectible figures sitting on top of the monitors.
+- A man with dark hair, played by Esposito, is shown in close-up in a dark room lit red, looking tense.
+- There's a brief shot of a hooded figure under red light with a small red glow.
+- Backstage, a crew member in a jacket marked "TGA CREW" walks past laundry machines and bins while someone heads through a doorway.
+- Agent 47 is shown from behind with the barcode on the back of his head, in front of a mirror framed by dressing-room lights.
+- In a dressing room, a gloved hand holds up a small card or photo.
+- Just before the end, a title card reads **"HITMAN STARRING GIANCARLO ESPOSITO."**
+- It closes on the key art.
+
+On the audio, a voice asks for ID and what the visitor is there for, and the answer is **"To identify my next assignment."** Later, another voice asks **"Is it time?"** and adds **"They're waiting for you on stage,"** followed by **"Mind the stairs. A fall would be... unfortunate."**
 
 ## What an Elusive Target is
 
