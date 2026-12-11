@@ -13,6 +13,7 @@ sources:
   - { name: "The Game Awards on X - \"Let's turn the clock back two decades for our FINAL announcement of the night. Check out Star Wars: Knights of the Old Republic!\" (December 10, 2026, 11:00 PM ET)", url: "https://x.com/thegameawards/status/2131237774728552525" }
   - { name: "The Game Awards on X - Best Community Support winner Crimson Desert and other winners (December 10, 2026, 10:00 PM ET)", url: "https://x.com/thegameawards/status/2131222629679845511" }
   - { name: "PlayStation on X - \"Grand Theft Auto VI runs away with Game of the Year at #TheGameAwards.\" (December 10, 2026, 11:11 PM ET)", url: "https://x.com/PlayStation/status/2131240479467643075" }
+  - { name: "PPRGaming - The Game Awards 2026 winners: GTA VI takes Game of the Year and eight awards in all", url: "https://pprgaming.com/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/" }
   - { name: "PPRGaming - The Game Awards 2026 nominees: GTA 6 leads with eight nods", url: "https://pprgaming.com/news/the-game-awards-2026-nominees-gta-6-control-resonant-game-of-the-year/" }
 ---
 I watched **The Game Awards 2026** live tonight, and I called out the reveals as they came up so we could get each one on the site with the correct details. This is that night in order, from the pre-show at 7:30 PM ET to the end, when **Grand Theft Auto VI won Game of the Year**. Every game below links to our own story on it, with the full official details.
@@ -90,6 +91,8 @@ And next: the [Star Wars: Knights of the Old Republic Remake](/news/star-wars-ko
 ## And that's it
 
 And that's it. GTA won Game of the Year, of course. [PlayStation confirmed it on X](https://x.com/PlayStation/status/2131240479467643075) at 11:11 PM ET: **"Grand Theft Auto VI runs away with Game of the Year at #TheGameAwards."**
+
+For every category and winner, see [our Game Awards 2026 winners breakdown](/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/), and for the reveals I skipped, see [everything announced at The Game Awards 2026](/news/everything-announced-the-game-awards-2026/).
 
 ## The PPR take
 
