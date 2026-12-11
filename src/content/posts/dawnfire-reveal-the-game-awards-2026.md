@@ -22,8 +22,6 @@ sources:
 
 The official [Game Awards account on X](https://x.com/thegameawards/status/2131233434714747071) posted at 10:43 PM ET: **"Your next adventure with friends? Explore a colorful fantasy world, discover hidden secrets and battle mighty bosses in @DawnfireGame, a new action-adventure RPG for 1-3 players."**
 
-As I put it while watching live, **"Next Up: Dawnfire."**
-
 ## What ProbablyMonsters says
 
 [ProbablyMonsters posted the official video on YouTube](https://www.youtube.com/watch?v=rPyDxnRFneM) at 10:42 PM ET, titled **"Dawnfire | Announce Trailer."** Its description reads:
