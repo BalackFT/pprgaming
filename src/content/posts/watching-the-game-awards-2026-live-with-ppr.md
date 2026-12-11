@@ -16,7 +16,7 @@ sources:
   - { name: "PPRGaming - The Game Awards 2026 winners: GTA VI takes Game of the Year and eight awards in all", url: "https://pprgaming.com/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/" }
   - { name: "PPRGaming - The Game Awards 2026 nominees: GTA 6 leads with eight nods", url: "https://pprgaming.com/news/the-game-awards-2026-nominees-gta-6-control-resonant-game-of-the-year/" }
 ---
-I watched **The Game Awards 2026** live tonight, and I called out the reveals as they came up so we could get each one on the site with the correct details. This is that night in order, from the pre-show at 7:30 PM ET to the end, when **Grand Theft Auto VI won Game of the Year**. Every game below links to our own story on it, with the full official details.
+I watched **The Game Awards 2026** live tonight. This is that night in order, from the pre-show at 7:30 PM ET to the end, when **Grand Theft Auto VI won Game of the Year**. Every game below links to our own story on it, with the full official details.
 
 ## The pre-show: lots of little indie games
 
