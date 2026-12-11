@@ -61,9 +61,9 @@ For the full version, Steam says: **"We plan for the full version of Sundown to 
 
 ## What the reveal trailer shows
 
-The extended trailer runs about a minute and is mostly cinematic. It opens on a desert landscape with a setting sun and the Gylee logo, then follows a boxy robot with a rifle walking through a dusty frontier town of wooden storefronts. Next comes a tall robot gunslinger in a wide-brimmed hat, with blue light glowing from its chest and cards holstered at its side.
+The extended trailer runs about a minute and is mostly cinematic. It opens on a desert landscape with a setting sun and the Gylee logo, then follows a boxy robot with a rifle walking through a dusty frontier town of wooden storefronts. Next comes a tall robot gunslinger in a wide-brimmed hat, with blue light glowing from its chest and a holster at its hip.
 
-The middle of the trailer switches to gameplay. A card called **Teleport** appears with the text **"Teleport up to 8 spaces away, with a minimum of 2 spaces from the opponent,"** and an overhead view shows the hexagonal grid, both players' health bars and a turn timer, with buttons labeled **"STEAM"** and **"END TURN."** Other shots show robots trading shots across the street and a flurry of glowing projectiles.
+The middle of the trailer switches to gameplay. A card called **Teleport** appears with the text **"Teleport up to 8 spaces away, with a minimum of 2 spaces from the opponent,"** and an overhead view shows the hexagonal grid, both players' health bars and a turn timer, with buttons labeled **"MOVE"**, **"DISCARD HAND"** and **"END TURN."** Other shots show robots trading shots across the street and a flurry of glowing projectiles.
 
 Near the end, the text **"A collectable card game from the mind of Post Malone"** appears over the town. The trailer closes on the Sundown logo with **"Wishlist now on Steam"** and the Gylee logo.
 
