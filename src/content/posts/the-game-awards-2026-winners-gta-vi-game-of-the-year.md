@@ -11,6 +11,7 @@ starCitizen: false
 sources:
   - { name: "The Game Awards 2026 full winners list - Variety (December 10, 2026)", url: "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/" }
   - { name: "The Game Awards 2026 full list of winners - Hypebeast", url: "https://hypebeast.com/2026/12/the-game-awards-2026-full-list-winners" }
+  - { name: "The Game Awards on X - Game of the Year, Grand Theft Auto VI (11:22 PM ET)", url: "https://x.com/thegameawards/status/2131243243039756779" }
   - { name: "The Game Awards on X - Best Sports or Racing Game, Star Wars: Galactic Racer (7:35 PM ET)", url: "https://x.com/thegameawards/status/2131186147627770139" }
   - { name: "The Game Awards on X - Innovation in Accessibility, Marvel's Wolverine (7:38 PM ET)", url: "https://x.com/thegameawards/status/2131186937230737687" }
   - { name: "The Game Awards on X - Best Esports Game, League of Legends (7:45 PM ET)", url: "https://x.com/thegameawards/status/2131188578382168246" }
@@ -42,7 +43,7 @@ sources:
 
 Its one miss was Best Art Direction, which went to **The Legend of Zelda: Ocarina of Time**.
 
-Most of the other categories were announced by [@thegameawards on X](https://x.com/thegameawards) as they happened, and every winner below links back to those posts in the sources. The Game of the Year result is the exception: at the time of writing, I couldn't find an official @thegameawards post for it, so that one rests on the Variety and Hypebeast lists.
+Most of the other categories were announced by [@thegameawards on X](https://x.com/thegameawards) as they happened, and every winner below links back to those posts in the sources. The Game of the Year call came last: @thegameawards posted at 11:22 PM ET, "We crown our final winner of the night, Grand Theft Auto VI wins Game of the Year!"
 
 ## The GTA VI tally
 
