@@ -180,7 +180,7 @@ Every post on @PPRGamers (news drips, breaking posts, SOTD, replies, the Roundup
 - **Somber news:** the two posts above, plus his Dec 8 edit adding "Full story on the life of the man himself." to the Frank Miller tribute. The somber tone rule below is still partly extrapolated.
 - **Non-SC industry news in his own words:** a handful of one-liners, and no full news post of his own.
 - **Long-form writing** (site stories, X Articles): his only original long post in the sample is the Excalibur/Patrick Stewart memory (Oct 30). Site-story voice rules come from his chat feedback, not from his writing samples.
-- **Edits of bot drafts:** thirteen so far (see section 2).
+- **Edits of bot drafts:** fifteen so far (see section 2).
 
 ---
 
@@ -246,6 +246,16 @@ All of these come from X edit history or his own corrections.
    - James: "Out here on EVA in these rocks....no reason to rush back inside! @RobertsSpaceInd #StarCitizen"
    - *Lesson: he swapped one label ("the ice" to "these rocks") and kept everything else, dots and all. In chat: "I edited your screenshot again. Those are rocks, not ice is space" and "Well it helps if you know the context. You said EVA...why woud you EVA with ice?" Don't label scenery or material (ice, rocks, gas, a planet, a moon) unless sure; pale fragments in space are usually asteroid rock. And read the whole scene first (what the player is doing and why) so the caption's details make sense together in-game, without assuming specifics you aren't sure of.*
 
+14. **His own screenshot post caption (Dec 10, 11:20 AM ET, edited by James ~36 min after posting).**
+   - Bot: "That glow up in the corner is impossible to ignore....I'd stay parked right here! You killing the engines to sit with it, or already lining up the next jump? @RobertsSpaceInd #StarCitizen"
+   - James: "That glow up in the corner is impossible to ignore....I'd stay parked right here! @RobertsSpaceInd #StarCitizen"
+   - *Lesson: he cut only the closing question and kept the caption, dots and tags as they were. In chat, right after: "moving forward, don't end screens shot descriptions with questions. It reads bot-like to me." Screenshot and SOTD captions stop after the reaction. No question anywhere in them, not even a specific one about the shot.*
+
+15. **Arkheron/Bonfire story post (Dec 10, 5:31 PM ET, edited by James ~12 min after posting).**
+   - Bot: "Bonfire Studios announced it's closing, but the team is making one last push to save Arkheron and will be in game around the clock. I'm rooting for them. It's free on all three platforms, so jump in and bring a friend. #Arkheron"
+   - James: "...so jump in and bring a friend. #Arkheron @PlayArkheron"
+   - *Lesson: same wording, plus the studio's official handle at the end. In chat: "I did an edit. You need to @ them if they have an X profile". See the tagging rule in section 4.*
+
 **Pattern across the edits:** he doesn't rewrite the bot's facts. He adds *himself* (me, my, I'm jealous, a joke, a hedge, or a plain human aside) and removes anything fake or canned.
 
 ---
@@ -282,6 +292,8 @@ All of these come from X edit history or his own corrections.
 - **One hashtag max (Nov 2):** the game's own tag (#StarCitizen, #Squadron42, #Starfield...), or #Gaming, or none. SC/SQ42 posts always tag `@RobertsSpaceInd`.
 - **Every story post carries a short first-person take line (Nov 2),** including industry news, because his personal posts get 5–20 times the engagement of plain headlines. SC/SQ42/RSI posts and the SOTD get his full voice. Industry news keeps a clear hook plus a one-line take. Don't force jokes onto it.
 - **Link last.**
+- **No questions in screenshot or SOTD captions (Dec 10, James's edit and chat):** @PPRGamers Star Citizen screenshot and SOTD captions never include or end with a question (edit pair 14). This replaces the earlier one-in-three question habit.
+- **Tag the official account (Dec 10, James's edit):** every story post @-mentions the official X account of the studio, game or company it's about whenever one exists (verified official handle only, never guessed), alongside @RobertsSpaceInd on SC posts. His edit added "@PlayArkheron" after "#Arkheron" (edit pair 15).
 - **Never say or hint that a bot posted anything (Nov 3).**
 
 **Replies**
@@ -375,3 +387,4 @@ All of these come from X edit history or his own corrections.
 - Dec 7: no-teaser rule for posts plus a depth payoff rule for articles ("when they click in it should not be a nothing burger").
 - Dec 8 (nightly): Frank Miller tribute edit pair. He added "Full story on the life of the man himself." between the news and "Rest easy, Frank.", and called it a simple "non-bot" thing to do. His own replies that day, none of them bot drafts: "They can try. I'm sure they COULD succeed on a server or two..." (caps on one word, "Still," turn; fits existing patterns), "Come now, you know CD looks so much better!" (short playful side-taking), 'Happy "Game of the Year" from PPRGaming! 😎' (scare quotes, one end emoji), and a hashtag-only "#RestoreTheSnyderVerse". Single replies, so no new rule from them. The drips, roundup, SOTD, three screenshot captions and the two approved morning replies were bot-drafted, so they are not evidence.
 - Dec 9 (nightly): screenshot caption edit pair ("Out here on EVA in the ice" -> "Out here on EVA in these rocks"): don't label scenery unless sure, and read the whole scene so the caption makes sense in-game. Added the Dec 9 ship-name rule to Accuracy (name only when sure; otherwise an overall reaction, no ship description). His own posts today, none of them bot drafts: a long reply to @SuperMacBrother on the 5.0 ganking video that adds atmospheric flight ("The one thing you left off, that I think would help a lot, is atmospheric flight.") and ran out of room mid-sentence, a one-line quote-post of it ("Good commentary on the current issue..."), and three short evening Auxilia replies ("I wonder will it fit in the new Connie?", "I'd like it better if we could bedlog in it!", "You cannot bedlog in a medbed."). All fit existing patterns (long argued reply cut off by the limit, short endorsement caption, plain short replies), so no new style rule. Today's SOTD, drips, roundup, two other screenshot captions and the four approved morning replies were bot-drafted, so they are not evidence.
+- Dec 10 (nightly): two edit pairs. On a screenshot caption he cut the closing question ("You killing the engines to sit with it, or already lining up the next jump?") and said in chat that questions there read bot-like; added to X format rules. On the Arkheron/Bonfire story post he added the studio's handle ("#Arkheron @PlayArkheron"); added the official-account tagging rule to X format. His own posts today, none of them bot drafts: two Arkheron support posts with his own screenshots, "WE hate to see small studios fail....so we're doing our part! @PlayArkheron #Arkheron" (caps on one word, dot run into the action) and "Learning the ropes!" (short caption on 5 gameplay shots), and a reply to @SKY_UPz on GTA VI's Game of the Year win, "Probably...but its hard to be \"Game of the Year\" when our only out a month at the end of the year. But hey, congratz to them I guess." (dot-run hinge, scare quotes, a grudging "But hey, ... I guess." shrug; same GOTY-timing skepticism as his Nov 17 reply). All fit existing patterns, so no new style rule. Today's SOTD, drips, TGA story posts, roundup, two other screenshot captions, the five approved morning replies and the live-comments post were bot-drafted, so they are not evidence.
