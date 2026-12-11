@@ -38,4 +38,4 @@ On how he plays in Strive, the announcement says Ragna is **"a well-balanced cha
 
 ## The PPR take
 
-A BlazBlue guest in Guilty Gear is a fun crossover, and landing him the morning after The Game Awards keeps the momentum from last night going. A life-stealing drive on a character built around mid-to-close range pokes sounds like a very different rhythm from the Strive cast I know, and at $6.99 on its own, or included in Season Pass 5, it's an easy one to try.
+A BlazBlue guest in Guilty Gear is a fun crossover, and landing him the morning after The Game Awards keeps the momentum from last night going. A drive that absorbs health while attacking, on a character built around mid-to-close range pokes, sounds like it could change how a match plays, and at $6.99 on its own, or included in Season Pass 5, it's an easy one to try.

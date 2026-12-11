@@ -25,7 +25,7 @@ It lands the morning after **The Weeknd and Michael McDonald opened The Game Awa
 
 The complete digital version is **51 tracks**. The Justice site says all physical formats include a bonus download card that gives access to **"the complete 51-track digital version of the Original Score."** [Consequence](https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/) published the tracklist and counts 51 tracks, running approximately three hours. The album is on [Spotify](https://open.spotify.com/album/3G4n0KMaVN3qVpUpk5Ln9B).
 
-Our October story said 30 tracks, which was the number going around before release. The official Justice page now describes the complete digital version as 51 tracks.
+Our October story said 30 tracks. The official Justice page now describes the complete digital version as 51 tracks.
 
 ## Who's on it
 
@@ -54,4 +54,4 @@ This is the score, the music Justice composed for the game. It's separate from [
 
 I said in October that a score album dropping after launch is a smart move, because by December 11 people would have heard these tracks in the game. That's where we are. And after last night's Game Awards opener, with The Weeknd and Michael McDonald on stage, the timing couldn't be better.
 
-The jump from 30 tracks to a 51-track digital version is a nice surprise. Three hours of Justice scoring Vice City is a lot of music to sit with. I'll be starting with "My Only Vice" and "Starting from Zero," since those are the two that opened the show.
+The complete digital version running 51 tracks, about three hours, is a lot of Justice scoring Vice City. "My Only Vice" and "Starting from Zero" are a good place to start, since those are the two from the Game Awards opener.
