@@ -32,7 +32,7 @@ The other actor followed: "**I play Zayin, a Witcher from the School of the Grif
 
 After a short break with the crowd cheering, Gaga appeared on stage in a dark, ornate outfit with gold chains, her platinum hair styled up, and stepped to the microphone. She said: "**I play Aurelia, governor of Cintra.** She's a bold and powerful ruler with exquisite fashion taste. But beneath this regal facade, a dark and savage monster lurks. It's pretty obvious why I can relate."
 
-She closed with, "The world of The Witcher 4 is dark, vibrant and wild, and we can't wait to show you more," and all three finished with, "We'll see you on the Path. Thank you." She spoke to the crowd rather than performing a song.
+She closed by saying the world of The Witcher 4 is dark and wild and that they can't wait to show more, and all three finished with, "We'll see you on the Path. Thank you." She spoke to the crowd rather than performing a song.
 
 ## What the trailer shows
 
