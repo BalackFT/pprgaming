@@ -53,6 +53,9 @@ sources:
   - { name: "The Game Awards on X - extended FOR THE STARS trailer (11:00 PM ET)", url: "https://x.com/thegameawards/status/2131237541416517698" }
   - { name: "The Game Awards on X - Clair Obscur: Expedition 33 concert finale at Stade de France, July 29, 2028 (11:03 PM ET)", url: "https://x.com/thegameawards/status/2131238537173647840" }
   - { name: "Monster Hunter on X - Monster Hunter Wilds: Ascendance open beta (7:41 PM ET)", url: "https://x.com/monsterhunter/status/2131187647829729693" }
+  - { name: "Ace Attorney on X - new Ace Attorney from series creator Shu Takumi, English cast (11:08 PM ET)", url: "https://x.com/aceattorneygame/status/2131239672130998279" }
+  - { name: "The Game Awards on X - Ace Attorney: Next Chapter, a decade-long wait (11:20 PM ET)", url: "https://x.com/thegameawards/status/2131242632974127399" }
+  - { name: "Gyakuten Saiban (Capcom) on X - completely new Ace Attorney series title in development, Shu Takumi (11:11 PM ET)", url: "https://x.com/Gyakuten_capcom/status/2131240530969612676" }
 ---
 **The Game Awards 2026** wrapped up around 11:15 PM ET, and it was a packed night: new games, new dates, a few DLC drops and some TV and concert news. This is every reveal and trailer from the show in one place (63 entries below), with a link to our full story wherever we wrote one. I'm only listing what the studios, publishers and the official Game Awards account have put out, so if something wasn't stated officially, it isn't here. The award winners have their own story: [every winner from The Game Awards 2026](/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/).
 
@@ -80,6 +83,7 @@ The biggest of the night: **Injustice 3** is dated for April 27, 2027, the **Sta
 - **Ovates of the Wheel:** a [first look](https://x.com/thegameawards/status/2131190036926288132) from the opening act.
 - **The Fall of Silmyrrha:** a puzzle-adventure from Rundisc, published by Focus Entertainment, with no release date. [Steam lists it](https://store.steampowered.com/app/3225710/) as The Fall of Sil Myrrha.
 - **NAUTUS:** an underwater adventure from ARC Games and Magic Design Studios, coming to Steam Early Access on March 11, 2027, per the [official post](https://x.com/thegameawards/status/2131190259866366060).
+- **Ace Attorney: Next Chapter:** Capcom revealed a completely new Ace Attorney game from series creator Shu Takumi, credited as director and writer on the trailer. The official end card says "Wishlist Now" and lists Nintendo Switch 2, PS5, Xbox Series X|S and Steam. No release date was announced. The [official Ace Attorney account](https://x.com/aceattorneygame/status/2131239672130998279) names the English cast: Kaiji Tang as the Mysterious Barman, Cory Yee as the Judge and Stephen Fu as Phoenix Wright. [The Game Awards account](https://x.com/thegameawards/status/2131242632974127399) said the announcement "fulfills a decade-long wait from fans."
 
 ## New trailers and dates for games we already knew
 
