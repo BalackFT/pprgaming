@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -163,6 +163,14 @@
       "summary": "First 5.0 PTU: Nyx I environment pass, new guild halls with mission boards, more contract work.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec",
       "story": "star-citizen-alpha-5-0-ptu-13119881-nyx-guild-halls-mission-boards"
+    },
+    {
+      "build": "13416434",
+      "published": "2026-12-11T18:29:56+00:00",
+      "audience": "All Backers",
+      "summary": "Ship missile and torpedo damage increased by about 145%, the ground vehicle tire model gives more consistent grip with a lower peak, the MISC Raptor and Pelican got many fixes including working MFD screens and headlights, and partially completed contracts now award reputation in proportion to what was delivered.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-1",
+      "story": null
     }
   ]
 }
