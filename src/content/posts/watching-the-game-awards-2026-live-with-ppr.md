@@ -23,7 +23,7 @@ I watched **The Game Awards 2026** live tonight and kept notes as it went, so th
 
 ## The pre-show: lots of little indie games
 
-The first game is called C2135: **[C2135: Kill God 17](/news/c2135-kill-god-17-revealed-the-game-awards-arkrep/)**, from French indie studio ArkRep, a third-person action-adventure in a vertical open world coming to PC and consoles. Second trailer is [Besiege Together](/news/besiege-together-revealed-the-game-awards-spiderling-studios-co-op/), Spiderling Studios' co-op castle-sieging game coming to Steam.
+The first game is called C2135: **[C2135: Kill God 17](/news/c2135-kill-god-17-revealed-the-game-awards-arkrep/)**, from French indie studio ArkRep, a third-person action-adventure in a vertical open world coming to PC and consoles. Second trailer is [Besiege Together](/news/besiege-together-revealed-the-game-awards-spiderling-studios-co-op/), Spiderling Studios' co-op castle-sieging game coming to Steam. Save the awards breakdown for after the show. Also, keep notes on my comments for a later article.
 
 Lots of little indie games to start. This is the pre-show for the real show at 8 PM. Indie games are all different with their own looks and style for sure. Lots of 2D and side scrolling. Here is one I like: **TankRat**. It's Alpha Channel and Kepler Interactive's tank-building vehicular combat game, launching January 15, 2027 on Steam, PlayStation 5 and the Epic Games Store, and [our TankRat story](/news/tankrat-the-game-awards-2026-alpha-channel-kepler-interactive/) has the Steam demo.
 
@@ -43,7 +43,7 @@ Next up: [The Witcher 4](/news/witcher-4-world-on-the-brink-cinematic-trailer-th
 
 Next up: an update for a game announced in 2017! [Witchfire](/news/witchfire-1-0-release-date-february-16-2027-the-game-awards-2026/). RPG shooter. The Astronauts' dark fantasy game gets its 1.0 release on February 16, 2027 on Steam and the Epic Games Store.
 
-Next up: [Kingdom Hearts](/news/kingdom-hearts-iv-haunted-mansion-zootopia-tga-2026-trailer/)! Kingdom Hearts IV brought a new trailer revealing the Haunted Mansion and Zootopia worlds, plus an appearance by Final Fantasy's Vincent Valentine. It's still planned for late 2027.
+Next up: [Kingdom Hearts](/news/kingdom-hearts-iv-haunted-mansion-zootopia-tga-2026-trailer/)! Be sure to get the correct details on it. Kingdom Hearts IV brought a new trailer revealing the Haunted Mansion and Zootopia worlds, plus an appearance by Final Fantasy's Vincent Valentine. It's still planned for late 2027.
 
 ## Three games from Shinji Mikami's UNBOUND
 
@@ -57,7 +57,7 @@ Doja Cat in the 007 DLC and on stage. The DLC is 007 First Light: Crowns of Alep
 
 Next trailer: [Atomic Heart: The CUBE](/news/atomic-heart-the-cube-gameplay-reveal-trailer-the-game-awards-2026/), Mundfish's story-driven shared-world RPG shooter, with a Gameplay Reveal Trailer and no release date yet.
 
-Next: LOTR: Legolas. [Lord of the Rings: Legolas](/news/lord-of-the-rings-legolas-teaser-crystal-dynamics-the-game-awards-2026/) (the elf from the movie), from Crystal Dynamics. It was just a tease: a short teaser for a third-person action-adventure about Legolas before he joined the Fellowship, with no release date or platforms announced.
+Next: LOTR: Legolas. No, [Lord of the Rings: Legolas](/news/lord-of-the-rings-legolas-teaser-crystal-dynamics-the-game-awards-2026/) (the elf from the movie), from Crystal Dynamics. It was just a tease: a short teaser for a third-person action-adventure about Legolas before he joined the Fellowship, with no release date or platforms announced.
 
 ## Exodus, God of War and Hitman
 
