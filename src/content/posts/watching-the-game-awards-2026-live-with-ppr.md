@@ -19,106 +19,68 @@ sources:
   - { name: "PPRGaming - The Game Awards 2026 winners: GTA VI takes Game of the Year and eight awards in all", url: "https://pprgaming.com/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/" }
   - { name: "PPRGaming - The Game Awards 2026 nominees: GTA 6 leads with eight nods", url: "https://pprgaming.com/news/the-game-awards-2026-nominees-gta-6-control-resonant-game-of-the-year/" }
 ---
-I watched **The Game Awards 2026** live tonight and kept notes as it went, so this is my night in my own words, in order. It started with "Game awards start in 3 minutes," and it ended with "and that's it, GTA won Game of the Year, of course." Every game below links to our own story on it, with the full details.
+I watched **The Game Awards 2026** live tonight, and it was a night that belonged to **Grand Theft Auto VI**. GTA opened the main show, took the first award of the night, and closed things out as Game of the Year, of course. In between there were plenty of reveals, from [BioShock Memento Mori](/news/bioshock-memento-mori-revealed-the-game-awards-2026-bioshock-remake/) and [The Witcher 4](/news/witcher-4-world-on-the-brink-cinematic-trailer-the-game-awards-2026/) to a new Armored Core, DC's [Injustice 3](/news/injustice-3-reveal-the-game-awards-2026/) and the [Star Wars: Knights of the Old Republic Remake](/news/star-wars-kotor-remake-announcement-trailer-the-game-awards-2026/), plus a few celebrities on stage with games of their own. Here's my look back at the whole night, with links to our story on each game.
 
-## The pre-show: lots of little indie games
+## The indie pre-show
 
-The first game is called C2135: **[C2135: Kill God 17](/news/c2135-kill-god-17-revealed-the-game-awards-arkrep/)**, from French indie studio ArkRep, a third-person action-adventure in a vertical open world coming to PC and consoles. Second trailer is [Besiege Together](/news/besiege-together-revealed-the-game-awards-spiderling-studios-co-op/), Spiderling Studios' co-op castle-sieging game coming to Steam. Save the awards breakdown for after the show. Also, keep notes on my comments for a later article.
+The Opening Act ahead of the 8 PM show was the pre-show for the real show, and it was lots of little indie games. The first game shown was [C2135: Kill God 17](/news/c2135-kill-god-17-revealed-the-game-awards-arkrep/), a third-person action-adventure in a vertical open world from French indie studio ArkRep, and the second trailer was [Besiege Together](/news/besiege-together-revealed-the-game-awards-spiderling-studios-co-op/), Spiderling Studios' co-op castle-sieging game coming to Steam.
 
-Lots of little indie games to start. This is the pre-show for the real show at 8 PM. Indie games are all different with their own looks and style for sure. Lots of 2D and side scrolling. Here is one I like: **TankRat**. It's Alpha Channel and Kepler Interactive's tank-building vehicular combat game, launching January 15, 2027 on Steam, PlayStation 5 and the Epic Games Store, and [our TankRat story](/news/tankrat-the-game-awards-2026-alpha-channel-kepler-interactive/) has the Steam demo.
+Indie games are all different, with their own looks and style for sure, and there was lots of 2D and side scrolling. The one I liked there was **TankRat**, Alpha Channel and Kepler Interactive's tank-building vehicular combat game, which launches January 15, 2027 on Steam, PlayStation 5 and the Epic Games Store. [Our TankRat story](/news/tankrat-the-game-awards-2026-alpha-channel-kepler-interactive/) has the Steam demo.
 
-## 8 PM: GTA VI opens the main show
+## GTA VI opens the show, of course
 
-And of course The Game Awards starts with a video about GTA. It's an in-game music video. [The Weeknd and Michael McDonald started the show](/news/gta-6-the-weeknd-michael-mcdonald-open-the-game-awards-2026-music-of-gtavi/), started in game then live on stage. Both give my GenX mind the feeling of the 80s.
+And of course The Game Awards started with a video about GTA. It was an in-game music video, and [The Weeknd and Michael McDonald started the show](/news/gta-6-the-weeknd-michael-mcdonald-open-the-game-awards-2026-music-of-gtavi/), starting in game and then moving to a live performance on stage. Both of them give my GenX mind the feeling of the 80s.
 
-And of course the first award goes to GTA for Best Performance. That was Manni L. Perez for Grand Theft Auto VI.
+## The biggest reveals
 
-## The first new game announcement: BioShock
+The first new game announcement of the main show was [BioShock Memento Mori](/news/bioshock-memento-mori-revealed-the-game-awards-2026-bioshock-remake/), set in a brand-new city and in development at Lightkeeper. It's 20 years since the first BioShock, and 2K also revealed BioShock, a ground-up remake of the original, not a remaster, coming early 2028 to Steam, PlayStation 5 and Xbox Series X|S.
 
-And the first new game announcement is [BioShock Memento Mori](/news/bioshock-memento-mori-revealed-the-game-awards-2026-bioshock-remake/), set in a brand-new city and in development at Lightkeeper. 20 years since the first BioShock. And they are also doing a BioShock original remaster.... ground-up remake, not a remaster. The remake is titled BioShock and is coming early 2028 to Steam, PlayStation 5 and Xbox Series X|S.
+[The Witcher 4](/news/witcher-4-world-on-the-brink-cinematic-trailer-the-game-awards-2026/) brought Lady Gaga on stage, where she revealed she plays Aurelia, Governor of Cintra, alongside Travis Fimmel and Matthew Lewis, and CD PROJEKT RED debuted its "World on the Brink" cinematic trailer. The game is still targeting 2028.
 
-## The Witcher 4, Witchfire and Kingdom Hearts
+Late in the night, DC's [Injustice 3](/news/injustice-3-reveal-the-game-awards-2026/) was a whoah moment for me. NetherRealm Studios' DC fighting trilogy launches April 27, 2027 on PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC. The Star Wars: Knights of the Old Republic Remake from Saber Interactive and Lucasfilm Games followed, coming to PS5, Xbox Series X|S, PC and Switch 2 with no release date yet.
 
-Next up: [The Witcher 4](/news/witcher-4-world-on-the-brink-cinematic-trailer-the-game-awards-2026/). Lady Gaga is in it, and Lady Gaga is on the stage, where she revealed she plays Aurelia, Governor of Cintra, alongside Travis Fimmel and Matthew Lewis. CD PROJEKT RED also debuted the "World on the Brink" cinematic trailer, and the game is still targeting 2028.
+## The ones I liked
 
-Next up: an update for a game announced in 2017! [Witchfire](/news/witchfire-1-0-release-date-february-16-2027-the-game-awards-2026/). RPG shooter. The Astronauts' dark fantasy game gets its 1.0 release on February 16, 2027 on Steam and the Epic Games Store.
+The new Armored Core looks fun. It's [Armored Core Prisoner's Vigil](/news/armored-core-prisoners-vigil-reveal-the-game-awards-2026/) from FromSoftware, coming in 2027 to PlayStation 5, Xbox Series X|S and Steam. Crossfire is one I like: [Crossfire](/news/crossfire-xenobot-affliction-trailer-2027-the-game-awards-2026/) is That's No Moon's single-player tactical action-adventure, coming in 2027.
 
-Next up: [Kingdom Hearts](/news/kingdom-hearts-iv-haunted-mansion-zootopia-tga-2026-trailer/)! Be sure to get the correct details on it. Kingdom Hearts IV brought a new trailer revealing the Haunted Mansion and Zootopia worlds, plus an appearance by Final Fantasy's Vincent Valentine. It's still planned for late 2027.
+Metro 2039 looked good with its "The Storm" cinematic short, captured entirely in-game, and it's still set for February 4, 2027 ([our Metro 2039 story](/news/metro-2039-the-storm-cinematic-short-the-game-awards-2026/)). Resident Evil looked good too. Capcom revealed [Resident Evil Requiem: Echoes of Spencer](/news/resident-evil-requiem-echoes-of-spencer-story-dlc-fragments-animation-the-game-awards-2026/), a new story DLC coming March 19, 2027, and also Resident Evil: Fragments, a new animation anthology of 9 stories coming in 2027.
 
-## Three games from Shinji Mikami's UNBOUND
+Back 4 Blood 2 looks interesting. Turtle Rock Studios' [Back 4 Blood 2](/news/back-4-blood-2-announcement-trailer-the-game-awards-2026/) is a first-person co-operative horde shooter launching May 27, 2027.
 
-Next up: [Project Sanguis](/news/unbound-project-sanguis-codename-rain-lufona-liors-nocturne-the-game-awards-2026/), and from the same studio 2 more games. 1st is Codename: Rain. 2nd is LUFONA. That studio is UNBOUND, led by Resident Evil creator Shinji Mikami. LUFONA: Lior's Nocturne is UNBOUND's debut title, a 3D action-puzzle adventure coming in 2027.
+## Stage moments: Post Malone, Doja Cat and Keanu Reeves
 
-## Metro 2039, Doja Cat, Atomic Heart and a Legolas tease
+Post Malone came on stage, and it wasn't a performance. He made a game as well, and the game is called [Sundown](/news/sundown-post-malone-gylee-games-reveal-the-game-awards-2026/). It's a free-to-play tactical collectible card game from Gylee Games, set in a sci-fi western world of robot gunslingers and coming to Steam Early Access in 2027.
 
-Next up looks good: [Metro 2039](/news/metro-2039-the-storm-cinematic-short-the-game-awards-2026/), which brought "The Storm" cinematic short, captured entirely in-game. It's still set for February 4, 2027.
+Doja Cat was in the 007 DLC and on stage. The DLC is 007 First Light: Crowns of Aleph, arriving in February 2027, with Doja Cat playing Bawma's head of security, Neenee, and she also presented Best Score and Music, which went to Grand Theft Auto VI.
 
-Doja Cat in the 007 DLC and on stage. The DLC is 007 First Light: Crowns of Aleph, arriving in February 2027, with Doja Cat playing Bawma's head of security, Neenee. Doja Cat also presented Best Score and Music, which went to Grand Theft Auto VI.
+Keanu Reeves joined the show for Cyberpunk: Night City Stories, a new Netflix series set in the Cyberpunk 2077 universe told through eight standalone episodes and coming in 2027.
 
-Next trailer: [Atomic Heart: The CUBE](/news/atomic-heart-the-cube-gameplay-reveal-trailer-the-game-awards-2026/), Mundfish's story-driven shared-world RPG shooter, with a Gameplay Reveal Trailer and no release date yet.
+## More trailers, updates and returning favorites
 
-Next: LOTR: Legolas. No, [Lord of the Rings: Legolas](/news/lord-of-the-rings-legolas-teaser-crystal-dynamics-the-game-awards-2026/) (the elf from the movie), from Crystal Dynamics. It was just a tease: a short teaser for a third-person action-adventure about Legolas before he joined the Fellowship, with no release date or platforms announced.
+There was a lot more on the show, and I was actually skipping a lot of it. [Kingdom Hearts IV](/news/kingdom-hearts-iv-haunted-mansion-zootopia-tga-2026-trailer/) brought a new trailer revealing the Haunted Mansion and Zootopia worlds, plus an appearance by Final Fantasy's Vincent Valentine, and it's still planned for late 2027. Shinji Mikami's UNBOUND showed three games, [Project Sanguis and two more from the same studio](/news/unbound-project-sanguis-codename-rain-lufona-liors-nocturne-the-game-awards-2026/), Codename: Rain and LUFONA: Lior's Nocturne.
 
-## Exodus, God of War and Hitman
+Witchfire, The Astronauts' dark fantasy RPG shooter first announced in 2017, finally got a 1.0 release date of February 16, 2027 ([our Witchfire story](/news/witchfire-1-0-release-date-february-16-2027-the-game-awards-2026/)). [Atomic Heart: The CUBE](/news/atomic-heart-the-cube-gameplay-reveal-trailer-the-game-awards-2026/), Mundfish's shared-world RPG shooter, showed a Gameplay Reveal Trailer, and [The Lord of the Rings: Legolas](/news/lord-of-the-rings-legolas-teaser-crystal-dynamics-the-game-awards-2026/) from Crystal Dynamics was just a tease, with no release date or platforms announced.
 
-Next up: [EXODUS](/news/exodus-demo-out-now-who-lives-forever-trailer-the-game-awards-2026/). Demo out now. The free demo is the full Khonsu mission, and the game launches April 7, 2027.
+[EXODUS](/news/exodus-demo-out-now-who-lives-forever-trailer-the-game-awards-2026/) has its demo out now ahead of its April 7, 2027 launch, [God of War Laufey](/news/god-of-war-laufey-story-trailer-the-game-awards-2026/) got a new Story Trailer and is still set for May 20, 2027 on PS5, and [Hitman: The Standoff](/news/hitman-the-standoff-giancarlo-esposito-elusive-target-the-game-awards-2026/) is a free Elusive Target starring Giancarlo Esposito, coming February 2027.
 
-Next up: [God of War](/news/god-of-war-laufey-story-trailer-the-game-awards-2026/), where God of War Laufey got a new Story Trailer after a live premiere of its theme. It's still set for May 20, 2027 on PS5.
+[The Simpsons: Hit & Run](/news/the-simpsons-hit-and-run-remaster-the-game-awards-2026/) is getting a remaster, coming Summer 2027 to PS5, Xbox Series X|S, PC and Switch 2. [Tomb Raider: Legacy of Atlantis](/news/tomb-raider-legacy-of-atlantis-story-trailer-the-game-awards-2026/), a reimagining of the 1996 original, showed a new Story Trailer and is still set for February 12, 2027. Hazelight teased [It Takes Another Two](/news/it-takes-another-two-hazelight-first-sequel-teaser-the-game-awards-2026/), the studio's first-ever sequel, coming in 2028.
 
-Next up: [Hitman: The Standoff](/news/hitman-the-standoff-giancarlo-esposito-elusive-target-the-game-awards-2026/), a free Elusive Target starring Giancarlo Esposito, coming February 2027.
+Rounding it out, [Warrants: A Ready or Not Story](/news/warrants-a-ready-or-not-story-reveal-the-game-awards-2026/) is a single-player FPS thriller set in the world of Ready or Not, coming in 2027. [Judas](/news/judas-friend-or-foe-trailer-2027-the-game-awards-2026/) from Ken Levine's Ghost Story Games showed its "Friend or Foe" trailer with a 2027 launch, and [Dawnfire](/news/dawnfire-reveal-the-game-awards-2026/) is a 1 to 3 player co-op action-adventure RPG from ProbablyMonsters' Team Games From Beyond, also coming in 2027.
 
-## The speeches, Resident Evil, The Simpsons and Tomb Raider
+## The speeches
 
-And there's the first Free Palestine of the night, asking to boycott Xbox games after winning. That was the Big Walk team after winning Games for Impact.
+Two acceptance speeches ended with "Free Palestine." The first came from the Big Walk team after winning Games for Impact, and it included a call to boycott Xbox games after the win. The second came at the end of Mina the Hollower's Best Independent Game speech.
 
-This looks good too! Next up: Resident Evil, for the last game, [Requiem](/news/resident-evil-requiem-echoes-of-spencer-story-dlc-fragments-animation-the-game-awards-2026/). Resident Evil Requiem got Echoes of Spencer, a new story DLC coming March 19, 2027. And also now [Resident Evil: Fragments](/news/resident-evil-requiem-echoes-of-spencer-story-dlc-fragments-animation-the-game-awards-2026/), Capcom's new animation anthology of 9 stories, coming in 2027.
+## The awards: GTA VI wins Game of the Year
 
-Next up: The Simpsons! Hit and Run. It's a remaster. [The Simpsons: Hit & Run](/news/the-simpsons-hit-and-run-remaster-the-game-awards-2026/) is coming Summer 2027 to PS5, Xbox Series X|S, PC and Switch 2.
+Of course the first award of the night went to GTA, for Best Performance, which went to Manni L. Perez for Grand Theft Auto VI. Wow, Best Community Support went to [Crimson Desert](/news/the-game-awards-2026-players-voice-round-2-crimson-desert/) from Pearl Abyss. And that's it: GTA won Game of the Year, of course, finishing the night with eight awards.
 
-Next up: a look at the remaster of [Tomb Raider: Legacy of Atlantis](/news/tomb-raider-legacy-of-atlantis-story-trailer-the-game-awards-2026/), which showed a new Story Trailer and is still set for February 12, 2027.
-
-## Hazelight, Back 4 Blood 2 and Crimson Desert
-
-Next tease from Hazelight: [It Takes Another Two](/news/it-takes-another-two-hazelight-first-sequel-teaser-the-game-awards-2026/), the studio's first-ever sequel, continuing the story of It Takes Two, coming in 2028.
-
-And a second Free Palestine after a win. That one came at the end of Mina the Hollower's Best Independent Game speech.
-
-Next up: [Back 4 Blood 2](/news/back-4-blood-2-announcement-trailer-the-game-awards-2026/), Turtle Rock Studios' first-person co-operative horde shooter, launching May 27, 2027. This looks interesting. Next is: [Warrants: A Ready or Not Story](/news/warrants-a-ready-or-not-story-reveal-the-game-awards-2026/), a single-player FPS thriller set in the world of Ready or Not, coming in 2027.
-
-I know it seems like a lot of stuff, but I'm actually skipping a lot.
-
-Wow! Best Community Support was [Crimson Desert](/news/the-game-awards-2026-players-voice-round-2-crimson-desert/), from Pearl Abyss.
-
-## Post Malone and Sundown
-
-Now Post Malone is on stage. Not a performance. He made a game as well. Game is called [Sundown](/news/sundown-post-malone-gylee-games-reveal-the-game-awards-2026/), a free-to-play tactical collectible card game from Gylee Games, set in a sci-fi western world of robot gunslingers and coming to Steam Early Access in 2027.
-
-## Keanu Reeves, Armored Core, Judas, Crossfire and Dawnfire
-
-Keanu Reeves for Night City Stories. Cyberpunk: Night City Stories is a new Netflix series set in the Cyberpunk 2077 universe, told through eight standalone episodes and coming in 2027.
-
-Next up, and this looks fun: a new Armored Core. It's [Armored Core Prisoner's Vigil](/news/armored-core-prisoners-vigil-reveal-the-game-awards-2026/) from FromSoftware, coming in 2027 to PlayStation 5, Xbox Series X|S and Steam.
-
-Next: [Judas](/news/judas-friend-or-foe-trailer-2027-the-game-awards-2026/), with its "Friend or Foe" trailer and a 2027 launch from Ken Levine's Ghost Story Games.
-
-I like this one: [Crossfire](/news/crossfire-xenobot-affliction-trailer-2027-the-game-awards-2026/), That's No Moon's single-player tactical action-adventure, coming in 2027. Next up: [Dawnfire](/news/dawnfire-reveal-the-game-awards-2026/), a 1 to 3 player co-op action-adventure RPG from ProbablyMonsters' Team Games From Beyond, also coming in 2027.
-
-## Whoah: Injustice 3, then the KOTOR remake
-
-Whoah, next up: DC's [Injustice 3](/news/injustice-3-reveal-the-game-awards-2026/). NetherRealm Studios' DC fighting trilogy launches April 27, 2027 on PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC.
-
-And next: the [Star Wars: Knights of the Old Republic Remake](/news/star-wars-kotor-remake-announcement-trailer-the-game-awards-2026/). Saber Interactive and Lucasfilm Games are bringing it to PS5, Xbox Series X|S, PC and Switch 2, with no release date yet.
-
-## And that's it
-
-And that's it. GTA won Game of the Year, of course. Grand Theft Auto VI finished the night with eight awards.
-
-For every category and winner, see [our Game Awards 2026 winners breakdown](/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/), and for the reveals I skipped, see [everything announced at The Game Awards 2026](/news/everything-announced-the-game-awards-2026/).
+For every category and winner, see [our Game Awards 2026 winners breakdown](/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/), and for everything else from the show, see [everything announced at The Game Awards 2026](/news/everything-announced-the-game-awards-2026/).
 
 ## The PPR take
 
-That's my night at The Game Awards. Lots of little indie games to start, all different with their own looks and style, and TankRat was the one I liked there. And of course the main show started with GTA, and The Weeknd and Michael McDonald give my GenX mind the feeling of the 80s.
+It was a big night, and GTA was all over it, from the opening music video to Game of the Year. The Weeknd and Michael McDonald opening the show gave my GenX mind the feeling of the 80s.
 
-The reveals I reacted to: Metro 2039 looks good, Resident Evil looks good too, Back 4 Blood 2 looks interesting, the new Armored Core looks fun, and I like Crossfire. Injustice 3 got a Whoah out of me, and Crimson Desert winning Best Community Support got a Wow. Post Malone came on stage, not for a performance, because he made a game as well, Sundown.
+The indie games in the pre-show were all different, with their own looks and style, and TankRat was the one I liked there. Later on, Metro 2039 looked good, Resident Evil looked good too, and Back 4 Blood 2 looks interesting. The new Armored Core looks fun, and Crossfire is one I like. Injustice 3 was a whoah moment for me, and Crimson Desert winning Best Community Support got a wow.
 
-I know it seems like a lot of stuff, but I'm actually skipping a lot. And that's it. GTA won Game of the Year, of course.
+Post Malone came on stage, not for a performance, because he made a game as well, Sundown. I know it seems like a lot of stuff, but I was actually skipping a lot. And that's it. GTA won Game of the Year, of course.
