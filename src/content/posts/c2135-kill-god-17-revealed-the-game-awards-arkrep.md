@@ -14,7 +14,7 @@ sources:
   - { name: "ArkRep - Architects Republic studio site", url: "https://arkrep.com" }
   - { name: "PPRGaming - The Game Awards 2026 streams on Disney+ Dec 10", url: "https://pprgaming.com/news/the-game-awards-2026-disney-plus-december-10/" }
 ---
-The first game revealed at The Game Awards 2026 came from a small indie studio. **C2135**, with **Kill God 17** written under the title, from French indie studio **[ArkRep](https://arkrep.com)**. The title card at the end of the trailer says it's **"coming to PC and consoles"** and points viewers to Steam to wishlist it. No release date was given.
+The first game revealed at The Game Awards 2026 came from a small indie studio: **C2135**, with **Kill God 17** written under the title, from French indie studio **[ArkRep](https://arkrep.com)**. The title card at the end of the trailer says it's **"coming to PC and consoles"** and points viewers to Steam to wishlist it. No release date was given.
 
 ArkRep posted the [cinematic reveal trailer](https://www.youtube.com/watch?v=cw1ZpA-FXIs) to its own YouTube channel as the show aired, with the description "Project C2135. TGA 2026 cinematic reveal trailer."
 
