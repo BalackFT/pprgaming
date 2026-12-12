@@ -17,8 +17,6 @@ sources:
 ---
 **The Lord of the Rings: Legolas** was revealed at **The Game Awards 2026** tonight with a short teaser. The game comes from **Crystal Dynamics**, the studio behind Tomb Raider, together with **Middle-earth Enterprises**, and it's a **third-person action-adventure** about Legolas before he joined the Fellowship of the Ring. No release date or platforms were announced.
 
-As I put it while watching live, **"It was just a tease."**
-
 ## What the official page says
 
 The official game page on [The Lord of the Rings Fan Club site](https://www.lotr.com/shows/legolasthegame) says: **"Crystal Dynamics and Middle-earth Enterprises have revealed The Lord of the Rings: Legolas, a new third-person action-adventure videogame set in J.R.R. Tolkien's Middle-earth. The game tells an original story of Legolas and the trials that forged him ahead of joining the Fellowship of the Ring."**

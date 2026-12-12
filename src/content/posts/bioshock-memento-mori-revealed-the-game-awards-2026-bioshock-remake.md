@@ -27,8 +27,6 @@ sources:
 ---
 BioShock is back, twice. The first new game announced in the main show of **The Game Awards 2026** was **BioShock Memento Mori**, which the official [BioShock account](https://x.com/bioshock/status/2131196093375664272) introduced at 8:15 PM ET as **"the next era-defining BioShock game."** A few minutes later, 2K followed it with a second reveal: **BioShock**, a ground-up remake of the original 2007 game, **"returns in early 2028."**
 
-As I put it while watching live, **"And the first new game announcement is Bioshock Memento"**, followed by **"20 years since the first BioShock"** and, once the second reveal landed, **"Ground up remake, not a remaster."**
-
 ## BioShock Memento Mori: the next BioShock game
 
 [2K's post](https://x.com/2K/status/2131196083254788365) put it simply: **"The next BioShock game is in development!"** In a follow-up, the [BioShock account](https://x.com/bioshock/status/2131196235365470678) said:

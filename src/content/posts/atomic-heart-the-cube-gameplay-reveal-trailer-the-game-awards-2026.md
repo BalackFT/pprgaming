@@ -21,8 +21,6 @@ sources:
 ---
 **Atomic Heart: The CUBE** came to **The Game Awards 2026** with its **Gameplay Reveal Trailer**. The official Atomic Heart: The CUBE account posted it at 9:04 PM ET: **"Save humanity. Choose your destiny. Watch the Gameplay Reveal Trailer for Atomic Heart: The CUBE, a story-driven shared-world RPG shooter. Explore the vast, rotating Cube, where each turn changes its world, threats, and conditions you face."** [The Game Awards](https://x.com/thegameawards/status/2131208476361920539) posted the same trailer at the same minute, and [Mundfish](https://x.com/mundfish/status/2131208850405466381) followed at 9:06 PM ET with **"Save humanity. Choose your destiny."**
 
-As I put it while watching live, **"Next Trailer: Atomic Heart = The Cube."**
-
 ## What was shown tonight
 
 The [trailer on Mundfish's YouTube channel](https://www.youtube.com/watch?v=K5r9tjqxaBo) runs two and a half minutes. Its description matches the X posts and calls the game **"a story-driven shared-world RPG shooter."**

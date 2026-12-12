@@ -18,7 +18,7 @@ sources:
 ---
 **Hazelight Studios** revealed **It Takes Another Two** at **The Game Awards 2026** tonight, and the studio calls it **"our first-ever sequel"**, one that continues **"the story of It Takes Two."** Cody is back, this time alongside his now-teenage daughter Rose, and the game is **coming in 2028**.
 
-Watching live, I called it a tease: **"Next Tease from Haze Light: It takes Another Two."** That matches how Hazelight is presenting it. The official video on [Hazelight's YouTube channel](https://www.youtube.com/watch?v=c5oHb1s-aiQ) is titled **"It Takes Another Two | Official Teaser Trailer."**
+That matches how Hazelight is presenting it. The official video on [Hazelight's YouTube channel](https://www.youtube.com/watch?v=c5oHb1s-aiQ) is titled **"It Takes Another Two | Official Teaser Trailer."**
 
 ## What Hazelight says
 

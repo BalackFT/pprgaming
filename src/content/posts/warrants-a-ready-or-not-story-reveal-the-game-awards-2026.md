@@ -20,8 +20,6 @@ sources:
 ---
 **Warrants: A Ready or Not Story** was revealed at **The Game Awards 2026** tonight, and it's a **new single-player FPS thriller set in the world of Ready or Not**. The official [Game Awards account on X](https://x.com/thegameawards/status/2131219976174375203) posted at 9:50 PM ET: **"Warrants: A Ready or Not Story is a new single-player FPS thriller coming in 2027 from VOID Publishing."**
 
-Watching live, I wrote: **"Next is: Warrants: A Ready or Not Story."**
-
 ## What VOID Publishing says
 
 [VOID Publishing posted the official video on YouTube](https://www.youtube.com/watch?v=MFI8Fm6PE58) at 9:50 PM ET, titled **"Warrants: A Ready or Not Story - Official Reveal Trailer."** Its description reads:
