@@ -19,8 +19,6 @@ sources:
 ---
 **The Simpsons: Hit & Run is back, and it's a remaster.** Activision used **The Game Awards 2026** tonight to reveal the return of the 2003 Springfield driving game with an **Announce Trailer**, and the closing card says it's **"COMING SUMMER 2027."** The official [Game Awards account on X](https://x.com/thegameawards/status/2131215396531257653) posted at 9:32 PM ET: **"The Simpsons: Hit & Run IS BACK in summer 2027 with a top to bottom remaster. Finally!"**
 
-As I put it while watching live, **"Next up: The Simpsons! Hit and Run,"** followed by **"Its a remaster."**
-
 ## What's confirmed so far
 
 - **Official title:** **The Simpsons: Hit & Run**, the same name as the 2003 original. There's no "Remastered" or "Remake" added to the title on the trailer or the logo card.

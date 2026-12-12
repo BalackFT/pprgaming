@@ -18,8 +18,6 @@ sources:
 ---
 **Kingdom Hearts IV** came to **The Game Awards 2026** with two new worlds. The official [KINGDOM HEARTS IV - TGA 2026 Trailer](https://www.youtube.com/watch?v=FBlKkt0Vj3Y) went up on the KINGDOM HEARTS YouTube channel at 8:44 PM ET, and its description says it plainly: **"Revealed during The Game Award's 2026 show, Haunted Mansion and Disney's Zootopia are coming to KINGDOM HEARTS IV!"** It also adds: **"Sora's next adventure takes him through haunted halls and a bustling city. FINAL FANTASY's Vincent Valentine also steps out of the shadows."**
 
-As I put it while watching live, **"Next Up: Kingdom Hearts!"**
-
 ## What was announced tonight
 
 The [official KINGDOM HEARTS account on X](https://x.com/KINGDOMHEARTS/status/2131203385282138587) posted at 8:44 PM ET: **"New worlds. Unexpected encounters. A whole new adventure. Here's your latest look at Kingdom Hearts IV! Available late 2027."**

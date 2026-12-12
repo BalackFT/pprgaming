@@ -20,8 +20,6 @@ sources:
 ---
 **Back 4 Blood 2** was revealed at **The Game Awards 2026** tonight with an **Announcement Trailer**, and Turtle Rock Studios has dated it: it **launches May 27, 2027** on **PlayStation 5, XBOX Series X|S and Steam**.
 
-Watching live, I wrote: **"Next Up: Back4Blood2,"** and then, **"This looks interesting."**
-
 ## What's confirmed so far
 
 - **Official title:** **Back 4 Blood 2**, spelled with the numeral 2 on the official logo, the trailer title and the official site.

@@ -24,8 +24,6 @@ sources:
 ---
 **The EXODUS demo is out now.** Archetype Entertainment and publisher Wizards of the Coast brought **EXODUS** to **The Game Awards 2026** tonight with a new trailer called **"Who Lives Forever,"** and right after it the free demo went live. The official [EXODUS account on X](https://x.com/EXODUSGame/status/2131208803991331214) posted at 9:05 PM ET: **"Suit up, Travelers. We're headed to Khonsu. Fresh off our announcement at @thegameawards, the free #EXODUSGame demo is live! Play the demo, and catch our new trailer while you're at it."**
 
-As I put it while watching live, **"Next Up: EXodus,"** followed by **"Demo out now."**
-
 ## What's new tonight
 
 The official EXODUS site posted a news story titled [EXODUS Demo Out Now, New Trailer, and Pre-Orders](https://www.exodusgame.com/en-US/news/exodus-demo-out-now-new-trailer-and-pre-orders): **"Tonight at The Game Awards, we revealed the "Who Lives Forever" trailer, released the EXODUS demo available to play NOW, and opened pre-orders for the April 7, 2027 launch!"**

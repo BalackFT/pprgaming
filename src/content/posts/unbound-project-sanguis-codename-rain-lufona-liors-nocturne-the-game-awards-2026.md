@@ -22,8 +22,6 @@ sources:
 ---
 UNBOUND, the Tokyo studio led by **Resident Evil** creator **Shinji Mikami**, showed up at The Game Awards 2026 with not one game but three. During the main show, the studio revealed **Project Sanguis**, then **Codename: Rain**, and then **LUFONA: Lior's Nocturne**. All three are published by **SHIFT UP**, the studio behind Stellar Blade and Goddess of Victory: Nikke.
 
-As I put it while watching live, **"Next up: Project Sanguis"**, followed by **"and from the same studio 2 more games"**.
-
 ## The three reveals at a glance
 
 | Game | What UNBOUND showed | Status |

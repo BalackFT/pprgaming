@@ -24,8 +24,6 @@ sources:
 
 One thing to get straight first: Legacy of Atlantis isn't a remaster. The [official Tomb Raider site](https://www.playtombraider.com/en-us) calls it **"a stunning reimagining of Lara Croft's 1996 genre-defining game with jaw-dropping visuals, modern gameplay, and new surprises that honor the spirit of the original,"** built in **Unreal Engine 5**. It's the already-announced reimagining of the 1996 original, not a new game, and tonight's showing was the new trailer the official accounts teased earlier this week.
 
-As I put it while watching live, **"Next Up: A look at the remaster of Tomb Raider : Legacy of Atlantis."**
-
 ## What the Story Trailer is about
 
 The official trailer is up on the [Play Tomb Raider YouTube channel](https://www.youtube.com/watch?v=YmKgHT3kAEo) as **"Tomb Raider: Legacy of Atlantis Story Trailer."** Its description fills in the setup:

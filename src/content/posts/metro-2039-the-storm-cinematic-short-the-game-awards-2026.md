@@ -21,8 +21,6 @@ sources:
 ---
 **Metro 2039** showed up at **The Game Awards 2026** with a new cinematic short called **"The Storm."** The official METRO YouTube channel posted it at 8:50 PM ET as [METRO 2039 | The Game Awards Trailer (4K)](https://www.youtube.com/watch?v=J4MvUH68_3I), and [The Game Awards](https://x.com/thegameawards/status/2131205399999291453) posted at 8:52 PM ET: **"Check out the trailer for METRO 2039 from 4A Games – called "The Storm"."** It added: **"Journey through a world that's been transformed through cruelty, selfishness and trauma."** and **"Coming February 4, 2027 and pre-orders are open now on Xbox Series S|X, PlayStation 5 and PC!"**
 
-As I put it while watching live, **"Next up looks good: Metro 2039."**
-
 ## What was shown tonight
 
 The [official METRO account on X](https://x.com/MetroVideoGame/status/2131205530811003332) and [4A Games](https://x.com/4AGames/status/2131205402369151076) both posted the short at 8:52 PM ET, opening with a line from its narration: **"You know the voices won't stop. The question is, will you?"** Both pointed viewers to **"the full cinematic short."**

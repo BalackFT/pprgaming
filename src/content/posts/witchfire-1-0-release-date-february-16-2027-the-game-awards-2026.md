@@ -24,8 +24,6 @@ sources:
 ---
 **Witchfire** finally has a finish line. During the main show of **The Game Awards 2026**, The Astronauts revealed that **Witchfire 1.0 launches on February 16, 2027**, on **Steam and the Epic Games Store**. The studio posted its [Release Date Trailer](https://www.youtube.com/watch?v=TPX_zvZ497s) at 8:31 PM ET, and [The Game Awards](https://x.com/thegameawards/status/2131200810994258430) followed at 8:34 PM ET: **"Witchfire 1.0 launches on February 16, 2027."**
 
-As I put it while watching live, **"Next up: An update for a game announced in 2017! Witchfire"**, and then, simply, **"RPG shooter."**
-
 ## What was announced tonight
 
 The [trailer description](https://www.youtube.com/watch?v=TPX_zvZ497s) puts it plainly: **"After nearly a decade of development, Witchfire launches on Steam and Epic Games Store on the 16th of February 2027."** The end card reads **"The Full Experience Arrives February 16, 2027,"** and a final card says **"1.0 out on FEB 16, 2027."** No launch time was given, and no console versions were announced. The only platforms named are the two PC stores.

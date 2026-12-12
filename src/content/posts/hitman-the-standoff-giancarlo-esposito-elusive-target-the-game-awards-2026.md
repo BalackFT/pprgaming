@@ -22,8 +22,6 @@ sources:
 ---
 **Agent 47's next target is Giancarlo Esposito.** IO Interactive used **The Game Awards 2026** tonight to reveal **The Standoff**, a new Elusive Target for **HITMAN World of Assassination**. The official [HITMAN account on X](https://x.com/Hitman/status/2131212519159029763) posted at 9:20 PM ET: **"Your next assignment is coming in The Standoff. Giancarlo Esposito joins HITMAN World of Assassination as the next Celebrity Elusive Target."** The post tagged Esposito's verified X account, @quiethandfilms.
 
-As I put it while watching live, **"Next UP: HItman the Standoff."**
-
 ## What's confirmed so far
 
 The announcement came with official key art showing Agent 47 and Esposito facing each other in profile against a red sunset, with a windmill and open countryside behind them. The art spells out the essentials:
