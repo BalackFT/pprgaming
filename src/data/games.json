@@ -250,5 +250,24 @@
         "url": "https://store.steampowered.com/app/3727390/The_Expanse_Osiris_Reborn/"
       }
     ]
+  },
+  {
+    "slug": "007-first-light",
+    "name": "007 First Light",
+    "developer": "IO Interactive",
+    "publisher": "IO Interactive",
+    "platforms": "PlayStation 5, Xbox Series X|S, and PC (Steam and Epic Games Store)",
+    "released": "May 27, 2026",
+    "blurb": "IO Interactive's reimagined James Bond origin story, made with Amazon MGM Studios. We cover official updates, free DLC and the 00 Missions planned for 2027.",
+    "sources": [
+      {
+        "name": "IO Interactive - 007 First Light official site",
+        "url": "https://ioi.dk/007firstlightgame"
+      },
+      {
+        "name": "IO Interactive - Crown of Aleph is launching in February 2027",
+        "url": "https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027"
+      }
+    ]
   }
 ]

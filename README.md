@@ -14,7 +14,7 @@ games: ["crimson-desert"]      # one or more slugs, e.g. ["arc-raiders", "reside
 
 That is all that is needed. The story page then shows a "More <Game> coverage →" link, and the story appears on the game page after the next deploy. An unknown slug is ignored with a build warning (it never breaks the deploy). Slugs are listed in `src/data/games.json`.
 
-Current game pages: arc-raiders, call-of-duty-modern-warfare-4, crimson-desert, elder-scrolls-vi, fortnite, gran-turismo-7, mortal-kombat, mortal-online-2, overwatch, persona, phantom-blade-zero, resident-evil, runescape, world-of-warcraft. Existing hubs (star-citizen, squadron-42, gta-6, starfield) appear on `/games/` and link to their hubs; they do not get a second page, and their stories do not need the field.
+Current game pages: 007-first-light, arc-raiders, call-of-duty-modern-warfare-4, crimson-desert, elder-scrolls-vi, fortnite, gran-turismo-7, mortal-kombat, mortal-online-2, overwatch, persona, phantom-blade-zero, resident-evil, runescape, world-of-warcraft. Existing hubs (star-citizen, squadron-42, gta-6, starfield) appear on `/games/` and link to their hubs; they do not get a second page, and their stories do not need the field.
 
 **Adding a new game:** when a game gets its 3rd story (or James asks for it), add an entry to `src/data/games.json`: `slug`, `name`, `developer`, `publisher`, `platforms`, `released` (any of these may be left out if unsure), a one or two sentence neutral `blurb`, and `sources` (official pages) for the facts. Only state verifiable facts, no spoilers, nothing you are unsure about. Then set `games: ["<slug>"]` on its stories (back-fill older ones too).
 

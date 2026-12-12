@@ -7,6 +7,7 @@ description: "IO Interactive released the free You Only Live Once DLC for 007 Fi
 date: 2026-12-10T12:52:00-05:00
 category: releases
 tags: [007 first light, io interactive, james bond, free dlc, you only live once, double or die, tacsim, g2 glasses, permadeath]
+games: ["007-first-light"]
 sources:
   - { name: "Steam - You Only Live Once Free DLC | Version 1.4.0 (December 10, 2026)", url: "https://steamcommunity.com/games/3768760/announcements/detail/1851729137114287" }
   - { name: "IO Interactive - 1.4.0 | Game Update", url: "https://ioi.dk/007firstlightgame/patch-notes/2026/1-4-0-game-update" }

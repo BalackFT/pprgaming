@@ -7,6 +7,7 @@ description: "IO Interactive's new HITMAN World of Assassination Elusive Target,
 date: 2026-11-27T07:58:00-05:00
 category: news
 tags: [hitman, hitman world of assassination, io interactive, 007 first light, elusive target, lenny kravitz]
+games: ["007-first-light"]
 starCitizen: false
 author: "Ron Carter Jr."
 sources:
