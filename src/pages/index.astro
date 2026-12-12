@@ -1,33 +1,59 @@
 ---
-import Base from '../layouts/Base.astro'; import Card from '../components/Card.astro'; import Ad from '../components/Ad.astro'; import Newsletter from '../components/Newsletter.astro'; import Shot from '../components/Shot.astro'; import XWidgets from '../components/XWidgets.astro'; import BookPromo from '../components/BookPromo.astro';
-import { getCollection } from 'astro:content'; import { SITE } from '../site.js'; import hub from '../data/hub-status.json';
-const all = (await getCollection('posts', p => !p.data.draft)).sort((a,b)=>b.data.date-a.data.date);
-// Community Screenshot of the Day entries are not shown on the home page (AdSense replicated-content fix, Dec 2026). Only James's own shots (source: own) can appear here.
-const latestShot = (await getCollection('shots', s => s.data.source === 'own')).sort((a,b)=>b.data.date-a.data.date)[0];
-const sc = all.filter(p=>p.data.starCitizen); const other = all.filter(p=>!p.data.starCitizen);
+import Base from '../layouts/Base.astro'; import Card from '../components/Card.astro'; import Ad from '../components/Ad.astro'; import Newsletter from '../components/Newsletter.astro'; import BookPromo from '../components/BookPromo.astro'; import XWidgets from '../components/XWidgets.astro';
+import { getCollection } from 'astro:content'; import { SITE, CATEGORIES } from '../site.js'; import tracker from '../data/sc-patch-tracker.json';
+// Homepage redesign (Dec 12, 2026): logo above the hero title, Pinned Story, Latest Gaming News across all categories,
+// and a slim Star Citizen strip lower down. The big Star Citizen Hub section moved off the homepage (the nav links to /star-citizen/).
+// Screenshot of the Day stays off the homepage (AdSense fix, Dec 12, 2026).
+// noindex posts (thin posts, merged-away singles) are never shown on the homepage.
+const all = (await getCollection('posts', p => !p.data.draft && !p.data.noindex)).sort((a,b)=>b.data.date-a.data.date);
+// Pinned Story: there is no pinned/featured field yet, so the newest indexable story is pinned.
+const pinned = all[0];
+const latest = all.filter(p=>p.id !== pinned?.id).slice(0,12);
+const scLatest = all.filter(p=>p.data.starCitizen).slice(0,4);
+const live = tracker.status.live;
+const fmt = (d)=>d.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'America/New_York'});
+const catName = (p)=>CATEGORIES[p.data.category] ?? p.data.category;
 ---
 <Base>
-<section class="hero hero-home" style="text-align:center"><h1>News from the <em>Perpetual Realm</em></h1><p>{SITE.desc}</p></section>
-<nav class="hub-pin" aria-label="Pinned hubs">
+<section class="hero hero-home" style="text-align:center">
+  <img class="hero-logo" src="/logo.png" alt="PPRGaming logo" width="262" height="168" decoding="async"/>
+  <h1>News from the <em>Perpetual Realm</em></h1><p>{SITE.desc}</p>
+</section>
+<div class="hub-pin" role="navigation" aria-label="Pinned hubs">
   <a class="hub-pin-sc" href="/category/star-citizen/"><small>Pinned hub</small><b>Star Citizen Hub →</b><span>Patches, events and every Star Citizen story</span></a>
   <a class="hub-pin-gta" href="/gta-6/"><small>Pinned hub</small><b>GTA 6 Hub →</b><span>Launch facts, Tips &amp; Tricks and every GTA 6 story</span></a>
   <a class="hub-pin-sf" href="/starfield/mod-spotlights/"><small>Weekly series</small><b>Starfield Mod Spotlight →</b><span>A new Starfield mod, every week</span></a>
-</nav>
-<section class="sc" id="star-citizen">
-  <h2>Star Citizen Hub</h2>
-  <div class="status">
-    {hub.starCitizen.map(t=><div><b><a href={t.url} rel="noopener">{t.value}</a></b><span>{t.note}</span></div>)}
-  </div>
-  {latestShot && <div class="sotd"><h3><span>📸</span> Screenshot of the Day</h3><p class="sotd-shout">Shout-out to <a href={latestShot.data.source==='x' ? `https://x.com/${latestShot.data.handle}` : 'https://x.com/PPRGamers'} rel="noopener">@{latestShot.data.source==='x' ? latestShot.data.handle : 'PPRGamers'}</a> {latestShot.data.shout ? ` — ${latestShot.data.shout}` : ` for today's shot${latestShot.data.title ? ` — ${latestShot.data.title}` : ''}.`}</p><Shot shot={latestShot} showShout={false}/><p class="small"><a href="/screenshots/">Browse all screenshots →</a></p></div>}
-  <div class="grid">{sc.slice(0,6).map(p=><Card post={p}/>)}</div>
-  <div class="ref"><div><strong>New to Star Citizen?</strong> Use referral code <code>{SITE.rsiReferral}</code> when you create your account to get bonus in-game credits.</div><a class="btn" href="https://robertsspaceindustries.com/enlist?referral=STAR-KRBQ-RNS9" rel="nofollow">Enlist at RSI →</a></div>
-  <p class="small"><a href="/category/star-citizen/">All Star Citizen news →</a> · <a href="/category/squadron-42/">Squadron 42 →</a></p>
-</section>
-<BookPromo/>
+</div>
+{pinned && <section class="pinned-story" aria-labelledby="pinned-h">
+  <h2 class="sec" id="pinned-h">Pinned Story</h2>
+  <a class="pinned-card" href={`/news/${pinned.slug}/`} data-pagefind-ignore>
+    <div class="pinned-thumb">
+      {pinned.data.image
+        ? <img src={pinned.data.image} alt={pinned.data.imageAlt ?? pinned.data.title} decoding="async" width="1600" height="900"/>
+        : <div class={`thumb-fallback ${pinned.data.starCitizen ? 'sc' : ''}`}><span>{catName(pinned)}</span></div>}
+    </div>
+    <div class="pinned-body">
+      <span class="tag">{catName(pinned)}</span>
+      <h3>{pinned.data.title}</h3>
+      <p>{pinned.data.description}</p>
+      <time>{fmt(pinned.data.date)}</time>
+      <span class="read-more">Read more →</span>
+    </div>
+  </a>
+</section>}
 <Ad unit="home-top"/>
 <h2 class="sec">Latest Gaming News</h2>
-<div class="grid">{other.slice(0,12).map(p=><Card post={p}/>)}</div>
+<div class="grid">{latest.map(p=><Card post={p}/>)}</div>
 <p class="more-link"><a class="btn" href="/news/">All gaming news →</a></p>
+<section class="sc-strip" aria-labelledby="sc-strip-h">
+  <div class="sc-strip-head">
+    <h2 id="sc-strip-h">Star Citizen</h2>
+    <a class="sc-strip-patch" href="/star-citizen/current-patch/"><small>Current patch</small><b>{live.version}</b><span>Live · Patch notes tracker →</span></a>
+    <a class="sc-strip-hub" href="/category/star-citizen/">Full Star Citizen Hub →</a>
+  </div>
+  <ul class="sc-strip-list">{scLatest.map(p=><li><a href={`/news/${p.slug}/`} data-pagefind-ignore><time>{fmt(p.data.date)}</time><span>{p.data.title}</span></a></li>)}</ul>
+</section>
+<BookPromo/>
 <Newsletter/>
 <Ad unit="home-bottom"/>
 <XWidgets/>

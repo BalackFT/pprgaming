@@ -383,3 +383,36 @@ article.guide{max-width:800px;margin:30px auto 0}
   .nav>nav{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;align-items:flex-start;background:#08070c;padding:16px;border-bottom:1px solid var(--line);margin-left:0}
   #m:checked~nav{display:flex}
 }
+
+/* Homepage redesign (Dec 12, 2026): hero logo, Pinned Story, slim Star Citizen strip */
+.hero-home{padding-top:26px}
+.hero-home .hero-logo{display:block;height:180px;width:auto;aspect-ratio:auto;object-fit:contain;margin:0 auto 14px;border-radius:0;filter:drop-shadow(0 0 22px rgba(255,92,43,.35))}
+@media(max-width:620px){.hero-home .hero-logo{height:110px;margin-bottom:10px}.hero-home{padding-top:18px}}
+.pinned-story h2.sec{margin-top:8px}
+.pinned-card{display:grid;grid-template-columns:1.35fr 1fr;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);transition:.2s}
+.pinned-card:hover{border-color:var(--acc);box-shadow:0 6px 24px rgba(255,92,43,.14)}
+.pinned-thumb{aspect-ratio:16/9;background:#0b0c12;overflow:hidden}
+.pinned-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.pinned-card:hover .pinned-thumb img{transform:scale(1.03)}
+.pinned-body{padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
+.pinned-body h3{font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.2;margin:.35em 0 .45em}
+.pinned-body p{color:var(--mut);margin:0 0 10px}
+.pinned-body time{font-size:.82rem;color:var(--mut)}
+.pinned-body .read-more{margin-top:12px;color:var(--acc);font-weight:700}
+.pinned-card:hover .read-more{text-decoration:underline}
+@media(max-width:820px){.pinned-card{grid-template-columns:1fr}.pinned-body{padding:18px}}
+.sc-strip{margin:40px 0 10px;border:1px solid #4a5160;border-radius:12px;padding:16px 20px;background:linear-gradient(145deg,#1a1e28 0%,#0d0f16 60%,#161018 100%)}
+.sc-strip-head{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.sc-strip-head h2{margin:0;font-size:1.25rem;border-left:4px solid var(--sc);padding-left:10px}
+.sc-strip-patch{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--txt);border:1px solid #6a4a38;border-radius:8px;padding:4px 12px;background:rgba(255,92,43,.06)}
+.sc-strip-patch small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.sc-strip-patch b{color:var(--acc2)}
+.sc-strip-patch span{font-size:.82rem;color:var(--mut)}
+.sc-strip-patch:hover b{text-decoration:underline}
+.sc-strip-hub{margin-left:auto;font-weight:700;text-decoration:none}
+.sc-strip-hub:hover{text-decoration:underline}
+.sc-strip-list{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+.sc-strip-list a{display:flex;gap:10px;align-items:baseline;text-decoration:none;color:var(--txt);font-size:.95rem}
+.sc-strip-list a:hover span{text-decoration:underline;color:var(--acc2)}
+.sc-strip-list time{flex:none;font-size:.78rem;color:var(--mut);min-width:92px}
+@media(max-width:720px){.sc-strip-list{grid-template-columns:1fr}.sc-strip-hub{margin-left:0}}
