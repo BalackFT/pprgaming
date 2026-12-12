@@ -416,3 +416,4 @@ article.guide{max-width:800px;margin:30px auto 0}
 .sc-strip-list a:hover span{text-decoration:underline;color:var(--acc2)}
 .sc-strip-list time{flex:none;font-size:.78rem;color:var(--mut);min-width:92px}
 @media(max-width:720px){.sc-strip-list{grid-template-columns:1fr}.sc-strip-hub{margin-left:0}}
+.nav-home{color:var(--acc)!important;font-weight:700}.nav-home:hover{color:#ff8a5c!important}
