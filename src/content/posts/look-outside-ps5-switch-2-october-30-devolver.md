@@ -6,6 +6,7 @@ title: "Look Outside, Devolver's body-horror RPG, hits PS5, Switch 2, PS4 and Sw
 description: "Francis Coulombe's pixel-art survival horror RPG Look Outside leaves PC for the first time on October 30, the day before Halloween. No console price has been announced yet."
 date: 2026-10-24T14:28:00-04:00
 category: releases
+noindex: true
 tags: [look outside, devolver digital, horror, rpg, ps5, switch 2, halloween]
 starCitizen: false
 sources:

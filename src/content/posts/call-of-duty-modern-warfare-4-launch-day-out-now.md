@@ -6,6 +6,7 @@ title: "Call of Duty: Modern Warfare 4 is out now on PS5, Xbox, PC and Switch 2"
 description: "Infinity Ward's Modern Warfare 4 has fully launched worldwide, adding multiplayer to the campaign and DMZ early access players have had since last week. Standard is $69.99, the Vault Edition $99.99."
 date: 2026-10-23T10:29:00-04:00
 category: releases
+noindex: true
 tags: [call-of-duty, modern-warfare-4, activision, infinity-ward, launch, switch 2]
 games: ["call-of-duty-modern-warfare-4"]
 starCitizen: false

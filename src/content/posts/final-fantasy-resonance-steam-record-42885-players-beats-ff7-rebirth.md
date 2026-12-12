@@ -6,6 +6,7 @@ title: "Final Fantasy Resonance just set the record for the most-played single-p
 description: "Square Enix's HD-2D RPG peaked at 42,885 concurrent Steam players on October 25, beating Final Fantasy VII Rebirth's 40,564. Unusually, its player count is still climbing days after launch, and its Steam reviews sit at 97% positive."
 date: 2026-10-26T07:50:00-04:00
 category: industry
+noindex: true
 tags: [final-fantasy-resonance, final fantasy, square enix, hd-2d, steam, player count, jrpg]
 starCitizen: false
 sources:

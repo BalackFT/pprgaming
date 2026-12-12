@@ -6,6 +6,7 @@ title: "EA Sports confirms Fight Night is coming back, 15 years after Fight Nigh
 description: "A new @EASPORTSFN account on X announced 'Fight Night is coming back' with a 'The fight is never over' teaser. No platforms, release window or developer have been announced."
 date: 2026-10-21T08:03:00-04:00
 category: industry
+noindex: true
 tags: [fight-night, ea sports, electronic arts, boxing, announcements]
 sources:
   - { name: "EA SPORTS Fight Night on X — Fight Night is coming back", url: "https://x.com/EASPORTSFN/status/2112604926941471213" }

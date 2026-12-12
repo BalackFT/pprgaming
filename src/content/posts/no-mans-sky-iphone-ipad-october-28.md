@@ -6,6 +6,7 @@ title: "No Man's Sky lands on iPhone and iPad October 28, free to try"
 description: "Hello Games is bringing the full game, ten years of updates included, to iOS, running on devices back to the iPhone 11."
 date: 2026-10-15T12:38:18-04:00
 category: releases
+noindex: true
 tags: [no-mans-sky, hello-games, ios, mobile]
 sources:
   - { name: "Hello Games — No Man's Sky: iOS", url: "https://www.nomanssky.com/2026/10/no-mans-sky-ios/" }

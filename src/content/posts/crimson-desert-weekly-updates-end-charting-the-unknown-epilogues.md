@@ -6,6 +6,7 @@ title: "Crimson Desert's weekly patches end after Charting the Unknown, and the 
 description: "Pearl Abyss's Will Powers says Crimson Desert will stop getting weekly updates after Charting the Unknown launches Oct. 29, though big free patches will continue. The DLC adds three separate epilogue stories for Kliff, Damiane and Oongka that unlock after the main story."
 date: 2026-10-27T19:25:00-04:00
 category: industry
+noindex: true
 tags: [crimson-desert, pearl abyss, dlc, charting the unknown, updates]
 games: ["crimson-desert"]
 sources:

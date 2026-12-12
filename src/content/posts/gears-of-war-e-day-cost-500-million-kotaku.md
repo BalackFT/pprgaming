@@ -6,6 +6,7 @@ title: "Gears of War: E-Day reportedly cost Xbox over $500 million to make, befo
 description: "A source familiar with Xbox's business told Kotaku that Gears of War: E-Day cost more than $500 million to develop, not counting marketing. Early estimates put first-week sales at about 230,000 copies and $37 million, and Windows Central's Jez Corden disputes how The Coalition's costs are counted."
 date: 2026-10-22T14:40:00-04:00
 category: industry
+noindex: true
 tags: [gears of war, e-day, the coalition, xbox, microsoft, budgets, exclusives]
 starCitizen: false
 sources:

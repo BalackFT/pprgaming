@@ -6,6 +6,7 @@ title: "GTA 6's original score by Justice lands December 11 with 30 tracks, and 
 description: "Rockstar has dated Grand Theft Auto VI: Original Score by Justice for December 11 on streaming, double CD and triple vinyl. The 30-track album includes Flower in a Hurricane and the new single Pusher featuring Gesaffelstein."
 date: 2026-10-30T10:32:00-04:00
 category: industry
+noindex: true
 tags: [gta-6, rockstar games, justice, soundtrack]
 sources:
   - { name: "Gematsu — Grand Theft Auto VI: Original Score launches December 11", url: "https://www.gematsu.com/2026/10/grand-theft-auto-vi-original-score-launches-december-11" }

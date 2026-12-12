@@ -6,6 +6,7 @@ title: "Starfield's Into the Wasteland bundle brings six Fallout-inspired Creati
 description: "For Fallout Day, Bethesda put six Fallout-inspired Creations into one limited-time, discounted Starfield bundle: a Ranger outfit and spacesuit, Vault-Tec and Commonwealth furniture, a Nuka-Cola-themed Cosmic Diner, and two guns."
 date: 2026-10-25T07:54:00-04:00
 category: industry
+noindex: true
 tags: [starfield, creations, mods, mod spotlight, fallout, fallout day, bethesda]
 series: "starfield-mod-spotlight"
 mod: "Into the Wasteland (six-Creation bundle)"

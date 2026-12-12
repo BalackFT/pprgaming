@@ -6,6 +6,7 @@ title: "Pokémon UNITE is shutting down on March 23, 2027, and gem sales have al
 description: "The Pokémon Company will end service for Pokémon UNITE on Switch and mobile on March 23, 2027. Gem sales and new UNITE Club memberships ended today, a farewell event and offline library arrive Nov. 12, and unused paid gems will be refunded."
 date: 2026-10-27T14:30:00-04:00
 category: industry
+noindex: true
 tags: [pokemon unite, the pokemon company, shutdown, end of service, moba, nintendo switch, mobile]
 starCitizen: false
 sources:

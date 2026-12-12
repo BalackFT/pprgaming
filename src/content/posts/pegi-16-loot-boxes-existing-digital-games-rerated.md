@@ -6,6 +6,7 @@ title: "PEGI is re-rating existing digital games with loot boxes to 16, and the 
 description: "Digital-only games currently rated PEGI 3, 7 or 12 that sell paid random items are moving to PEGI 16 with a 'Paid random items' descriptor. The ESRB isn't following in North America."
 date: 2026-10-20T08:00:00-04:00
 category: industry
+noindex: true
 tags: [pegi, age ratings, loot boxes, regulation, europe, uk]
 starCitizen: false
 sources:

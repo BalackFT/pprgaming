@@ -6,6 +6,7 @@ title: "GTA 6 is reportedly a 210GB download on PS5, so you'll want that Novembe
 description: "PlayStation Store tracker PlayStation Game Size lists Grand Theft Auto VI's standard edition as a 210GB download on PS5. Rockstar hasn't confirmed the size, but pre-loading for digital pre-orders officially opens November 12, a week before the November 19 launch."
 date: 2026-10-28T14:35:00-04:00
 category: releases
+noindex: true
 tags: [gta-6, rockstar games, take-two, ps5, pre-load]
 sources:
   - { name: "Engadget — Grand Theft Auto VI reportedly requires a 210GB download", url: "https://www.engadget.com/2298872/gta-6-download-size-reportedly-210-gb/" }

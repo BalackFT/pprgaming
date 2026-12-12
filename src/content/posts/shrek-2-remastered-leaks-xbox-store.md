@@ -6,6 +6,7 @@ title: "Shrek 2 Remastered leaks on the Xbox Store days before its ID@Xbox revea
 description: "An early Microsoft Store listing shows Aspyr remastering the 2004 Shrek 2 game with 4K visuals, Photo Mode, Cheat Mode and online four-player co-op. The page has been pulled ahead of the October 20 ID@Xbox Showcase."
 date: 2026-10-16T19:39:00-04:00
 category: industry
+noindex: true
 tags: [shrek-2-remastered, aspyr, xbox, remaster, leak]
 starCitizen: false
 sources:

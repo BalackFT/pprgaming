@@ -6,6 +6,7 @@ title: "Epic Games confirms a 'huge pivot' to AI as its Disney shooter reportedl
 description: "Tim Sweeney says Epic is retooling developers for 'maximum AI acceleration'. Bloomberg reports the unannounced Marvel and Star Wars shooter has been delayed."
 date: 2026-10-15T12:38:18-04:00
 category: industry
+noindex: true
 tags: [epic-games, ai, disney, fortnite]
 sources:
   - { name: "BBC News", url: "https://www.bbc.com/news/articles/cvj6j812dg4no" }

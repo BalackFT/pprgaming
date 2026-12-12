@@ -6,6 +6,7 @@ title: "CONTROL Resonant hits 1 million copies, Remedy’s fastest seller ever"
 description: "Remedy says CONTROL Resonant passed one million copies sold worldwide three weeks after launch, with physical PS5 and Xbox editions now in stores."
 date: 2026-10-16T10:29:59-04:00
 category: industry
+noindex: true
 tags: [control-resonant, remedy, sales]
 starCitizen: false
 sources:

@@ -6,6 +6,7 @@ title: "Epic is rebuilding Easy Anti-Cheat for Linux, and Fortnite is coming onc
 description: "EAC Linux v2 skips a kernel driver and instead requires Secure Boot, TPM 2.0, a signed kernel and other Linux security features. Epic will pilot it in Fortnite first. No date yet, and no Steam Deck support for now."
 date: 2026-10-17T07:54:00-04:00
 category: industry
+noindex: true
 tags: [epic-games, fortnite, linux, anti-cheat, easy-anti-cheat, pc-gaming]
 games: ["fortnite"]
 starCitizen: false

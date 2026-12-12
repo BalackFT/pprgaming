@@ -6,6 +6,7 @@ title: "Crimson Desert makes the Golden Joysticks' Ultimate Game of the Year sho
 description: "The 44th Golden Joystick Awards revealed its 12 Ultimate Game of the Year nominees, including Crimson Desert, Phantom Blade Zero and 007 First Light. Voting runs until 8 PM ET on October 30, and Alix Wilton Regan will host the November 11 show."
 date: 2026-10-26T14:32:00-04:00
 category: industry
+noindex: true
 tags: [golden-joysticks, awards, goty, crimson-desert, pearl-abyss, phantom-blade-zero, 007-first-light]
 games: ["crimson-desert"]
 starCitizen: false

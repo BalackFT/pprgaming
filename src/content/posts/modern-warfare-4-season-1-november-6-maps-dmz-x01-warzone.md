@@ -6,6 +6,7 @@ title: "Modern Warfare 4 Season 1 lands November 6 with three new maps, Grind an
 description: "Activision has detailed Call of Duty: Modern Warfare 4 Season 1, live November 6: Backstab, Canyon and a snowy Shoot House in multiplayer, the X01 weapons facility in DMZ, Hajin and Zodiac for Warzone, two new guns and a battle pass catch-up system."
 date: 2026-10-29T14:50:00-04:00
 category: releases
+noindex: true
 author: "Ron Carter Jr."
 tags: [call of duty, modern warfare 4, warzone, dmz, activision, season 1]
 games: ["call-of-duty-modern-warfare-4"]

@@ -6,6 +6,7 @@ title: "Shadow of the Tomb Raider: Definitive Edition shadow-drops on Switch 2, 
 description: "Aspyr surprise-launched Shadow of the Tomb Raider: Definitive Edition on Nintendo Switch 2 for $39.99 with all seven DLC Challenge Tombs and online co-op, plus a $69.99 Definitive Survivor Trilogy bundle. Both are 10% off until November 4."
 date: 2026-10-22T14:35:00-04:00
 category: releases
+noindex: true
 tags: [tomb raider, shadow of the tomb raider, aspyr, nintendo switch 2, shadow drop, port]
 starCitizen: false
 sources:

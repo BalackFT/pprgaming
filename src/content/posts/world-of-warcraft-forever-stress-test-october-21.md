@@ -6,6 +6,7 @@ title: "World of Warcraft: Forever opens a free stress test to everyone, now mov
 description: "Blizzard's Forever stress test needs no subscription, Game Time, invite or beta access. It starts October 21 at 2 p.m. PDT (5 p.m. ET), characters get wiped afterward, name reservations open October 27 and the game launches November 4."
 date: 2026-10-17T10:32:00-04:00
 category: releases
+noindex: true
 tags: [world-of-warcraft, wow-forever, blizzard, mmorpg, stress-test, beta]
 games: ["world-of-warcraft"]
 starCitizen: false

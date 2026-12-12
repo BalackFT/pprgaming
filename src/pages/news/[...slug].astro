@@ -44,7 +44,7 @@ const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemLi
   {'@type':'ListItem',position:3,name:post.data.title,item:url},
 ]};
 ---
-<Base title={post.data.title} description={post.data.description} type="article" image={post.data.image} imageAlt={post.data.imageAlt} publishedTime={post.data.date.toISOString()} modifiedTime={modified.toISOString()} section={catName}>
+<Base title={post.data.title} description={post.data.description} type="article" noindex={post.data.noindex} image={post.data.image} imageAlt={post.data.imageAlt} publishedTime={post.data.date.toISOString()} modifiedTime={modified.toISOString()} section={catName}>
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
 <script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
 <div class="layout"><article class="post">

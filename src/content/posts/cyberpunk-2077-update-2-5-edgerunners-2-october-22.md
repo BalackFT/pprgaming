@@ -6,6 +6,7 @@ title: "Cyberpunk 2077 Update 2.5 lands October 22 with dual-wielding and cyberw
 description: "CD PROJEKT RED announced the free Edgerunners 2 Update (2.5) for Cyberpunk 2077 alongside the anime's Netflix premiere. It hits PC, PS5 and Xbox Series X|S on Thursday, with a REDstreams reveal and patch notes on Wednesday."
 date: 2026-10-20T10:33:00-04:00
 category: releases
+noindex: true
 tags: [cyberpunk-2077, cd-projekt-red, edgerunners 2, update 2.5, redstreams]
 starCitizen: false
 sources:

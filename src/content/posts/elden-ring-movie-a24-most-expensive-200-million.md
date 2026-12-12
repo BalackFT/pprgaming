@@ -6,6 +6,7 @@ title: "A24's Elden Ring movie reportedly costs nearly $200 million, almost trip
 description: "The Wall Street Journal reports Alex Garland's live-action Elden Ring has a budget of nearly $200 million, making it A24's most expensive film by a wide margin. It's still set for March 3, 2028."
 date: 2026-10-25T10:45:00-04:00
 category: industry
+noindex: true
 tags: [elden ring, a24, alex garland, fromsoftware, movies, adaptation]
 starCitizen: false
 sources:

@@ -6,6 +6,7 @@ title: "Serious Sam: The Third Encounter announced, a true sequel to The Second 
 description: "Croteam and Devolver Digital revealed Serious Sam: The Third Encounter for PC via Steam. It picks up right where The Second Encounter ended, promises new alien worlds, new and classic guns and co-op, and is in early development with no release date."
 date: 2026-10-21T14:35:00-04:00
 category: industry
+noindex: true
 tags: [serious-sam, croteam, devolver digital, announcement, fps, pc]
 starCitizen: false
 sources:

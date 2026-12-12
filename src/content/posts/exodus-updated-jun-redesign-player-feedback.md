@@ -6,6 +6,7 @@ title: "EXODUS gives male Jun a new face after player feedback, ahead of its Apr
 description: "Archetype Entertainment showed an updated male Jun Aslan for its sci-fi RPG EXODUS in its October community update. He looks younger, with a shorter, sharper face and a new hairstyle. Female Jun's updated look is still to come, and the game launches April 7, 2027 on PS5, Xbox Series X|S and PC."
 date: 2026-10-22T14:45:00-04:00
 category: industry
+noindex: true
 tags: [exodus, archetype entertainment, wizards of the coast, sci-fi, rpg, ps5, xbox, pc]
 starCitizen: false
 sources:

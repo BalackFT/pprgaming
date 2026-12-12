@@ -15,11 +15,11 @@ sources:
   - { name: "RSI Spectrum - 4.10.3 LIVE Feedback: InterSec Defence Solution Missions (Shark-CIG)", url: "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-intersec-defence-solution-mis/9226298" }
   - { name: "RSI Spectrum - 4.10.3 LIVE Feedback: LBCO Skarnov Rifle (Shark-CIG)", url: "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-lbco-skarnov-rifle/9226301" }
   - { name: "Star Citizen on X - Alpha 4.10.3 is live", url: "https://x.com/RobertsSpaceInd/status/2120929030006272121" }
-  - { name: "PPRGaming - 4.10.3 hits Release Candidate on the PTU", url: "https://pprgaming.com/news/star-citizen-4-10-3-ptu-rc1-13160301-release-candidate-iae/" }
+  - { name: "PPRGaming - 4.10.3 hits Release Candidate on the PTU", url: "https://pprgaming.com/star-citizen/current-patch/#notes-13160301" }
 ---
 **It made it.** Alpha 4.10.3 is on the Live servers, one day before the Intergalactic Aerospace Expo opens in New Babbage. Wakapedia-CIG posted the [4.10.3 LIVE release notes](https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-3-live-release-notes/9226201) on Spectrum this morning, and [RSI confirmed it on X](https://x.com/RobertsSpaceInd/status/2120929030006272121) a little after noon ET. Your launcher should show VERSION 4.10.3-LIVE.12650677. Long-term persistence is preserved, and starting aUEC is 20,000.
 
-When we covered [RC1 on the PTU](/news/star-citizen-4-10-3-ptu-rc1-13160301-release-candidate-iae/) on Tuesday, CIG was aiming for Live before IAE but hadn't promised a date. They hit it.
+When we covered [RC1 on the PTU](/star-citizen/current-patch/#notes-13160301) on Tuesday, CIG was aiming for Live before IAE but hadn't promised a date. They hit it.
 
 ## What's new on Live
 

@@ -6,6 +6,7 @@ title: "Fallout Day 2026: Fallout Shelter: The Experiment hits Prime Video Janua
 description: "Prime Video's Fallout reality competition, with a $1 million prize, premieres January 13, 2027. Bethesda also says Fallout 76 has topped 25 million players, with the World Pets update arriving December 1, and a live Fallout Day celebration is planned in Washington, D.C. next year."
 date: 2026-10-23T14:35:00-04:00
 category: industry
+noindex: true
 tags: [fallout, fallout day, fallout shelter, fallout 76, prime video, bethesda]
 starCitizen: false
 sources:

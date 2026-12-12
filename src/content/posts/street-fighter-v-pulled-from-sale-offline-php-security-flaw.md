@@ -6,6 +6,7 @@ title: "Capcom pulls Street Fighter V from sale and keeps its servers offline ov
 description: "Capcom has switched off Street Fighter V's online features on PS4 and Steam and is suspending sales in stages while it fixes security issues tied to the PHP programming language. Offline modes still work, and there's no date for a return."
 date: 2026-10-29T09:04:00-04:00
 category: industry
+noindex: true
 author: "Ron Carter Jr."
 tags: [street fighter v, capcom, security, ps4, steam]
 sources:

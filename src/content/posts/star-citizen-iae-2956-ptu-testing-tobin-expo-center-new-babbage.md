@@ -13,11 +13,11 @@ sources:
   - { name: "RSI Devtracker", url: "https://robertsspaceindustries.com/en/community/devtracker" }
   - { name: "RSI Comm-Link — November 2026 Subscriber Promotions", url: "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions" }
   - { name: "Star Citizen Free Fly — IAE 2956 dates and past expos", url: "https://starcitizenfreefly.com/iae/" }
-  - { name: "PPRGaming — Star Citizen 4.10.3 PTU opens to all backers", url: "https://pprgaming.com/news/star-citizen-alpha-4-10-3-ptu-all-backers-13093654-hangar-overlap-prowler/" }
+  - { name: "PPRGaming — Star Citizen 4.10.3 PTU opens to all backers", url: "https://pprgaming.com/star-citizen/current-patch/#notes-13093654" }
 ---
 **The ship show is on the test server.** On Tuesday morning, Shark-CIG from CIG's Player Experience Team opened a [PTU feedback thread for the Intergalactic Aerospace Expo 2956](https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/ptu-feedback-intergalactic-aerospace-expo-2956) on Spectrum, and it's on the [RSI Devtracker](https://robertsspaceindustries.com/en/community/devtracker) too. The post says the expo is open for testing at the **Tobin Expo Center on New Babbage**, and that CIG is "looking for any major issues" plus general feedback on the hall setup. There's also a feedback survey, which stays open until **November 30**.
 
-That lines up with what RSI hinted at in its [November 2026 Subscriber Promotions Comm-Link](https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions), which says November is "bringing more action with the Intergalactic Aerospace Expo." The PTU itself is the 4.10.3 build that [opened to all backers this week](/news/star-citizen-alpha-4-10-3-ptu-all-backers-13093654-hangar-overlap-prowler/), so anyone with a game package can hop over and walk the halls right now.
+That lines up with what RSI hinted at in its [November 2026 Subscriber Promotions Comm-Link](https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions), which says November is "bringing more action with the Intergalactic Aerospace Expo." The PTU itself is the 4.10.3 build that [opened to all backers this week](/star-citizen/current-patch/#notes-13093654), so anyone with a game package can hop over and walk the halls right now.
 
 ## What's confirmed, and what isn't
 

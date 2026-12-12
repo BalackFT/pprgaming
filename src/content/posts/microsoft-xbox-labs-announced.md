@@ -6,6 +6,7 @@ title: "Microsoft launches Xbox Labs to experiment with ports, remixes and new t
 description: "Xbox CEO Asha Sharma has formed a small team under CTO Scott Van Vliet to turn emerging ideas into things players can try."
 date: 2026-10-15T12:38:18-04:00
 category: industry
+noindex: true
 tags: [xbox, microsoft]
 sources:
   - { name: "GeekWire", url: "https://www.geekwire.com/2026/microsoft-forms-xbox-labs-to-explore-game-remixes-ports-and-other-new-frontiers/" }

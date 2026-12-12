@@ -6,6 +6,7 @@ title: "Phantom Blade Zero reviews are in: 88 on Metacritic, 91 on OpenCritic, a
 description: "Reviews for S-GAME's Kungfupunk action RPG landed ahead of its October 28 launch. Critics rave about the combat, weapon variety and bosses, while the story, invisible walls and some performance dips are the common complaints. Eurogamer is the outlier at 3/5."
 date: 2026-10-26T10:34:00-04:00
 category: releases
+noindex: true
 tags: [phantom-blade-zero, s-game, ps5, pc, action rpg, reviews]
 games: ["phantom-blade-zero"]
 starCitizen: false

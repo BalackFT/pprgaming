@@ -6,6 +6,7 @@ title: "Ghost of Yotei studio Sucker Punch lays off 24, and Boltgun 2's Auroch D
 description: "Two studios coming off well-reviewed games cut staff on the same Monday. Sony's Sucker Punch let 24 people go as it plans its next project, and Bristol's Auroch Digital opened a redundancy consultation covering about 25% of roles, 12 days after Warhammer 40,000: Boltgun 2 launched."
 date: 2026-10-26T19:30:00-04:00
 category: industry
+noindex: true
 tags: [sucker punch, ghost of yotei, sony, playstation, auroch digital, boltgun 2, warhammer, layoffs]
 starCitizen: false
 sources:

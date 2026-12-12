@@ -6,6 +6,7 @@ title: "Nintendo's October Indie World: Witchbrook dates January 28, Celeste co-
 description: "Nintendo's 15-minute Indie World showcase gave Witchbrook a January 28, 2027 release date, revealed City of None from Celeste co-creator Extremely OK Games, and confirmed Slime Rancher 2 for Switch 2 in January, plus Sword of the Sea on Switch 2 tomorrow."
 date: 2026-10-28T10:30:00-04:00
 category: releases
+noindex: true
 tags: [nintendo, indie world, switch 2, witchbrook, city of none, slime rancher 2, sword of the sea]
 sources:
   - { name: "GameSpot — Nintendo Indie World October 2026 Showcase: All the biggest announcements", url: "https://www.gamespot.com/articles/nintendo-indie-world-october-2026-showcase-all-the-biggest-announcements/" }

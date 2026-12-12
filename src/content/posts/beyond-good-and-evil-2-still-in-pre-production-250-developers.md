@@ -6,6 +6,7 @@ title: "Beyond Good & Evil 2 is reportedly still in pre-production, 18 years aft
 description: "French outlet Origami reports at least 250 people at Ubisoft Montpellier are working on Beyond Good & Evil 2, which is now a single-player, story-first game with optional co-op and is heading for an internal milestone that decides whether it enters full production."
 date: 2026-10-23T10:30:00-04:00
 category: industry
+noindex: true
 tags: [beyond good and evil 2, ubisoft, ubisoft montpellier, development, report]
 starCitizen: false
 sources:

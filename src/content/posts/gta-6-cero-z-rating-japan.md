@@ -6,6 +6,7 @@ title: "GTA VI gets Japan's adults-only CERO Z rating, matching GTA V, one month
 description: "Japan's PlayStation Store and Microsoft Store now list Grand Theft Auto VI as CERO Z (18+ only) with Crime and Violence icons. Rockstar hasn't said whether the Japanese version will be edited, as GTA V's was."
 date: 2026-10-18T08:11:00-04:00
 category: industry
+noindex: true
 tags: [gta-6, rockstar, take-two, cero, japan, age-rating]
 starCitizen: false
 sources:

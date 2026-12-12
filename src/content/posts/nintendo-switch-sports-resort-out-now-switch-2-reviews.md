@@ -6,6 +6,7 @@ title: "Nintendo Switch Sports Resort is out now on Switch 2, back on Wuhu Islan
 description: "Nintendo Switch Sports Resort launched October 22 on Switch 2 for $49.99 with 12 sports on Wuhu Island, including skateboarding played in Joy-Con 2 mouse mode. Reviews land around 79 on Metacritic and OpenCritic, a big jump over 2022's Nintendo Switch Sports."
 date: 2026-10-22T10:25:00-04:00
 category: releases
+noindex: true
 tags: [nintendo, switch 2, nintendo-switch-sports-resort, wii sports, launch, reviews]
 sources:
   - { name: "Nintendo Life — Round Up: The Reviews Are In For Nintendo Switch Sports Resort", url: "https://www.nintendolife.com/news/2026/10/round-up-the-reviews-are-in-for-nintendo-switch-sports-resort" }

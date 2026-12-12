@@ -114,10 +114,10 @@ That's all 31 categories on the show's list.
 
 - **Big Walk** won two awards, Games for Impact (presented by Giancarlo Esposito) and Best Multiplayer Game.
 - **Pokémon Pokopia** won two as well, Best Family Game and Best Sim/Strategy Game.
-- **The Witcher 4** was voted Most Anticipated Game, and **The Witcher 3: Wild Hunt** won Best Ongoing Game. We covered the [Witcher 4 "World on the Brink" trailer](https://pprgaming.com/news/witcher-4-world-on-the-brink-cinematic-trailer-the-game-awards-2026/) from the show.
+- **The Witcher 4** was voted Most Anticipated Game, and **The Witcher 3: Wild Hunt** won Best Ongoing Game. We covered the [Witcher 4 "World on the Brink" trailer](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#witcher-4) from the show.
 - **Mina the Hollower** took Best Independent Game, with Josef Fares presenting.
 - **Crimson Desert** won Best Community Support.
-- **Resident Evil** won Best Adaptation. PC Gamer's live blog says Zach Cregger collected it and thanked "all the gamers who showed up for this movie." Capcom also had [new Resident Evil Requiem DLC and Resident Evil Fragments](https://pprgaming.com/news/resident-evil-requiem-echoes-of-spencer-story-dlc-fragments-animation-the-game-awards-2026/) at the show.
+- **Resident Evil** won Best Adaptation. PC Gamer's live blog says Zach Cregger collected it and thanked "all the gamers who showed up for this movie." Capcom also had [new Resident Evil Requiem DLC and Resident Evil Fragments](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#resident-evil-requiem-echoes) at the show.
 - **Marvel's Wolverine** won Innovation in Accessibility, and **iShowSpeed** was named Content Creator of the Year.
 
 ## Two speeches that ended with "Free Palestine"
@@ -127,7 +127,7 @@ That's all 31 categories on the show's list.
 
 ## The rest of the night
 
-The show also had a stack of reveals, and we covered the ones that came in as they landed, including [Injustice 3](https://pprgaming.com/news/injustice-3-reveal-the-game-awards-2026/), [Dawnfire](https://pprgaming.com/news/dawnfire-reveal-the-game-awards-2026/), [Judas](https://pprgaming.com/news/judas-friend-or-foe-trailer-2027-the-game-awards-2026/), [Crossfire](https://pprgaming.com/news/crossfire-xenobot-affliction-trailer-2027-the-game-awards-2026/) and the "final announcement of the night" [Star Wars: Knights of the Old Republic remake](https://pprgaming.com/news/star-wars-kotor-remake-announcement-trailer-the-game-awards-2026/).
+The show also had a stack of reveals, and we covered the ones that came in as they landed, including [Injustice 3](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#injustice-3), [Dawnfire](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#dawnfire), [Judas](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#judas), [Crossfire](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#crossfire) and the "final announcement of the night" [Star Wars: Knights of the Old Republic remake](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#kotor-remake).
 
 ## The PPR take
 

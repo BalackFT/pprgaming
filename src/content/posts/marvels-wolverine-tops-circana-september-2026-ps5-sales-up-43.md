@@ -6,6 +6,7 @@ title: "Marvel's Wolverine was September's best-selling game in the US, and PS5 
 description: "Circana's September 2026 US chart puts Marvel's Wolverine at No. 1 with the best launch month for a Sony-published game since Helldivers 2. Eight of the top 10 were new releases, and total US spending dipped 1% to about $4.8 billion."
 date: 2026-10-23T14:40:00-04:00
 category: industry
+noindex: true
 tags: [marvel's wolverine, insomniac, playstation, circana, sales, ps5]
 starCitizen: false
 sources:

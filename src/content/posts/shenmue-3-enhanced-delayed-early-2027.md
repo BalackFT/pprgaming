@@ -6,6 +6,7 @@ title: "Shenmue III Enhanced slips to early 2027"
 description: "ININ Games has confirmed the upgraded Shenmue III won't make its late-2026 window. The Enhanced edition, coming to PS5, Xbox Series X|S, PC and Switch 2, now targets early 2027 with no exact date yet."
 date: 2026-10-25T19:35:00-04:00
 category: news
+noindex: true
 tags: [shenmue, shenmue iii, ys net, inin games, yu suzuki, delay, ps5, xbox series x, switch 2, pc]
 starCitizen: false
 sources:

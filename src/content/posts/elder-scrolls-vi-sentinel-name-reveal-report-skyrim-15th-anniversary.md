@@ -6,6 +6,7 @@ title: "The Elder Scrolls VI is reportedly called Sentinel, and the name could b
 description: "The Verge's Tom Warren reports that Bethesda is about to officially name the next Elder Scrolls game The Elder Scrolls VI: Sentinel, possibly as soon as November around Skyrim's 15th anniversary. Bethesda hasn't confirmed it."
 date: 2026-10-30T10:31:00-04:00
 category: industry
+noindex: true
 tags: [the elder scrolls vi, bethesda, xbox, rumor]
 games: ["elder-scrolls-vi"]
 sources:

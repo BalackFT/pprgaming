@@ -6,6 +6,7 @@ title: "Phantom Blade Zero's launch trailer is out one week before release, and 
 description: "S-GAME has released the launch trailer for Phantom Blade Zero, its Kungfupunk Wuxia action RPG, ahead of its digital launch on PS5 and PC on October 28 at 7 PM PT (10 PM ET). Pre-loading starts October 26, and Standard, Deluxe and Ultimate physical editions for PS5 arrive in 2027."
 date: 2026-10-22T08:03:00-04:00
 category: releases
+noindex: true
 tags: [phantom-blade-zero, s-game, ps5, pc, action rpg, trailers, release dates]
 games: ["phantom-blade-zero"]
 sources:

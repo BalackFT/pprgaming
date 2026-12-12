@@ -6,6 +6,7 @@ title: "Shigeru Miyamoto becomes the first game creator to receive Japan's Order
 description: "Japan's government named the Mario and Zelda creator, 73, one of eight 2026 recipients of the Order of Culture, the country's top cultural honor. Emperor Naruhito presents it on November 3."
 date: 2026-10-23T19:20:00-04:00
 category: industry
+noindex: true
 tags: [nintendo, shigeru miyamoto, mario, zelda, japan]
 starCitizen: false
 sources:

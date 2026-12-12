@@ -6,6 +6,7 @@ title: "Once Human's free Isles of Abyss ocean expansion is live, with player-bu
 description: "Once Human's biggest free expansion, Isles of Abyss, is out now on PC, PS5, Xbox and mobile. It adds a PvE ocean scenario across five sea regions, ships you build yourself, diving, a new RaidZone ocean map and a Sunken Lord endgame boss."
 date: 2026-10-22T19:20:00-04:00
 category: releases
+noindex: true
 tags: [once human, isles of abyss, netease, starry studio, survival, free update, ps5, xbox, pc]
 starCitizen: false
 sources:

@@ -6,6 +6,7 @@ title: "Mole Mania, Avenging Spirit and Revenge of the 'Gator join Nintendo Swit
 description: "Nintendo is adding three more Game Boy games to its Nintendo Classics library on October 27: Shigeru Miyamoto-produced puzzler Mole Mania, Jaleco's ghost platformer Avenging Spirit and HAL Laboratory's Pinball: Revenge of the 'Gator."
 date: 2026-10-23T08:00:00-04:00
 category: releases
+noindex: true
 tags: [nintendo, nintendo switch online, game boy, retro, mole mania, avenging spirit, hal laboratory, switch 2]
 starCitizen: false
 sources:

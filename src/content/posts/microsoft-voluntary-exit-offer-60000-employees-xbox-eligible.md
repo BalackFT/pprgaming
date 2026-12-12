@@ -6,6 +6,7 @@ title: "Microsoft offers buyouts to about 60,000 employees, and Xbox staff are a
 description: "Microsoft's new Voluntary Exit Offer is open to roughly a quarter of its workforce in the US, Canada, the UK and India. Xbox teams are reportedly taking part, decisions are due in early December, and anyone who accepts leaves on December 31."
 date: 2026-10-27T10:35:00-04:00
 category: industry
+noindex: true
 tags: [microsoft, xbox, layoffs, buyouts, industry]
 starCitizen: false
 sources:

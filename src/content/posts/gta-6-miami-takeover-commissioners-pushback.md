@@ -6,6 +6,7 @@ title: "GTA VI's Miami takeover hits blimps and beaches, but some county commiss
 description: "Rockstar's real-world marketing for GTA VI now includes a Vice City blimp, themed cars and branded beach chairs around Miami, as Miami-Dade commissioners argue over the county's promotion deal. The game launches November 19."
 date: 2026-10-17T07:55:00-04:00
 category: industry
+noindex: true
 tags: [gta-6, rockstar, take-two, marketing, miami]
 starCitizen: false
 sources:

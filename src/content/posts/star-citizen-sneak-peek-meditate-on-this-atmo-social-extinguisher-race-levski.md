@@ -6,6 +6,7 @@ title: "Star Citizen's weekly Sneak Peek says \"Meditate on this, I will,\" and 
 description: "CIG's Friday newsletter closed on a mysterious glowing device with a Yoda-style caption, and invited players to the ATMO Social: a fire extinguisher propulsion race on an unreleased track at Levski, Nyx, on Saturday, November 14 at 19:00 UTC."
 date: 2026-10-25T07:52:00-04:00
 category: star-citizen
+noindex: true
 tags: [star-citizen, sneak peek, newsletter, atmo esports, levski, nyx, community event, day of the vara]
 starCitizen: true
 sources:
@@ -31,6 +32,6 @@ The same newsletter has a more concrete invite. ATMO esports is hosting an "in-g
 - **Wallpapers:** Mordvinov's [Constellation Mk V Centaurus gallery](https://robertsspaceindustries.com/community-hub/post/constellation-mk-v-centaurus-gallery-YTpBMeXQLd89r) is up on the Community Hub.
 - **Recaps** of the Roadmap Update, the latest 10 From the Community and the Squadron 42 wishlist push on RSI and Steam.
 
-**What's next:** [Open Hangar](https://openhangar.space/news) lists This Week in Star Citizen for Monday, and Alpha 4.10.3 is still on the Wave 1 PTU with the [Vanduul Incursion missions](/news/star-citizen-alpha-4-10-3-ptu-wave-1-vanduul-incursion-skarnov-rifle/).
+**What's next:** [Open Hangar](https://openhangar.space/news) lists This Week in Star Citizen for Monday, and Alpha 4.10.3 is still on the Wave 1 PTU with the [Vanduul Incursion missions](/star-citizen/current-patch/#notes-4103-wave-1).
 
 **PPR take:** A glowing blue mystery box and a race where your only engine is a fire extinguisher. Peak Star Citizen weekend. Our money says the device is something you'll want sitting in your hangar.

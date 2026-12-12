@@ -6,6 +6,7 @@ title: "Escape From Playtime is out in Steam Early Access, and a Poppy Playtime 
 description: "Mob Entertainment's 1-8 player co-op horror spin-off Escape From Playtime launched in Steam Early Access for $9.99 ($8.99 at launch). A new teaser on Mob's YouTube channel, which fans say is for Poppy Playtime Chapter 6, points to 2027."
 date: 2026-10-21T19:32:00-04:00
 category: industry
+noindex: true
 tags: [poppy playtime, escape from playtime, mob entertainment, horror, co-op, early access, pc]
 starCitizen: false
 sources:

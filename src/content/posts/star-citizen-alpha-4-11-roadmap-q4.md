@@ -26,7 +26,7 @@ Then there's Nyx. **Nyx I** is a coreless planet that Genesis Terraforming has t
 
 ## Also on the card list
 
-The column also lists the Heavy Combat Armor "Monolith," the Kastak Arms "Verdict" LMG and "Hellion" pistol, the ASD "Model-K2" DMR, the LBCO "Skarnov" DMR, a Wikelo Tiburon reward, and **Item Recovery: Ship Loadout Improvements**, which covers timed claims, optional expedite fees and freight elevator item claims. Since this story went up, CIG has said that recovery card needs more time and that 4.11 will refresh the freight elevator claim UI instead ([our story](/news/star-citizen-alpha-4-11-freight-elevator-claims-nvidia-621-vulkan-fix/)), and the Skarnov has already turned up for testing in the [4.10.3 PTU](/news/star-citizen-alpha-4-10-3-ptu-all-waves-13055118-vanduul-skarnov/).
+The column also lists the Heavy Combat Armor "Monolith," the Kastak Arms "Verdict" LMG and "Hellion" pistol, the ASD "Model-K2" DMR, the LBCO "Skarnov" DMR, a Wikelo Tiburon reward, and **Item Recovery: Ship Loadout Improvements**, which covers timed claims, optional expedite fees and freight elevator item claims. Since this story went up, CIG has said that recovery card needs more time and that 4.11 will refresh the freight elevator claim UI instead ([our story](/news/star-citizen-alpha-4-11-freight-elevator-claims-nvidia-621-vulkan-fix/)), and the Skarnov has already turned up for testing in the [4.10.3 PTU](/star-citizen/current-patch/#notes-13055118).
 
 > **Speculative:** community trackers ([Star Citizen Public Advisory](https://www.sc-advisory.space/)) expect 4.11 around **November, alongside IAE**. That's community expectation, not an official CIG date.
 

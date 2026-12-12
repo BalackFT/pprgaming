@@ -6,6 +6,7 @@ title: "Katana Zero's long-promised DLC is still coming, and it's now \"the size
 description: "Askiisoft's Justin Stander says the Katana Zero DLC has grown into something the size of a sequel, with over 30 new songs. There's still no release date, and no word on whether it's still free."
 date: 2026-10-25T10:50:00-04:00
 category: releases
+noindex: true
 tags: [katana zero, askiisoft, devolver digital, dlc, indie, action]
 starCitizen: false
 sources:

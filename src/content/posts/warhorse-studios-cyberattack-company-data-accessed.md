@@ -6,6 +6,7 @@ title: "Kingdom Come studio Warhorse confirms a cyberattack, and says company da
 description: "Warhorse Studios, the Prague developer behind Kingdom Come: Deliverance and an upcoming Lord of the Rings RPG, says attackers got into its systems and company data. CEO Martin Frývaldský called it a serious incident, and the studio hasn't said what was taken."
 date: 2026-10-28T08:06:00-04:00
 category: industry
+noindex: true
 tags: [warhorse studios, kingdom come deliverance, lord of the rings, cyberattack, security]
 sources:
   - { name: "GamesRadar+ — Kingdom Come: Deliverance 2 studio hit by cyberattack", url: "https://www.gamesradar.com/games/action-rpg/kingdom-come-deliverance-2-studio-hit-by-cyberattack-ceo-confirms-this-is-a-serious-incident-for-warhorse-studios-and-everyone-affected/" }

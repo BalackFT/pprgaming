@@ -6,6 +6,7 @@ title: "Xbox Cloud Gaming without Game Pass: pay-as-you-go packs start at $3.99 
 description: "Xbox Insiders without Game Pass can now buy Cloud Playtime packs of 10, 25 or 50 hours to stream games they own. The hours never expire, and a wider rollout is planned for November."
 date: 2026-10-23T19:25:00-04:00
 category: industry
+noindex: true
 tags: [xbox, xbox cloud gaming, game pass, microsoft, streaming]
 starCitizen: false
 sources:

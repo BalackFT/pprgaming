@@ -8,6 +8,11 @@ import { execSync } from 'node:child_process';
 const SITE_URL = 'https://pprgaming.com';
 const POSTS_DIR = 'src/content/posts';
 const SHOTS_DIR = 'src/content/shots';
+// Merged-away stories: old URL -> new URL (with anchor). Astro writes a static redirect page for each (GitHub Pages can't send a real 301).
+const REDIRECTS = JSON.parse(fs.readFileSync('src/data/redirects.json', 'utf8'));
+const REDIRECT_PATHS = new Set(Object.keys(REDIRECTS));
+// Posts with 'noindex: true' in frontmatter: robots noindex in the template, and left out of the sitemap here.
+const noindexSlugs = new Set();
 
 const frontmatter = (file) => (fs.readFileSync(file, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/) || [, ''])[1];
 const field = (fm, key) => { const m = fm.match(new RegExp(`^${key}:\\s*["']?([^"'\\n#]+?)["']?\\s*$`, 'm')); return m ? m[1].trim() : null; };
@@ -23,6 +28,7 @@ const screenDates = [];
 const modDates = [];
 for (const f of fs.readdirSync(POSTS_DIR).filter((f) => /\.mdx?$/.test(f))) {
   const fm = frontmatter(path.join(POSTS_DIR, f));
+  if (/^noindex:\s*true/m.test(fm)) noindexSlugs.add(f.replace(/\.mdx?$/, ''));
   if (/^draft:\s*true/m.test(fm)) continue;
   const date = toDate(field(fm, 'updatedDate')) || toDate(field(fm, 'pubDate')) || toDate(field(fm, 'date'));
   if (date && (gtaTags.test(fm) || /^title:.*\b(gta\s?(6|vi)|grand theft auto\s?(6|vi))\b/im.test(fm))) gtaDates.push(date);
@@ -54,7 +60,7 @@ function lastmodFor(url) {
   const p = new URL(url).pathname;
   let m;
   if ((m = p.match(/^\/news\/([^/]+)\/$/))) return posts.get(m[1])?.date ?? null;
-  if (p === '/') return newest([newestPost, newestShot]);
+  if (p === '/') return newestPost;
   if (p === '/news/') return newestPost;
   if (p === '/games/') return newest(allGameDates);
   if ((m = p.match(/^\/games\/([^/]+)\/$/))) return newest(gameDates.get(m[1]) ?? []);
@@ -71,8 +77,14 @@ function lastmodFor(url) {
 
 export default defineConfig({
   site: SITE_URL,
+  redirects: REDIRECTS,
   integrations: [sitemap({
-    filter: (page) => !page.endsWith('/search/'),
+    filter: (page) => {
+      const p = new URL(page).pathname;
+      if (p === '/search/' || p === '/screenshots/' || REDIRECT_PATHS.has(p)) return false;
+      const m = p.match(/^\/news\/([^/]+)\/$/);
+      return !(m && noindexSlugs.has(m[1]));
+    },
     serialize(item) {
       const d = lastmodFor(item.url);
       if (d) item.lastmod = d.toISOString(); else delete item.lastmod;

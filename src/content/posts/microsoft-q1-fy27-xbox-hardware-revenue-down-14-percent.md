@@ -6,6 +6,7 @@ title: "Xbox hardware revenue fell 14% last quarter, and Game Pass and third-par
 description: "Microsoft's first-quarter results show Xbox revenue of $5.38 billion, down 2% year over year. Hardware was down 14%, content and services down 2%, and Microsoft expects hardware to fall again this quarter while content and services grows."
 date: 2026-10-29T08:02:00-04:00
 category: industry
+noindex: true
 tags: [xbox, microsoft, earnings, game pass, hardware]
 sources:
   - { name: "Microsoft — FY27 Q1 earnings press release", url: "https://www.microsoft.com/en-us/investor/earnings/FY-2027-Q1/press-release-webcast" }

@@ -6,6 +6,7 @@ title: "Netflix is developing a live-action PUBG series, with Donald Glover dire
 description: "Krafton and Netflix are developing a live-action PUBG: Battlegrounds series. Donald Glover will direct, write, executive produce and star, with his brother Stephen Glover writing and executive producing. No plot or release date has been shared."
 date: 2026-10-30T08:01:00-04:00
 category: industry
+noindex: true
 tags: [pubg, krafton, netflix, donald glover, adaptation, tv]
 sources:
   - { name: "Variety — 'PUBG' Live-Action Series From Donald Glover, Stephen Glover in Development at Netflix", url: "https://variety.com/2026/tv/news/pubg-live-action-show-netflix-donald-glover-stephen-glover-1236934277/" }

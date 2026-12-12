@@ -1,5 +1,5 @@
 {
-  "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md.",
+  "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes.",
   "checked": "2026-12-12",
   "status": {
     "live": {
@@ -18,7 +18,12 @@
       "audience": "All Backers",
       "summary": "Testing focus lists a special referral reward vehicle for players with the referral rank and a new Hockrow faction board mission, Tools stolen from Teach's, with a redacted reward; Glacosite and Feynmaline now appear on the Nyx I surface for ground vehicle mining, and the anti-cheat library was rolled back after some clients quit with error 30033.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-20",
-      "story": "star-citizen-alpha-5-0-ptu-13405004-referral-reward-vehicle-hockrow-mission-performance"
+      "story": null,
+      "notes": [
+        "The testing focus lists a special referral reward vehicle and a new Hockrow faction board mission, Tools stolen from Teach's, with a redacted reward.",
+        "Glacosite and Feynmaline now sit on the Nyx I surface for ground vehicle mining.",
+        "CIG rolled back the anti-cheat library after some clients quit with error 30033."
+      ]
     },
     {
       "build": "13392454",
@@ -26,7 +31,12 @@
       "audience": "All Backers",
       "summary": "Anvil Auxilia ground vehicle added for the top 50% of 5.0 PTU players by play time, water simulation reworked so waves and foam follow movement and ground vehicle wheels, and bricked items can now be deleted from inventory and freight elevator kiosks.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-9",
-      "story": null
+      "story": null,
+      "notes": [
+        "The Anvil Auxilia and Greycat MFC are in the build for the top 50% of 5.0 PTU players by play time.",
+        "Water now throws waves and foam from moving vehicles.",
+        "Bricked items can be deleted from inventory and freight elevator kiosks."
+      ]
     },
     {
       "build": "13381898",
@@ -34,7 +44,12 @@
       "audience": "All Backers",
       "summary": "Reputation multipliers set to 2x and claim timers set to 4x faster for testing, landing pad lighting reworked at Starchitect sites, notice board capacity raised to 40 so campsite contracts appear, and blueprint rewards removed from some Eckhart and Northrock contracts.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-19",
-      "story": "star-citizen-alpha-5-0-ptu-13381898-campsite-contracts-faction-reputation-munition-caches"
+      "story": null,
+      "notes": [
+        "The notice board now holds 40 entries so campsite contracts stop going missing.",
+        "Covalex and Ling career contracts get a potential fix for reputation paid into the wrong scope.",
+        "Munition cache explosions rebalanced, and testing runs 2x reputation with claim timers 4x faster."
+      ]
     },
     {
       "build": "13371922",
@@ -42,7 +57,12 @@
       "audience": "All Backers",
       "summary": "Arena Commander spawn screen reworked, Starchitect tint and detail pass with a potential fix for missing armistice zones inside buildings, Shubin mining contract quantities greatly reduced, and Nyx I surface temperature that no longer counts the day and night swing twice.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-8",
-      "story": "star-citizen-alpha-5-0-ptu-13371922-arena-commander-spawn-rework-nyx-temperature-fix-starchitect-armistice"
+      "story": null,
+      "notes": [
+        "Arena Commander's spawn screen and loadout presets reworked.",
+        "Nyx I stops counting its day and night temperature swing twice.",
+        "Starchitect building interiors should get their armistice zones back, and Shubin mining contracts ask for a lot less ore."
+      ]
     },
     {
       "build": "13359551",
@@ -50,7 +70,12 @@
       "audience": "All Backers",
       "summary": "Enemy AI accuracy set per experience tier, Drake Golem mining modules fixed, Nyx I performance and texture memory pass. CIG says not to spawn at Checkmate or around Pyro.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-16",
-      "story": "star-citizen-alpha-5-0-ptu-13359551-ai-accuracy-tiers-golem-mining-modules-nyx-performance"
+      "story": null,
+      "notes": [
+        "Enemy AI accuracy now scales by experience tier.",
+        "The Drake Golem can equip mining modules again.",
+        "Nyx I gets a performance and memory pass, and CIG warns testers not to spawn at Checkmate or around Pyro."
+      ]
     },
     {
       "build": "13350365",
@@ -58,7 +83,12 @@
       "audience": "All Backers",
       "summary": "Nyx I creature herds by biome, ground vehicle mineables back on the surface, respawn-with-no-gear fix.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes15",
-      "story": "star-citizen-alpha-5-0-ptu-13350365-nyx-creature-herds-ground-mining-respawn-loadout-fix"
+      "story": null,
+      "notes": [
+        "Nyx I creature herds are set per biome.",
+        "Targets missing Glacosite and Feynmaline ground vehicle mineables, and another rain, snow and lightning pass.",
+        "Goes after players respawning with no equipment, and small hauling contracts that asked for a 32 SCU ship."
+      ]
     },
     {
       "build": "13340069",
@@ -66,7 +96,12 @@
       "audience": "All Backers",
       "summary": "Starchitect loot pass, more contract blueprint rewards, Area18 traffic audio, crew-wide quantum abort fix.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-7",
-      "story": "star-citizen-alpha-5-0-ptu-13340069-loot-pass-contract-blueprints-area18-traffic-qt-fix"
+      "story": null,
+      "notes": [
+        "Loot at Starchitect locations reworked, with more contract blueprint rewards.",
+        "Genesis fog and rain lighting cleaned up, and Area18 gets background traffic audio.",
+        "Targets quantum travel aborting for a whole crew."
+      ]
     },
     {
       "build": "13329268",
@@ -74,7 +109,12 @@
       "audience": "All Backers",
       "summary": "Starmap zoom into Nyx I, forests that hold up at distance, lost hangar and quantum dropout fixes.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes13",
-      "story": "star-citizen-alpha-5-0-ptu-13329268-starmap-zoom-nyx-forests-hangar-quantum-fixes"
+      "story": null,
+      "notes": [
+        "Starmap zoom slows down and planet sizes are fixed so Nyx I locations are readable.",
+        "Distant Genesis vegetation matches the close-up trees.",
+        "Targets lost primary-residence hangars and repeated quantum dropouts, and trims memory use."
+      ]
     },
     {
       "build": "13320575",
@@ -82,7 +122,12 @@
       "audience": "All Backers",
       "summary": "Faction tints for Starchitect sites, ground mining that stops shattering rocks, no more biome swapping on Nyx I.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes11",
-      "story": "star-citizen-alpha-5-0-ptu-13320575-starchitect-tints-mining-courier-contracts-nyx-biomes"
+      "story": null,
+      "notes": [
+        "Starchitect locations are tinted by faction.",
+        "Ground mining rocks no longer shatter instantly, and courier objectives show before you accept.",
+        "Nyx I biome tiles stop swapping mid-bake, plus a batch of crash fixes."
+      ]
     },
     {
       "build": "13284307",
@@ -90,7 +135,12 @@
       "audience": "All Backers",
       "summary": "PTU opens to all backers. Guild rank names, Starchitect and Genesis weather lighting, Arena Commander armor fix.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6-1",
-      "story": "star-citizen-alpha-5-0-ptu-all-backers-13284307-guild-ranks-nyx-lighting-arena-commander-armor"
+      "story": null,
+      "notes": [
+        "The 5.0 PTU opens to all backers on the US PTU channel.",
+        "Guild reputation pages filled in, faster Starchitect rendering and better Genesis weather lighting.",
+        "Arena Commander armor and quantum route resets fixed."
+      ]
     },
     {
       "build": "13273298",
@@ -98,7 +148,12 @@
       "audience": "Wave 3 testers",
       "summary": "Starchitect lighting and fog pass, Nyx biome audio fix, 3D weapon customization in VR.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-6",
-      "story": "star-citizen-alpha-5-0-ptu-13273298-starchitect-lighting-biome-audio-vr-weapon-customization"
+      "story": null,
+      "notes": [
+        "Starchitect interiors get a broad lighting and fog pass.",
+        "A biome audio bug that stacked ambience while you stood still is fixed, and Levski gets quieter.",
+        "VR players get a rebuilt 3D weapon customization interface."
+      ]
     },
     {
       "build": "13260598",
@@ -106,7 +161,12 @@
       "audience": "Wave 3 testers",
       "summary": "Ship armor on the engineering MFD, wet terrain reflections, Very Hard and Super bounties return.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-5",
-      "story": "star-citizen-alpha-5-0-ptu-13260598-ship-armor-mfd-wet-terrain-bounty-contracts"
+      "story": null,
+      "notes": [
+        "Ship armor values line up with the TTK balance work and show on the engineering MFD.",
+        "Wet terrain and rain reflections reworked.",
+        "Very Hard and Super bounties should show up again."
+      ]
     },
     {
       "build": "13248297",
@@ -114,7 +174,12 @@
       "audience": "Wave 3 testers",
       "summary": "Lightning follows cloud cover, new Nyx I settlements, rain audible inside ships, VOIP fix.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-4",
-      "story": "star-citizen-alpha-5-0-ptu-13248297-lightning-rework-nyx-settlements-rain-audio-voip"
+      "story": null,
+      "notes": [
+        "Lightning now follows real cloud cover.",
+        "Nyx I gets extraction hubs and medium settlements.",
+        "Rain is audible inside ships, and voice chat stops cutting off your last words."
+      ]
     },
     {
       "build": "13238477",
@@ -122,7 +187,12 @@
       "audience": "Wave 3 testers",
       "summary": "Rebuilt freight elevators at Starchitect pads, loot tuning, planet scatter stops snagging ships.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-3",
-      "story": "star-citizen-alpha-5-0-ptu-13238477-freight-elevators-loot-scatter-collision"
+      "story": null,
+      "notes": [
+        "Freight elevators at Starchitect landing pads rebuilt.",
+        "Loot boxes now favor rifle, LMG and SMG ammo.",
+        "Small planet scatter stops catching ships and gravlev bikes."
+      ]
     },
     {
       "build": "13228337",
@@ -146,7 +216,12 @@
       "audience": "Wave 1 testers",
       "summary": "Inventory volume rework (armor and magazines), VR theater mode rebuild, guild reputation setup on Nyx I.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1",
-      "story": "star-citizen-alpha-5-0-ptu-13201184-inventory-overhaul-vr-theater-mode"
+      "story": null,
+      "notes": [
+        "Inventory volume reworked so armor, clothing and magazines take up sensible space.",
+        "VR theater mode rebuilt with a curved screen and a 3D option.",
+        "Reputation setup finished across Nyx I's guilds."
+      ]
     },
     {
       "build": "13189690",
@@ -154,7 +229,11 @@
       "audience": "Wave 1 testers",
       "summary": "Time-to-kill ship balance pass and the missile lock interface update.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes",
-      "story": "star-citizen-alpha-5-0-ptu-13189690-ttk-balance-missile-lock-squadron-42"
+      "story": null,
+      "notes": [
+        "A weekend-only time-to-kill balance test: armor up 15%, size 4 and 5 ballistics down, laser beams and turrets scaled up.",
+        "The missile lock interface built for Squadron 42 replaces the old one."
+      ]
     },
     {
       "build": "13119881",
@@ -162,7 +241,11 @@
       "audience": "Wave 1 testers",
       "summary": "First 5.0 PTU: Nyx I environment pass, new guild halls with mission boards, more contract work.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec",
-      "story": "star-citizen-alpha-5-0-ptu-13119881-nyx-guild-halls-mission-boards"
+      "story": null,
+      "notes": [
+        "Nyx I gets Guild Halls with mission boards.",
+        "A broad environment and weather pass on Nyx I, plus more contracts on the boards, all on Genesis tech."
+      ]
     },
     {
       "build": "13416434",
@@ -170,7 +253,98 @@
       "audience": "All Backers",
       "summary": "Ship missile and torpedo damage increased by about 145%, the ground vehicle tire model gives more consistent grip with a lower peak, the MISC Raptor and Pelican got many fixes including working MFD screens and headlights, and partially completed contracts now award reputation in proportion to what was delivered.",
       "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-1",
-      "story": "star-citizen-alpha-5-0-ptu-13416434-missile-torpedo-damage-raptor-pelican-fixes-tire-grip"
+      "story": null,
+      "notes": [
+        "Ship missile and torpedo damage goes up about 145%.",
+        "The referral reward vehicle now has a name, the MISC Raptor. The Raptor and the Pelican both get a long list of fixes.",
+        "Ground vehicles get a new tire model, and partial contracts now pay reputation for what you delivered."
+      ]
+    }
+  ],
+  "ptu4103": [
+    {
+      "id": "4103-wave-1",
+      "build": null,
+      "covered": "2026-10-24T07:52:00-04:00",
+      "label": "Alpha 4.10.3 PTU opens, Wave 1",
+      "notes": [
+        "Intersec Defence Solutions offers a six-contract Vanduul Incursion line in deep space around Nyx, with blueprint rewards.",
+        "Lightning Bolt Co. adds the Skarnov, a fully automatic energy DMR whose shots chain electricity between targets."
+      ]
+    },
+    {
+      "id": "13032516",
+      "build": "13032516",
+      "covered": "2026-10-28T20:38:00-04:00",
+      "label": "Alpha 4.10.3 PTU, Wave 1",
+      "notes": [
+        "Nastier Vanduul Mauler weapons, Nyx combat music and no more 4GB Vulkan cache cap.",
+        "Designer notes: the Skarnov's damage goes from 27 to 30, with longer chain lightning and a recoil pass."
+      ]
+    },
+    {
+      "id": "13055118",
+      "build": "13055118",
+      "covered": "2026-10-30T19:33:00-04:00",
+      "label": "Alpha 4.10.3 PTU, All Waves",
+      "notes": [
+        "Quantum travel to Shattered Blade Raid locations, blueprint rewards that pay out, and a full AI pass on the incursion sites.",
+        "A much lighter Skarnov that finally has firing audio.",
+        "Fixes for the Collector contract and stuck shop purchases."
+      ]
+    },
+    {
+      "id": "13093654",
+      "build": "13093654",
+      "covered": "2026-11-03T16:44:00-05:00",
+      "label": "Alpha 4.10.3 PTU, All Backers",
+      "notes": [
+        "A dedicated cargo bay door interaction on the Prowler Utility, and more work on personal hangars overlapping.",
+        "Skarnov ammo in loot.",
+        "Potential fixes for law enforcement contracts, Vanduul Incursion placeholders and two client crashes."
+      ]
+    },
+    {
+      "id": "13107423",
+      "build": "13107423",
+      "covered": "2026-11-05T12:40:00-05:00",
+      "label": "Alpha 4.10.3 PTU",
+      "notes": [
+        "Internal buffers grow on six salvage ships, with the Moth going from 64 to 240 SCU.",
+        "The Centaurus trades armor deflection for more hull health, and the Polaris is toughened.",
+        "Three ships move to size 3 radars, and a tractor beam multitool joins every player's default loadout."
+      ]
+    },
+    {
+      "id": "13132336",
+      "build": "13132336",
+      "covered": "2026-11-07T07:31:00-05:00",
+      "label": "Alpha 4.10.3 PTU, All Waves",
+      "notes": [
+        "Ground vehicles and powersuits can be recovered through insurance.",
+        "Vanduul Incursion contracts can reward a Skarnov magazine blueprint.",
+        "The Basher and the Gatac Tyilui hit more shops."
+      ]
+    },
+    {
+      "id": "13145606",
+      "build": "13145606",
+      "covered": "2026-11-10T07:50:00-05:00",
+      "label": "Alpha 4.10.3 PTU, All Waves",
+      "notes": [
+        "A small performance and polish build for IAE 2956 and Vanduul Incursion, with three potential fixes.",
+        "This Week in Star Citizen said the team was targeting a Live release before IAE opened on November 13."
+      ]
+    },
+    {
+      "id": "13160301",
+      "build": "13160301",
+      "covered": "2026-11-11T12:38:00-05:00",
+      "label": "Alpha 4.10.3 PTU RC1, All Waves",
+      "notes": [
+        "A final performance and logging pass with eight potential fixes.",
+        "They include stuck hangar platforms, Levski hangars with no elevator, Battaglia salvage contracts and the Drake Golem's missing Quantanium alarm."
+      ]
     }
   ]
 }

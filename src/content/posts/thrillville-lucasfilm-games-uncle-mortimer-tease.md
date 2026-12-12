@@ -6,6 +6,7 @@ title: "Lucasfilm Games teases a Thrillville return: \"Uncle Mortimer called\""
 description: "Lucasfilm Games posted Thrillville key art on X with the line \"Uncle Mortimer called. Thrillville needs you.\" Nothing is announced yet, but it's the first official sign of life for the 2006 theme park sim in nearly two decades."
 date: 2026-10-24T10:30:00-04:00
 category: industry
+noindex: true
 tags: [thrillville, lucasfilm games, frontier developments, theme park, tease]
 starCitizen: false
 sources:

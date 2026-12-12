@@ -33,6 +33,6 @@ sources:
 - Ships inside a protected pledge can still be upgraded with CCUs.
 - **CIG won't send a reminder.** The FAQ is explicit about that, so this is your reminder.
 
-**One more deadline: Twitch Drops end tomorrow.** RSI Discovery Month's [Twitch Drops](https://robertsspaceindustries.com/comm-link/transmission/21341-Twitch-Drops-RSI-Discovery-Month) wrap up on **October 27**, according to the [Open Hangar calendar](https://openhangar.space/news). Watch four hours total of any Drops-enabled Star Citizen stream and you get the free **Phoenix Insignia Display**, the glowing hangar hologram pictured above. Also on today's calendar is This Week in Star Citizen, and Alpha 4.10.3 is still on the [Wave 1 PTU](/news/star-citizen-alpha-4-10-3-ptu-wave-1-vanduul-incursion-skarnov-rifle/).
+**One more deadline: Twitch Drops end tomorrow.** RSI Discovery Month's [Twitch Drops](https://robertsspaceindustries.com/comm-link/transmission/21341-Twitch-Drops-RSI-Discovery-Month) wrap up on **October 27**, according to the [Open Hangar calendar](https://openhangar.space/news). Watch four hours total of any Drops-enabled Star Citizen stream and you get the free **Phoenix Insignia Display**, the glowing hangar hologram pictured above. Also on today's calendar is This Week in Star Citizen, and Alpha 4.10.3 is still on the [Wave 1 PTU](/star-citizen/current-patch/#notes-4103-wave-1).
 
 **PPR take:** It's not glamorous, but it's the one Star Citizen task this week that can't be undone. Spend sixty seconds in your hangar before Sunday, then go farm that Phoenix hologram.

@@ -6,6 +6,7 @@ title: "Congressman Ritchie Torres pitches a bill to make sure you own the games
 description: "The Power To The Players Act would have the FTC turn digital game licenses into real ownership and require offline modes before servers shut down. It hasn't been formally introduced yet."
 date: 2026-10-15T19:26:37-04:00
 category: industry
+noindex: true
 tags: [game-ownership, legislation, ftc, nba-2k25, digital-games]
 starCitizen: false
 sources:

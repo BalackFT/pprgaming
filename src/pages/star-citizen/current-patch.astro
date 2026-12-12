@@ -10,8 +10,8 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-11T17:45:00-05:00';
-const UPDATED_TEXT = 'Dec 11, 2026';
+const UPDATED = '2026-12-12T10:25:00-05:00';
+const UPDATED_TEXT = 'Dec 12, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
@@ -22,6 +22,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 12, 2026', 'Build notes added for 18 Alpha 5.0 PTU builds, plus a short log of the 8 Alpha 4.10.3 PTU builds. They replace the separate per-build stories.'],
   ['Dec 11, 2026', 'PTU build 13416434 (Dec 11) added. Live unchanged at 4.10.3.'],
   ['Dec 10, 2026', 'PTU build 13405004 (Dec 10) added. Live unchanged at 4.10.3.'],
   ['Dec 9, 2026', 'PTU build 13392454 (Dec 9) added. Live unchanged at 4.10.3.'],
@@ -59,7 +60,7 @@ const src = [
   <p class="guide-meta">By <a href="/about/">Editor in Chief - Ron Carter Jr.</a> · <b>Last updated {UPDATED_TEXT}</b> · One page, updated with every build</p>
 </Fragment>
 
-<p>"What's in the current patch?" never goes away, and with 5.0 on the PTU the answer moves almost every day. So this is the one page I keep current: every Alpha 5.0 PTU build, newest first, with RSI's own patch notes linked and our story where we wrote one. Same link, new builds. Everything here comes from RSI's Spectrum patch notes, status page and Release View. Starting out? The <a href="/star-citizen/beginners-guide/">beginner's guide</a> covers your first hours.</p>
+<p>"What's in the current patch?" never goes away, and with 5.0 on the PTU the answer moves almost every day. So this is the one page I keep current: every Alpha 5.0 PTU build, newest first, with RSI's own patch notes linked and short build notes of our own. Same link, new builds. Everything here comes from RSI's Spectrum patch notes, status page and Release View. Starting out? The <a href="/star-citizen/beginners-guide/">beginner's guide</a> covers your first hours.</p>
 
 <table class="guide-tbl"><thead><tr><th>Status</th><th>Version</th><th>Details</th></tr></thead><tbody>
 {glance.map(([a, b, c]) => <tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>)}
@@ -70,9 +71,27 @@ const src = [
 <h2 id="builds">Alpha 5.0 PTU patch notes by build</h2>
 <p>{builds.length} builds so far, newest first. The date is when CIG posted the notes on Spectrum. "Wave 1" and "Wave 3" were limited tester groups. "All Backers" means anyone with PTU access. Every build ran on the US-only PTU channel.</p>
 <table class="guide-tbl"><thead><tr><th>Build</th><th>Posted (ET)</th><th>Who could test</th><th>What changed</th><th>Links</th></tr></thead><tbody>
-{builds.map(b => <tr id={`build-${b.build}`}><td><b>{b.build}</b></td><td>{dayET(b.published)}</td><td>{b.audience.replace(' testers', '')}</td><td>{b.summary}</td><td><a href={b.spectrum} rel="noopener" target="_blank">RSI notes</a>{b.story ? <> · <a href={`/news/${b.story}/`}>Our story</a></> : ''}</td></tr>)}
+{builds.map(b => <tr id={`build-${b.build}`}><td><b>{b.build}</b></td><td>{dayET(b.published)}</td><td>{b.audience.replace(' testers', '')}</td><td>{b.summary}</td><td><a href={b.spectrum} rel="noopener" target="_blank">RSI notes</a>{b.notes ? <> · <a href={'#notes-' + b.build}>Build notes</a></> : ''}{b.story ? <> · <a href={`/news/${b.story}/`}>Our story</a></> : ''}</td></tr>)}
 </tbody></table>
-<p class="small">This follows the patch notes threads CIG has posted on Spectrum. If CIG pushes a build without a thread, it won't show here. Where a row has no "Our story" link, we haven't written one for that build.</p>
+<p class="small">This follows the patch notes threads CIG has posted on Spectrum. If CIG pushes a build without a thread, it won't show here. Where a row has no "Build notes" link, we haven't written notes for that build.</p>
+</div>
+
+<div class="ver">
+<h2 id="build-notes">Build notes: Alpha 5.0 PTU</h2>
+<p>A short list of what each build changed, newest first, for the builds we wrote up. The date is when CIG posted the notes on Spectrum, and the table above links to RSI's full notes for every build.</p>
+{builds.filter(b => b.notes).map(b => <>
+<h3 id={'notes-' + b.build}>Build {b.build} <small>{dayET(b.published)} · {b.audience}</small></h3>
+<ul>{b.notes.map(n => <li>{n}</li>)}</ul>
+</>)}
+</div>
+
+<div class="ver">
+<h2 id="ptu-4-10-3">Build notes: Alpha 4.10.3 PTU</h2>
+<p>The Alpha 4.10.3 PTU ran from late October to mid-November before it went Live on November 12. Dates here are when we covered each build.</p>
+{(tracker.ptu4103 || []).slice().sort((a, b) => Date.parse(b.covered) - Date.parse(a.covered)).map(b => <>
+<h3 id={'notes-' + b.id}>{b.build ? 'Build ' + b.build : 'Wave 1 opening build'} <small>{dayET(b.covered)} · {b.label}</small></h3>
+<ul>{b.notes.map(n => <li>{n}</li>)}</ul>
+</>)}
 </div>
 
 <div class="ver">
@@ -106,7 +125,7 @@ const src = [
   <li><b>Nov 19:</b> Client hotfix 13220821, with fixes for the top three client crashes, including the number one Vulkan crash. The hotfix channel is closed as of RSI's latest update.</li>
   <li><b>Nov 16:</b> Server (DGS) build 13165946 deployed without downtime, per RSI Status.</li>
 </ul>
-<p><b>How it got here.</b> 4.10.3 hit the PTU on October 24 for <a href="/news/star-citizen-alpha-4-10-3-ptu-wave-1-vanduul-incursion-skarnov-rifle/">Wave 1</a>, opened to <a href="/news/star-citizen-alpha-4-10-3-ptu-all-waves-13055118-vanduul-skarnov/">all waves</a> on October 30, then to <a href="/news/star-citizen-alpha-4-10-3-ptu-all-backers-13093654-hangar-overlap-prowler/">all backers</a> on November 3. It reached <a href="/news/star-citizen-4-10-3-ptu-rc1-13160301-release-candidate-iae/">Release Candidate</a> on November 11 and went Live the next day.</p>
+<p><b>How it got here.</b> 4.10.3 hit the PTU on October 24 for <a href="/star-citizen/current-patch/#notes-4103-wave-1">Wave 1</a>, opened to <a href="/star-citizen/current-patch/#notes-13055118">all waves</a> on October 30, then to <a href="/star-citizen/current-patch/#notes-13093654">all backers</a> on November 3. It reached <a href="/star-citizen/current-patch/#notes-13160301">Release Candidate</a> on November 11 and went Live the next day.</p>
 </div>
 
 <div class="ver">

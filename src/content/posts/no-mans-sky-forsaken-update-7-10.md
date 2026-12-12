@@ -6,6 +6,7 @@ title: "No Man's Sky FORSAKEN is out: creepy biomechanical corvettes, space cour
 description: "Hello Games has released No Man's Sky update 7.10, FORSAKEN, a Halloween update that adds forsaken traders, haunting mementos, biomechanical corvette modules, deep-space courier missions, seamless warping, a minimal HUD mode and full iOS support."
 date: 2026-10-28T19:45:00-04:00
 category: releases
+noindex: true
 tags: [no-mans-sky, hello-games, update, halloween]
 sources:
   - { name: "Hello Games — Forsaken: Introducing Update 7.10", url: "https://www.nomanssky.com/forsaken-update/" }

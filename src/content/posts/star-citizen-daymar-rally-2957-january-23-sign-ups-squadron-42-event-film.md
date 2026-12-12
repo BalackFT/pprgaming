@@ -23,7 +23,7 @@ sources:
 **The rest of the week**
 
 - **Friday, October 30:** the RSI Weekly Newsletter, usually with a Sneak Peek, and the October issue of **Jump Point** for subscribers.
-- **PTU:** Alpha 4.10.3 is still in [Wave 1](/news/star-citizen-alpha-4-10-3-ptu-wave-1-vanduul-incursion-skarnov-rifle/) with the Nyx Vanduul Incursion missions and the Skarnov rifle. RSI says more waves are coming "soon" but hasn't given dates.
+- **PTU:** Alpha 4.10.3 is still in [Wave 1](/star-citizen/current-patch/#notes-4103-wave-1) with the Nyx Vanduul Incursion missions and the Skarnov rifle. RSI says more waves are coming "soon" but hasn't given dates.
 - **Day of the Vara** is still running, including Arena Commander's Kill Collector FPS mode and its free Vanduul mask, plus the pumpkin-decorating contest.
 - **Community MVP:** HEBRAiST's cinematic trip aboard the Constellation Mk V Centaurus and its Skylark, [Is This the Most Star Citizen Ship Ever Made?](https://robertsspaceindustries.com/community-hub/post/is-this-the-most-star-citizen-ship-ever-made-9yWYLDumKGZLo)
 

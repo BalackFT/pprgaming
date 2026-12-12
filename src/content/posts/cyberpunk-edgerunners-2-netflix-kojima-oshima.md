@@ -6,6 +6,7 @@ title: "Cyberpunk: Edgerunners 2 hits Netflix tonight at midnight Pacific, with 
 description: "All 10 episodes of CD PROJEKT RED and TRIGGER's standalone Night City sequel drop October 20, and Hideo Kojima returns as the Cyberpunk 2077 braindance director Hideyoshi Oshima."
 date: 2026-10-19T19:25:00-04:00
 category: releases
+noindex: true
 tags: [cyberpunk-2077, cd-projekt-red, netflix, anime, hideo-kojima]
 starCitizen: false
 sources:

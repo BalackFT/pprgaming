@@ -6,6 +6,7 @@ title: "The Wolf Among Us Remastered is out now with five playable deleted scene
 description: "Telltale and PM Studios have launched The Wolf Among Us Remastered digitally for $24.99 on PC, PS5 and Xbox One. It adds five restored deleted scenes, a black-and-white Noir Mode, and your choices can carry into The Wolf Among Us 2."
 date: 2026-10-29T10:30:00-04:00
 category: releases
+noindex: true
 author: "Ron Carter Jr."
 tags: [the wolf among us, telltale, pm studios, remaster, ps5, xbox, pc]
 sources:

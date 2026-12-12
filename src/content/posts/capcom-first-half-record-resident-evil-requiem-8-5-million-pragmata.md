@@ -6,6 +6,7 @@ title: "Capcom's profit jumps 54.5% as Resident Evil Requiem hits 8.51 million a
 description: "Capcom's first-half results show net sales up 49% to ¥120.9 billion and operating profit up 54.5% to ¥60.8 billion. The company sold 36.86 million games in six months, led by old Resident Evil titles, new hit Pragmata and Onimusha: Way of the Sword."
 date: 2026-10-27T07:51:00-04:00
 category: industry
+noindex: true
 tags: [capcom, resident evil requiem, resident evil, pragmata, onimusha, earnings, sales]
 games: ["resident-evil"]
 starCitizen: false

@@ -6,6 +6,7 @@ title: "Dead by Daylight shows Terrifier's Art the Clown with a blowtorch, and h
 description: "Behaviour Interactive posted the first in-game look at Art the Clown as a Dead by Daylight Killer, aiming a lit blowtorch at the camera. The Terrifier Chapter's Player Test Build opens October 27, and the full Chapter is still only dated November 2026."
 date: 2026-10-22T19:20:00-04:00
 category: releases
+noindex: true
 tags: [dead by daylight, terrifier, art the clown, behaviour interactive, horror, ptb]
 starCitizen: false
 sources:

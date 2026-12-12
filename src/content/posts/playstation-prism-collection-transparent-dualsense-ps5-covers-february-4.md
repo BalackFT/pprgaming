@@ -6,6 +6,7 @@ title: "Sony's Prism Collection brings see-through DualSense controllers and PS5
 description: "Sony has announced the Prism Collection, transparent DualSense controllers and PS5 console covers in Flare Orange, Emerald Green and Graphite Gray. Controllers are $84.99, covers are $74.99, and pre-orders open November 10 at 10 a.m. ET in the US."
 date: 2026-10-29T14:45:00-04:00
 category: industry
+noindex: true
 author: "Ron Carter Jr."
 tags: [playstation, ps5, dualsense, sony, hardware, accessories]
 sources:

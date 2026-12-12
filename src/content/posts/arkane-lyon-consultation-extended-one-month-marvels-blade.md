@@ -6,6 +6,7 @@ title: "Arkane Lyon gets one more month: Microsoft extends the consultation as i
 description: "Microsoft has pushed Arkane Lyon's consultation past the reported November 13 buyer deadline by one month. The Dishonored and Deathloop studio's 217 jobs are still at risk, and Microsoft says closure documents aren't a final decision."
 date: 2026-10-24T14:25:00-04:00
 category: industry
+noindex: true
 tags: [arkane, arkane lyon, marvel's blade, microsoft, xbox, dishonored, layoffs]
 starCitizen: false
 sources:

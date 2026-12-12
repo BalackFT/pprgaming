@@ -6,6 +6,7 @@ title: "Mobile Suit Gundam: Battle Operation 3 announced for PS5 and PC, free-to
 description: "Bandai Namco has announced Mobile Suit Gundam: Battle Operation 3, a free-to-play team battle game for PS5 and Steam with cross-play, on-foot infantry missions and a Japan-only network test on November 20 and 22. There's no release date yet."
 date: 2026-10-28T10:31:00-04:00
 category: releases
+noindex: true
 tags: [gundam, battle operation 3, bandai namco, free-to-play, ps5, pc]
 sources:
   - { name: "Gematsu — Mobile Suit Gundam: Battle Operation 3 announced for PS5, PC", url: "https://www.gematsu.com/2026/10/mobile-suit-gundam-battle-operation-3-announced-for-ps5-pc" }

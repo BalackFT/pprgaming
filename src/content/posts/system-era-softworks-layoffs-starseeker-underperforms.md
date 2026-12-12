@@ -6,6 +6,7 @@ title: "Astroneer studio System Era lays off 30+ developers after Starseeker's e
 description: "The Devolver-owned Seattle studio cut more than 30 jobs this week, saying Starseeker: Astroneer Expeditions was a big bet that didn't pay off. Starseeker is still headed for 1.0 with a smaller team, and Astroneer's in-house team is actually growing."
 date: 2026-10-25T14:35:00-04:00
 category: industry
+noindex: true
 tags: [system era softworks, starseeker, astroneer, devolver digital, layoffs, early access]
 starCitizen: false
 sources:

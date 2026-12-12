@@ -6,6 +6,7 @@ title: "Directive 8020 finally gets online multiplayer for up to five players, p
 description: "Supermassive's sci-fi horror game added online play on October 19, with Custom and Round Robin modes, on-screen choice voting and 13 Premonition collectibles. There's no cross-play, and every player needs a copy."
 date: 2026-10-20T08:01:00-04:00
 category: releases
+noindex: true
 tags: [directive-8020, supermassive-games, the dark pictures, multiplayer, horror, update]
 starCitizen: false
 sources:

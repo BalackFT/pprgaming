@@ -6,6 +6,7 @@ title: "Call of Duty passes $40 billion in lifetime revenue, but Microsoft still
 description: "Xbox CEO Asha Sharma says Call of Duty has earned $40 billion in lifetime franchise revenue, days after Modern Warfare 4 launched. No sales or revenue figures for the new game were shared, and Microsoft reports earnings on Oct. 28."
 date: 2026-10-27T19:27:00-04:00
 category: industry
+noindex: true
 tags: [call of duty, activision, xbox, microsoft, modern warfare 4, revenue]
 games: ["call-of-duty-modern-warfare-4"]
 sources:

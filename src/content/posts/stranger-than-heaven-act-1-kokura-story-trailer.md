@@ -6,6 +6,7 @@ title: "Stranger Than Heaven's first story trailer sends Makoto Daito to 1915 Ko
 description: "SEGA and RGG Studio's Act 1: Kokura trailer follows Makoto Daito from San Francisco to a Japanese steel town, with Snoop Dogg as the merchant Orpheus. The game launches January 15, 2027."
 date: 2026-10-16T19:40:00-04:00
 category: releases
+noindex: true
 tags: [stranger-than-heaven, sega, rgg-studio, like-a-dragon, trailer]
 starCitizen: false
 sources:

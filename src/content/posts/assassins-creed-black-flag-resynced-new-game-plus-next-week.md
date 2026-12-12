@@ -6,6 +6,7 @@ title: "Assassin's Creed Black Flag Resynced is getting New Game+ next week"
 description: "Ubisoft's official Assassin's Creed account says New Game+ is coming to Black Flag Resynced next week, more than three months after the remake launched. No exact date, platform rollout or carry-over details yet."
 date: 2026-10-23T08:02:00-04:00
 category: releases
+noindex: true
 tags: [assassin's creed, black flag resynced, ubisoft, new game plus, update, remake]
 starCitizen: false
 sources:

@@ -6,6 +6,7 @@ title: "The 'final trailer' for canceled Transformers: Reactivate has leaked, sh
 description: "An internal trailer for Splash Damage's canceled Transformers: Reactivate surfaced on X, showing New York, the Nevada desert and Cybertron, and a version of the game that had turned into a premium story campaign with optional co-op."
 date: 2026-10-27T10:45:00-04:00
 category: industry
+noindex: true
 tags: [transformers reactivate, splash damage, transformers, leak, canceled games]
 starCitizen: false
 sources:

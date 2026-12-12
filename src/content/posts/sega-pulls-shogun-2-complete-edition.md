@@ -6,6 +6,7 @@ title: "SEGA pulls Total War: Shogun 2 Complete Edition after a disastrous launc
 description: "Creative Assembly and SEGA are temporarily removing the Oct 13 remaster from storefronts over bugs and visual issues players say look AI-upscaled, and reinstating the 2011 original."
 date: 2026-10-16T07:53:28-04:00
 category: industry
+noindex: true
 tags: [total-war, sega, creative-assembly, remaster]
 starCitizen: false
 sources:

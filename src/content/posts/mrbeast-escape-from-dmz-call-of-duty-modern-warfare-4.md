@@ -6,6 +6,7 @@ title: "MrBeast drops 'Escape from DMZ' today, a giant Call of Duty video timed 
 description: "The biggest YouTuber on the planet is going back to his Call of Duty roots with a real-life DMZ challenge and 19 other creators, one day before MW4's extraction mode opens to digital pre-orders."
 date: 2026-10-19T10:31:00-04:00
 category: industry
+noindex: true
 tags: [call-of-duty, modern-warfare-4, dmz, mrbeast, youtube, activision]
 games: ["call-of-duty-modern-warfare-4"]
 starCitizen: false

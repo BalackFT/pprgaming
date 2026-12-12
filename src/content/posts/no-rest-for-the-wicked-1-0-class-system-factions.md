@@ -6,6 +6,7 @@ title: "No Rest for the Wicked 1.0 swaps attributes for 24 weapon-driven classes
 description: "Moon Studios' latest Wicked Inside showcase reveals a new class system, six joinable factions and Cerim Cores, with a 1.0 update that roughly doubles the game, coming to PS5 and PC in March 2027."
 date: 2026-10-16T14:29:09-04:00
 category: releases
+noindex: true
 tags: [no-rest-for-the-wicked, moon-studios, early-access, arpg, ps5]
 starCitizen: false
 sources:

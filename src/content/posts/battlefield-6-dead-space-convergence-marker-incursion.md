@@ -6,6 +6,7 @@ title: "Dead Space invades Battlefield 6: the Convergence event and 16-player Ma
 description: "EA's Halloween crossover runs October 20 through November 10 in Battlefield 6 and REDSEC, with a co-op PvE mode against AI Marked Soldiers, the DS-23 Pulse Rifle as a Battle Pickup, and an Aegis VII soldier skin among the free rewards."
 date: 2026-10-20T19:31:00-04:00
 category: releases
+noindex: true
 tags: [battlefield-6, dead-space, redsec, ea, halloween]
 starCitizen: false
 sources:

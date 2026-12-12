@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 const posts = defineCollection({ type: 'content', schema: z.object({
   title: z.string(), description: z.string(), date: z.coerce.date(),
   category: z.string(), tags: z.array(z.string()).default([]), starCitizen: z.boolean().default(false),
-  sources: z.array(z.object({ name: z.string(), url: z.string() })).default([]), draft: z.boolean().default(false),
+  sources: z.array(z.object({ name: z.string(), url: z.string() })).default([]), draft: z.boolean().default(false), noindex: z.boolean().default(false),
   image: z.string().optional(), imageAlt: z.string().optional(), imageCredit: z.string().optional(),
   author: z.string().optional(), games: z.array(z.string()).default([]), series: z.string().optional(), mod: z.string().optional(), modAuthor: z.string().optional(), updatedDate: z.coerce.date().optional(),
 })});

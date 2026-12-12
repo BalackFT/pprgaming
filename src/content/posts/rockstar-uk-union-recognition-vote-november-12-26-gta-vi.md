@@ -6,6 +6,7 @@ title: "Rockstar's UK staff will vote on a union from November 12 to 26, right a
 description: "The IWGB says Rockstar's UK employees will vote anonymously on recognizing the Rockstar Game Workers Union from November 12 to 26, a window that brackets GTA VI's November 19 console launch. A yes vote would create the biggest recognized union in the UK games industry."
 date: 2026-10-28T08:05:00-04:00
 category: industry
+noindex: true
 tags: [rockstar games, gta vi, grand theft auto, unions, iwgb, take-two]
 sources:
   - { name: "Game Developer — Rockstar workers to vote on unionization right as GTA VI launches", url: "https://www.gamedeveloper.com/business/rockstar-workers-to-vote-on-unionization-ahead-of-grand-theft-auto-vi-release" }

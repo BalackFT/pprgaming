@@ -6,6 +6,7 @@ title: "Marvel Rivals is turning Avengers: Endgame's final battle into a 50-play
 description: "NetEase revealed Path to Doomsday - Avengers: Endgame, a free 50-hero PvE mode set in the ruined Avengers Compound, with a free Winter Soldier-era Captain America costume and Times Square activities tied to the event."
 date: 2026-10-20T19:32:00-04:00
 category: releases
+noindex: true
 tags: [marvel-rivals, netease, marvel, avengers-doomsday, pve]
 starCitizen: false
 sources:

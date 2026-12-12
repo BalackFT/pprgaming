@@ -6,6 +6,7 @@ title: "One Piece is officially coming to Fortnite with the Treasure Hunters min
 description: "Epic confirmed the long-rumored One Piece crossover with a teaser of the Going Merry sailing out of the fog. Treasure Hunters starts November 1 after Chapter 7 Season 4 ends, and it's based on the anime, not Netflix's live-action show."
 date: 2026-10-25T07:53:00-04:00
 category: industry
+noindex: true
 tags: [fortnite, one piece, epic games, crossover, treasure hunters, anime]
 games: ["fortnite"]
 starCitizen: false

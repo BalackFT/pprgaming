@@ -6,6 +6,7 @@ title: "Crimson Desert's Charting the Unknown launch brings two weeks of Twitch 
 description: "Pearl Abyss has announced a two-week Crimson Desert Twitch Drops event starting with the Charting the Unknown expansion's October 29 launch. Week one gives base-game pirate gear and a pet parrot, and week two gives Medium Fair Wind ship parts that need the DLC."
 date: 2026-10-22T08:02:00-04:00
 category: industry
+noindex: true
 tags: [crimson-desert, pearl-abyss, charting the unknown, dlc, twitch drops, events]
 games: ["crimson-desert"]
 sources:
