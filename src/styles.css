@@ -386,8 +386,8 @@ article.guide{max-width:800px;margin:30px auto 0}
 
 /* Homepage redesign (Dec 12, 2026): hero logo, Pinned Story, slim Star Citizen strip */
 .hero-home{padding-top:26px}
-.hero-home .hero-logo{display:block;height:180px;width:auto;aspect-ratio:auto;object-fit:contain;margin:0 auto 14px;border-radius:0;filter:drop-shadow(0 0 22px rgba(255,92,43,.35))}
-@media(max-width:620px){.hero-home .hero-logo{height:110px;margin-bottom:10px}.hero-home{padding-top:18px}}
+.hero-home .hero-logo{display:block;width:min(560px,90vw);height:auto;aspect-ratio:auto;object-fit:contain;margin:0 auto 14px;border-radius:0;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 62%,transparent 100%)}
+@media(max-width:620px){.hero-home .hero-logo{width:88vw;margin-bottom:10px}.hero-home{padding-top:18px}}
 .pinned-story h2.sec{margin-top:8px}
 .pinned-card{display:grid;grid-template-columns:1.35fr 1fr;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);transition:.2s}
 .pinned-card:hover{border-color:var(--acc);box-shadow:0 6px 24px rgba(255,92,43,.14)}
