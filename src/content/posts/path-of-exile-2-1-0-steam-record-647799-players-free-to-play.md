@@ -4,7 +4,7 @@ imageAlt: "Path of Exile 2 gameplay screenshot showing a player fighting a giant
 imageCredit: "Image: Grinding Gear Games via Steam"
 title: "Path of Exile 2 keeps breaking its Steam record after going free-to-play with 1.0"
 description: "Path of Exile 2's free 1.0 launch peaked at 573,331 Steam players on December 11, hit 629,372 on December 12 and passed 647,000 on Sunday morning, and that's Steam alone. Here's what the numbers mean."
-date: 2026-12-13T12:52:00-05:00
+date: 2026-12-13T12:38:00-05:00
 category: news
 tags: [path of exile 2, grinding gear games, free to play, steam, arpg, pc gaming]
 sources:

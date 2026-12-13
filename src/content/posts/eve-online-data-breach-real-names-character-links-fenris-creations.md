@@ -4,7 +4,7 @@ imageAlt: "EVE Online security notice art showing a glowing blue star-in-circle 
 imageCredit: "Image: Fenris Creations / EVE Online"
 title: "EVE Online data breach links characters to accounts, and some to real names and birthdays"
 description: "Fenris Creations (formerly CCP Games) says a third party used a stolen login-service credential on December 5 to pull EVE Online and EVE Vanguard account data, including character names for most accounts and real names and birth dates for some older ones. Passwords and payment data were not involved."
-date: 2026-12-13T12:50:00-05:00
+date: 2026-12-13T12:37:00-05:00
 category: news
 tags: [eve online, eve vanguard, fenris creations, ccp games, data breach, security, mmo]
 sources:
