@@ -1,0 +1,113 @@
+---
+// Evergreen Squadron 42 guide: release date status. Sourced from RSI, Steam and reputable outlets.
+// Modeled on /gta-6/pc-release-date/. RUNNING PAGE: one stable URL (/squadron-42/release-date/), updated in place.
+// When CIG announces a specific date, a new window, a platform or a price: rewrite the short answer, bump UPDATED, and add a line to LOG.
+// After the promised December 16, 2026 news lands, update the "December 16" section with what CIG actually announced.
+import GuideLayout from '../../components/GuideLayout.astro';
+const PUBLISHED = '2026-12-13T11:00:00-05:00';
+const UPDATED = '2026-12-13T11:00:00-05:00';
+const UPDATED_TEXT = 'Dec 13, 2026';
+const TITLE = 'Squadron 42 Release Date: Everything Confirmed';
+const DESC = 'Squadron 42 has no specific release date yet. The official window is Q2 2027. Here is everything CIG has confirmed as of December 13, 2026, including the Manchester hands-on and the news promised for December 16.';
+const LOG = [
+  ['Dec 13, 2026', 'Page created from the August 27 Letter from the Chairman, the Squadron 42 Steam page, RSI\'s October 12 This Week in Star Citizen, CIG\'s November 11 Inside CIG film and reports on the GameStar interview with Hannes Appell.'],
+];
+const LFTC = 'https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman';
+const STEAM = 'https://store.steampowered.com/app/4045720/Squadron_42/';
+const TWISC_OCT12 = 'https://robertsspaceindustries.com/en/comm-link/transmission/21374-This-Week-In-Star-Citizen';
+const YT_INSIDE = 'https://www.youtube.com/watch?v=6JHK6KPap-M';
+const IMPOUND = 'https://theimpound.com/blogs/star-citizen-news/squadron-42-december-16-teaser-manchester-gameplay-video';
+const GAMEBLOG = 'https://www.gameblog.fr/jeu-video/ed/news/squadron-42-community-gameplay-video-726637';
+const LIMITLOOT = 'https://limitloot.de/star-citizen/zusammenfassung/gamestar-interview-mit-hannes-appell';
+const GAMESTAR = 'https://www.gamestar.de/artikel/squadron-42-keine-deutsche-sprachausgabe,3461221.html';
+const FAQ = [
+  {
+    q: 'When is Squadron 42 coming out?',
+    a: 'The official release window is Q2 2027, as listed on the Squadron 42 Steam page. CIG has not announced a specific release date.',
+  },
+  {
+    q: 'Is there a specific Squadron 42 release date?',
+    a: 'No. In the August 27, 2026 Letter from the Chairman, Chris Roberts wrote that CIG would make further announcements about its release plans and "a specific release date shortly afterwards." No specific date has been announced since.',
+  },
+  {
+    q: 'What is happening with Squadron 42 on December 16, 2026?',
+    a: 'CIG\'s Inside CIG: Community Gameplay Event film, posted November 11, 2026, ends by teasing new Squadron 42 news on December 16, 2026. CIG has not said what it will reveal.',
+  },
+  {
+    q: 'What platform is Squadron 42 on?',
+    a: 'The official Steam page lists Squadron 42 for Windows PC, with Windows 11 as the minimum operating system, and CIG points wishlists to Steam and squadron42.com. CIG has not announced a console version.',
+  },
+  {
+    q: 'Will Squadron 42 have voice acting in languages other than English?',
+    a: 'Not at launch. The Steam page lists full audio in English only, with interface and subtitles in nine other languages. CIG told GameStar it would rely on subtitles in some languages for its first release.',
+  },
+];
+const src = [
+  { name: 'RSI Comm-Link: Letter From The Chairman (Aug 27, 2026)', url: LFTC },
+  { name: 'Steam: Squadron 42 (release window, system requirements, languages)', url: STEAM },
+  { name: 'RSI Comm-Link: This Week in Star Citizen (Oct 12, 2026)', url: TWISC_OCT12 },
+  { name: 'YouTube, Squadron 42 channel: Inside CIG: Community Gameplay Event (Nov 11, 2026)', url: YT_INSIDE },
+  { name: 'The Impound: Squadron 42 teases 16 December news in its Manchester gameplay video (Nov 30, 2026)', url: IMPOUND },
+  { name: 'Gameblog: the Inside CIG video teases an announcement for December 16, 2026', url: GAMEBLOG },
+  { name: 'Limitloot: summary of the GameStar interview with Hannes Appell (December 2026)', url: LIMITLOOT },
+  { name: 'GameStar: Squadron 42 launches with English voice acting only (CIG statement, October 2026)', url: GAMESTAR },
+];
+---
+<GuideLayout title={TITLE} description={DESC} path="/squadron-42/release-date/" published={PUBLISHED} modified={UPDATED} sc={true}
+  image="/images/posts/squadron-42-inside-cig-community-gameplay-event-manchester.webp" imageAlt="Attendees playing at rows of PCs in a darkened room, overlaid with the Squadron 42 Community Gameplay Event logo"
+  crumbs={[{ name: 'Star Citizen', href: '/category/star-citizen/' }, { name: 'Squadron 42', href: '/category/squadron-42/' }]} section="Squadron 42"
+  keywords={['squadron 42 release date', 'when does squadron 42 come out', 'squadron 42 2027', 'squadron 42 q2 2027', 'squadron 42 december 16', 'squadron 42 pc', 'squadron 42 release window']}
+  faq={FAQ}>
+<Fragment slot="head">
+  <section class="gta" id="squadron-42-release-date">
+    <p class="gta-kicker"><a href="/category/star-citizen/">Star Citizen hub</a> · <a href="/category/squadron-42/">Squadron 42</a> · Release date</p>
+    <h1>Squadron 42 Release Date: Everything <em>Confirmed</em></h1>
+    <p class="meta">By <a href="/about/">Editor in Chief - Ron Carter Jr.</a> · December 13, 2026</p>
+    <p class="gta-lede">This page collects what Cloud Imperium Games has actually said about when Squadron 42 comes out, plus what outlets have reported, clearly marked. When CIG names a date or changes the window, this is the page we update.</p>
+    <p class="small gta-asof">Last updated {UPDATED_TEXT}. CIG has promised new Squadron 42 news on December 16, 2026.</p>
+  </section>
+</Fragment>
+
+<h2 class="sec">The short answer</h2>
+<ul>
+  <li><b>Squadron 42 is scheduled for Q2 2027.</b> That's the release window on the official <a href={STEAM} rel="noopener" target="_blank">Steam page</a>, rechecked December 13, 2026. It's a window, not a date.</li>
+  <li><b>There is no specific release date yet.</b> In August, Chris Roberts wrote that CIG would make further announcements about its release plans, "and a specific release date shortly afterwards." No specific date has been announced since.</li>
+  <li><b>CIG has promised new Squadron 42 news on December 16, 2026.</b> The tease is at the end of its November 11 Inside CIG film. CIG hasn't said what the news will be.</li>
+  <li><b>The listed platform is Windows PC.</b> Steam lists Windows 11 as the minimum operating system. CIG has not announced a console version.</li>
+</ul>
+
+<h2 class="sec">How Squadron 42 got to Q2 2027</h2>
+<p>At CitizenCon 2024, CIG said Squadron 42 would ship in 2026. In the August 27, 2026 <a href={LFTC} rel="noopener" target="_blank">Letter from the Chairman</a>, Chris Roberts wrote that the plan had been to release in Q4 around IAE, but that he didn't want to launch "into the attention buzz saw of GTA6." He wrote that CIG had looked at the release windows at the start of 2027 and decided "Q2 provides a better time for Squadron 42 to release."</p>
+<p>In the same letter, Roberts said CIG would be making "further announcements about our release plans" around the October hands-on event, "and a specific release date shortly afterwards." The Squadron 42 Steam page opened for wishlists on October 10, 2026, and lists <b>Q2 2027</b>.</p>
+<p class="small">Sources: <a href={LFTC} rel="noopener" target="_blank">Letter from the Chairman</a>, <a href={STEAM} rel="noopener" target="_blank">Steam</a>.</p>
+
+<h2 class="sec">The Manchester hands-on</h2>
+<p>There was no CitizenCon in 2026. Instead, CIG held an invite-only Squadron 42 hands-on event at its Manchester studio from October 9 to 11. In its October 12 <a href={TWISC_OCT12} rel="noopener" target="_blank">This Week in Star Citizen</a>, CIG said it "welcomed around 140 community members to Manchester for the first hands-on experience." Attendees spent five hours playing Squadron 42, plus an extra hour in a unique chapter of the story aboard an adrift Xi'an ship. No specific release date was announced at the event. Our <a href="/news/squadron-42-manchester-hands-on-event/">Manchester hands-on story</a> has more.</p>
+<p>On November 11, 2026, the official Squadron 42 YouTube channel posted an 18-minute film, <a href={YT_INSIDE} rel="noopener" target="_blank">Inside CIG: Community Gameplay Event</a>. CIG describes it as a look back at the Manchester weekend, "featuring gameplay captured directly from attendees' play sessions, along with a behind-the-scenes glimpse." The footage follows the opening stretch aboard the UEES Stanton, from arriving and registering for weapons to a briefing, a hangar launch and a patrol that turns into a fight. The film is a look back at the event, not a date announcement. Our <a href="/news/squadron-42-inside-cig-community-gameplay-event-manchester/">Inside CIG video story</a> walks through it.</p>
+<p class="small">Sources: <a href={TWISC_OCT12} rel="noopener" target="_blank">This Week in Star Citizen, Oct 12</a>, <a href={YT_INSIDE} rel="noopener" target="_blank">Inside CIG: Community Gameplay Event</a>.</p>
+
+<h2 class="sec" id="december-16">December 16, 2026</h2>
+<p>The Inside CIG film ends by teasing new Squadron 42 news for December 16, 2026, as reported by <a href={IMPOUND} rel="noopener" target="_blank">The Impound</a> and <a href={GAMEBLOG} rel="noopener" target="_blank">Gameblog</a>. CIG has not said what it will reveal. Anything you read about a date, pre-orders or pricing coming that day is a guess until CIG posts it. We'll update this page with whatever is actually announced.</p>
+
+<h2 class="sec">What has been said since, but not announced</h2>
+<p>In a December 2026 GameStar interview, summarized by <a href={LIMITLOOT} rel="noopener" target="_blank">Limitloot</a>, CIG cinematics director Hannes Appell talked about the end of the second quarter, while Q2 of next year remained the plan. According to that summary, he didn't fully rule out more delays, but said CIG believed it could hit the current target. That is a comment in an interview, not a new official window. The Steam page still says Q2 2027.</p>
+
+<h2 class="sec">Platform and language</h2>
+<p>The <a href={STEAM} rel="noopener" target="_blank">Steam page</a> lists Squadron 42 as a single-player game for Windows PC. Its minimum requirements name Windows 11, a quad-core CPU, 16 GB of RAM, a DirectX 11.1 compatible graphics card with 8 GB of VRAM and 150 GB of storage. The description of CIG's Inside CIG film points wishlists to Steam and squadron42.com. CIG has not announced a console version.</p>
+<p>Steam lists full audio in English only. French, Italian, German, Spanish, Japanese, Korean, Brazilian Portuguese and Simplified Chinese get the interface and subtitles. CIG told <a href={GAMESTAR} rel="noopener" target="_blank">GameStar</a> that because of its cast, the game would rely on subtitles in some languages for its first release rather than being dubbed. Our <a href="/news/squadron-42-english-only-voice-acting-localization-backlash/">story on the backlash</a> has the community reaction.</p>
+<p class="small">Sources: <a href={STEAM} rel="noopener" target="_blank">Steam</a>, <a href={YT_INSIDE} rel="noopener" target="_blank">Inside CIG film description</a>, <a href={GAMESTAR} rel="noopener" target="_blank">GameStar</a>.</p>
+
+<p class="small">More Squadron 42 coverage is on the <a href="/category/squadron-42/">Squadron 42 page</a>, and Star Citizen patch notes are on the <a href="/star-citizen/current-patch/">patch notes tracker</a>. All our Star Citizen stories live on the <a href="/category/star-citizen/">Star Citizen hub</a>.</p>
+
+<h2 class="sec" id="faq">FAQ</h2>
+{FAQ.map(({ q, a }) => (
+  <Fragment>
+    <h3>{q}</h3>
+    <p>{a}</p>
+  </Fragment>
+))}
+
+<h2 class="sec">Update log</h2>
+<ul>{LOG.map(([d, t]) => <li><b>{d}:</b> {t}</li>)}</ul>
+<div class="sources"><strong>Sources</strong><ul>{src.map(s => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>
+</GuideLayout>
