@@ -2,7 +2,7 @@
 image: "/images/posts/best-hotas-star-citizen.webp"
 imageAlt: "Split screen of Star Citizen ships: one mining with a red beam on a rocky planet, another flying above the clouds"
 imageCredit: "Screenshot: PPRGaming"
-title: "Best HOTAS and flight sticks for Star Citizen in 2026: from a first stick to a dual-stick setup"
+title: "Best HOTAS and flight sticks for Star Citizen: from a first stick to a dual-stick setup"
 description: "A buyer's guide to HOTAS and flight sticks for Star Citizen: HOTAS vs HOSAS, what to look for, and six picks from the Logitech X56 to the VKB Gladiator and Thrustmaster Warthog MKII."
 date: 2026-12-14T14:25:00-05:00
 author: "Ron Carter Jr."
