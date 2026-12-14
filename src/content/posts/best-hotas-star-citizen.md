@@ -5,6 +5,7 @@ imageCredit: "Screenshot: PPRGaming"
 title: "Best HOTAS and flight sticks for Star Citizen: from a first stick to a dual-stick setup"
 description: "A buyer's guide to HOTAS and flight sticks for Star Citizen: HOTAS vs HOSAS, what to look for, and six picks from the Logitech X56 to the VKB Gladiator and Thrustmaster Warthog MKII."
 date: 2026-12-14T14:25:00-05:00
+updatedDate: 2026-12-14T14:55:00-05:00
 author: "Ron Carter Jr."
 category: star-citizen
 tags: [star citizen, hotas, hosas, joystick, flight stick, buyers guide, gear, logitech x56, thrustmaster, vkb]
@@ -25,6 +26,12 @@ _Some links on this page are Amazon affiliate links, which help support the site
 
 If you're asking what the best HOTAS for Star Citizen is, the honest answer starts with a question of your own: how do you want to fly? Star Citizen ships move on six axes: pitch, yaw and roll, plus forward/back, side-to-side and up/down strafing. A stick and throttle set covers some of that well and leaves the rest to a mini-stick, a hat switch or the keyboard. Two sticks cover all of it. This guide is built around that choice, with picks from a first stick up to a dual-stick setup.
 
+<div class="callout hotas-use">
+<p><strong>What I actually use</strong></p>
+<p>I fly Star Citizen with the Logitech G X56 H.O.T.A.S., which has 7 metal toggles on the split throttle that can each be programmed differently depending on whether they're pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The toggles are handy for switching into mining, scanning or salvage modes, and in those modes the dials let me focus the beams to exact power and width. The rest of what I fly with, the Logitech G910 keyboard, the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gear page</a>.</p>
+<p><a class="btn" href="https://www.amazon.com/dp/B079P6SSHP?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
+</div>
+
 ## HOTAS or HOSAS: the Star Citizen question
 
 A HOTAS is a stick in one hand and a throttle in the other. It's the classic flight-sim layout, and it's comfortable if you also fly aircraft sims. In space, though, a standard throttle doesn't snap back to the middle, which makes quick forward-to-reverse changes awkward.
@@ -40,6 +47,22 @@ A HOSAS is two sticks, one for each hand. The usual split is rotation on the rig
 - **Desk space and mounting.** Two sticks need more room than one HOTAS. Check how the base sits or clamps to your desk before you buy.
 
 Star Citizen supports custom bindings, so you aren't locked into anyone's layout. RSI's own [keybinding guide for peripherals](https://support.robertsspaceindustries.com/hc/en-us/articles/360000134267-Set-up-keybindings-for-your-peripherals) covers selecting a profile, changing bindings and importing or exporting your own. It also notes the game ships with profiles for several devices, including the Saitek X56 and the Thrustmaster Warthog.
+
+## Compare the picks
+
+<div class="hotas-compare">
+<table>
+<thead><tr><th>Pick</th><th>Type</th><th>Best for</th><th>Link</th></tr></thead>
+<tbody>
+<tr><td>Thrustmaster T-Flight HOTAS One</td><td>HOTAS</td><td>Just starting out</td><td><a class="btn" href="https://www.amazon.com/dp/B07643TW2V?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></td></tr>
+<tr><td>Logitech G X56 H.O.T.A.S.</td><td>HOTAS</td><td>Just starting out (if you can stretch); flying, mining, scanning and salvaging</td><td><a class="btn" href="https://www.amazon.com/dp/B079P6SSHP?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></td></tr>
+<tr><td>Thrustmaster T.16000M FCS HOTAS</td><td>HOTAS</td><td>Flying, mining, scanning and salvaging</td><td><a class="btn" href="https://www.amazon.com/dp/B01KCHPRXA?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></td></tr>
+<tr><td>Thrustmaster T.16000M FCS Space Sim Duo</td><td>Dual stick</td><td>Mostly PvP dogfighting</td><td><a class="btn" href="https://www.amazon.com/dp/B076XKZML8?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></td></tr>
+<tr><td>VKB Gladiator NXT EVO Space Combat Edition (pair)</td><td>Dual stick</td><td>Mostly PvP dogfighting</td><td><a class="btn" href="https://vkbsimcontrollers.com/collections/gladiator-nxt-joysticks" target="_blank" rel="noopener">See it at VKB</a></td></tr>
+<tr><td>Thrustmaster HOTAS Warthog MKII</td><td>HOTAS</td><td>Also fly military sims</td><td><a class="btn" href="https://www.amazon.com/dp/B0H3PW546V?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></td></tr>
+</tbody>
+</table>
+</div>
 
 ## Our picks
 

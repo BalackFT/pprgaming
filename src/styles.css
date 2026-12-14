@@ -24,6 +24,26 @@ nav a:hover{color:var(--acc2)}
 .btn{background:linear-gradient(180deg,#ff7a3d,#e8481a);color:#fff!important;padding:7px 14px;border-radius:6px;border:1px solid rgba(255,200,150,.25);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 2px 8px rgba(232,72,26,.35)}
 .btn:hover{filter:brightness(1.08)}
 .post-body .btn{display:inline-block}
+/* HOTAS guide: comparison table */
+.hotas-compare{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;max-width:100%}
+article.post:has(.hotas-compare){min-width:0}
+.hotas-compare table{width:100%;min-width:620px;border-collapse:collapse;font-size:.95rem}
+.hotas-compare th,.hotas-compare td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.hotas-compare th{color:var(--mut);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.hotas-compare .btn{display:inline-block;white-space:nowrap;font-size:.88rem;padding:6px 12px;text-decoration:none}
+.update-note{margin:-.2em 0 .8em}
+@media(max-width:700px){
+  .hotas-compare{overflow-x:visible}
+  .hotas-compare table{display:block;min-width:0}
+  .hotas-compare thead{display:none}
+  .hotas-compare tbody{display:block}
+  .hotas-compare tr{display:block;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:0 0 10px;background:rgba(255,255,255,.02)}
+  .hotas-compare td{display:block;border:0;padding:2px 0}
+  .hotas-compare td:first-child{font-weight:700;color:#fff;font-size:1.02rem;padding-bottom:4px}
+  .hotas-compare td:nth-child(2)::before{content:"Type: ";color:var(--mut)}
+  .hotas-compare td:nth-child(3)::before{content:"Best for: ";color:var(--mut)}
+  .hotas-compare td:last-child{padding-top:8px}
+}
 .burger{display:none;font-size:1.6rem;cursor:pointer}
 .hero{padding:42px 0 18px}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:0;line-height:1.1}
