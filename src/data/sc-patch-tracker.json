@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes.",
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -258,6 +258,20 @@
         "Ship missile and torpedo damage goes up about 145%.",
         "The referral reward vehicle now has a name, the MISC Raptor. The Raptor and the Pelican both get a long list of fixes.",
         "Ground vehicles get a new tire model, and partial contracts now pay reputation for what you delivered."
+      ]
+    },
+    {
+      "build": "13429580",
+      "published": "2026-12-14T19:11:57+00:00",
+      "audience": "All Backers",
+      "summary": "Testing focus lists reputation multipliers at 2x with claim timers 4x faster, water interaction controls were opened up so ship wakes, thruster and wheel foam can be tuned separately, and Genesis and Nyx I missile turrets now hold two missiles and restock.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes",
+      "story": null,
+      "notes": [
+        "Reputation multipliers are set to 2x and claim timers are 4x faster in this build.",
+        "Ship wakes, thruster foam and wheel foam now have their own tuning, so wakes build as a ship accelerates.",
+        "Missile turrets on Genesis and Nyx I hold two missiles and restock, and show on radar from a sensible distance.",
+        "Glacosite and Feynmaline placement was corrected again and Sunset Berry is restored."
       ]
     }
   ],
