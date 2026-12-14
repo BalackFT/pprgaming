@@ -41,4 +41,4 @@ No one has been named to take over as the head of Star Trek. The franchise's new
 
 ## The PPR take
 
-Here's where James lands on it: "While some may disagree, I think it's for the best, and I hope Terry Matalas gets a well-deserved shot to run the show now." Matalas was the showrunner of Star Trek: Picard for its third and final season.
+Some people are going to disagree with me on this one, but I think it's for the best. Once Strange New Worlds and Starfleet Academy wrap in 2027, Star Trek won't have an ongoing show on Paramount+, and nobody has been named to take over yet. That leaves the door wide open, and I hope Terry Matalas gets a well-deserved shot to run the show now. He was the showrunner on Picard's third and final season, so he's already steered a Star Trek series before. Whoever ends up in the captain's chair, the next chapter of Trek on TV starts here.
