@@ -23,6 +23,7 @@ nav a{color:var(--txt);text-decoration:none;font-weight:600;font-size:.95rem}
 nav a:hover{color:var(--acc2)}
 .btn{background:linear-gradient(180deg,#ff7a3d,#e8481a);color:#fff!important;padding:7px 14px;border-radius:6px;border:1px solid rgba(255,200,150,.25);box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 2px 8px rgba(232,72,26,.35)}
 .btn:hover{filter:brightness(1.08)}
+.post-body .btn{display:inline-block}
 .burger{display:none;font-size:1.6rem;cursor:pointer}
 .hero{padding:42px 0 18px}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:0;line-height:1.1}
