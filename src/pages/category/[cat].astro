@@ -12,7 +12,7 @@ const CAT_DESC = {
 const { cat } = Astro.params; const name = CATEGORIES[cat];
 const posts = (await getCollection('posts', p=>!p.data.draft && p.data.category===cat)).sort((a,b)=>b.data.date-a.data.date);
 ---
-<Base title={name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
+<Base title={cat==="screen" ? "Screen News" : name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
 <section class="hero"><h1>{name}</h1></section>
 {cat==="star-citizen" && <div class="callout cyan guide-box"><p><b>Guides:</b> <a href="/star-citizen/beginners-guide/">Star Citizen Beginner's Guide (2026)</a> · <a href="/star-citizen/current-patch/">Star Citizen patch notes: Alpha 5.0 PTU build tracker</a> · <a href="/squadron-42/release-date/">Squadron 42 release date: everything confirmed</a></p></div>}
 {cat==="squadron-42" && <div class="callout cyan guide-box"><p><b>Guides:</b> <a href="/squadron-42/release-date/">Squadron 42 release date: everything confirmed</a></p></div>}
