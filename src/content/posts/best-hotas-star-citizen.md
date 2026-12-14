@@ -28,7 +28,7 @@ If you're asking what the best HOTAS for Star Citizen is, the honest answer star
 
 <div class="callout hotas-use">
 <p><strong>What I actually use</strong></p>
-<p>I fly Star Citizen with the Logitech G X56 H.O.T.A.S., which has 7 metal toggles on the split throttle that can each be programmed differently depending on whether they're pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The toggles are handy for switching into mining, scanning or salvage modes, and in those modes the dials let me focus the beams to exact power and width. The rest of what I fly with, the Logitech G910 keyboard, the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gear page</a>.</p>
+<p>I fly Star Citizen every day with the Logitech G X56 H.O.T.A.S., which has 7 metal toggles on the split throttle that can each be programmed differently depending on whether they're pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The toggles are handy for switching into mining, scanning or salvage modes, and in those modes the dials let me focus the beams to exact power and width. The rest of what I fly with, the Logitech G910 keyboard, the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gear page</a>.</p>
 <p><a class="btn" href="https://www.amazon.com/dp/B079P6SSHP?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
