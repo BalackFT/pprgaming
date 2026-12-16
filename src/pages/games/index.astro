@@ -20,16 +20,16 @@ const rows = GAMES.map((g) => {
 const hubs = rows.filter(r => r.g.hub);
 const pages = rows.filter(r => !r.g.hub).sort((a, b) => (b.newest ?? 0) - (a.newest ?? 0));
 const fmt = (d) => d ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
-const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Games we cover', url: `${SITE.url}/games/`, isPartOf: { '@id': `${SITE.url}/#website` },
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Games We Cover', url: `${SITE.url}/games/`, isPartOf: { '@id': `${SITE.url}/#website` },
   mainEntity: { '@type': 'ItemList', itemListElement: rows.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.g.name, url: SITE.url + gameHref(r.g) })) } };
 ---
-<Base title="Games we cover" description="Every game PPRGaming covers, with a short fact sheet and all of our stories on each one: Star Citizen, GTA 6, Starfield, Crimson Desert, Call of Duty, Fortnite and more.">
+<Base title="Games We Cover" description="Every game PPRGaming covers, with a short fact sheet and all of our stories on each one: Star Citizen, GTA 6, Starfield, Crimson Desert, Call of Duty, Fortnite and more.">
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
-<section class="hero"><h1>Games we <em>cover</em></h1></section>
+<section class="hero"><h1>Games We <em>Cover</em></h1></section>
 <p class="games-lede">Each game below collects our stories on it, newest first. The big hubs have their own pages with guides and trackers.</p>
 <h2 class="sec">Hubs</h2>
 <div class="grid games-grid" data-pagefind-ignore>{hubs.map(({ g, count }) => <a class="card game-card" href={gameHref(g)}><span class="tag">Hub</span><h3>{g.name}</h3><p>{g.blurb}</p><span class="game-count">{count} stories · {g.hubLabel} →</span></a>)}</div>
-<h2 class="sec">More games</h2>
+<h2 class="sec">More Games</h2>
 <div class="grid games-grid" data-pagefind-ignore>{pages.map(({ g, count, newest }) => <a class="card game-card" href={gameHref(g)}><h3>{g.name}</h3><p>{g.blurb}</p><span class="game-count">{count} {count === 1 ? 'story' : 'stories'}{newest && <> · latest {fmt(newest)}</>} →</span></a>)}</div>
 <p class="small">Don't see a game you follow? <a href="/search/">Search the site</a> or check the <a href="/news/">full news list</a>.</p>
 </Base>

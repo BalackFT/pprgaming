@@ -61,15 +61,15 @@ const official = [
   <p class="gta-tipsbox"><b>Guides:</b> <a href="/gta-6/release-date/">Release date, platforms and editions</a> · <a href="/gta-6/pc-release-date/">Is it on PC?</a> · <a href="/gta-6/file-size/">File size and storage</a> · <a href="/gta-6/ps5-vs-ps5-pro/">PS5 vs PS5 Pro performance</a> · <a href="/gta-6/controls-accessibility/">Controls and accessibility</a>. Sourced, spoiler-free.</p>
 </section>
 
-{latest.length>0 && <><h2 class="sec">Latest GTA 6 stories</h2><div class="grid">{latest.map(p=><Card post={p}/>)}</div></>}
+{latest.length>0 && <><h2 class="sec">Latest GTA 6 Stories</h2><div class="grid">{latest.map(p=><Card post={p}/>)}</div></>}
 
 <div class="gta-two">
   <section><h2 class="sec">Confirmed</h2><ul class="gta-list">{confirmed.map(c=><li>{c.fact} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul></section>
-  <section><h2 class="sec">Not confirmed yet</h2><ul class="gta-list gta-open">{open.map(c=><li><b>{c.fact}</b> {c.note} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul>
-  <h3 class="gta-h3">Official sources</h3><ul class="gta-links">{official.map(s=><li><a href={s.href} rel="noopener" target="_blank">{s.text}</a></li>)}</ul></section>
+  <section><h2 class="sec">Not Confirmed Yet</h2><ul class="gta-list gta-open">{open.map(c=><li><b>{c.fact}</b> {c.note} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul>
+  <h3 class="gta-h3">Official Sources</h3><ul class="gta-links">{official.map(s=><li><a href={s.href} rel="noopener" target="_blank">{s.text}</a></li>)}</ul></section>
 </div>
 
-<h2 class="sec">{rest.length>0 ? 'More GTA 6 coverage' : 'GTA 6 coverage'}</h2>
+<h2 class="sec">{rest.length>0 ? 'More GTA 6 Coverage' : 'GTA 6 Coverage'}</h2>
 {(rest.length>0 ? rest : posts).length>0
   ? <div class="grid">{(rest.length>0 ? rest : posts).map(p=><Card post={p}/>)}</div>
   : <p>No GTA 6 stories yet, check back soon.</p>}

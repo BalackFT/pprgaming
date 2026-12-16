@@ -118,7 +118,7 @@ const src = [
 <p class="small">Checked against RSI on {et(tracker.checked + 'T12:00:00Z', { month: 'short', day: 'numeric', year: 'numeric' })}. Times are Eastern.</p>
 
 <div class="ver">
-<h2 id="builds">Alpha 5.0 PTU patch notes by build</h2>
+<h2 id="builds">Alpha 5.0 PTU Patch Notes by Build</h2>
 <p>{builds.length} builds so far, newest first. The date is when CIG posted the notes on Spectrum. "Wave 1" and "Wave 3" were limited tester groups. "All Backers" means anyone with PTU access. Every build ran on the US-only PTU channel.</p>
 <table class="guide-tbl"><thead><tr><th>Build</th><th>Posted (ET)</th><th>Who could test</th><th>What changed</th><th>Links</th></tr></thead><tbody>
 {builds.map(b => <tr id={`build-${b.build}`}><td><b>{b.build}</b></td><td>{dayET(b.published)}</td><td>{b.audience.replace(' testers', '')}</td><td>{b.summary}</td><td><a href={b.spectrum} rel="noopener" target="_blank">RSI notes</a>{b.notes ? <> · <a href={'#notes-' + b.build}>Build notes</a></> : ''}{b.story ? <> · <a href={`/news/${b.story}/`}>Our story</a></> : ''}</td></tr>)}
@@ -127,7 +127,7 @@ const src = [
 </div>
 
 <div class="ver">
-<h2 id="build-notes">Build notes: Alpha 5.0 PTU</h2>
+<h2 id="build-notes">Build Notes: Alpha 5.0 PTU</h2>
 <p>A short list of what each build changed, newest first, for the builds we wrote up. The date is when CIG posted the notes on Spectrum, and the table above links to RSI's full notes for every build.</p>
 {builds.filter(b => b.notes).map(b => <>
 <h3 id={'notes-' + b.build}>Build {b.build} <small>{dayET(b.published)} · {b.audience}</small></h3>
@@ -136,16 +136,16 @@ const src = [
 </div>
 
 <div class="ver">
-<h2 id="ptu-4-10-3">Build notes: Alpha 4.10.3 PTU</h2>
+<h2 id="ptu-4-10-3">Build Notes: Alpha 4.10.3 PTU</h2>
 <p>The Alpha 4.10.3 PTU ran from late October to mid-November before it went Live on November 12. Dates here are when we covered each build.</p>
 {(tracker.ptu4103 || []).slice().sort((a, b) => Date.parse(b.covered) - Date.parse(a.covered)).map(b => <>
-<h3 id={'notes-' + b.id}>{b.build ? 'Build ' + b.build : 'Wave 1 opening build'} <small>{dayET(b.covered)} · {b.label}</small></h3>
+<h3 id={'notes-' + b.id}>{b.build ? 'Build ' + b.build : 'Wave 1 Opening Build'} <small>{dayET(b.covered)} · {b.label}</small></h3>
 <ul>{b.notes.map(n => <li>{n}</li>)}</ul>
 </>)}
 </div>
 
 <div class="ver">
-<h3 id="ptu-5-0">What Alpha 5.0 is <span class="stat ptu">PTU only</span></h3>
+<h3 id="ptu-5-0">What Alpha 5.0 Is <span class="stat ptu">PTU only</span></h3>
 <p><b>What it is.</b> CIG renamed Alpha 4.11 to Alpha 5.0 on November 4, saying the number reflects "the significance of the new technologies and features coming together." It's the first release where the Genesis technologies come together, with <b>Nyx I</b> going first. Our <a href="/news/star-citizen-alpha-4-11-renamed-alpha-5-0-genesis-nyx-i/">rename story</a> has the full list.</p>
 <p><b>Where it stands.</b> The latest PTU build is <b>{latest.build}</b> (VERSION 5.0.0-PTU.{latest.build}), posted {dayET(latest.published)}. Long Term Persistence is on. The test focus list in the latest notes: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
 <p><b>What CIG has committed for 5.0 (per RSI's Release View).</b></p>
@@ -188,7 +188,7 @@ const src = [
 <p>RSI Status shows the maintenance window to deploy 4.10.1 to Live opening on September 16. I only list what RSI's status page says here, so there's less detail on this one.</p>
 </div>
 
-<h2 id="faq">Quick answers</h2>
+<h2 id="faq">Quick Answers</h2>
 <ul>
   <li><b>What version is Star Citizen Live right now?</b> Alpha 4.10.3, with client hotfix 13220821.</li>
   <li><b>Is 5.0 out?</b> Not on Live. It's on the PTU, and RSI's Release View lists it for Q4 2026.</li>
@@ -196,7 +196,7 @@ const src = [
   <li><b>Where do I check live status?</b> <a href="https://status.robertsspaceindustries.com/" rel="noopener" target="_blank">RSI Status</a>.</li>
 </ul>
 
-<h2 id="log">Update log</h2>
+<h2 id="log">Update Log</h2>
 <ul>{LOG.map(([d, t]) => <li><b>{d}:</b> {t}</li>)}</ul>
 <p class="small">All our Star Citizen patch coverage lives on the <a href="/category/star-citizen/">Star Citizen hub</a>.</p>
 

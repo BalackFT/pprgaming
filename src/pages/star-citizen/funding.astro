@@ -95,12 +95,12 @@ const newFans2026 = fans - JAN1_2026_FANS;
 const TITLE = 'Star Citizen Funding Tracker: Total Pledged and Yearly Totals';
 const DESC = 'Star Citizen funding tracker from December 2026 on: total pledged on the RSI counter, citizen count, daily pledges, new accounts, monthly totals and funding by year since 2012.';
 const toc = [
-  { id: 'since-december-2026', label: 'Star Citizen funding since December 2026' },
-  { id: 'star-citizen-daily-pledges', label: 'Star Citizen daily pledges' },
-  { id: 'new-star-citizen-accounts', label: 'How many new Star Citizen accounts are created?' },
-  { id: 'star-citizen-funding-by-month', label: 'Star Citizen funding by month' },
-  { id: 'star-citizen-funding-by-year', label: 'Star Citizen funding by year' },
-  { id: 'what-does-star-citizen-funding-count', label: 'What does the Star Citizen funding total count?' },
+  { id: 'since-december-2026', label: 'Star Citizen Funding Since December 2026' },
+  { id: 'star-citizen-daily-pledges', label: 'Star Citizen Daily Pledges' },
+  { id: 'new-star-citizen-accounts', label: 'How Many New Star Citizen Accounts Are Created?' },
+  { id: 'star-citizen-funding-by-month', label: 'Star Citizen Funding by Month' },
+  { id: 'star-citizen-funding-by-year', label: 'Star Citizen Funding by Year' },
+  { id: 'what-does-star-citizen-funding-count', label: 'What Does the Star Citizen Funding Total Count?' },
 ];
 const src = [
   { name: 'Roberts Space Industries: Funding Stats counter', url: 'https://robertsspaceindustries.com/en/funding-goals' },
@@ -130,9 +130,9 @@ const src = [
 </div>
 <p class="small fund-note">Last updated {updatedText}.{!live && ' RSI\'s counter could not be reached on the latest update, so these are the last numbers we saved.'} The 2026 figure is the live total minus the {usd(JAN1_2026_TOTAL)} lifetime total recorded on Jan 1, 2026.</p>
 
-<GuideToc items={toc} title="On this page" />
+<GuideToc items={toc} title="On This Page" />
 
-<h2 id="since-december-2026">How much has Star Citizen raised since December 2026?</h2>
+<h2 id="since-december-2026">How Much Has Star Citizen Raised Since December 2026?</h2>
 <p><b>{usd(sinceStart)} in pledges has come in since the start of Dec 9, 2026 (UTC), bringing the total to {usd(total, 2)}.</b></p>
 <div class="fund-since">
   <div><span class="fund-label">Pledges since Dec 9</span><b>{usd(sinceStart)}</b></div>
@@ -142,14 +142,14 @@ const src = [
 <p>RSI's daily chart only reaches back 7 days, so Dec 9 is the earliest day we can pin down for this stretch. We don't have a reading from Dec 1. From here on, we log the counter every day.</p>
 {milestones.length > 0 && <div class="fund-miles"><b>Milestones</b><ul>{milestones.map(m => <li><span class="fm-date">{m.dateText}</span> <a href={m.story}>{m.label}</a></li>)}</ul></div>}
 
-<h2 id="star-citizen-daily-pledges">What are the recent Star Citizen daily pledges?</h2>
+<h2 id="star-citizen-daily-pledges">What Are the Recent Star Citizen Daily Pledges?</h2>
 <p><b>Pledges have averaged {usd(completedSum / 100 / completed.length)} a day over the {completed.length} full days from {completed[0].label} to {completed[completed.length - 1].label}.</b></p>
 <ul class="fund-bars">
 {dailyRows.map(d => <li><span class="fb-label">{d.label}</span><span class="fb-track"><span class={`fb-bar${d.partial ? ' partial' : ''}`} style={`width:${(d.value / dayMax * 100).toFixed(1)}%`}></span></span><span class="fb-val">{usd(d.value)}</span></li>)}
 </ul>
 <p class="small">Source: RSI funding counter, daily chart. RSI counts days in UTC, so each day runs from 7 PM to 7 PM ET (8 PM to 8 PM during daylight time). Only completed days are shown. The pledges since Dec 9 figure above includes today so far.</p>
 
-<h2 id="new-star-citizen-accounts">How many new Star Citizen accounts are created?</h2>
+<h2 id="new-star-citizen-accounts">How Many New Star Citizen Accounts Are Created?</h2>
 <p><b>{newCitizens > 0 ? `${num(newCitizens)} new accounts have been created since our log started on ${firstSnapText}.` : `Our daily log of new accounts starts on ${firstSnapText}, when the count was ${num(firstSnap.fans)}.`}</b></p>
 <p>RSI's counter only shows the current number of accounts, not a history, so we can't look back at new accounts per day or per event before our log began. We're recording the count every day from now on, and this table will fill in as the days go by.</p>
 <div class="fund-scroll"><table class="guide-tbl"><thead><tr><th>Reading (ET)</th><th>Total pledged</th><th>Accounts</th><th>New accounts</th></tr></thead><tbody>
@@ -157,7 +157,7 @@ const src = [
 </tbody></table></div>
 <p>"Star Citizens" counts registered accounts, not paying players. Free Fly events bring in guests, and some people keep more than one account.</p>
 
-<h3 id="new-accounts-by-year">New Star Citizen accounts by year</h3>
+<h3 id="new-accounts-by-year">New Star Citizen Accounts by Year</h3>
 <p>Year-end checkpoints recorded by Simulation Daily let us work out new accounts for 2025 and for 2026 so far.</p>
 <div class="fund-scroll"><table class="guide-tbl"><thead><tr><th>Period</th><th>Accounts at start</th><th>Accounts at end</th><th>New accounts</th></tr></thead><tbody>
 <tr><td>2025</td><td>{num(END_2024_FANS)}</td><td>{num(JAN1_2026_FANS)}</td><td><b>{num(newFans2025)}</b></td></tr>
@@ -165,14 +165,14 @@ const src = [
 </tbody></table></div>
 <p class="small">Start counts: end of 2024, {num(END_2024_FANS)}; Jan 1, 2026, {num(JAN1_2026_FANS)}. The 2026 end count is the live RSI counter.</p>
 
-<h2 id="star-citizen-funding-by-month">How much does Star Citizen raise each month?</h2>
+<h2 id="star-citizen-funding-by-month">How Much Does Star Citizen Raise Each Month?</h2>
 <p><b>RSI's monthly chart shows the last 7 completed months, {months[0].label} through {months[months.length - 1].label}.</b></p>
 <ul class="fund-bars">
 {months.map(m => <li><span class="fb-label">{m.label}</span><span class="fb-track"><span class="fb-bar" style={`width:${(m.value / monthMax * 100).toFixed(1)}%`}></span></span><span class="fb-val">{usd(m.value)}</span></li>)}
 </ul>
 <p class="small">Source: RSI funding counter, monthly chart.</p>
 
-<h2 id="star-citizen-funding-by-year">How much has Star Citizen raised each year?</h2>
+<h2 id="star-citizen-funding-by-year">How Much Has Star Citizen Raised Each Year?</h2>
 <p><b>2025 was the record full year at $155.1 million, and 2026 has already passed it with about {millions(ytd2026)} so far.</b></p>
 <div class="fund-scroll"><table class="guide-tbl fund-years"><thead><tr><th>Year</th><th>Pledges</th><th class="fy-bar-h"></th><th>Source</th></tr></thead><tbody>
 {years.map(([y, v, s]) => <tr><td><b>{y}</b></td><td class="fy-val">${v}M</td><td class="fy-bar-c"><span class="fb-bar" style={`width:${(v / yearMax * 100).toFixed(1)}%`}></span></td><td class="small">{s}</td></tr>)}
@@ -180,7 +180,7 @@ const src = [
 </tbody></table></div>
 <p class="small">2012 to 2024 are CIG's own "Pledges / Counter" figures from its published financials and CFO reports; 2020 to 2022 were published rounded to the nearest million. 2023 is implied by CIG's 2024 report, which said pledges fell $3.1 million to $116.3 million; some community write-ups use $117 million. 2025 is a community tracker reading of the year-end counter. For another view of the yearly history, see <a href="https://ccugame.app/star-citizen-funding-dashboard/funding-dashboard" rel="noopener" target="_blank">Sycend's Star Citizen Funding Dashboard on CCU Game</a>.</p>
 
-<h2 id="what-does-star-citizen-funding-count">What does the Star Citizen funding total count?</h2>
+<h2 id="what-does-star-citizen-funding-count">What Does the Star Citizen Funding Total Count?</h2>
 <p><b>It counts pledges to RSI, mostly game packages, ships and other digital items, after sales tax. It is not CIG's full revenue or profit.</b></p>
 <p>CIG's own financial reports use this same counter as their "Pledges / Sales" line. Subscriptions, partnerships and some other income are listed separately, so the company's total income is higher than the counter. Pledges rise around the big sales. In 2026, May, when Drake DefenseCon ran in place of Invictus Launch Week, was the biggest month on RSI's chart at {millions(mayVal)}, and November, with IAE 2956 from Nov 13 to 27, came next at {millions(novVal)}.</p>
 

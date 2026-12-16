@@ -34,19 +34,19 @@ const official = [
   <p class="small gta-asof">Facts checked Nov 30, 2026, against StarWars.com and the official Star Wars YouTube teaser. We will keep this page updated as studios confirm more.</p>
 </section>
 
-{latest.length>0 && <><h2 class="sec">Latest Screen stories</h2><div class="grid">{latest.map(p=><Card post={p}/>)}</div></>}
+{latest.length>0 && <><h2 class="sec">Latest Screen Stories</h2><div class="grid">{latest.map(p=><Card post={p}/>)}</div></>}
 
 <div class="gta-two">
   <section><h2 class="sec">Confirmed</h2><ul class="gta-list">{confirmed.map(c=><li>{c.fact} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul></section>
   <section>
-    <h2 class="sec">On this hub</h2>
+    <h2 class="sec">On This Hub</h2>
     <p>Screen is for the movies and shows we actually want to write about, not a complete TV guide. If a teaser, date or casting announcement is official and it fits, it goes here.</p>
-    <h3 class="gta-h3">Official sources</h3><ul class="gta-links">{official.map(s=><li><a href={s.href} rel="noopener" target="_blank">{s.text}</a></li>)}</ul>
+    <h3 class="gta-h3">Official Sources</h3><ul class="gta-links">{official.map(s=><li><a href={s.href} rel="noopener" target="_blank">{s.text}</a></li>)}</ul>
     <p class="small">PPRGaming is not affiliated with Lucasfilm, Disney, Paramount or their studios.</p>
   </section>
 </div>
 
-{rest.length>0 && <><h2 class="sec">More Screen coverage</h2><div class="grid">{rest.map(p=><Card post={p}/>)}</div></>}
+{rest.length>0 && <><h2 class="sec">More Screen Coverage</h2><div class="grid">{rest.map(p=><Card post={p}/>)}</div></>}
 <Ad unit="category"/>
 <Newsletter/>
 </Base>

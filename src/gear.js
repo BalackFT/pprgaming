@@ -11,7 +11,7 @@ export const MY_GEAR = [
     blurb: 'LIGHTSPEED wireless with 20+ hours of battery, 50 mm PRO-G drivers and DTS Headphone:X 2.0 virtual surround to help you tell where ships and gunfire are coming from. The Blue VO!CE mic filter keeps party and org comms clear, and with no cable you can lean back or step away from the desk mid-flight.' },
 ];
 export const RECOMMENDED = [
-  { group: 'HOTAS & flight sticks', items: [
+  { group: 'HOTAS & Flight Sticks', items: [
     { tier: 'Budget', name: 'Thrustmaster T.Flight HOTAS One', asin: 'B07643TW2V',
       blurb: 'An affordable starter HOTAS for PC and Xbox, with a detachable throttle and twist/rocker rudder. Good for trying stick flying before you spend more.' },
     { tier: 'Mid-range', name: 'Thrustmaster T.16000M FCS HOTAS', asin: 'B01H6KXGDY',
@@ -19,7 +19,7 @@ export const RECOMMENDED = [
     { tier: 'High-end', name: 'Thrustmaster HOTAS Warthog', asin: 'B00371R8P4',
       blurb: 'An all-metal replica of the A-10C stick and dual throttle with 55 programmable buttons. Heavy, durable and built for a dedicated sim setup.' },
   ]},
-  { group: 'Gaming mice', items: [
+  { group: 'Gaming Mice', items: [
     { tier: 'Budget', name: 'Razer Basilisk V3 (wired)', asin: 'B097F8H1MC',
       blurb: 'An ergonomic wired mouse with 11 programmable buttons and a HyperScroll tilt wheel. Lots of bindable buttons for not much money.' },
     { tier: 'MMO / many buttons', name: 'Corsair Scimitar RGB Elite (wired)', asin: 'B082LRMY53',
@@ -29,7 +29,7 @@ export const RECOMMENDED = [
     { tier: 'High-end', name: 'Logitech G PRO X Superlight 2', asin: 'B09NBWL8J5',
       blurb: 'An ultra-light (about 60 g) wireless esports mouse with the HERO 2 sensor. Best for fast FPS aiming and less so for heavy keybinding.' },
   ]},
-  { group: 'Gaming keyboards', items: [
+  { group: 'Gaming Keyboards', items: [
     { tier: 'Budget', name: 'HyperX Alloy Origins Core (TKL)', asin: 'B07YMHGP86',
       blurb: 'A compact tenkeyless mechanical board in an aluminum body. Leaves more desk room for a stick and throttle.' },
     { tier: 'Mid-range', name: 'Razer BlackWidow V4', asin: 'B0C6RK64Z2',

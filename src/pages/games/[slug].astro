@@ -16,7 +16,7 @@ const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', it
 ] };
 const desc = `${g.name} news and coverage from PPRGaming: ${posts.length} ${posts.length === 1 ? 'story' : 'stories'}, newest first. ${g.blurb}`;
 ---
-<Base title={`${g.name} news and coverage`} description={desc.length > 300 ? desc.slice(0, 297).replace(/\s+\S*$/, '') + '…' : desc} image={latest?.data.image} imageAlt={latest?.data.imageAlt}>
+<Base title={`${g.name} News and Coverage`} description={desc.length > 300 ? desc.slice(0, 297).replace(/\s+\S*$/, '') + '…' : desc} image={latest?.data.image} imageAlt={latest?.data.imageAlt}>
 <script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
 <p class="tag guide-crumbs"><a href="/">Home</a> · <a href="/games/">Games</a></p>
 <section class="hero"><h1>{g.name}</h1></section>
@@ -25,8 +25,8 @@ const desc = `${g.name} news and coverage from PPRGaming: ${posts.length} ${post
   <dl>{facts.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
   {g.sources?.length > 0 && <p class="small">Facts from {g.sources.map((s, i) => <>{i > 0 && ', '}<a href={s.url} rel="noopener" target="_blank">{s.name}</a></>)}.</p>}
 </div>
-<h2 class="sec">Our {g.name} stories</h2>
+<h2 class="sec">Our {g.name} Stories</h2>
 {posts.length ? <div class="grid">{posts.map((p) => <Card post={p}/>)}</div> : <p>No stories yet. Check back soon.</p>}
 <Ad unit="category"/>
-<p class="small"><a href="/games/">← All games we cover</a></p>
+<p class="small"><a href="/games/">← All Games We Cover</a></p>
 </Base>

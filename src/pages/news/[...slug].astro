@@ -71,7 +71,7 @@ const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemLi
 {gamePages.length>0 && <div class="callout cyan guide-box game-more" data-pagefind-ignore><p>{gamePages.map((g,i)=><>{i>0 && ' · '}<a href={gameHref(g)}><b>More {g.name} coverage →</b></a></>)}</p></div>}
 {post.data.starCitizen && <div class="ref" data-pagefind-ignore><div>Starting Star Citizen? Referral code <code>{SITE.rsiReferral}</code> gets you bonus starting credits.</div><a class="btn" href="https://robertsspaceindustries.com/enlist?referral=STAR-KRBQ-RNS9" rel="nofollow">Enlist →</a></div>}
 {post.data.sources.length>0 && <div class="sources"><strong>Sources</strong><ul>{post.data.sources.map(s=><li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>}
-<section class="more-stories" data-pagefind-ignore><h2>More stories</h2><div class="grid grid-sm">{more.map(p=><Card post={p} compact/>)}</div><p class="small"><a href="/news/">All news →</a>{hubs.map(h=><> · <a href={h.href}>{h.label} →</a></>)}</p></section>
+<section class="more-stories" data-pagefind-ignore><h2>More Stories</h2><div class="grid grid-sm">{more.map(p=><Card post={p} compact/>)}</div><p class="small"><a href="/news/">All news →</a>{hubs.map(h=><> · <a href={h.href}>{h.label} →</a></>)}</p></section>
 {isModSpotlight && <div class="ref series-link"><div><strong>Starfield Mod Spotlight</strong> is a weekly series. See every mod we've covered so far.</div><a class="btn" href={MOD_HUB}>More Mod Spotlights →</a></div>}
 <Ad unit="article-bottom"/><Newsletter/>
 </article>

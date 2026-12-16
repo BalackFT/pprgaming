@@ -2,6 +2,6 @@
 // Jump-to table of contents for guides (small boxed list, same markup and look as the Beginner's Guide .guide-toc).
 // A <div>, not <nav>: the site's bare "nav" CSS is the header menu, which lays out sideways and hides on mobile.
 // items: [{ id, label }]. Each id must match a heading id on the page.
-const { items = [], title = 'In this guide' } = Astro.props;
+const { items = [], title = 'In This Guide' } = Astro.props;
 ---
 {items.length > 0 && <div class="guide-toc" data-pagefind-ignore><b>{title}</b><ol>{items.map(i => <li><a href={`#${i.id}`}>{i.label}</a></li>)}</ol></div>}
