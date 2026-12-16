@@ -18,6 +18,7 @@ const GUIDES = {
 const guides = GUIDES[cat];
 ---
 <Base title={cat==="screen" ? "Screen News" : name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
+{cat==="squadron-42" && <figure class="sq42-banner"><img src="/images/sq42/squadron-42-banner.webp" alt="Squadron 42 key art" width="1391" height="760" fetchpriority="high"/></figure>}
 <section class="hero"><h1>{name}</h1></section>
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {guides ? <div class="cat-with-side">
@@ -26,3 +27,9 @@ const guides = GUIDES[cat];
 </div> : (posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>)}
 <Ad unit="category"/>
 </Base>
+<style>
+.sq42-banner{margin:22px 0 0;max-width:100%}
+.sq42-banner img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1391/760;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.sq42-banner + .hero{padding-top:22px}
+@media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}.sq42-banner + .hero{padding-top:16px}}
+</style>
