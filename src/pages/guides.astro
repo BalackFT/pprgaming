@@ -4,8 +4,7 @@ import Ad from '../components/Ad.astro';
 import Card from '../components/Card.astro';
 import GuideCard from '../components/GuideCard.astro';
 import { getCollection } from 'astro:content';
-import tracker from '../data/sc-patch-tracker.json';
-// Guides index, linked from the header "Guides" item. One section per game (James, Dec 16, 2026 1:48 PM ET). Only list pages that are real guides on the site
+// Guides index, linked from the header "Guides" item. Info/tracker pages removed from this list (James, Dec 16, 2026 1:57 PM ET); the pages themselves stay live. One section per game (James, Dec 16, 2026 1:48 PM ET). Only list pages that are real guides on the site
 // (GuideLayout pages, the GTA 6 tips page, and the Star Citizen buyer's guides). Add new guides here when they publish.
 // Shown as story preview cards (James, Dec 16, 2026). Standalone guide cards use each page's own title,
 // meta description, image and last-updated date.
@@ -22,13 +21,6 @@ const groups = [
       title: "Star Citizen Beginner's Guide (2026): Your First Hours",
       description: "How to start Star Citizen on Live 4.10.3: what to buy, the referral code, spawning, your hab, claiming your ship and your first aUEC. Checked Nov 25, 2026.",
       date: new Date('2026-11-28T09:05:00-05:00') },
-    // Card image: cover of the Alpha 5.0 PTU build 13416434 story (Dec 12, 2026), also this page's og image.
-    { kind: 'guide', href: '/star-citizen/current-patch/', label: 'Star Citizen', sc: true,
-      image: '/images/posts/star-citizen-alpha-5-0-ptu-13416434-missile-torpedo-damage-raptor-pelican-fixes-tire-grip.webp',
-      imageAlt: 'A dark Star Citizen ship flying low past a range of snowy mountains under a large pale moon in a teal sky',
-      title: 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker',
-      description: `Star Citizen patch notes tracker: all ${tracker.builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`,
-      date: new Date('2026-12-14T17:45:00-05:00') },
     // Star Citizen buyer's guides, moved here from the old "Star Citizen gear" group (James, Dec 16, 2026 1:48 PM ET).
     { kind: 'post', post: post('best-hotas-star-citizen') },
     { kind: 'post', post: post('best-gaming-mouse-star-citizen') },
@@ -36,18 +28,6 @@ const groups = [
     { kind: 'post', post: post('best-gaming-headset-star-citizen') },
   ] },
   { name: 'GTA 6', items: [
-    { kind: 'guide', href: '/gta-6/release-date/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
-      title: 'GTA 6 Release Date, Platforms, and Editions',
-      description: 'GTA 6 is out now: November 19, 2026 on PS5 and Xbox Series X|S, $79.99 Standard and $99.99 Ultimate, plus what Rockstar still has not announced.',
-      date: new Date('2026-11-30T10:00:00-05:00') },
-    { kind: 'guide', href: '/gta-6/pc-release-date/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
-      title: 'Is GTA 6 on PC? Release Date Status',
-      description: "Rockstar has not announced a PC version of GTA 6. Here is what is official as of December 13, 2026, what Take-Two's December takedown notices say, what has only been reported, and answers to common PC questions.",
-      date: new Date('2026-12-13T11:00:00-05:00') },
-    { kind: 'guide', href: '/gta-6/file-size/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
-      title: 'GTA 6 File Size and Storage Requirements',
-      description: 'GTA 6 needs up to 212GB of free space, depending on your device, according to Rockstar. How to check storage, where the game can be installed, and how to keep it updated.',
-      date: new Date('2026-11-30T10:00:00-05:00') },
     { kind: 'guide', href: '/gta-6/ps5-vs-ps5-pro/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
       title: 'GTA 6 PS5 vs PS5 Pro: Performance, Settings and Modes',
       description: 'GTA 6 on PS5 vs PS5 Pro: resolution, frame rate, ray tracing, why there is no performance mode, and the display setting worth changing. Sourced.',
@@ -63,7 +43,7 @@ const groups = [
   ] },
 ];
 ---
-<Base title="Guides" description="Every PPRGaming guide in one place, grouped by game: Star Citizen beginner's guide, patch tracker and buyer's guides, and spoiler-free GTA 6 guides.">
+<Base title="Guides" description="Every PPRGaming guide in one place, grouped by game: the Star Citizen beginner's guide and buyer's guides, and spoiler-free GTA 6 guides.">
 <section class="hero"><h1>Guides</h1><p>Our guides for Star Citizen and GTA 6, grouped by game, all in one place. Guides are updated in place as things change.</p></section>
 {groups.map(g => <section class="guides-group">
   <h2 class="sec">{g.name}</h2>
