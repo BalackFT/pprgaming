@@ -114,3 +114,10 @@ If you want to go further up the dual-stick road, Virpil's Constellation ALPHA-s
 - **Also fly military sims:** the Warthog MKII.
 
 Prices and availability on Amazon change, so check the listing for current details. If you already own a stick, you don't have to replace it. Load a profile, fix your bindings and go fly.
+
+## More gear guides
+
+- [Best gaming mouse for Star Citizen](/news/best-gaming-mouse-star-citizen/)
+- [Best gaming keyboard for Star Citizen](/news/best-gaming-keyboard-star-citizen/)
+- [Best gaming headset for Star Citizen](/news/best-gaming-headset-star-citizen/)
+- [Our Gear page](/gear/)
