@@ -465,3 +465,5 @@ article.guide{max-width:800px;margin:30px auto 0}
   .cat-with-side .cat-main{grid-column:1;grid-row:2}
   .cat-main .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 }
+/* Guide posts (PPR-183): keep anchored headings clear of the sticky header when jumped to from the TOC or a search link. */
+.guide-post .post-body h2[id],.guide-post .post-body h3[id]{scroll-margin-top:84px}
