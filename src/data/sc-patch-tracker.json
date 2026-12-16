@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes.",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -272,6 +272,21 @@
         "Ship wakes, thruster foam and wheel foam now have their own tuning, so wakes build as a ship accelerates.",
         "Missile turrets on Genesis and Nyx I hold two missiles and restock, and show on radar from a sensible distance.",
         "Glacosite and Feynmaline placement was corrected again and Sunset Berry is restored."
+      ]
+    },
+    {
+      "build": "13441759",
+      "published": "2026-12-15T18:13:00+00:00",
+      "audience": "All Backers",
+      "summary": "Very Easy Bounty Hunters Guild contracts are now offered to new players, refining Torite no longer fails with error code 18, fractured child rocks can be broken down again, and unattended ships impounded at Nyx I settlements now go to People's Service Station Delta.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-2",
+      "story": null,
+      "notes": [
+        "Reputation multipliers stay at 2x and claim timers 4x faster in this build.",
+        "Very Easy Bounty Hunters Guild contracts are now offered to new players, and bounty ships were rebalanced to match their difficulty rating.",
+        "Refining Torite no longer fails with error code 18, and child rocks from a fractured deposit can be fractured again.",
+        "Transit gateway doors no longer get stuck closed, and turbulence in Orison's atmosphere is reduced.",
+        "Unattended ships impounded at Nyx I settlements are now stored at People's Service Station Delta."
       ]
     }
   ],
