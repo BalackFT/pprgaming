@@ -14,13 +14,13 @@ sources:
 ---
 **Monster Hunter Wilds just went portable.** Capcom [announced today](https://www.gamespress.com/en-US/Monster-Hunter-Wilds-Launches-for-Nintendo-Switch-2-Today) that Monster Hunter Wilds is out now on **Nintendo Switch 2**, on the Nintendo eShop and physically at retail.
 
-## You get the whole game so far
+## You Get the Whole Game So Far
 
 This isn't the launch version from last year. Capcom says the Switch 2 release includes **all Title Update content from day one**. That means the Grand Hub, the added monsters Mizutsune, Lagiacrus, Seregios and the elder dragon Gogmazios, the FINAL FANTASY XIV Online collaboration, extra challenges, advanced quests and the balance changes that came along the way.
 
 It also supports **local multiplayer and cross-play**, so Switch 2 hunters can team up with friends on other platforms online.
 
-## Price and editions
+## Price and Editions
 
 - **Physical Deluxe Edition:** $39.99 MSRP, with the base game and the Deluxe Pack cosmetics
 - **Digital base game:** $39.99 on the eShop
@@ -28,7 +28,7 @@ It also supports **local multiplayer and cross-play**, so Switch 2 hunters can t
 
 If you're on the fence, the **Prologue Demo** is on the eShop too, and Capcom says its save data transfers to the full game, so you can keep going right where the demo stops. There's also a small cross-game bonus: Wilds save data on your system unlocks the Hope Layered Armor Set in Monster Hunter Stories 3: Twisted Reflection.
 
-## What's next
+## What's Next
 
 Capcom also pointed to the big expansion, **Monster Hunter Wilds: Ascendance**, coming in 2027 to Switch 2, PS5, Xbox Series X|S and PC via Steam. No date on that one yet.
 

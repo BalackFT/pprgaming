@@ -19,7 +19,7 @@ sources:
 ---
 The studio Brendan Greene built after *PUBG* is gone. **PlayerUnknown Productions B.V.**, the Amsterdam team behind *Prologue: Go Wayback!*, was declared bankrupt by a Dutch court on **August 18, 2026**. Nobody noticed until this week, when [Kotaku reported](https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374) on the filing.
 
-## What the trustee's report says
+## What the Trustee's Report Says
 
 The first [public bankruptcy report](https://www.faillissementsverslagen.com/faillissement/verslagen/verslag/13_ams_26_263_F_V_02/pdf), written by court-appointed trustee S.A.L.L. Caris and dated September 18, lays it out pretty plainly. The board says it had been looking for more funding and other options since early 2025. Even after a reorganization and staff cuts, it found neither new money nor a buyer. Once it no longer had the cash to keep going and pay its bills, it filed for its own bankruptcy. Work had already stopped before the court ruled.
 
@@ -29,10 +29,10 @@ All 25 employees had their contracts terminated on August 21, with the superviso
 
 The numbers are rough. The report shows no revenue from 2022 through 2024 and about €95,500 in 2025, while losses grew every year to roughly €10.6 million in 2025. The trustee says the studio's main value seems to be its software, source code, data and IP, plus two AI servers said to be worth a substantial amount. Several interested parties have already come forward. The next report is due December 18.
 
-## Where things stand
+## Where Things Stand
 
 [GamesBeat](https://gamesbeat.com/playerunknown-productions-bankruptcy-discovered/) points back to June, when the studio said it was restructuring to a smaller team and halting further development of *Prologue: Go Wayback!*. The game is still [free on Steam](https://store.steampowered.com/app/2943740/), but Kotaku says it isn't expected to get any more updates. Greene hasn't commented. Kotaku says his old studio email no longer works and he didn't respond when they tried to reach him other ways.
 
-## PPR take
+## PPR Take
 
 This one's a bummer, but I can't say I'm shocked. Greene basically invented the battle royale as we know it, and Artemis was a huge swing: an Earth-scale world where anyone could build their own games on top. I loved the ambition. The problem is that a 30% finished platform and a free survival game that didn't catch on can't keep a studio of 25 people going, especially when it brought in basically no revenue for years. What bugs me most is the timing. This happened in August, and we're only hearing about it in December. Now the code and the IP go to whoever bids. I'm hoping the team has already landed somewhere good, and I'm curious whether Greene takes another run at this.

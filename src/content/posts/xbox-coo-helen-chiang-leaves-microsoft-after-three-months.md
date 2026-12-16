@@ -15,19 +15,19 @@ sources:
 ---
 **A short tenure and an even shorter memo.** **Helen Chiang**, who became Xbox's first-ever chief operating officer in July, left Microsoft on Friday after 21 years at the company, according to an internal memo from Xbox CEO **Asha Sharma** seen by [The Verge](https://www.theverge.com/news/1018037/xbox-chief-operating-officer-helen-chiang-departure).
 
-## Two lines, and no reason given
+## Two Lines, and No Reason Given
 
 Sharma's memo was strikingly brief: "Helen Chiang is leaving Microsoft today. I'm grateful for her years of service and wish her well." Because Chiang left the same day, her immediate responsibilities are being split among other Xbox leaders, and Sharma said, "We'll share more on COO leadership as plans are finalized." That suggests the COO job itself isn't going away.
 
 Microsoft won't say why she left. Xbox communications VP Kari Perez told The Verge, "We don't discuss individual personnel matters." The Verge's read is that the short memo and the same-day handoff of her duties make it "seem like this wasn't a resignation." That's the outlet's interpretation, and neither Microsoft nor Chiang has said anything more.
 
-## Who she is, and the job she leaves
+## Who She Is, and the Job She Leaves
 
 Chiang is a Microsoft lifer. Per [GamesRadar+](https://www.gamesradar.com/platforms/xbox/xbox-coo-and-ex-minecraft-boss-leaves-microsoft-after-just-3-months-in-the-role/), she joined in 2005, moved to Xbox in 2007, joined Minecraft in 2014 and became corporate vice president of the Minecraft franchise in 2020. That's a long run in charge of one of the biggest games in the world.
 
 Sharma created the COO role in her July ["Resetting XBOX" memo](https://news.xbox.com/en-us/2026/07/06/resetting-xbox/), giving it "end-to-end P&L responsibility across content, hardware, platform, and services." In other words, the job was meant to tie all of Xbox's businesses together under one operating model. The same memo announced about 3,200 job cuts across FY27, including roughly 1,600 that day.
 
-## More layoffs may be coming
+## More Layoffs May Be Coming
 
 Chiang's exit comes amid reports of more cuts. GamesRadar+ cites a Fortune report that Xbox plans three waves of layoffs between now and January 2027, on top of two major waves since the reset was announced in July. The Verge mentions rumors of cuts this month, in November and in January. Microsoft hasn't confirmed any of those plans.
 

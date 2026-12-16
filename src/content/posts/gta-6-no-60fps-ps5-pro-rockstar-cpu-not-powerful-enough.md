@@ -17,7 +17,7 @@ sources:
 ---
 **If you were holding out for a 60fps patch on PS5 Pro, Rockstar just closed that door.** The studio told [Kotaku](https://kotaku.com/gta-6-wont-get-a-60-fps-mode-even-on-ps5-pro-because-its-not-powerful-enough-2000755979) that Grand Theft Auto VI won't get a 60fps mode, or even a 40fps one, on the Pro. [IGN picked it up](https://www.ign.com/articles/gta-6-will-never-get-a-60fps-update-on-playstation-pro-as-its-not-powerful-enough) Wednesday evening.
 
-## What Rockstar said
+## What Rockstar Said
 
 The explanation comes from Marc Chambers, Rockstar's technology production director. He says the Pro's upgraded graphics chip and upscaling go into how the game looks, not how fast it runs:
 
@@ -25,7 +25,7 @@ The explanation comes from Marc Chambers, Rockstar's technology production direc
 
 In other words, the bottleneck is the CPU. All the traffic, crowds and systems running at once in Leonida eat up the processor, and turning down graphics wouldn't free that up.
 
-## What the Pro gets instead
+## What the Pro Gets Instead
 
 Chambers says the base game already uses ray-traced reflections and global illumination. On PS5 Pro, that's "enhanced with the addition of ray-traced shadows," plus sharper image quality through Sony's PSSR upscaling. That lines up with what Rockstar said on November 10, when it confirmed GTA VI targets 30 frames per second on every console, as [Game Informer reported](https://gameinformer.com/2026/11/10/grand-theft-auto-vi-will-run-at-30-fps-on-all-consoles-but-ps5-pro-will-feature-improved). [We covered that announcement here](/news/gta-6-30-fps-ps5-pro-pssr-ray-traced-shadows-xbox-cloud-gaming/).
 

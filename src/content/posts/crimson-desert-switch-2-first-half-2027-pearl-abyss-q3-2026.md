@@ -19,7 +19,7 @@ sources:
 
 The news landed alongside the company's third-quarter results, one day after Crimson Desert won [PC Game of the Year at the Golden Joysticks](/news/crimson-desert-wins-pc-game-of-the-year-golden-joystick-awards-2026/).
 
-## The numbers
+## The Numbers
 
 - **Revenue:** 101.5 billion won (about $69 million), up 18% from a year earlier.
 - **Operating profit:** 20.7 billion won, down about 9%. [Aju Press](https://www.ajupress.com/view/20261112172557365) says operating expenses rose to 80.8 billion won from 63.3 billion, driven by labor, commissions and advertising after Crimson Desert's March launch.

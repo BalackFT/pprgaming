@@ -30,7 +30,7 @@ The bigger hook for newcomers is the **Open Play Week**. [Bungie says](https://w
 
 [The Game Post](https://thegamepost.com/marathon-symbiosis-update-pve-deathmatch-weapons/) notes this is the PvE content Bungie had originally planned for September before delaying it.
 
-## The PPR take
+## The PPR Take
 
 This is the smartest move Bungie has made with Marathon. Extraction shooters are brutal on new players: you lose your gear to someone who's played for 200 hours and you close the game. A PvE mode with no PvP threat gives people a way to learn the guns, the maps and the loop at their own pace, and a Deathmatch mode that doesn't touch your permanent loadout does the same thing for players who just want the shooting.
 

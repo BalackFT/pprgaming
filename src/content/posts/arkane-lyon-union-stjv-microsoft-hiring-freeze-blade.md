@@ -18,7 +18,7 @@ sources:
 
 The core claim is simple. According to the union, Microsoft **froze hiring across the group for 19 months**, which "artificially" caused delays and extra costs on the project. Now, the letter says, Microsoft is pointing to those same delays and costs as the economic reason to close the studio. [Inven Global's translation](https://www.invenglobal.com/articles/28156/arkane-lyon-union-says-microsofts-hiring-freeze-caused-the-delays-it-now-cites-to-close-the-studio) quotes the union saying "Arkane is profitable. Just not profitable enough in Microsoft's eyes." STJV also says production on Blade is going well, that the studio's cash is regularly pulled back up to the group through a cash pooling setup, and that closing Arkane and cancelling Blade would probably cost more than finishing it.
 
-## What the workers are asking for
+## What the Workers Are Asking For
 
 This comes after Microsoft [added a month to the consultation](/news/arkane-lyon-consultation-extended-one-month-marvels-blade/) while it looks for a buyer or partner. STJV calls that extension "a step forward" but "far from enough." If no serious buyer shows up, the union says Arkane closes and **217 employees** lose their jobs, plus freelancers, contractors and support staff. It wants workers to have a say in picking any buyer, a protection fund if a new owner cuts jobs within 24 months, and, if the studio does close, **€200,000 in severance per worker** and two years of paid redeployment leave. [The Verge](https://www.theverge.com/games/1026781/unionized-arkane-workers-say-that-microsoft-chose-to-close-arkane) notes the studio has reportedly drawn bids from Ubisoft and others. Microsoft hadn't publicly responded to the letter when Inven published, and no sale has been announced.
 

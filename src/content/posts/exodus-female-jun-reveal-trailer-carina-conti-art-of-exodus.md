@@ -15,7 +15,7 @@ sources:
 ---
 **The other Jun is here.** Archetype Entertainment put out the [FemJun Reveal Trailer](https://x.com/EXODUSGame/status/2122709452612849679) for **EXODUS** on November 17 ("The wait is finally over."), along with a behind-the-scenes featurette and a Dark Horse art book announcement. It's our first real look at female Jun, one of the two playable versions of the game's lead, and Archetype also named the actors behind both.
 
-## Who's playing Jun
+## Who's Playing Jun
 
 Archetype's announcement, [carried in full by RPG Site](https://www.rpgsite.net/news/21786-exodus-artbook-release-dark-horse-female-jun-trailer), says the trailer follows Jun "from a scrappy salvager dreaming of adventure to a Traveler" heading out into a new galaxy. You choose male or female Jun at the start, and your decisions shape the story either way.
 
@@ -28,7 +28,7 @@ The featurette has the dev team talking about what makes Jun tick. The official 
 
 Dark Horse is publishing **The Art of EXODUS**, a 208-page hardcover of concept art and designs: hyper-evolved beings, Awakened animals and old tech artifacts from across the Centauri Cluster. It arrives April 13, 2027, six days after the game, and you can pre-order it now through Dark Horse Direct.
 
-## The game, in short
+## The Game, in Short
 
 EXODUS is a choice-driven sci-fi action RPG from Archetype, published by Wizards of the Coast. You're a salvager trying to save your homeworld, digging through ancient ruins, fighting Celestials and rival human factions, and recovering Remnants to reshape your civilization with a crew along for the ride. It launches **April 7, 2027** on PS5, Xbox Series X|S and PC (Steam).
 

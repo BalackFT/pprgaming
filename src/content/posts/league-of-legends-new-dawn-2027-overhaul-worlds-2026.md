@@ -16,7 +16,7 @@ sources:
 ---
 **The biggest news out of the Worlds final wasn't only the trophy.** Bilibili Gaming beat Gen.G 3-1 at Barclays Center on Saturday, but in between games Riot dropped a two-minute teaser for **League of Legends: New Dawn**, an update it calls "all-encompassing" and "large-scale." It's coming in 2027, and Riot says the full reveal lands in January.
 
-## What Riot actually confirmed
+## What Riot Actually Confirmed
 
 Not a lot of detail yet, but the outline is big. Per [GamesBeat](https://gamesbeat.com/at-worlds-esports-event-riot-games-unveils-league-of-legends-new-dawn/) and [Polygon](https://www.polygon.com/league-of-legends-with-new-dawn-reveal-worlds-2026/), New Dawn covers:
 
@@ -27,7 +27,7 @@ Not a lot of detail yet, but the outline is big. Per [GamesBeat](https://gamesbe
 
 At a press event before the final, executive producer Paul Bellezza told Polygon that Riot sees League as "multi-generational" and would love for it to run "100 years."
 
-## What people spotted
+## What People Spotted
 
 [Dot Esports](https://dotesports.com/league-of-legends/news/lol-new-dawn-2027) went frame by frame through the reveal images. The Dragon Pit looks like it has two entrances instead of one, the Red Brambleback looks meaner, minions change expressions when they fight, and there's a rune-style option called Volt that doesn't exist in the current game. Riot hasn't explained any of that yet. There are also leaks going around that runes get swapped for champion-specific loadouts. That's not confirmed, so treat it as a rumor until January.
 

@@ -15,7 +15,7 @@ sources:
 
 "Dan Greenawalt has decided that this is the right time for him to retire from Microsoft," the memo reads. He isn't leaving right away: he'll serve as an adviser to Playground Games' new chief operating officer, Michel Bastien, before formally departing. Microsoft hasn't made a separate public announcement.
 
-## Where Turn 10 stands
+## Where Turn 10 Stands
 
 Greenawalt's exit follows Xbox's decision in September to merge Turn 10 into Forza Horizon developer Playground Games, along with substantial layoffs at Turn 10, Shacknews notes. [Traxion reports](https://traxion.gg/the-face-of-forza-has-retired/) that the merger effectively ended the Turn 10 name.
 

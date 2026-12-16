@@ -18,7 +18,7 @@ sources:
 ---
 **Ten days out, and the download is already moving.** Grand Theft Auto VI pre-loading is live for PS5 players in **New Zealand and Australia**, [GameSpot reports](https://www.gamespot.com/articles/gta-6-preloading-is-officially-live-files-mention-multiplayer-and-ps5-pro-features/), and it rolls west from there. The game itself still launches **November 19** on PS5 and Xbox Series X|S.
 
-## When you can start your download
+## When You Can Start Your Download
 
 Rockstar moved pre-loading up from the November 12 date it gave when pre-orders opened in June (we covered that original date [back in October](/news/gta-6-210gb-ps5-download-size-pre-load-november-12/)). Per Rockstar's update, as reported by [VGC](https://www.videogameschronicle.com/news/rockstar-details-grand-theft-auto-6-pre-load-date-and-time-and-file-size/):
 
@@ -28,7 +28,7 @@ Rockstar moved pre-loading up from the November 12 date it gave when pre-orders 
 
 Clear some room first. Rockstar says the pre-load needs **up to 212GB** depending on your console, and [PlayStation.Blog](https://blog.playstation.com/2026/11/03/grand-theft-auto-vi-pre-download-begins-november-10/) tells PS5 owners to free up at least that much. That's a touch over the 210GB figure that leaked last month.
 
-## What people found in the files
+## What People Found in the Files
 
 It didn't take long for dataminers to start digging. The PlayStation Game Size account posted references to "joinSession," "launchActivity" and "launchMultiplayerActivity" in the PS5 build, and GameSpot notes the "Story" content shows up as its own download inside the game's files. People also believe they've spotted references to **120Hz on PS5 Pro** and Sony's PSSR upscaling.
 

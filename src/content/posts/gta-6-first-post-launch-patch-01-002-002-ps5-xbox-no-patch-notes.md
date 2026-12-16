@@ -32,11 +32,11 @@ Rockstar doesn't name error CE-108255-1 specifically, so we still can't say whet
 
 **Four days after launch, GTA 6 has its first real update.** Rockstar dataminer Tex2 [flagged it on X](https://x.com/TexFunz2/status/2124804109022937382) just before 5 AM ET this morning: version **01.002.002** on PS5 and **1.0.2.2** on Xbox Series X|S. A few minutes later [he confirmed it was live](https://x.com/TexFunz2/status/2124806178047721848), at **603.8 MB on PS5 and 1.6 GB on Xbox**. [VICE](https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/) picked it up and calls it the first patch since the November 19 launch. The two before it, 01.002.000 and 01.002.001, both landed before release day.
 
-## PS5 gets it in waves
+## PS5 Gets It in Waves
 
 If your PS5 isn't showing it yet, that's expected. Per [Tex2](https://x.com/TexFunz2/status/2124808147848020308), the PS5 rollout started with 33% of players, moves to 66% about three hours later, and reaches everyone about six hours after it began. On Xbox it went out to everyone at once.
 
-## No patch notes
+## No Patch Notes
 
 Here's the catch. Rockstar hasn't published notes for this one, and VICE says the same. We didn't find a patch post from Rockstar on X this morning either. So we can't tell you if it touches the PS5 crash a lot of players have been stuck on, error [CE-108255-1](https://www.playstation.com/en-us/support/error-codes/ps5/ce-108255-1/), which we [wrote about yesterday](/news/gta-6-metacritic-user-score-5-6-review-bombing-critics-99-ps5-crashes/). If notes show up, we'll add them here and on the [GTA 6 hub](/gta-6/).
 

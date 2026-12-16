@@ -15,7 +15,7 @@ sources:
 ---
 **December's PlayStation Plus lineup is here, and it's a skater, a brawler and a scare.** Sony's Adam Michel announced on the [PlayStation Blog](https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/) Wednesday that **Tony Hawk's Pro Skater 3 + 4**, **Dragon Ball Xenoverse 2** and **Amnesia: The Bunker** will be available to all PlayStation Plus members from **Tuesday, December 1 through Monday, January 4**.
 
-## The three games
+## The Three Games
 
 **Tony Hawk's Pro Skater 3 + 4 (PS5, PS4)** is the Cross-Gen Edition of Activision's remake of the two classics, with parks from both games plus new ones, the two-minute run format, and expanded Create-A-Skater and Create-A-Park modes. The blog says you can make custom goals to share with friends for the first time, and the PS5 version runs at native 4K and 60fps in Fidelity Mode. It's listed at $49.99 on the [PlayStation Store](https://store.playstation.com/en-us/product/UP0002-PPSA18010_00-TH34RSTNDBUNDL01/), with cross-platform online play for up to eight skaters.
 
@@ -23,7 +23,7 @@ sources:
 
 **Amnesia: The Bunker (PS4)** is first-person horror from the makers of Soma. You play French soldier Henri Clément, stuck in a World War I bunker with a revolver, one bullet and a noisy dynamo flashlight, while something hunts you by sound. Sony notes that randomization means no two runs play the same.
 
-## Grab November's games first
+## Grab November's Games First
 
 If you haven't added November's games yet, you have until **Monday, November 30**. That's Dead Island 2, Tomb Raider IV-VI Remastered and Monster Train 2, which we [covered last month](/news/playstation-plus-november-2026-dead-island-2-tomb-raider-iv-vi-monster-train-2/). Sony also says lineups can differ by region.
 

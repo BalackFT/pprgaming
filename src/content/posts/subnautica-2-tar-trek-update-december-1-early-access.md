@@ -14,7 +14,7 @@ sources:
 ---
 **Time to get your fins wet again.** Unknown Worlds dropped the trailer for **Tar Trek** today, and it's the [first big content update for Subnautica 2](https://unknownworlds.com/en/news/subnautica-2-tar-trek-trailer) since the game went into Early Access. It goes live on **Tuesday, December 1 at 8 AM PT (11 AM ET)** on Steam, Xbox and the Epic Games Store.
 
-## What's coming in Tar Trek
+## What's Coming in Tar Trek
 
 The studio is calling it "expansive," and the list backs that up. Here's what Unknown Worlds has confirmed so far:
 

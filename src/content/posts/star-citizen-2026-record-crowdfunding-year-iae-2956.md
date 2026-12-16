@@ -53,13 +53,13 @@ One more thing before the tables, because this is where these stories usually go
 
 The counter is also not CIG's whole income. It is mostly starter packs, ships, and digital items after sales tax. Subscriptions, studio incentives, and partnership income sit beside it in the annual accounting. I'll come back to that.
 
-## The year already cleared last year's record
+## The Year Already Cleared Last Year's Record
 
 2025 was the record calendar year on this counter, at **$155.1 million**, according to [The Nosy Gamer's New Year's tally](https://nosygamer.blogspot.com/2026/01/cloud-imperium-games-records-1551.html) from the CCU Game dashboard. [Simulation Daily](https://simulationdaily.com/news/star-citizen-best-crowdfunding-year-ever-2025/) called it $155 million, up 33% from 2024, and had the lifetime total at $929,263,673 on January 1. Subtract that checkpoint from tonight's official $1,091,671,391.14, and **2026 is sitting at about $162.4 million with December still ahead.** That is already a few percent past a finished record year.
 
 [Simulation Daily flagged the record on November 24](https://simulationdaily.com/news/star-citizen-2026-crowdfunding-record/), while IAE was still running, with the official tally around $156 million for the year and a lifetime total of $1,085,388,374. The expo has closed since then, and the counter has kept moving.
 
-### Crowdfunding by calendar year, 2012 through 2026 (year-to-date)
+### Crowdfunding by Calendar Year, 2012 Through 2026 (Year-to-Date)
 
 For 2012 through 2024, these are CIG's own "Pledges / Counter" figures from the [2012-2017 financials PDF](https://media.robertsspaceindustries.com/p0m91lj9qfpof/source.pdf) and the later [annual CFO comments](https://www.cloudimperiumgames.com/blog/corporate/cfo-comment-on-the-2024-accounting). Some of those later years are rounded to the nearest million in the blog text, and that rounding slightly changes the year-over-year math. **2025 and 2026 are tracker readings of the public counter.** CIG has not posted a 2025 group accounting comment yet.
 
@@ -83,7 +83,7 @@ For 2012 through 2024, these are CIG's own "Pledges / Counter" figures from the 
 
 **On 2023:** CIG's 2023 write-up said sales were up 5% to $119 million. The [2024 accounting](https://www.cloudimperiumgames.com/blog/corporate/cfo-comment-on-the-2024-accounting) then said pledges and counter income "fell by $3.1M (3%) to $116.3M," which implies **$119.4 million** for 2023. Community year-end pieces, including [Simulation Daily](https://simulationdaily.com/news/star-citizen-2024-second-best-crowdfunding-yearq/) and [Ars Technica](https://arstechnica.com/gaming/2024/01/a-complete-star-citizens-ship-collection-now-costs-48000/), often used **$117 million**. That is a real gap of about $2 million, probably from when the year was cut or from rounding, and I am not going to pretend those are the same number.
 
-## May was the big month: $1 billion, and DefenseCon instead of Invictus
+## May Was the Big Month: $1 Billion, and DefenseCon Instead of Invictus
 
 There was no CitizenCon this year. Invictus Launch Week also did not run in Stanton. The spring sale slot went to **Drake DefenseCon 2956, May 14 through 27**.
 
@@ -91,7 +91,7 @@ The official RSI monthly feed puts **May 2026 at $44,626,825.57**. That is large
 
 What I will not do is hang a neat bow on DefenseCon's own two-week take. One community recap put that window around $34 million. Another write-up used $39 million and still called the spring sale Invictus. Those are estimates, and they do not agree, so the honest number to hold onto is the official May month, plus the $1 billion crossing on the public counter.
 
-## IAE 2956 stepped down from a record expo
+## IAE 2956 Stepped Down From a Record Expo
 
 IAE ran **November 13 through 27** at Tobin, with Free Fly the whole way, per the [official schedule Comm-Link](https://robertsspaceindustries.com/en/comm-link/transmission/21386-Intergalactic-Aerospace-Expo-2956-Free-Fly-And-Manufacturer-Schedule). If you were on the show floor, you already know the rhythm: manufacturer days, kiosks, a packed New Babbage, then the long finale.
 
@@ -99,7 +99,7 @@ CIG does not publish an official IAE total. Community trackers treat the event a
 
 [The Nosy Gamer](https://nosygamer.blogspot.com/2026/11/cloud-imperium-held-disappointing-ship.html), writing a few hours after IAE 2956 closed on November 27, put this year's expo at **about $27.9 million**, down **17.5%** from the 2025 figure he used for the comparison ($33,854,298). That is a step down from last year's peak. It is still higher than IAE 2954, and higher than every earlier expo in this table.
 
-### IAE funding by event window, 2020 through 2026
+### IAE Funding by Event Window, 2020 Through 2026
 
 | Event (civil year) | Window | Amount | YoY | Notes |
 | --- | --- | ---: | ---: | --- |
@@ -115,7 +115,7 @@ So the IAE story from 2020 to 2023 is a climb, 2024 is basically flat, 2025 is a
 
 The official daily feed for the last days of the expo still looked like a live sale, then dropped off once the doors closed: about $1.53 million on November 24, $1.75 million on the 25th, $1.73 million on the 26th, $1.56 million on the 27th, then $368,235 on the 28th and $302,641 on the 29th, all from the same official RSI daily chart.
 
-## Why the big-ticket headliners may not have filled the gap
+## Why the Big-Ticket Headliners May Not Have Filled the Gap
 
 One likely factor is sitting in plain sight if you have been around these sales for a while. The two ships CIG hung this expo on were not new pledges in the way a fresh concept sale is new.
 
@@ -129,7 +129,7 @@ Last year's record IAE had a stack of new hulls, including the RSI Salvation, Dr
 
 That looks like one likely factor in a quieter expo. It is not the whole story, and it is not a rule that always holds. IAE 2955 also sold the long-awaited RSI Perseus after it became flyable around the start of that show, and that expo still set the record, with more new concepts stacked beside it. Nosy's close-out also noted that manufacturer days were down overall, and that the cash shop had already been softer year-over-year since August.
 
-## What CIG's last full accounting actually said
+## What CIG's Last Full Accounting Actually Said
 
 The latest group write-up is the [CFO comment on the 2024 accounting](https://www.cloudimperiumgames.com/blog/corporate/cfo-comment-on-the-2024-accounting), posted June 7, 2026. That is cost-style accounting, not a GAAP revenue statement, and it is wider than the public counter.
 
@@ -137,7 +137,7 @@ In 2024, CIG reported **$146.6 million** in total income, up 3%. Inside that: **
 
 That is why I keep saying the Funds Raised number is not the whole company. In 2024, subscriptions and other income added another $30 million beside the counter. The 2024 comment also said 2025 had already delivered their best top-line year to date, which lines up with the $155.1 million tracker figure, but they have not published the 2025 group totals yet.
 
-## PPR take
+## PPR Take
 
 I can hold two true things at once. The year is a record. The expo was quieter than last year's blowout. That is not the same as "the well is running dry." IAE 2956 still looks bigger than every expo in this table before 2025, and the annual counter had already passed last year's record *during* the show, with a whole month left. May did a lot of that work, including the day we finally watched the lifetime total roll past a billion. If part of that quieter IAE is that a lot of us already bought the Galaxy and the Liberator years ago, that tracks with how these sales work. I am just not going to hang the whole dip on that one idea.
 

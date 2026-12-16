@@ -16,13 +16,13 @@ sources:
 ---
 **PlayStation's first wireless speakers are not shipping this week after all.** Sony updated its [original Pulse Elevate announcement on PlayStation.Blog](https://blog.playstation.com/2025/09/24/introducing-pulse-elevate-sony-interactive-entertainments-first-wireless-speakers-for-desktop-gaming/) on November 6 to say that "as part of our ongoing quality testing of Pulse Elevate speakers, we have identified a production issue with the product and have made the decision to delay the launch." The speakers had been set to launch on **Thursday, November 12**.
 
-## What we know and what we don't
+## What We Know and What We Don't
 
 Sony's update is short. It says the extra time will make sure the speakers deliver "the experience we intended for our players," apologizes for the delay, and says it looks forward to bringing them out "soon." That's it. There's no new date, no window, and no explanation of what the production issue is.
 
 There's also nothing yet for people who already ordered. Pre-orders opened September 1, and as [Kotaku](https://kotaku.com/sony-delays-wireless-playstation-pulse-speakers-a-week-away-from-launch-2000754806) notes, Sony hasn't announced a refund policy or said what happens to those orders. [tbreak](https://tbreak.com/pulse-elevate-speakers-delay/) adds that it's unclear whether units already built need rework or whether manufacturing itself is the problem.
 
-## The speakers themselves
+## The Speakers Themselves
 
 Per Sony's August update, Pulse Elevate was priced at **$219.99, €219.99 or £199.99**, in Midnight Black worldwide and White in select markets. The pair connects over PlayStation Link to PS5, PlayStation Portal, PC and Mac, with Bluetooth for other devices, supports Tempest 3D AudioTech on PS5, and has a built-in mic. tbreak notes this delay doesn't touch Sony's separate $99.99 Pulse headset, which is still due November 19.
 

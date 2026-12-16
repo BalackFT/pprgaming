@@ -16,11 +16,11 @@ sources:
 ---
 **The last mystery ship of IAE has a name, and it does two jobs.** RSI [introduced the Gatac Hyūn on X](https://x.com/RobertsSpaceInd/status/2120914156190638590) this morning, calling it the alien manufacturer's "first combined mining and salvage ship." That's the first time CIG has said out loud that it mines *and* salvages. Gatac is the Xi'an builder behind the Syulen and Railen, so this is a Xi'an ship through and through.
 
-## When you'll see it
+## When You'll See It
 
 CIG's [IAE 2956 press release](https://www.gamespress.com/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE) lays out the new-ship days. The RSI Galaxy and a standalone RSI Skylark kick things off on November 13, then the Anvil Liberator on November 15 and the Drake Marauder on November 17. The Hyūn closes it out on **November 21**, the shared Aopoa, Banu, Esperia and Gatac day. That's the hall to be in if you want a closer look.
 
-## What we actually know
+## What We Actually Know
 
 Not much beyond the role yet. The reveal art shows a tall, dark, marbled hull standing on four angled legs, and in the in-flight views those arms fold forward around the nose. CIG hasn't posted a price, crew size or full specs. The one hard number is from CIG's own patch notes: in the 4.10.3 PTU, the Hyūn's internal salvage buffer [went from 32 to 40 SCU](/star-citizen/current-patch/#notes-13107423), in the same pass that grew the Reclaimer and Moth. CIG hasn't said how mining works on it, or how much ore it can hold. I'll update this when the ship page goes up.
 

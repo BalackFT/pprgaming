@@ -15,19 +15,19 @@ sources:
 ---
 **The factory must grow, one last time.** Wube Software has marked **Factorio 2.1** as the stable release after a long summer in experimental. The announcement came in [Friday Facts #449](https://www.factorio.com/blog/post/fff-449), exactly two years after Space Age launched. Wube says 2.1 "isn't about new planets, enemies or research trees" and is instead "a big collection of quality of life, small features, polish, and the things we wanted to do for 2.0 but didn't have time for." For the full change list, [read Friday Facts #449](https://www.factorio.com/blog/post/fff-449), which links to the deep-dive posts for each feature.
 
-## Space logistics finally loosen up
+## Space Logistics Finally Loosen Up
 
 The biggest day-to-day change for Space Age players is **mixed rockets**: a rocket can now carry several different items in one launch, so you no longer have to send a full stack of everything just to build a small platform. Platforms can also trade items with other platforms in orbit, an "Import from Any" option pulls from every location, and a new Radar "Universe mode" shares circuit signals between planets and platforms. Together, those changes take a lot of the busywork out of running a spread-out empire.
 
-## The end of the pencil ship
+## The End of the Pencil Ship
 
 Platform drag is now based on **mass instead of width**, and asteroid damage depends on an asteroid's remaining health rather than its speed. In Wube's words, "the 'pencil ship' is no longer the only way to go fast." That should open up ship designs that were never competitive before.
 
-## Unloading bays and smarter circuits
+## Unloading Bays and Smarter Circuits
 
 A new **landing pad unloading bay** is a cargo bay that inserters can pull from, so you can unload straight into trains, belts or chests. On the circuit network, reads and writes can now go to different wire colors, and labs, boilers, heat exchangers, pipes and even land mines (as tripwires) can be wired up.
 
-## Quality becomes optional
+## Quality Becomes Optional
 
 Space Age can now be played without Quality, and the "space casino" is closed, because Quality modules no longer work in asteroid reprocessing. The update also brings back fluid mixing prevention, new art for assemblers, the oil refinery and the rocket silo, and a native ARM64 Linux build that [GamingOnLinux](https://www.gamingonlinux.com/2026/10/factorio-2-1-is-out-now-with-the-native-arm64-linux-build-to-run-on-steam-frame-raspberry-pi-and-more/) notes runs on hardware like the Steam Frame.
 

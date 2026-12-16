@@ -17,7 +17,7 @@ sources:
 ---
 **Some talents Blizzard cut from World of Warcraft: Forever are still in the game.** YouTuber Dave on Dev posted a video on December 6 showing that the old Classic Hunter talent Improved Serpent Sting, which Forever removed from the visible tree, can still be bought on live servers with a macro. Hunters can also pick up a second copy of Lightning Reflexes, and Priests a second Holy Specialization. None of them show in the talent window, but the server accepts the points. It surfaced two days before Forever's global raid release on December 9, and we haven't found a public response from Blizzard yet.
 
-## How it works
+## How It Works
 
 According to [Wowhead](https://www.wowhead.com/forever/news/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on-384119), Dave meets the talent gate, then uses a macro to put all five points into Improved Serpent Sting. His unspent points drop, and the Serpent Sting tooltip changes to show the bonus. "You can put points in it, it goes to the server, it confirms it, and it shows up and it's affected in-game," he says in the video, as quoted by [PC Gamer](https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/).
 

@@ -20,7 +20,7 @@ sources:
 ---
 **CIG has answered the subscriber perk drama, and the answer is short.** On Friday night at about 8:19 PM ET, community team member **Big T-O** posted in one of the busiest threads on Star Citizen's General forum: "There are no plans to introduce these subscriber benefits." The [reply is on Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/sorry-1/9250405), and the same message went into a second thread titled "Now a pay2win ANTI MMO?". Both show up on the [RSI Devtracker](https://robertsspaceindustries.com/en/community/devtracker).
 
-## What set it off
+## What Set It Off
 
 The thread, titled "Sorry ????", went up Thursday evening. A backer pasted a list from a third-party source saying subscribers "will receive some in game perks (this could be active already)":
 
@@ -30,7 +30,7 @@ The thread, titled "Sorry ????", went up Thursday evening. A backer pasted a lis
 
 The French Star Citizen news site [Cavalera](https://cavalera.news/articles/2026-11-20/alpha-5-0-ptu-wave-3-primes-d-abonnement-ttk-chiffre-et-telemetrie-dat) reported on Friday that dataminers found these values in the files of the current **Alpha 5.0 PTU Wave 3** build, and labeled it unofficial. Centurion and Imperator are RSI's two monthly [subscription tiers](https://robertsspaceindustries.com/en/pledge/subscriptions). The thread blew past 390 replies, and "pay to win" was all over X by Friday afternoon.
 
-## What CIG said, and what it didn't
+## What CIG Said, and What It Didn't
 
 Here's Big T-O's full reply: "Hi everyone, jumping in here to address some of the speculation. There are no plans to introduce these subscriber benefits. I also think it's worth noting that information from third-party sources should be taken with a pinch of salt, especially when it comes to confirming CIG plans and decisions."
 

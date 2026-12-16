@@ -22,7 +22,7 @@ sources:
 ---
 **Microsoft has responded to the Xbox boycott call made from The Game Awards stage.** A Microsoft spokesperson gave a statement to the press after House House co-founder **Jake Strasser** accepted the **Games for Impact** award for **Big Walk** on Thursday night, December 10, said "Free Palestine," and asked viewers to cancel their Game Pass subscriptions and boycott Xbox games.
 
-## What Microsoft said
+## What Microsoft Said
 
 The statement, as given to [Variety](https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/), reads in full:
 
@@ -32,7 +32,7 @@ Variety published the statement at 9:53 PM PT on December 10, which is **12:53 A
 
 The link in the statement goes to Microsoft's [Summary of 2025 External Investigation and Follow Up](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Summary-of-2025-External-Investigation-Follow-Up.pdf). That report covers Microsoft's review of 2025 allegations, first reported by The Guardian, that the Israeli Ministry of Defense used Microsoft Azure and AI technologies during the conflict in Gaza. Microsoft said in September 2025 that the review found evidence supporting elements of that reporting, and that it disabled specified services for the ministry, including certain cloud storage and AI services.
 
-## What was said on stage
+## What Was Said on Stage
 
 [@thegameawards posted the Games for Impact win](https://x.com/thegameawards/status/2131216520420241837) for Big Walk at 9:36 PM ET on December 10. The award was presented by Giancarlo Esposito. Accepting it on behalf of House House and publisher Panic, Strasser said:
 
@@ -52,11 +52,11 @@ That was a deliberate choice by the studio. In a statement titled ["Regarding Xb
 
 Earlier this week, House House also confirmed it had pulled Untitled Goose Game from the Xbox store. Strasser told [The Verge](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott): "In April 2025, Xbox was designated a priority target by the Palestinian-led BDS movement. We have delisted Untitled Goose Game from the Xbox store in accordance with the boycott, and are donating to BDS all revenue the game generated on Xbox from the date it was made a priority target."
 
-## No response yet from House House
+## No Response Yet From House House
 
 As of Friday morning, December 11, House House has not posted a response to Microsoft's statement. Its latest post on X is still the October explanation of why Big Walk isn't on Xbox.
 
-## The PPR take
+## The PPR Take
 
 Looks like Microsoft responded to Big Walk's call to boycott.
 

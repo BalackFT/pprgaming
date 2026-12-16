@@ -17,7 +17,7 @@ sources:
 
 The wild part is what people were buying. As [The Independent points out](https://www.independent.co.uk/news/business/sales-fifa-b3092369.html), the retail box for GTA VI holds a download code, not a disc. People bought it anyway.
 
-## The bigger picture
+## The Bigger Picture
 
 GTA VI lifted everything around it. NielsenIQ says total UK games retail revenue hit **£142 million** in launch week, up **99%** on the week before. Boxed software overall reached about **£43 million**, up **409%**, the best week for physical games since Christmas 2018.
 
@@ -27,7 +27,7 @@ Hardware got a bump too. Console hardware was up **38%**, its highest level sinc
 - Headsets up 94%
 - External console SSDs up 30%, their biggest week of 2026 so far
 
-## Where it ranks
+## Where It Ranks
 
 GTA VI comes in at **No. 17** for first-week boxed revenue in the UK. Only 16 games released since 1995 did better, and the most recent was FIFA 19 in 2018. Its own family still sits above it: GTA V is No. 1 and GTA IV is No. 11. NielsenIQ's Dorian Bloch put that in context. Back in 2008, boxed software was half of all UK games retail revenue. So far in 2026 it's 15%.
 

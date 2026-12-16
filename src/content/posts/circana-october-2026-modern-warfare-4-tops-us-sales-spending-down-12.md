@@ -19,11 +19,11 @@ sources:
 
 The twist: Modern Warfare 4 isn't in the year-to-date top 10, and [Push Square](https://www.pushsquare.com/news/2026/11/call-of-dutys-influence-is-fading-fast-as-modern-warfare-4-fails-to-make-us-top-10) points out the current-gen Black Ops II port still is. Circana's chart covers October 4 to 31 and ranks physical and full-game digital dollar sales, so mobile and add-ons don't count.
 
-<h2 id="the-chart">The rest of the chart</h2>
+<h2 id="the-chart">The Rest of the Chart</h2>
 
 Microsoft took the top two spots, with **Gears of War: E-Day** at No. 2, and **Star Wars: Galactic Racer** debuted at No. 3. Final Fantasy Resonance, a Kingdom Hearts collection and Nintendo Switch Sports Resort also made the top 10 as new entries, per [Nintendo Everything](https://nintendoeverything.com/best-selling-games-in-the-u-s-for-october-2026-call-of-duty-final-fantasy-resonance-kingdom-hearts-and-nintendo-switch-sports-resort-in-the-top-10/). Remedy's Control Resonant landed at No. 8.
 
-<h2 id="spending-and-hardware">Spending down, hardware dollars up</h2>
+<h2 id="spending-and-hardware">Spending Down, Hardware Dollars Up</h2>
 
 Total US spending fell **12%** from a year ago to about **$4.2 billion**, and the year is now 4% behind 2025 at $45.3 billion, according to [VGChartz](https://www.vgchartz.com/article/469692/us-monthly-october-2026/). Content spending dropped 14% to $3.71 billion. Hardware was the bright spot, up 2% to $357 million. PS5 dollar sales rose 20% and Xbox Series jumped 42%, but Piscatella said higher prices were "the primary driver," with Xbox Series units up 10% while its average selling price climbed 29%, as [Pure Xbox](https://www.purexbox.com/news/2026/11/gears-and-gta-6-may-have-provided-a-temporary-reprieve-xbox-hardware-sales-get-a-major-surge-in-the-us) reports. Switch 2 still led hardware in units and dollars for the month and the year, even though its dollar sales fell 11%.
 

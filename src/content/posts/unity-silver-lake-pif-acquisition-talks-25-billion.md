@@ -15,7 +15,7 @@ sources:
 ---
 **Unity Software has held recent talks to be acquired by a consortium that includes private equity firm Silver Lake Partners and Saudi Arabia’s Public Investment Fund (PIF),** according to people familiar with the matter cited in a [Reuters exclusive](https://www.channelnewsasia.com/business/exclusive-silver-lake-pif-have-held-recent-talks-buy-gaming-software-provider-unity-sources-say-6529221) carried by [CNA](https://www.channelnewsasia.com/business/exclusive-silver-lake-pif-have-held-recent-talks-buy-gaming-software-provider-unity-sources-say-6529221) and [Inven Global](https://www.invenglobal.com/articles/28236/silver-lake-and-saudi-pif-hold-talks-to-buy-unity-at-about-25bn). **No deal is certain**, and the plan and terms may still change.
 
-## What’s on the table
+## What’s on the Table
 
 Silver Lake, which already owns about **8%** of Unity, and PIF approached the company in recent weeks, the sources said. The buyer group discussed a valuation of about **$25 billion** before Unity’s latest earnings, which lifted its market capitalization to roughly **$21.5 billion**. Unity has been working with an investment bank to evaluate options after the approach.
 
@@ -23,13 +23,13 @@ Unity declined to comment. Silver Lake and PIF did not immediately respond to re
 
 [Investing.com](https://www.investing.com/news/stock-market-news/why-is-unity-software-stock-surging-afterhours-today-93CH-5006123) reported Unity shares surged about **15%** in the regular session on earnings and rose about **6.9%** after hours following the Reuters report.
 
-## Same buyers who took EA private
+## Same Buyers Who Took EA Private
 
 Silver Lake and PIF were part of the consortium — also including Affinity Partners — that took Electronic Arts private in a **$55 billion** deal that closed in August 2026. Unity’s engine and developer tools are already used by Scopely (*Monopoly Go!*) and Niantic (*Pokémon Go*), both owned by a group that includes PIF, Silver Lake and Affinity Partners.
 
 Silver Lake invested up to **$400 million** in Unity in 2017 and remains among its largest shareholders. Silver Lake’s Egon Durban sits on Unity’s board and would typically recuse himself from sale deliberations, Reuters noted.
 
-## Earnings backdrop
+## Earnings Backdrop
 
 Earlier Thursday, Unity reported third-quarter results that beat estimates: revenue rose **32%** to **$622.1 million**, adjusted earnings were **44 cents** per share, and it posted its **first quarterly GAAP profit** since going public in September 2020 — [CNA](https://www.channelnewsasia.com/business/exclusive-silver-lake-pif-have-held-recent-talks-buy-gaming-software-provider-unity-sources-say-6529221) and Investing.com cite net income of **$122 million** (about a 20% margin). Investing.com also noted Vector AI ad-platform revenue grew **126%** year over year, with Q4 revenue guidance of **$683–691 million**.
 

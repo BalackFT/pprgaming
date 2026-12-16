@@ -18,7 +18,7 @@ sources:
 
 CI Games also made it official in a stock market filing, [current report 39/2026](https://cigames.com/en/ci-games-se-39-2026-update-on-the-development-schedule-of-lords-of-the-fallen-ii/), dated November 24. The management board says the release "is planned for April 2027" and that the exact date "will be publicly announced in December 2026." Neither the post nor the filing gives a reason.
 
-## The second slip
+## The Second Slip
 
 This isn't the first move. Push Square notes the sequel was first aimed at autumn 2026 before it was pushed to a **Q1 2027** window over the summer. April lands just past the end of that window, so it's a short slip on paper, but it's still a delay. GamesRadar+ points out that Tyminski's post doesn't call it one.
 

@@ -21,7 +21,7 @@ sources:
 
 That wraps up the December 16 news CIG teased at the end of its Manchester gameplay film. Two days ago we [rounded up everything CIG had confirmed](/news/squadron-42-news-december-16-what-cig-has-confirmed/) going into today, when the official window was still just Q2 2027. Now it's a day on the calendar.
 
-## What's confirmed
+## What's Confirmed
 
 - **Release date:** June 30, 2027, worldwide.
 - **Platform:** PC, through Steam and the RSI Platform. No console version was announced.
@@ -30,7 +30,7 @@ That wraps up the December 16 news CIG teased at the end of its Manchester gamep
 
 The [Official Release Date Trailer](https://www.youtube.com/watch?v=D2PJzlonUYw) went up on the Squadron 42 YouTube channel this morning. It's a quick run through cockpit views, hangar decks, a night-time landing pad with ships coming in overhead, on-foot scenes and a big space battle over a planet, and it ends on the Squadron 42 logo with "PLAY SQUADRON 42" and "JUNE 30 2027."
 
-## The game in CIG's words
+## The Game in CIG's Words
 
 The press release, as carried by [Gematsu](https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027) and [GamesBeat](https://gamesbeat.com/chris-roberts-squadron-42-will-launch-in-june-2027/), describes Squadron 42 as a cinematic single-player sci-fi adventure set in the Star Citizen universe, published by Roberts Space Industries and developed by Cloud Imperium Games. You play a rookie in the UEE Navy in the year 2945, stationed aboard a massive capital ship as the United Empire of Earth faces threats from outlaws and hostile alien forces. The campaign has you living and working alongside the crew, earning your rank and shaping the legacy you leave behind.
 
@@ -38,12 +38,12 @@ On the gameplay side, it covers piloting combat ships and fighting space battles
 
 That cast includes Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys-Davies, Jonathan Bailey, Mark Strong, Alix Wilton Regan, Damson Idris, Liam Cunningham and Jane Perry, among others.
 
-## How we got here
+## How We Got Here
 
 Squadron 42 was officially a 2026 game until this summer. In his August [Letter from the Chairman](https://robertsspaceindustries.com/en/comm-link/transmission/21301-Letter-From-The-Chairman), Chris Roberts wrote that CIG had planned to ship in Q4 2026 around IAE but didn't want to launch "into the attention buzz saw of GTA6," and moved the window to Q2 2027. In the same letter he said CIG would share more about its release plans around the October hands-on, "and a specific release date shortly afterwards."
 
 The October hands-on in Manchester brought around 140 community members in for the first public play sessions, but no date came out of it. The November 11 Inside CIG film from that weekend ended by promising new Squadron 42 news on December 16. Today that news turned out to be the date itself, and it lands on the last day of the quarter CIG picked in August.
 
-## What's still open
+## What's Still Open
 
 CIG hasn't posted a price, pre-order details or editions with today's announcement, and Steam still only offers wishlisting. We'll update our [Squadron 42 release date page](/squadron-42/release-date/) as those details come out.

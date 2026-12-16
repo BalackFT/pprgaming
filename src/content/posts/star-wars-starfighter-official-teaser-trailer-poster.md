@@ -25,7 +25,7 @@ Took long enough, but it's here. Lucasfilm has posted the first official [teaser
 
 The official video runs about a minute and a half. Watch it here: [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://www.youtube.com/watch?v=-2--8j4JRcI).
 
-## What Lucasfilm is showing
+## What Lucasfilm Is Showing
 
 I'm not going to recap every shot. [StarWars.com's own write-up](https://www.starwars.com/news/star-wars-starfighter-trailer) is the official description, and that's the lane I'm staying in.
 
@@ -37,7 +37,7 @@ The official logline is still the one Lucasfilm has used since D23: when a cynic
 
 Lucasfilm also published the first official [Databank entry for Kade Auberon](https://www.starwars.com/databank/kade-auberon). It calls him the self-styled Rock Pirate of Kaneen, a reckless fuel thief and rogue who scours asteroids for deposits of barcite aboard his starship, the Makytis.
 
-## The first poster
+## The First Poster
 
 The teaser arrived with the first official poster. It shows Gosling's Kade looking back over his shoulder in a version of the jacket he wore at D23, with a stylized skull and crossbones on the back.
 
@@ -46,7 +46,7 @@ The teaser arrived with the first official poster. It shows Gosling's Kade looki
 <figcaption>Official teaser poster. Image: Lucasfilm / StarWars.com</figcaption>
 </figure>
 
-## May 28, 2027, and the 50th anniversary weekend
+## May 28, 2027, and the 50Th Anniversary Weekend
 
 *Star Wars: Starfighter* is a standalone adventure from director Shawn Levy (*Deadpool & Wolverine*, *Stranger Things*), written by Jonathan Tropper and produced by Levy and Kathleen Kennedy. Lucasfilm says it is set in a new era of Star Wars, with all-new characters and locations, and it opens in theaters on **May 28, 2027**, the 50th anniversary weekend of the original *Star Wars*. The film was filmed for IMAX and shot with IMAX-certified film cameras, and Lucasfilm says it will play in a wide variety of formats, including IMAX 70mm in a select number of IMAX film locations.
 

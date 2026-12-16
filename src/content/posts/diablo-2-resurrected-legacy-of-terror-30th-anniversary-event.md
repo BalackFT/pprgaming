@@ -16,11 +16,11 @@ sources:
 ---
 **Thirty years of Diablo, and Blizzard is celebrating by flooding Sanctuary with the one boss everybody hunts.** Blizzard has announced [Legacy of Terror](https://news.blizzard.com/en-us/article/24315743/celebrate-diablos-30th-anniversary-with-legacy-of-terror), a six-day Diablo II: Resurrected event that runs from **November 13 at 5:00 p.m. PST (8:00 p.m. ET) to November 19 at 5:00 p.m. PST**. It lines up with the start of Ladder Season 16, and it's open to both Ladder and Non-Ladder players, so you don't need a fresh seasonal character to get in on it.
 
-## Diablo Clone on a timer
+## Diablo Clone on a Timer
 
 The headline change is the Diablo Clone. Normally the Clone replaces a Super Unique monster in Hell at random, which is a big part of why farming it (and the Annihilus charm it can drop) is such a long shot. During Legacy of Terror, Blizzard says it becomes a **guaranteed spawn once every six hours**, Hell difficulty only, using the same replacement system as before.
 
-## The rest of the loot party
+## The Rest of the Loot Party
 
 The other perks stack in the same direction:
 

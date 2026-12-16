@@ -18,7 +18,7 @@ sources:
 
 That makes three updates since launch on November 19. The [first, on November 23](/news/gta-6-first-post-launch-patch-01-002-002-ps5-xbox-no-patch-notes/), came with no notes at first. The [second, Title Update 930.087.001 on November 30](/news/gta-6-title-update-930-087-001-ps5-1-003-progress-blockers-weather-crashes-fixed/), brought a long list covering progress blockers, weather, crashes and more.
 
-## The fixes that matter most
+## The Fixes That Matter Most
 
 Here's what stands out, in our words. The [full notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) have everything.
 

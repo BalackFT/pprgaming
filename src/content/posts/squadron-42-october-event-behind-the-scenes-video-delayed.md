@@ -26,7 +26,7 @@ By Friday, backers on Spectrum were asking [when "later this week" actually was]
 
 CIG didn't give a new date or say what came up, so for now it's simply "soon."
 
-## Why this video matters
+## Why This Video Matters
 
 The October event was the invite-only Squadron 42 hands-on at CIG's Manchester studio, October 9–11 ([our story](/news/squadron-42-manchester-hands-on-event/)). Per CIG's [October 12 This Week in Star Citizen](https://robertsspaceindustries.com/en/comm-link/transmission/21374-This-Week-In-Star-Citizen), around 140 community members played Squadron 42 for five hours, plus an extra hour in a story chapter aboard an adrift Xi'an ship. CIG said back then that photos from the weekend were coming soon. For the rest of us who weren't there, this video is the first official look at how that weekend went.
 

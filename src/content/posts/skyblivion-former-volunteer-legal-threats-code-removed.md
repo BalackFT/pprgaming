@@ -15,13 +15,13 @@ sources:
 
 The team went public on X and YouTube around October 30 and 31, with one of its lead modders, Rebelzize, laying it out in a video. After the volunteer left, the team lost access to the original source code repository for systems that were already built into Skyblivion. To keep those systems working and fix bugs in them, the team decompiled parts of that work, and the former volunteer objected.
 
-## Names, addresses and €30,000
+## Names, Addresses and €30,000
 
 According to Rebelzize, the dispute escalated into a series of legal threats, including demands for the real names and home addresses of several other volunteers. That's "something that we are simply not willing to share with somebody that we don't even know," he said, calling the demands "disproportionate." GamesRadar+ says the former modder is apparently seeking damages of more than €30,000.
 
 The team says it removed the disputed code anyway and rebuilt that system from scratch "to ensure a clean break." Rebelzize says the threats have kept escalating since then. The team hasn't named the volunteer, specifically to avoid an online witch hunt, and it's now asking anyone with IP or GDPR legal experience to get in touch through its website. It isn't clear whether a lawsuit has actually been filed.
 
-## Where the project stands
+## Where the Project Stands
 
 Skyblivion has been in development for well over a decade, and [Polygon notes](https://www.polygon.com/skyblivion-legal-threats-former-volunteer/) it first covered the project in 2014. Bethesda has been supportive, even sending the team free copies of Oblivion Remastered after it launched in 2025. There's still no release date, but Rebelzize said in a YouTube comment that the team "will have more to share soon" about its planned release.
 

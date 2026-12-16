@@ -24,13 +24,13 @@ sources:
 
 Watch it here: [Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0](https://www.youtube.com/watch?v=78nAhnbLvns) (about 7 minutes).
 
-## A retune for every ground vehicle
+## A Retune for Every Ground Vehicle
 
 CIG says ground vehicles have never really fulfilled their true potential, and they want you out on the surface instead of just flying over it. In 5.0, they're improving the experience for all vehicles, and they're introducing two new ones "specifically tailored to the experiences you'll find on Nyx I."
 
 The first part of that work is a retune of every ground vehicle so it better suits the terrain that exists today. They lightened the vehicles a little, adjusted mass placement so they feel nicer, and stiffened the suspension for a better response on the ground. Low-speed stability got a pass too: more grip, so you shouldn't slide as much as before. As one of the team puts it, it makes more sense not to have "infinite power" on something that isn't supposed to be a race car. The pitch is that they now handle a lot better over terrain, with a more believable driving style.
 
-## Rocks, dense biomes, and why you might park farther out
+## Rocks, Dense Biomes, and Why You Might Park Farther Out
 
 The second piece is a new Planet Tech rock scatter system. CIG says it's a more realistic way of placing rocks and other objects across a planet, based on real-life rules, instead of scattering them at random. That should make it easier to see which routes you can drive and which ones you want to avoid. You'll still collide with the bigger rocks, but the small ones you might not even see at speed are meant to let you roll over them instead of kicking off "crazy physics reaction."
 
@@ -38,13 +38,13 @@ That's also where ground vehicles get a clearer job. In some of the more densely
 
 They are not calling this finished. There are still quirks when you collide with objects that they want to iron out, and that work continues. After extensive testing internally and on the PTU, they say it's looking promising and they're happy with where it is now.
 
-## Greycat MFC: a fabricator you can drive
+## Greycat MFC: A Fabricator You Can Drive
 
 The first of the two new vehicles is the **Greycat MFC**, which stands for Mobile Fabrication Center. CIG calls it the third in the Greycat lineup with the MTC and the MDC, and it adds an item fabricator into the rear of the vehicle so you can take that functionality with you while you explore and run contracts. That's particularly important, they say, for missions where you want to fabricate or dismantle items on the spot. In the future, there will be missions where things have to be fabricated there and then, or you lose the opportunity.
 
 Handling is described as very similar to its siblings, the MTC and the MDC: a rugged, reliable four-wheel-drive vehicle. It's "very purpose-built," with "not a lot of frills," but it still feels "quite refined and high end." Existing paints for the MTC and MDC will work on the MFC. In testing, they've had the whole trio out on Nyx I, each covering a different role: the MDC defending, the MTC transporting troops, and the MFC fabricating.
 
-## Anvil Auxilia: a Tier 2 med bed on the HM6 chassis
+## Anvil Auxilia: A Tier 2 Med Bed on the HM6 Chassis
 
 The second new vehicle is the **Anvil Auxilia**, a new variant of Anvil's HM6 chassis. If you knew these as the Atlas series, CIG says they rebranded the family to HM6 because of a conflict with the Argo Atlas power suit series. That also formally makes them one family, and paints now work across those vehicles. (The [second Alpha 5.0 Patch Watch](/news/star-citizen-alpha-5-0-patch-watch-combat-gear-and-clarity/) already listed HM6 paint sharing across the Ballista, Centurion, and Spartan.)
 
@@ -52,7 +52,7 @@ The other vehicles in the HM6 lineup are more offensive-focused, bringing weapon
 
 They also talk about the presence of the thing. It's a very large ground vehicle, "very dominating," with wheels built to take you anywhere. It "feels aggressive" and "means business as soon as you see it."
 
-## A practical catch, and a little tease
+## A Practical Catch, and a Little Tease
 
 CIG is happy with this next step, but they add a word of caution: at the time of recording, spawn locations on Nyx I were very limited, so you still need to transport these vehicles down to the surface yourself. They close by floating a future concept that "isn't coming for a while yet." It's not named, and they don't say much more than "just a little guy," with a bigger one in the background they're not ready to talk about.
 

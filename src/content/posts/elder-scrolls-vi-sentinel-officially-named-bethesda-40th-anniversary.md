@@ -19,7 +19,7 @@ sources:
 ---
 **The wait for a name is over.** Bethesda Game Studios has officially confirmed that the next Elder Scrolls game is called **The Elder Scrolls VI: Sentinel**. The studio [shared the reveal on X](https://x.com/BethesdaStudios/status/2117635313921077514) this morning, asking fans, "did you guess correctly?" Plenty did. Last week we covered [The Verge's report](/news/elder-scrolls-vi-sentinel-name-reveal-report-skyrim-15th-anniversary/) that Sentinel was the name and that it would be revealed in November.
 
-## How it was revealed
+## How It Was Revealed
 
 The title came at the end of a video called Celebrating 40 Years of Bethesda Game Studios. As [VGC reports](https://www.videogameschronicle.com/news/bethesda-has-officially-confirmed-that-elder-scrolls-6-is-called-sentinel/), Todd Howard talks about looking back at the studio's games, then says: "everybody's always asking about Elder Scrolls 6. And we thought, hey, given the moment, what a perfect time to tell you what The Elder Scrolls 6 is actually called."
 
@@ -27,13 +27,13 @@ The short teaser that follows shows sand shifting away from a buried scroll with
 
 > "The scroll offered only a shimmer, a veil thinly lifted to my eyes. A future lost. A victory undone. Sands of time scattered by fate."
 
-## What we still don't know
+## What We Still Don't Know
 
 Pretty much everything else. There's no gameplay, no platforms and no release date. The [Xbox Wire post](https://news.xbox.com/en-us/2026/11/03/the-elder-scrolls-vi-official-name-reveal/) is just the logo. In a post quoted by Gematsu, Bethesda says development continues and "it'll be some time before we're ready to share more," but that "it feels great to finally reveal the name and location." The only place named in the teaser is Hammerfell.
 
 The game was first announced in 2018, so this is the first official detail in more than eight years.
 
-## What's reported, not confirmed
+## What's Reported, Not Confirmed
 
 [The Verge's Tom Warren](https://www.theverge.com/news/1025273/the-elder-scrolls-vi-sentinel-name-announcement) reports that Sentinel will be set in Hammerfell, the province seen in The Elder Scrolls Adventures: Redguard and The Elder Scrolls Online, and that it will be the first game about the history of the Elder Scrolls themselves. Bethesda hasn't confirmed either point beyond the teaser itself.
 

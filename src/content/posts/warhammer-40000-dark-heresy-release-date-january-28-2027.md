@@ -18,13 +18,13 @@ sources:
 ---
 **Warhammer 40,000: Dark Heresy finally has a date: January 28, 2027.** Owlcat Games [announced it today](https://x.com/OwlcatGames/status/2119822518970089950) alongside a release date trailer, and it's a simultaneous launch on PC (Steam, GOG and the Epic Games Store), PlayStation 5 and Xbox Series X|S. A Nintendo Switch 2 version is still coming, but Owlcat says that date will be shared later.
 
-## What you're signing up for
+## What You're Signing Up For
 
 If you played *Rogue Trader*, the shape will feel familiar, but the job is very different. According to [Owlcat's announcement](https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launches-on-January-28th-2027), you start as a lowly acolyte of the Inquisition in the Calixis Sector and build a warband of "zealots and outcasts" to investigate crimes and hunt heresy, from the slums up to the spires where the elites live. The studio's own post teases the Night Lords as a threat waiting out there.
 
 The companion list is a proper 40K grab bag. Owlcat names abhumans like Cogg, the psyker Saro, the Pariah Discordance, the Aeldari Corsair Laarthyr and the Kroot Ra'akhti, plus human recruits like the Catachan fighter Haymar, the bored Rogue Trader Chorda and Touma. Each one feeds into either the "revamped tactical combat" or the investigations, where companions chip in with advice. Owlcat is also leaning hard on consequences: you can chase the truth at any cost or sacrifice innocents for your own gain, and either way it's on you.
 
-## The dates that matter before launch
+## The Dates That Matter Before Launch
 
 The [news post on Owlcat's site](https://darkheresy.owlcat.games/news/en/29) has a few practical dates that are easy to miss:
 

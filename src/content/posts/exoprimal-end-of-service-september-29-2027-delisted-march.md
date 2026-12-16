@@ -17,7 +17,7 @@ sources:
 
 "We cannot thank you enough for the love and support you have shown over the years, and we sincerely apologize for the gravity of this announcement," Capcom wrote.
 
-## The shutdown schedule
+## The Shutdown Schedule
 
 Capcom is winding things down in three steps:
 

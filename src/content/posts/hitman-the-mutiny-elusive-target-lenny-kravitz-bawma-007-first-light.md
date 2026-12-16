@@ -15,13 +15,13 @@ sources:
 ---
 **Agent 47 has a new client, and he's a rock star.** IO Interactive launched [The Mutiny](https://news.xbox.com/en-us/2026/11/26/hitman-bawma-elusive-target/), a new Elusive Target for HITMAN World of Assassination, on Thursday. It stars Lenny Kravitz as Bawma, the self-styled Pirate King of Aleph who first showed up in IOI's 007 First Light. Kravitz provides both his likeness and his voice, and it's the first time the character has crossed over into the World of Assassination.
 
-## When and where you can play it
+## When and Where You Can Play It
 
 The Mutiny is live now and runs **through Thursday, December 24, 2026**. IOI's post on Xbox Wire lists it on Xbox Series X|S, Xbox One, the ROG Xbox Ally handhelds and PC. Like every Elusive Target, it's a limited-time contract that disappears when the window closes.
 
 The good news for anyone on the fence: it's **free**. IOI says the mission is open to every HITMAN World of Assassination owner and to new players through the game's Free Demo. Once it expires, owners of the full game or the Ambrose Island location keep The Retaliator, the Arcade version of the mission, plus its Special Assignment, at no extra cost.
 
-## What's different about this one
+## What's Different About This One
 
 IOI pitches The Mutiny as one of the most laid-back contracts in the series, with a bright, holiday tone and Bawma talking in 47's ear for the whole job, which is unusual since the Agency normally does the briefing. The standout tool is a set of **Voodoo Dolls**. You gather ingredients for a ritual, collect the doll that gets made, and then "kill" the doll however you like, with a knife, water, fire, electricity, a gun or explosives. IOI says all three of the mission's targets can be taken out that way.
 

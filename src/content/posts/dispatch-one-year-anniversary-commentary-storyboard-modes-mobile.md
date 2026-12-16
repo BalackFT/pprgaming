@@ -14,17 +14,17 @@ sources:
 ---
 **Robert Robertson's first year on the job went pretty well.** AdHoc Studio says more than **five million players** have now clocked in to **Dispatch**, its episodic superhero comedy, and it marked the game's first anniversary on October 22 with a [big list of extras](https://adhocstudio.com/news/dispatch-one-year-anniversary). The highlights depend on how you play.
 
-## Two new ways to replay the story
+## Two New Ways to Replay the Story
 
 The headline is a pair of behind-the-scenes modes. **Cast & Crew Commentary** adds more than **16 hours** of commentary across every episode, with separate Cast and Crew tracks. Aaron Paul, Laura Bailey, Travis Willingham and others join the writers, directors and designers. The clever part is that different choices unlock different commentary, so a fresh playthrough can turn up stories you didn't hear the first time. **Storyboard Mode** lets you play every episode start to finish as the original storyboard animatics, and you can switch it on mid-scene or run it with commentary at the same time.
 
 Both modes are **free for Digital Deluxe Edition owners**. Just update and pick them in Settings. Everyone else can upgrade to Deluxe for **$10.99**, which also adds the digital art book and four digital comics, and AdHoc says the upgrade is 20% off on Steam and Xbox right now. Switch players need to download a new DLC pack from the eShop first.
 
-## Dispatch on your phone, free to start
+## Dispatch on Your Phone, Free to Start
 
 Dispatch launches on **iOS, Android and Google Play Games on PC on December 9, 2026**. The first four episodes, the whole first half of the story, are free, and unlocking the full game costs **$19.99** (prices vary by region). It's coming to every region where the PC and console versions are sold except China and Japan.
 
-## A one-night concert
+## A One-Night Concert
 
 "Dispatch: Night Shift" is a one-night, 21+ show at AVALON Hollywood in Los Angeles on **December 3**, with THOT SQUAD, Bershy, Primer, Caroline Kingsbury and Fartbarf playing music from the game, while composer Andrew Arcadi and the SDN Company Band perform the score live. Email subscribers get presale codes on October 28, and [Variety](https://variety.com/2026/gaming/news/dispatch-adhoc-5-million-players-live-concert-1236908475/) says presale is limited to two tickets per person.
 

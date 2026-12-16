@@ -24,11 +24,11 @@ We first saw Guild Halls show up in [PTU 13119881](/star-citizen/current-patch/#
 
 CIG calls the idea "hub-and-spoke" gameplay. You land at a settlement, grab a few contracts nearby, run them, maybe on foot or in a Dragonfly, then come back and grab more. Boards also change based on what's around them. A contract that needs two hostile locations, a terminal and a dead drop simply won't show up if those pieces aren't nearby.
 
-## Guild rank is a new gate
+## Guild Rank Is a New Gate
 
 This is the big one for anybody grinding rep. Some career contracts now need **both** faction reputation **and** the right guild rank. CIG's example is that even with strong standing at a security contractor, you may still need to climb the Mercenary Guild's ranks to unlock more work. Career contracts raise both at once. Hauling follows the same rules, with higher ranks covering longer runs for bigger pay.
 
-## Starmap, ground vehicles and Freight Elevators
+## Starmap, Ground Vehicles and Freight Elevators
 
 From your ship's Starmap you can now pick a mission marker and hit **Set Route** to the nearest quantum point, and untracked mission markers show without tracking each one. Ground vehicles (except the MULE) get revised suspension and damping, less sliding at low-speed full throttle and better foliage collisions. Haulers get the best news though: you can **hand in cargo for several missions at one Freight Elevator**, elevators now tell you *which* item failed and why, and extra cargo over what a mission needs is **returned instead of eaten**. CIG also lists fixes for stuck transfers and validation errors. The [full post](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/alpha-5-0-patch-watch-new-horizons-new-opportuniti/9226412) has the rest, including a note that Nyx I settlements, names and missions may still move around.
 

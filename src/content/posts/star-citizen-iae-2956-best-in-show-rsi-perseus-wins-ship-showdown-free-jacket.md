@@ -17,13 +17,13 @@ sources:
 ---
 **Ummm, so the big gunship did it.** The **RSI Perseus** is the Ship Showdown 2956 champion. CIG named the winner on the [IAE 2956 Best in Show page](https://robertsspaceindustries.com/comm-link/transmission/21393-IAE-2956-Best-In-Show) over the weekend, and the Final Four that made it to the IAE spotlight were the **Perseus**, the **Drake Ironclad Assault**, the **Origin M80** and the **Drake Corsair**.
 
-## What everyone gets
+## What Everyone Gets
 
 The winner comes with a freebie for the whole community. CIG says all backers get a **Perseus-themed leather jacket** to wear in the 'verse. Monday's [This Week in Star Citizen](https://robertsspaceindustries.com/comm-link/transmission/21459-This-Week-In-Star-Citizen) calls it a bomber jacket and says every player will receive it.
 
 If one of the Final Four is already in your hangar, there's more. Owners get that ship's **Best in Show paint**, an in-game **challenge coin** and an **IAE 2956 Coin Display Case**, all free. CIG says those land **at the end of IAE**, so don't panic if your hangar looks the same today.
 
-## Old winners come back too
+## Old Winners Come Back Too
 
 The Best in Show page also brings back every past Best in Show paint for a limited time, from the 2949 Hammerhead and Caterpillar up through last year's Polaris, Asgard, Gladiator and Zeus Mk II. Prices on the page run from $5 for the 2952 C8 Pisces paint to $22 for the 2955 Polaris paint, and CIG says paint bundles save up to 35%. That's optional pledge store stuff, not anything you need to play.
 

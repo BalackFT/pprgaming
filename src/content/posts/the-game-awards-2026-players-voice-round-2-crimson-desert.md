@@ -18,13 +18,13 @@ sources:
 ---
 **Crimson Desert is still standing.** The Game Awards has opened [Round 2 of Players' Voice](https://thegameawards.com/brackets/players-voice-2), the one award at the show that's 100% fan voted, and Pearl Abyss's open-world action game made the cut. [The official account](https://x.com/thegameawards/status/2128539638998728962) and [Geoff Keighley](https://x.com/geoffkeighley/status/2128538694026190996) posted the 10 remaining games today. That's down from the [30 nominees in Round 1](/news/the-game-awards-2026-players-voice-round-1-nominees-crimson-desert-gta-6/).
 
-## How the voting works
+## How the Voting Works
 
 The [official ballot](https://thegameawards.com/brackets/players-voice-2) is live now, and you can pick up to five games. The top five move on to Round 3, where you get one vote, per the show's [three-round format](https://thegameawards.com/brackets/players-voice) and Keighley's post. The winner is revealed at the live show on **Thursday, December 10**.
 
 The official ballot says Round 2 ends **Saturday, December 5 at 6 PM PT (9 PM ET)**. Keighley put it as Saturday night.
 
-## The 10 nominees
+## The 10 Nominees
 
 007 First Light, Control Resonant, **Crimson Desert**, Genshin Impact, **Grand Theft Auto VI**, Phantom Blade Zero, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time and Wuthering Waves.
 

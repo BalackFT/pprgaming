@@ -20,11 +20,11 @@ sources:
 
 We [covered the vote when it was announced](/news/rockstar-uk-union-recognition-vote-november-12-26-gta-vi/) back in October. The ballot ran from November 12 to 26, which put GTA VI's November 19 launch right in the middle of it. It covered staff at Rockstar's UK studios in Edinburgh, Leeds, Lincoln, Dundee and London, per [Polygon](https://www.polygon.com/rockstar-game-workers-union-vote-gta-6/), and it followed about four months of talks between management and the union.
 
-## What a "no" actually means
+## What a "No" Actually Means
 
 This was a vote on **recognition**, not a vote to shut the union down. As [Vertical Slice](https://www.verticalslice.news/lets-break-down-the-rockstar-union-recognition-vote-using-government-statistics/) explains, the union still exists. The IWGB says the deal would have given workers a formal way to bargain with management over pay, overtime, bonuses, leave and pensions, plus a right to be consulted on big changes like AI and redundancies. Without it, Rockstar isn't required to hold regular meetings with union reps. Staff can still join the IWGB and use their individual union rights.
 
-## Both sides weigh in
+## Both Sides Weigh In
 
 Rockstar head of publishing **Jennifer Kolbe** said the result "reflects our team's strong support for continuing the direct relationships, collaboration and open dialogue" at the studio. The union isn't backing off. "This isn't a sign to retreat, it's a sign to double down on what we stand for," it said, adding that it has "more work to do" to win over colleagues. It says it will keep pushing for pay transparency, contractual overtime pay, and protections around AI and layoffs.
 

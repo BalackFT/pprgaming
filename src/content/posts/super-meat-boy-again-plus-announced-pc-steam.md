@@ -15,7 +15,7 @@ sources:
 ---
 **Sixteen years later, Meat Boy is running back through the saws.** Team Meat has announced **Super Meat Boy Again+**, a rebuilt version of the 2010 platformer, and put up a [Steam page](https://store.steampowered.com/app/4269060/Super_Meat_Boy_Again/) for it. It's PC only for now, and there's no release date yet, as [Gematsu](https://www.gematsu.com/2026/11/super-meat-boy-again-announced-for-pc) noted when the page went live late Friday.
 
-## Same game, new everything
+## Same Game, New Everything
 
 The studio's pitch is "everything you remember from Super Meat Boy presented through the wonderful lens of nostalgia with stuff added to it." In practice, per the Steam page, that means:
 

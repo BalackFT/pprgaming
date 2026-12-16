@@ -20,11 +20,11 @@ sources:
 
 The reveal landed as part of Xbox's 25th anniversary celebrations on November 12, and it wasn't a trailer. It was a page of script and a photo from the mocap stage.
 
-## What the script page shows
+## What the Script Page Shows
 
 The page Sharma shared is headed "Chapter 01 – Nazitraz," and [Gematsu transcribed it](https://www.gematsu.com/2026/11/wolfenstein-3-announced): an interrogation cell, a table clock reading a couple of minutes before twelve, and B.J. leaning in close to a prisoner named Otto with a single word, "Hi." Otto's reaction, in German, is about what you'd expect from a Nazi who just realized who's sitting across from him. Fergus is in the scene too, picking up the clock. That's a fun detail, since whether Fergus or Wyatt survives depends on a choice you make early in The New Order.
 
-## Who's back
+## Who's Back
 
 MachineGames' post included a behind-the-scenes shot of Debra Wilson, who played resistance leader Grace Walker in The New Colossus, recording motion capture. [PC Gamer reports](https://www.pcgamer.com/games/fps/wolfenstein-3-is-in-production-at-machinegames/) that Bethesda followed up to confirm Wilson is back as Grace and Brian Bloom returns as B.J. Blazkowicz. [The Verge](https://www.theverge.com/news/1032431/xbox-bethesda-wolfenstein-3) points out it's been nearly a decade since Wolfenstein II: The New Colossus came out in 2017.
 

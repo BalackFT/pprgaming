@@ -45,7 +45,7 @@ Its one miss was Best Art Direction, which went to **The Legend of Zelda: Ocarin
 
 Most of the other categories were announced by [@thegameawards on X](https://x.com/thegameawards) as they happened, and every winner below links back to those posts in the sources. The Game of the Year call came last: @thegameawards posted at 11:22 PM ET, "We crown our final winner of the night, Grand Theft Auto VI wins Game of the Year!"
 
-## The GTA VI tally
+## The GTA VI Tally
 
 GTA VI was nominated in nine categories and won eight:
 
@@ -60,9 +60,9 @@ GTA VI was nominated in nine categories and won eight:
 
 Variety adds that GTA VI now has **10 career Game Awards** once you count Most Anticipated Game wins from earlier years, and calls it the most awarded game in the show's history. Our own coverage of the lead-up is in the [nominees story](https://pprgaming.com/news/the-game-awards-2026-nominees-gta-6-control-resonant-game-of-the-year/), the two Players' Voice rounds ([round 1](https://pprgaming.com/news/the-game-awards-2026-players-voice-round-1-nominees-crimson-desert-gta-6/), [round 2](https://pprgaming.com/news/the-game-awards-2026-players-voice-round-2-crimson-desert/)), and the [show-opening GTA VI music performance](https://pprgaming.com/news/gta-6-the-weeknd-michael-mcdonald-open-the-game-awards-2026-music-of-gtavi/).
 
-## Full winners list
+## Full Winners List
 
-### Game of the Year and the big awards
+### Game of the Year and the Big Awards
 
 - **Game of the Year:** Grand Theft Auto VI (Rockstar Games). Other nominees: 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time
 - **Best Game Direction:** Grand Theft Auto VI
@@ -81,7 +81,7 @@ Variety adds that GTA VI now has **10 career Game Awards** once you count Most A
 - **Best Independent Game:** Mina the Hollower (Yacht Club Games)
 - **Best Debut Indie Game:** Orbitals (Shapefarm/Kepler)
 
-### Genre awards
+### Genre Awards
 
 - **Best Action Game:** Phantom Blade Zero (S-GAME)
 - **Best Action/Adventure Game:** Grand Theft Auto VI
@@ -94,7 +94,7 @@ Variety adds that GTA VI now has **10 career Game Awards** once you count Most A
 - **Best Mobile Game:** Where Winds Meet (Everstone Studio/NetEase Games)
 - **Best VR/AR Game:** Little Nightmares VR: Altered Echoes (ICONIK/Bandai Namco)
 
-### Industry, community and accessibility
+### Industry, Community and Accessibility
 
 - **Best Adaptation:** Resident Evil (Constantin/PlayStation Productions/Columbia Pictures), Zach Cregger's film
 - **Most Anticipated Game:** The Witcher 4 (CD Projekt Red)
@@ -110,7 +110,7 @@ Variety adds that GTA VI now has **10 career Game Awards** once you count Most A
 
 That's all 31 categories on the show's list.
 
-## Notable winners
+## Notable Winners
 
 - **Big Walk** won two awards, Games for Impact (presented by Giancarlo Esposito) and Best Multiplayer Game.
 - **Pokémon Pokopia** won two as well, Best Family Game and Best Sim/Strategy Game.
@@ -120,16 +120,16 @@ That's all 31 categories on the show's list.
 - **Resident Evil** won Best Adaptation. PC Gamer's live blog says Zach Cregger collected it and thanked "all the gamers who showed up for this movie." Capcom also had [new Resident Evil Requiem DLC and Resident Evil Fragments](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#resident-evil-requiem-echoes) at the show.
 - **Marvel's Wolverine** won Innovation in Accessibility, and **iShowSpeed** was named Content Creator of the Year.
 
-## Two speeches that ended with "Free Palestine"
+## Two Speeches That Ended With "Free Palestine"
 
 - **Big Walk, Games for Impact:** House House co-founder Jake Strasser said "Free Palestine" in his acceptance speech and asked viewers to cancel their Game Pass subscriptions and boycott Xbox games, according to [The Verge](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards), [PC Gamer](https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/) and [GameSpot](https://www.gamespot.com/articles/big-walk-devs-ask-you-to-boycott-xbox-after-the-game-awards-win/). Those outlets note House House has kept Big Walk off Xbox as part of the BDS boycott of Microsoft and pulled Untitled Goose Game from the Xbox store.
 - **Mina the Hollower, Best Independent Game:** Yacht Club Games added "Free Palestine" at the end of its speech, per The Verge and GameSpot.
 
-## The rest of the night
+## The Rest of the Night
 
 The show also had a stack of reveals, and we covered the ones that came in as they landed, including [Injustice 3](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#injustice-3), [Dawnfire](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#dawnfire), [Judas](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#judas), [Crossfire](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#crossfire) and the "final announcement of the night" [Star Wars: Knights of the Old Republic remake](https://pprgaming.com/news/everything-announced-the-game-awards-2026/#kotor-remake).
 
-## The PPR take
+## The PPR Take
 
 GTA won Game of the Year, of course.
 

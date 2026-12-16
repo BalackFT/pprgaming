@@ -19,7 +19,7 @@ sources:
 
 The teaser is brief. It gives a quick look at Tony Stark suiting up, and a [second post](https://x.com/ironmangame/status/2128157441447874787) shared the new key art you see above, signing off with "Armor up. Power on. See you tomorrow." With it, EA and Motive made the platforms official: Marvel's Iron Man is coming to **PS5, Xbox Series X|S and PC**, [Gematsu reports](https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc). There's no release date yet, and we'll wait for the trailer before saying anything about story or gameplay.
 
-## Four years of quiet
+## Four Years of Quiet
 
 EA and Motive, the studio behind the [Dead Space remake](https://www.ea.com/games/dead-space) and Star Wars: Squadrons, announced Marvel's Iron Man back in September 2022. It was pitched as a single-player, third-person adventure built in Unreal Engine 5. Since then there's been very little to go on. As [Game Informer notes](https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow), Iron Man was part of a three-game deal between EA and Marvel that also included a Black Panther game, which has since been canceled, and a third title that still hasn't been announced.
 

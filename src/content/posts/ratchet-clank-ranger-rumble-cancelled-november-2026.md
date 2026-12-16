@@ -17,7 +17,7 @@ sources:
 ---
 **Another PlayStation spin-off that never made it out of soft launch.** Sony Interactive Entertainment and developer **Oh BiBi** have [ceased development](https://www.rangerrumble.com/) on **Ratchet & Clank: Ranger Rumble**, the free-to-play mobile arena shooter built with Insomniac and PlayStation Studios. The [official notice](https://www.rangerrumble.com/) went up November 6. [IGN](https://www.ign.com/articles/ratchet-clank-ranger-rumble-shutting-down), [Gematsu](https://www.gematsu.com/2026/11/ratchet-clank-ranger-rumble-canceled), and [VGC](https://www.videogameschronicle.com/news/sonys-free-to-play-mobile-ratchet-clank-multiplayer-shooter-has-been-cancelled/) all carried the same timeline.
 
-## The shutdown calendar
+## The Shutdown Calendar
 
 Per the official FAQ on [rangerrumble.com](https://www.rangerrumble.com/):
 
@@ -27,7 +27,7 @@ Per the official FAQ on [rangerrumble.com](https://www.rangerrumble.com/):
 
 Existing installs can keep playing until End of Service. Matchmaking and current modes stay up until then. There are **no more planned updates** after November 7. In-app purchases are already gone. The Super Pass is free for the remaining run, and Qwark Pass seasons continue until May 1 so players can burn currency and claim rewards. Refunds, if any, go through Apple or Google — not through a studio portal. Progress does not transfer to any other Ratchet & Clank title, and the notice says this shutdown does **not** affect other games in the series or PlayStation services.
 
-## Soft launch, never global
+## Soft Launch, Never Global
 
 Ranger Rumble was announced in November 2025 as a fast-paced multiplayer arena shooter with series characters and new Rangers. It soft-launched in the Philippines and Indonesia that month, then expanded through Nordic countries, France, Canada, and the UK through 2026, [VGC notes](https://www.videogameschronicle.com/news/sonys-free-to-play-mobile-ratchet-clank-multiplayer-shooter-has-been-cancelled/). As recently as July, PlayStation's blog still talked about gearing up for a global launch after a testing phase shaped by player feedback. That full release is off the table. Pre-registration rewards land in the November 7 update inbox for players who log in.
 

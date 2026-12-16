@@ -13,15 +13,15 @@ sources:
 ---
 Hey everyone! A few more things from today worth knowing about, even if they didn't get their own full story.
 
-<h2 id="hela-of-mice-and-magic-out-now-game-pass">Hela: of Mice & Magic is out now, and it's on Game Pass</h2>
+<h2 id="hela-of-mice-and-magic-out-now-game-pass">Hela: Of Mice & Magic Is Out Now, and It's on Game Pass</h2>
 
 Knights Peak and developer Windup launched **Hela: of Mice & Magic** today on PS5, Xbox Series X|S, Switch 2 and PC through Steam, the Epic Games Store and the Xbox app, [Gamesurf reports](https://www.gamesurf.it/en/news/hela-of-mice-magic-releases-today-launch-trailer). It's also in Game Pass from day one. You play as mice taking over for a kind witch who protected a forest inspired by Northern Sweden, after the woods lose their guardian spirit. It's a co-op adventure built around an open world, physics-based puzzles and a multi-purpose frog-shaped backpack. Some puzzles need more than one player, but solo players can make shadow copies of their mouse to handle those parts on their own. If you've got Game Pass, it costs nothing extra to try.
 
-<h2 id="second-stone-announced-ps5">Second Stone is an action RPG with a mirrored dark world, coming to PS5</h2>
+<h2 id="second-stone-announced-ps5">Second Stone Is an Action RPG With a Mirrored Dark World, Coming to PS5</h2>
 
 Skyward Entertainment announced **Second Stone** for PS5 on the [PlayStation Blog](https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/). The hook is the Shrouded World, a darker mirror of the main map where everything on the left sits on the right. Puzzles link the two, so clearing something on one side opens a path on the other. A river that blocks you in one world might be a canyon you can cross in the other. The Shrouded World also plays differently: you're on a timer, you get weaker the longer you stay, and many enemies can't be hit until you dispel their shroud. There's no release date yet, but you can wishlist it now.
 
-<h2 id="professor-layton-new-world-of-steam-launch-trailer">Professor Layton and the New World of Steam gets its launch trailer</h2>
+<h2 id="professor-layton-new-world-of-steam-launch-trailer">Professor Layton and the New World of Steam Gets Its Launch Trailer</h2>
 
 LEVEL-5 has posted the launch trailer for **Professor Layton and the New World of Steam**, which is out December 10 on PS5, Switch 2, Switch and PC through Steam, per [Gematsu](https://www.gematsu.com/2026/12/professor-layton-and-the-new-world-of-steam-launch-trailer). This time Layton and Luke head to Steam Bison, an American town built on steam tech after the Wild West era. LEVEL-5 says it has the most puzzles in the series, designed by the quiz group QuizKnock. The theme song is by Joe Hisaishi and Lilas. It also adds fast travel, a hint-coin-finding robot called Coindar, puzzles that help build up the town, and a new daily puzzle every day for more than a year after launch.
 

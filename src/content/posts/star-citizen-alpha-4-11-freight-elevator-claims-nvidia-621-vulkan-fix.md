@@ -19,19 +19,19 @@ sources:
 ---
 **Lost your gear? Help is coming in pieces.** Community manager Nicou-CIG answered a few long-running backer questions on Spectrum yesterday, and the most useful one is about getting your stuff back. We already noted in our [Roadmap Roundup story](/news/star-citizen-roadmap-roundup-intersec-defence-solutions-mission-pack-nyx/) that the **Item Recovery: Ship Loadout Improvements** card would be revisited in the next Roadmap Update. The new part is what Alpha 4.11 gets in the meantime.
 
-## Ship loadout recovery needs more time
+## Ship Loadout Recovery Needs More Time
 
 In [an Ask The Devs reply](https://robertsspaceindustries.com/spectrum/community/SC/forum/50259/thread/item-recovery-ship-loadout-improvements-card-quest/9194552), Nicou-CIG wrote: "This card will be updated with the next Roadmap Update, as we need more time to work on ship loadout changes, expedite fees, and timed claims." So the bigger fix, getting a ship back with its loadout, isn't ready yet, and there's no date for it.
 
-## Alpha 4.11 refreshes freight elevator claims
+## Alpha 4.11 Refreshes Freight Elevator Claims
 
 What we do get is smaller but useful. From the same reply: "In the meantime, Alpha 4.11 will introduce a refreshed UI for the existing freight elevator claim system, improving its presentation and clarity while making it more intuitive to recover individual items." That's a UI refresh of the system we already have, not a new recovery system, but it targets pulling back individual items.
 
-## The Professions episode isn't cancelled
+## The Professions Episode Isn't Cancelled
 
 Backers had been asking why this week's 10 From the Community is about technology when CIG took questions on professions. Nicou-CIG [replied](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/10-not-from-the-community/9194598) that the team "ended up gathering 20 questions from the Professions thread" and that "a Professions-focused 10 From The Community episode is still planned." The [FPS Gameplay question thread](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/looking-for-questions-10-from-the-community-fps-ga/9189515) is open now too. The technology episode with CIG's Technical Directors is due today, as we covered in [this week's schedule](/news/star-citizen-day-of-the-vara-2956-roadmap-update-week-ahead/), and [Open Hangar's calendar](https://openhangar.space/news) still lists it for Friday.
 
-## NVIDIA fixed the Vulkan crash
+## NVIDIA Fixed the Vulkan Crash
 
 GeForce Game Ready driver **621.01**, out October 21, lists "Star Citizen: Resolves a crash that may be seen when using Vulkan API [6680590]" under fixed gaming bugs, per [DSOGaming's copy of the release notes](https://www.dsogaming.com/news/nvidia-geforce-game-ready-621-01-whql-driver-released/) and [NVIDIA's driver page](https://www.nvidia.com/en-us/geforce/drivers/details/282412/). [Open Hangar](https://openhangar.space/news) had been tracking a Vulkan crash to desktop on NVIDIA 616.56, with rolling back the driver or switching to DirectX 11 as the workaround.
 

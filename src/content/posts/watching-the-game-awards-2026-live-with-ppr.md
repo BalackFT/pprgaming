@@ -21,27 +21,27 @@ sources:
 ---
 I watched **The Game Awards 2026** live tonight, and it was a night that belonged to **Grand Theft Auto VI**. GTA opened the main show with an in-game music video, took the first award of the night, and closed things out as Game of the Year, of course, finishing with eight awards. In between, 2K brought BioShock back twice, Lady Gaga took the stage for [The Witcher 4](/news/everything-announced-the-game-awards-2026/#witcher-4), FromSoftware revealed a new Armored Core, and the night ended with DC's [Injustice 3](/news/everything-announced-the-game-awards-2026/#injustice-3) and the [Star Wars: Knights of the Old Republic Remake](/news/everything-announced-the-game-awards-2026/#kotor-remake). Here's my look back at the whole show, with the facts on each reveal and what I thought as it happened.
 
-## The indie pre-show
+## The Indie Pre-Show
 
 Before the main show at 8 PM ET, The Game Awards ran an Opening Act, and that was the pre-show for the real show. It was lots of little indie games. The first game shown was [C2135: Kill God 17](/news/everything-announced-the-game-awards-2026/#c2135), a narrative-driven, third-person action-adventure from French indie studio ArkRep, set in a vertical open world and coming to PC and consoles with no release date yet. The second trailer was [Besiege Together](/news/everything-announced-the-game-awards-2026/#besiege-together) from Spiderling Studios, the developer of Besiege. It's a co-op castle-sieging game where you build war machines and then scramble to operate them, coming to Steam with its release date still to be announced.
 
 Indie games are all different, with their own looks and style for sure, and there was lots of 2D and side scrolling in that stretch. The one I liked there was **TankRat**, the tank-building vehicular combat game from Alpha Channel and Kepler Interactive. You tear parts off the machines you destroy and graft them onto your own rig. TankRat launches January 15, 2027 on Steam, PlayStation 5 and the Epic Games Store, and a Steam demo is out now, so anyone who liked what they saw can try it already. [Our TankRat story](/news/everything-announced-the-game-awards-2026/#tankrat) has the details.
 
-## GTA VI opens the show, of course
+## GTA VI Opens the Show, of Course
 
 And of course The Game Awards started with a video about GTA. The opening was an in-game music video, and [The Weeknd and Michael McDonald started the show](/news/gta-6-the-weeknd-michael-mcdonald-open-the-game-awards-2026-music-of-gtavi/), starting in game and then moving to a live performance on stage. Both of them give my GenX mind the feeling of the 80s.
 
-## BioShock returns, twice
+## BioShock Returns, Twice
 
 The first new game announcement of the main show was [BioShock Memento Mori](/news/everything-announced-the-game-awards-2026/#bioshock). It's set in a brand-new, impossible city and is in development at Lightkeeper, under studio head Rod Fergusson. The reveal teaser runs about a minute and a half and plays out almost entirely in a dark, snowy, frozen landscape, with a huge tower on a rocky peak, walls packed with sculpted faces and bodies, and figures lying in the snow. No platforms or release date were announced for it. The series hasn't had a new mainline game since BioShock Infinite in 2013, and it's 20 years since the first BioShock.
 
 A few minutes later, 2K revealed a second BioShock. It's BioShock, a ground-up remake of the original 2007 game, not a remaster, rebuilt with new horrors, depths and secrets to uncover in Rapture. The remake is coming early 2028 to Steam, PlayStation 5 and Xbox Series X|S, ahead of Memento Mori.
 
-## The Witcher 4 and Lady Gaga on stage
+## The Witcher 4 and Lady Gaga on Stage
 
 [The Witcher 4](/news/everything-announced-the-game-awards-2026/#witcher-4) brought Lady Gaga to the show. She was on stage with actors Travis Fimmel and Matthew Lewis, and she revealed she plays Aurelia, Governor of Cintra. CD PROJEKT RED also debuted a new cinematic trailer, "World on the Brink," following Ciri on her own Path as the Conjunction of the Spheres returns. The game is still targeting 2028 on PlayStation 5, Xbox Series X|S and PC, and The Witcher 4 went on to be voted Most Anticipated Game.
 
-## The ones I liked
+## The Ones I Liked
 
 The new Armored Core looks fun. It's [Armored Core Prisoner's Vigil](/news/everything-announced-the-game-awards-2026/#armored-core) from FromSoftware and Bandai Namco, coming in 2027 to PlayStation 5, Xbox Series X|S and Steam. You play a member of a government's prison unit, forced to fight on the frontlines against the resistance in a nation locked in civil war over an artificial sun. Steam calls it the largest entry in the ARMORED CORE franchise, with an all-new branching story and hundreds of parts to build your AC, plus a new online Remote Wingmate System for co-op missions and crossplay.
 
@@ -53,7 +53,7 @@ Resident Evil looked good too. Capcom revealed [Resident Evil Requiem: Echoes of
 
 Back 4 Blood 2 looks interesting. Turtle Rock Studios revealed [Back 4 Blood 2](/news/everything-announced-the-game-awards-2026/#back-4-blood-2) with an Announcement Trailer. The first-person co-operative horde shooter is set 15 years after the Collapse, with the Cleaners fighting The Devil Worm, and it brings a custom Cleaner, the USS Hope as home base, roaming bosses and mod support. It launches May 27, 2027 on PlayStation 5, Xbox Series X|S, Microsoft Store and Steam, with crossplay at launch, and a Back 4 Blood 2 Direct is set for January 14, 2027.
 
-## Stage moments: Post Malone, Doja Cat and Keanu Reeves
+## Stage Moments: Post Malone, Doja Cat and Keanu Reeves
 
 Post Malone came on stage, and it wasn't a performance. He made a game as well, and the game is called [Sundown](/news/everything-announced-the-game-awards-2026/#sundown). It's a free-to-play, competitive tactical collectible card game from the indie studio Gylee Games, set in a sci-fi western world of robot gunslingers. It's built around deck building, tactical grid positioning and simultaneous turns, and it's coming to Steam Early Access in 2027.
 
@@ -61,7 +61,7 @@ Doja Cat was in the 007 DLC and on stage. The DLC is 007 First Light: Crowns of 
 
 Keanu Reeves joined the show for Cyberpunk: Night City Stories, a new Netflix series set in the Cyberpunk 2077 universe. It's told through eight standalone episodes and is coming in 2027.
 
-## More trailers, updates and returning favorites
+## More Trailers, Updates and Returning Favorites
 
 There was a lot more on the show, and I was actually skipping a lot of it.
 
@@ -93,17 +93,17 @@ VOID Publishing revealed [Warrants: A Ready or Not Story](/news/everything-annou
 
 [Dawnfire](/news/everything-announced-the-game-awards-2026/#dawnfire) from ProbablyMonsters is a vibrant action-adventure RPG you can play solo or with up to two friends online. It's the first game from Team Games From Beyond, a Dallas studio founded by former Bethesda Game Studios leads, and it's coming in 2027 to PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2, with crossplay.
 
-## Late reveals: Injustice 3 and the KOTOR remake
+## Late Reveals: Injustice 3 and the KOTOR Remake
 
 DC's [Injustice 3](/news/everything-announced-the-game-awards-2026/#injustice-3) was a whoah moment for me. NetherRealm Studios revealed it with an official reveal trailer, and Warner Bros. Games calls it the cinematic climax of its DC fighting game franchise. It launches worldwide on April 27, 2027 on PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC, with pre-orders open now. The last mainline game, Injustice 2, came out in May 2017, so this one lands almost ten years later. Franchise-first fighters include Beast Boy, Constantine, Static, Killer Croc and Batwoman, and a beta is planned for March 2027.
 
 The [Star Wars: Knights of the Old Republic Remake](/news/everything-announced-the-game-awards-2026/#kotor-remake) from Saber Interactive and Lucasfilm Games was the final announcement of the night, with an announcement trailer. On stage, Jennifer Hale said she's returning as Bastila Shan, and the player character will be fully voiced for the first time. Combat is described as real-time action with tactical pause mechanics. It's coming to PlayStation 5, Xbox Series X|S, PC and Nintendo Switch 2, with no release date yet. The remake was first announced in 2021, so it has been more than five years getting to this trailer.
 
-## The speeches
+## The Speeches
 
 Two acceptance speeches ended with "Free Palestine." The first came from House House co-founder Jake Strasser, accepting Games for Impact for Big Walk, and it included a call to cancel Game Pass subscriptions and boycott Xbox games after the win. The second came at the end of Yacht Club Games' speech for Mina the Hollower, which won Best Independent Game.
 
-## The awards: GTA VI wins Game of the Year
+## The Awards: GTA VI Wins Game of the Year
 
 Of course the first award of the night went to GTA, for Best Performance, which went to Manni L. Perez for her role as Lucia in Grand Theft Auto VI. Wow, Best Community Support went to [Crimson Desert](/news/the-game-awards-2026-players-voice-round-2-crimson-desert/) from Pearl Abyss.
 
@@ -113,7 +113,7 @@ Outside of GTA, Big Walk and Pokémon Pokopia each won two awards, The Witcher 4
 
 For every category and winner, see [our Game Awards 2026 winners breakdown](/news/the-game-awards-2026-winners-gta-vi-game-of-the-year/), and for everything else from the show, see [everything announced at The Game Awards 2026](/news/everything-announced-the-game-awards-2026/).
 
-## The PPR take
+## The PPR Take
 
 It was a big night, and GTA was all over it, from the opening music video to Game of the Year. The Weeknd and Michael McDonald opening the show gave my GenX mind the feeling of the 80s.
 

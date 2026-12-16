@@ -21,13 +21,13 @@ sources:
 
 Resident Evil Veronica is Capcom's remake of the 2000 classic Resident Evil Code: Veronica. It was [announced at Summer Game Fest in June](https://www.gematsu.com/2026/06/resident-evil-veronica-announced-for-ps5-xbox-series-switch-2-and-pc) with a trailer and is due in **2027** for **PlayStation 5, Xbox Series X|S, Nintendo Switch 2 and PC (Steam)**. Capcom says it's built on RE Engine and brings back Claire Redfield. As [Nintendo Life](https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards) points out, Capcom has been mostly quiet about it since that first trailer, so Thursday should be the game's first real showing in six months.
 
-## What we don't know yet
+## What We Don't Know Yet
 
 Keighley's post doesn't say what form the appearance will take. It could be a new trailer, gameplay or a release date, and [Insider Gaming](https://insider-gaming.com/resident-evil-veronica-game-awards-tease/) notes it's unclear exactly how the game will show up during the ceremony. Capcom hasn't announced anything beyond the 2027 window, so we're not going to guess.
 
 The Game Awards air live **Thursday, December 10, at 7:30 p.m. ET / 4:30 p.m. PT**, and this year you can [watch on Disney+](/news/the-game-awards-2026-disney-plus-december-10/) alongside the usual YouTube and Twitch streams. Catch up on the [full list of nominees](/news/the-game-awards-2026-nominees-gta-6-control-resonant-game-of-the-year/) before the show. We'll have coverage of what Capcom shows once it airs.
 
-## The PPR take
+## The PPR Take
 
 This is a good get for the show and good news for anyone who has been waiting since June. Capcom's recent remakes have earned a lot of trust, and Code: Veronica has been one of the most requested classics still waiting for the modern treatment. A Game Awards slot means Capcom is ready to show more than a logo.
 

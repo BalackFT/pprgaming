@@ -24,7 +24,7 @@ sources:
 
 It was a surprise reveal during The Game Awards last night: at 7:41 PM ET on December 10, the same account [announced it](https://x.com/monsterhunter/status/2131187647829729693), and we listed the midnight ET start in our [everything-announced wrap-up](/news/everything-announced-the-game-awards-2026/). It's a free early look at **Monster Hunter Wilds: Ascendance**, the expansion due in 2027, and Capcom says the test is also for technical checks and player feedback.
 
-## What you can hunt
+## What You Can Hunt
 
 Capcom's [Open Beta Test page](https://www.monsterhunter.com/wilds-ascendance/en-us/obt/) lists two **Master Rank** quests, each with a 30-minute time limit:
 
@@ -33,7 +33,7 @@ Capcom's [Open Beta Test page](https://www.monsterhunter.com/wilds-ascendance/en
 
 There's also a Chatacabra tutorial quest for players new to Wilds, which includes a tutorial for the **Boost Bracer**, plus a Training Area.
 
-## The Boost Bracer and new Seikret moves
+## The Boost Bracer and New Seikret Moves
 
 The Boost Bracer is the big new feature. Capcom says new actions using the Boost Bracer have been added to **every weapon type**. Turning it on temporarily enhances your attacks, combos and mobility, and new attacks and combos have also been added to the basic controls.
 
@@ -41,7 +41,7 @@ Seikrets get new moves too. In the Skybound Eyrie, you can dive into updrafts wh
 
 Multiplayer supports **cross-play**, and even in Online Single Player you can fire an SOS Flare to bring in other players or up to three NPC Support Hunters.
 
-## Bonuses for the full expansion
+## Bonuses for the Full Expansion
 
 At noon ET today, [@monsterhunter posted](https://x.com/monsterhunter/status/2131433835023774105) that beta players who create a hunter will receive the **Hunter Layered Armor: Downy Crake** bonus at launch next year if they own Ascendance. The beta page lists two more bonuses for the full version of Ascendance:
 
@@ -52,19 +52,19 @@ Bonuses go to the platform account used for the beta, once per account, and you 
 
 Your character creation data carries over to the full version of Ascendance, but other beta progress doesn't, and save data from Monster Hunter Wilds can't be used in the beta.
 
-## Switch 2 isn't in this test
+## Switch 2 Isn't in This Test
 
 Capcom [said on X](https://x.com/monsterhunter/status/2131188054379401615) that the team is hard at work on Ascendance for Nintendo Switch 2, but it isn't included in this Open Beta Test, and that it's working to make it possible for Switch 2 hunters to join a future test. We covered the [Switch 2 launch of Wilds](/news/monster-hunter-wilds-out-now-nintendo-switch-2-title-updates-cross-play/) on December 4.
 
-## A note on performance
+## A Note on Performance
 
 At 1:00 AM ET, [@monsterhunter posted](https://x.com/monsterhunter/status/2131267820180713849) that **"Performance and visuals in the Monster Hunter Wilds: Ascendance Open Beta Test represent the current live version of Monster Hunter Wilds,"** and that the team is continuing to work on further improvements for the full release in 2027.
 
-## How to get it
+## How to Get It
 
 You download the beta from the [PlayStation Store](https://store.playstation.com/en-us/product/UP0102-PPSA39418_00-OBT0000000000000), the [Xbox store](https://www.xbox.com/en-us/games/store/Product/9P0KHDZSGQH8) or [Steam](https://store.steampowered.com/app/2246340). Capcom lists the required space as **49GB on PS5, 43GB on Xbox Series X|S and 59GB on Steam**, and says you can take part even without a PlayStation Plus or Xbox Game Pass subscription. There's also an [official beta web manual](https://manual.capcom.com/mhwilds-ascendance-beta/) for controls and getting started.
 
-## The PPR take
+## The PPR Take
 
 A free open beta on the same night as the Game Awards reveal is a good way to turn hype into hands-on time. Instead of waiting until 2027 to see what Ascendance feels like, hunters on PS5, Xbox Series X|S and PC can try the Boost Bracer and the new Skybound Eyrie this weekend.
 

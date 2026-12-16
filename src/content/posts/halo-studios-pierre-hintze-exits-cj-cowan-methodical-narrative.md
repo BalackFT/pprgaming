@@ -28,6 +28,6 @@ The next mainline game belongs to Methodical, the Raleigh, North Carolina studio
 
 On LinkedIn, [per GameSpot](https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/), Cowan said going back to Halo "is not something I planned on or anticipated until very recently," but that the characters "still have stories to tell." Neither Methodical nor Activision has shared a title, a platform list or a release window for the game, and [Destructoid](https://www.destructoid.com/activision-new-halo-team-bungie-veteran-series-glory-days/) notes Cowan is part of a wider wave of turnover around the series.
 
-## The PPR take
+## The PPR Take
 
 I know running Halo Studios through layoffs and a restructure couldn't have been an easy seat, and I wish Pierre Hintze well with whatever comes next. But with Halo Studios now in a support role and Methodical making the next game, a clean leadership handoff makes sense, and I think it's for the best. The bigger news for me is CJ Cowan. The Bungie years are the Halo a lot of us still measure everything against, and putting somebody who directed the cinematics on Halo 3, ODST and Reach in charge of narrative design tells me Activision is at least listening to what fans miss. A hire doesn't make a game, and we still know nothing about this one. Still, for the first time in a while, a piece of Halo news actually has me hopeful.

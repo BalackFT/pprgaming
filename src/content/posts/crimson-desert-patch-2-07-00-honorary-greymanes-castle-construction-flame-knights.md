@@ -17,7 +17,7 @@ sources:
 
 It's a follow-up to [patch 2.06.00](/news/crimson-desert-patch-2-06-00-housing-overhaul-frame-generation-sharpness/), which was mostly a housing overhaul. This one is smaller, but a couple of the changes can undo work you already started.
 
-## What players will notice
+## What Players Will Notice
 
 **More Honorary Greymanes.** The maximum number of Honorary Greymanes you can hire went from 30 to 100. If you've been filling that roster for quest help, there's a lot more room now.
 

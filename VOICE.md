@@ -324,6 +324,7 @@ All of these come from X edit history or his own corrections.
 - **Use his own images first** for covers and stories.
 - **Any post with an Amazon affiliate link carries the disclosure.**
 - **X Articles:** draft in his voice, never publish. He reviews and publishes himself.
+- **Headings (Dec 16, 2026, James: "I don't like the non-caps on headings"; extended to in-story headings, "Yes, change those as well"):** all page and in-story section headings use Title Case (e.g. 'What the M60 Is', 'The Numbers'). Headlines keep their existing style.
 
 **Quick check before anything goes out**
 1. Is every detail actually in the source or shot? (Did you name a ship you're not sure of?)

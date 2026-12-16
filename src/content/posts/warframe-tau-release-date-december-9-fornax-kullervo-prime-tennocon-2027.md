@@ -19,11 +19,11 @@ sources:
 
 Tau is a whole new star system, the next Star Chart beyond the Origin System that players have been running around for 13 years. Digital Extremes says the system will keep expanding over time, and that Origin isn't being left behind.
 
-## Fornax and the new hubs
+## Fornax and the New Hubs
 
 The centerpiece is **Fornax**, a ringed city that Digital Extremes calls Warframe's first interconnected social hub system. There are three hubs full of characters and vendors, and you can move between them seamlessly. Walk it on a scenic Night Walk and gather resources along the way, or take the Highway Network, which the studio describes as a car mini-game.
 
-## New modes and remixed missions
+## New Modes and Remixed Missions
 
 Fornax is a crime-riddled city, and the new modes lean into that:
 
@@ -34,7 +34,7 @@ Fornax is a crime-riddled city, and the new modes lean into that:
 
 Syndicates also change shape in Tau. A new side story feature called **The Fornax Informer** has you collecting clues and interrogating three sub-factions: Larynde's Dazzlers, The Haulers and a third group that hasn't been revealed yet. Ranking up unlocks exclusive rewards.
 
-## Kullervo Prime and what comes after
+## Kullervo Prime and What Comes After
 
 **Kullervo Prime Access** launches the same day, with more armor and energy than the base frame plus two Prime weapons, the Rauta Prime shotgun and the Vitrica Prime heavy blade. As always, Kullervo Prime can be earned free through play or unlocked instantly. A new TennoGen Tau collection lands alongside it, and Heirloom skins for Nezha and Loki follow in early 2027 with a round of Loki ability balancing.
 

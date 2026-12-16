@@ -13,7 +13,7 @@ sources:
 ---
 **Geralt just got a balance pass.** CD PROJEKT RED put out [Patch 5.02 for The Witcher 3: Wild Hunt — Remastered](https://www.thewitcher.com/us/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live) Thursday on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2. It's mostly fixes, but a few changes stand out for anyone mid-playthrough.
 
-## The changes that matter most
+## The Changes That Matter Most
 
 - **Mutations and Sign builds take a hit.** Adrenaline Rush loses 20% of its Attack Power and Sign Intensity bonus, Magic Sensibilities loses 15% crit chance and 50% crit damage, and Catalyst and Sustained Glyphs are trimmed too. Sunder Armor now reduces resistance on all attacks, not just Strong Attacks.
 - **The mod inventory wipe is fixed.** Installing or uninstalling mods could empty merchant inventories, Geralt's inventory and storage. That's patched.

@@ -17,13 +17,13 @@ sources:
 ---
 **The God of War show just made the easiest casting call in the building.** Deborah Ann Woll, who voices and performs **Faye** in the games, will play Faye in Prime Video's live-action God of War series too. [Amazon MGM Studios announced it](https://press.amazonmgmstudios.com/us/en/press-release/deborah-ann-woll-to-reprise-her-role-as-faye-in-pr), and [Deadline](https://deadline.com/2026/11/god-of-war-deborah-ann-woll-faye-amazon-series-1237230639/) broke it Monday.
 
-## Who Faye is, and why this matters
+## Who Faye Is, and Why This Matters
 
 Faye is Kratos' late wife and Atreus' mother. Per Deadline, the series follows Kratos and Atreus on a journey to spread her ashes, the setup of the 2018 game. Woll played her in **God of War Ragnarök**, and she's the lead in **God of War Laufey**, which Santa Monica Studio [recently pushed to May 20, 2027](/news/god-of-war-laufey-delayed-may-20-2027/). So the same actor will be Faye in the next game and in the show.
 
 Deadline also points out this is not a recast. Production stopped at the end of June after original Kratos actor Ryan Hurst was seriously injured, and the show restarted from scratch with **Dave Bautista** as Kratos and none of the earlier footage. According to Deadline, Faye wasn't in the episodes shot before the shutdown, and Woll was always the producers' choice.
 
-## Where the show stands
+## Where the Show Stands
 
 - **Filming is underway in Vancouver** on a **two-season order**, after restarting earlier this fall, per Deadline.
 - **Ronald D. Moore** (Battlestar Galactica, For All Mankind) is showrunner, with Cory Barlog among the executive producers.

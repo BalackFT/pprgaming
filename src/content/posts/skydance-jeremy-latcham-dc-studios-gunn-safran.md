@@ -19,13 +19,13 @@ sources:
 
 This is the same Skydance that closed its Warner Bros. Discovery buyout last month and, [as we covered yesterday](/news/skydance-games-layoffs-paramount-games-skydance-interactive-november-2026/), is already cutting into its games division. DC is now under that roof too.
 
-## Who Latcham is, and who he reports to
+## Who Latcham Is, and Who He Reports To
 
 Latcham is a Marvel Studios veteran. Skydance says he was part of the founding MCU team, rising to Senior Vice President of Production and Development and working closely with Kevin Feige. His producer credits include *Iron Man*, *Iron Man 2*, *The Avengers*, *Guardians of the Galaxy*, *Avengers: Age of Ultron* and *Spider-Man: Homecoming*. After leaving Marvel in 2017 he ran Latcham Pictures and later produced *Bad Times at the El Royale* and *Dungeons & Dragons: Honor Among Thieves*.
 
 In the new role he will lead DC's **film, television and animation** slate, overseeing the creative pipeline plus production, talent and strategy. He reports to **Dana Goldberg** and **Josh Greenstein**, Co-Chairs of Skydance Motion Picture Group. [Deadline](https://deadline.com/2026/11/dc-studios-james-gunn-peter-safran-leaving-1237217374/) and [Variety](https://variety.com/2026/film/news/james-gunn-peter-safran-fired-dc-jeremy-latcham-1236943091/) both note that reporting line. THR separately flagged it as a change from Gunn and Safran reporting higher up the chain before the merger.
 
-## What happens to Gunn, Safran, and the slate
+## What Happens to Gunn, Safran, and the Slate
 
 Skydance's language is that Gunn and Safran are **stepping away** from leadership, not vanishing from DC projects. Their joint statement says they are "excited to return to what drew us to this job in the first place, which is telling the stories we love, including the next chapter of Clark and Lex's journey in *Man of Tomorrow*."
 
@@ -37,7 +37,7 @@ Confirmed slate details from the press release:
 
 Skydance also credits the Gunn/Safran tenure with *Superman* (more than **$618 million** worldwide) and *Clayface* (more than **$109 million** worldwide and counting). [Deadline](https://deadline.com/2026/11/dc-studios-james-gunn-peter-safran-leaving-1237217374/) adds that *Supergirl* was a miss on those numbers, and that it remains to be seen which "Gods and Monsters"-era projects Goldberg, Greenstein and Latcham keep.
 
-## How Skydance is framing it
+## How Skydance Is Framing It
 
 Chairman and CEO **David Ellison** and Co-CEO **Ynon Kreiz** said Gunn and Safran "launched a new era for DC Studios and led it through a period of real transformation," and that Latcham "has been a longtime creative partner to both." They said they look forward to working with Latcham "to build the next generation of DC storytelling."
 

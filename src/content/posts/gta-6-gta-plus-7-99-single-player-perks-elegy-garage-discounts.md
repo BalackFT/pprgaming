@@ -21,7 +21,7 @@ sources:
 
 GTA+ costs **$7.99 a month** in the US (£6.99 or €7.99), per [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/). It used to be mostly about GTA Online, where members still get GTA$500,000 a month.
 
-## What members get in GTA 6
+## What Members Get in GTA 6
 
 [Polygon](https://www.polygon.com/gta-6-plus-membership-benefits-exclusive-car-garage/) and GamesRadar+ list the same set of perks:
 
@@ -32,7 +32,7 @@ GTA+ costs **$7.99 a month** in the US (£6.99 or €7.99), per [GamesRadar+](ht
 
 The catch is in the fine print. Polygon says the benefits only last while your membership is active, so if you cancel, the car, the garage and the rest go with it. GamesRadar+ adds that you need an internet connection to claim them.
 
-## You can turn them off
+## You Can Turn Them Off
 
 If you'd rather play without them, Polygon says you can open the pause menu, go to the **Account** tab, find **GTA Plus Boosts** and switch them off. Pre-orders came with a free month of GTA+, and GamesRadar+ notes that it **auto-renews** until you cancel, so check your subscriptions if you claimed it.
 

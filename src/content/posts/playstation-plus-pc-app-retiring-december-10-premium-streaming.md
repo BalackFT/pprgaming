@@ -25,7 +25,7 @@ The same post also lays out November's catalog: Death Stranding 2: On the Beach,
 
 There's context around this, too. [PC Gamer](https://www.pcgamer.com/gaming-industry/playstation-plus-pc-app-is-being-shut-down-in-december-because-less-than-0-4-percent-of-eligible-subscribers-are-using-it/) and [heise](https://www.heise.de/en/news/PlayStation-Sony-is-discontinuing-its-PC-app-and-canceling-shooter-Fairgames-11520339.html) both point back to Bloomberg's report in March that Sony no longer plans to bring its big single-player games to PC. The app news landed the same day Sony [cancelled Fairgames](/news/playstation-cancels-fairgames-haven-studios-no-layoffs/), so it's been a busy Tuesday for PlayStation.
 
-## The PPR take
+## The PPR Take
 
 Honestly, this one is hard to get upset about. Fewer than 0.4% of eligible members used it, and as PC Gamer points out, the catalog you could stream was mostly older PlayStation games, not new releases. If you were in that small group, December 10 is the date to remember, and the fallback is a console or a Portal, which isn't much help if your PC was the only screen you streamed to.
 

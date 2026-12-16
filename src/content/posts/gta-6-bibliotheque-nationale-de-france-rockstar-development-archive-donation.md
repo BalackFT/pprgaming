@@ -17,13 +17,13 @@ sources:
 ---
 **GTA VI just landed somewhere no Grand Theft Auto has been before: a national library.** Rockstar Games has donated a copy of the game plus a set of internal development material to the **Bibliothèque nationale de France** (BnF) in Paris, the library announced on Thursday, December 3. Per the [BnF's press kit](https://www.bnf.fr/sites/default/files/2026-12/DP%20-%20BNF%20x%20ROCKSTAR_WEB.pdf), Rockstar's teams put the collection together specifically for the library, covering the different stages of the game's design and development.
 
-## What's actually in the archive
+## What's Actually in the Archive
 
 BnF director general Philippe Lonné told reporters these are "internal documents that have never been shown, never made public," [per AFP](https://www.afp.com/en/hugo-camus-gta-french-national-library-expands-collection). He said it's the first time a studio of Rockstar's size, known for keeping its work private, has handed a heritage institution not just the game but "the intermediate stages, sketches, and working versions."
 
 The press kit says the documents mix text and images and are organized by theme, from building the world and writing the story to character design and staging. The archive was handed over on a hard drive, and [franceinfo](https://www.franceinfo.fr/culture/jeux-video/gta-vi/gta-vi-fait-son-entree-dans-les-collections-de-la-bibliotheque-nationale-de-france_8312772.html) reports researchers can get to it starting in **early 2027**. Don't expect to just walk in and browse, though. The BnF says access will run through a specific process that requires authorization.
 
-## A few more details
+## A Few More Details
 
 - **It joins a big collection.** The BnF has held legal deposit for video games since 1992 and keeps about 25,000 of them, according to the press kit.
 - **Rockstar's own words.** In the press kit, Rockstar says it set out to show "what this medium is truly capable of," and that seeing the work recognized by a centuries-old institution means a lot to the team.

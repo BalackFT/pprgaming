@@ -15,7 +15,7 @@ sources:
 ---
 **CIG just put the holiday drops on the calendar.** [Twitch Drops: Luminalia 2956](https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956) runs from December 10 to January 2, and the official art is two festive sweaters and a curved Banu blade. RSI didn't publish a start or end clock time, so those are the dates we have.
 
-## What you get, and when
+## What You Get, and When
 
 For the sweaters, watch any Star Citizen stream marked **Drops Enabled**:
 
@@ -29,7 +29,7 @@ The knife is a different track. RSI says it has to be a new recurring or gift su
 
 You don't need Amazon Luna or Prime Gaming to take part. A regular Twitch account linked to your RSI account is enough.
 
-## Make sure it actually lands
+## Make Sure It Actually Lands
 
 The step people miss every time is linking. Per the [RSI Knowledge Base](https://support.robertsspaceindustries.com/hc/en-us/articles/42123336848919-Twitch-Drops) and the Comm-Link, go to your RSI Account Dashboard, then Settings, then **Linked Accounts**, and connect the Twitch account you'll actually watch on. Then, when a watch-time or subscription goal is complete, you have to hit **Claim** in your Twitch Drops inventory. Watching or subscribing alone doesn't send it. RSI says a claimed Drop should appear in your Hangar shortly after. The Knowledge Base still gives the usual window of up to 72 hours, so don't panic if it isn't there right away.
 

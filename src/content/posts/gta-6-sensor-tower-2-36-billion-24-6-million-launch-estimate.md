@@ -18,7 +18,7 @@ sources:
 ---
 **The first real sales picture for GTA 6 is in, and it's an estimate, not an official count.** Market research firm Sensor Tower says Grand Theft Auto VI brought in **more than $2.36 billion** in less than 24 hours after its midnight launch, [Deadline reported](https://deadline.com/2026/11/gta-6-sales-launch-day-surge-videogame-1237229514/) Thursday afternoon. That figure includes pre-orders.
 
-## What Sensor Tower is estimating
+## What Sensor Tower Is Estimating
 
 Per Deadline, Sensor Tower puts GTA VI at **24.59 million units**, with about **75% on PlayStation** and the rest on Xbox. Sales rose about **$710 million** from early Wednesday, when pre-sales stood at $1.65 billion. Karl Kontus, Sensor Tower's SVP of Video Game Insights, told Deadline that pre-order revenue alone passed $2 billion through launch day.
 
@@ -26,7 +26,7 @@ The number climbed fast through Thursday. [Reuters](https://www.investing.com/ne
 
 For comparison, Reuters says GTA V sold roughly **$800 million** worth of copies on its first day in 2013, long seen as the 24-hour record.
 
-## How the estimate works, and what's official
+## How the Estimate Works, and What's Official
 
 The [BBC](https://www.bbc.com/news/articles/c9zr5nyv5dj2o) says Sensor Tower's estimates come from email receipt data and other statistical sources, plus public profiles on PlayStation and Xbox. Rockstar and Take-Two haven't released sales figures. They've only said demand is "unprecedented," and the BBC says it has asked both for comment. Niko Partners told the BBC it expects more than $3 billion worldwide this year.
 

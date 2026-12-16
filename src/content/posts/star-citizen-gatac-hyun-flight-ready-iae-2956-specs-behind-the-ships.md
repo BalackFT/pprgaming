@@ -20,7 +20,7 @@ sources:
 ---
 **The last new ship of IAE 2956 is out, and it's a one-seat mining and salvage hybrid.** RSI [launched the Gatac Hyūn on X](https://x.com/RobertsSpaceInd/status/2124201339198619882) this afternoon: "Industry Refined. Alien Enhanced." It lands on [Day 9 of IAE](https://x.com/RobertsSpaceInd/status/2124173262154235925), the alien manufacturers day with Aopoa, Banu, Esperia and Gatac on the New Babbage show floor. When we [first wrote about the Hyūn on November 12](/news/star-citizen-gatac-hyun-mining-salvage-iae-2956-november-21/), CIG had shown art and named its role, nothing more. Now there are real numbers.
 
-## What the Ship Matrix says
+## What the Ship Matrix Says
 
 CIG's official [Ship Matrix entry](https://robertsspaceindustries.com/pledge/ships/hyun/Hy-n) lists the Hyūn as **flight-ready**, so this isn't a concept sale. The key specs:
 
@@ -32,7 +32,7 @@ CIG's official [Ship Matrix entry](https://robertsspaceindustries.com/pledge/shi
 
 The ship's description says it's Gatac's "first mining/salvage hybrid, with capabilities comparable to dedicated trade ships," built so "you'll always be in the right ship to recover any resources you encounter." CIG didn't put the price in its posts, so check the [pledge page](https://robertsspaceindustries.com/pledge/ships/hyun/Hy-n) for the current IAE offer.
 
-## Two new videos
+## Two New Videos
 
 The ship team's [Behind the Ships: Gatac Hyūn](https://www.youtube.com/watch?v=SPXJNcLABHE) went up today, billed as an answer to "What is an Industrial Generalist and how does this first one work?" That makes the Hyūn the first ship in a new category, not just a Prospector with salvage arms bolted on. Jax also took it out in [Galactic Gear](https://www.youtube.com/watch?v=5r8M8FvUNLE), which RSI called the show's season finale.
 

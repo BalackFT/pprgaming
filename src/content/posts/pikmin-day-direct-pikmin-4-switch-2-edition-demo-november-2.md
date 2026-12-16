@@ -18,7 +18,7 @@ sources:
 
 As [GoNintendo](https://www.gonintendo.com/contents/66745-nintendo-shares-surprise-pikmin-day-direct) points out, there were no new game announcements. The focus was **Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy**, which launches **Thursday, November 12**.
 
-## What the Switch 2 Edition adds
+## What the Switch 2 Edition Adds
 
 - **Voice commands for Oatchi.** You can talk to your space dog through the Switch 2's built-in microphone, and yes, Nintendo's [store page](https://www.nintendo.com/us/store/products/pikmin-4-nintendo-switch-2-edition-plus-dandori-academy-switch-2/) says you can tell him he's a good boy.
 - **Dandori Academy.** A new mode where you race to haul a stage's treasure back as efficiently as possible. Exams run every Friday, Saturday and Sunday, you earn medals based on how you do, and there are online leaderboards and three difficulty levels. **72 stages** will be released over time.
@@ -26,7 +26,7 @@ As [GoNintendo](https://www.gonintendo.com/contents/66745-nintendo-shares-surpri
 
 The Switch 2 Edition includes the original Switch game plus an upgrade pack, and Nintendo's store lets Switch owners pre-order just the upgrade pack.
 
-## Try it tomorrow
+## Try It Tomorrow
 
 A **free demo arrives Monday, November 2**. It includes the opening area, Sun-speckled Terrace, and two Dandori Academy stages, and your save transfers to the full game. Miyamoto also previewed a Secret Caves update for the mobile game Pikmin Bloom this winter, and a new series of animated shorts called Hello! Pikmin, with two more episodes this month and one a month from December.
 

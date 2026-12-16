@@ -16,13 +16,13 @@ sources:
 ---
 **Another hard day for game developers.** Ubisoft is cutting 166 positions across its Montréal and Québec City operations, the company confirmed Thursday. [VGC reports](https://www.videogameschronicle.com/news/ubisoft-is-laying-off-166-staff-in-its-montreal-and-quebec-city-offices/) that's just under 4% of Ubisoft's entire Canadian workforce, and [Reuters](https://www.streetinsider.com/Reuters/Ubisoft+to+cut+166+jobs+in+Montr%C3%A9al+and+Qu%C3%A9bec+City/27374791.html) carried the same number from the company's statement.
 
-## What Ubisoft said
+## What Ubisoft Said
 
 "As our portfolio evolves, our production needs are changing, requiring us to adjust the size of some teams to ensure our resources are aligned with current production priorities and business needs," a Ubisoft spokesperson said. The company added that it values "the contributions of these teams," and that those affected are getting severance, extended health care benefits, career transition services and other resources. [MobileSyrup](https://mobilesyrup.com/2026/11/19/ubisoft-canada-quebec-layoffs-166-people) received the same statement.
 
 Ubisoft hasn't said how the 166 cuts split between the two studios. VGC says it understands the cuts are mostly tied to projects that were canceled or rescoped. That's VGC's reporting, not something Ubisoft has confirmed.
 
-## Two of Ubisoft's biggest studios
+## Two of Ubisoft's Biggest Studios
 
 Ubisoft Montréal is the publisher's flagship, with around 4,000 people and a long history on Assassin's Creed, Far Cry, Watch Dogs and Rainbow Six. Ubisoft Québec has around 600 staff and led last year's Assassin's Creed Shadows, per MobileSyrup.
 

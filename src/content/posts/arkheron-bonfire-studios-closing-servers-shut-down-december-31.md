@@ -19,7 +19,7 @@ sources:
 
 Arkheron launched into Early Access on **November 27** on Steam, PlayStation 5 and Xbox Series X|S. That means the shutdown was announced just ten days into Early Access.
 
-## Why Bonfire is closing
+## Why Bonfire Is Closing
 
 Pardo is blunt about how it happened. The team spent the past year trying to improve the game and build awareness, and "stretched our remaining funding as far as we could to give ourselves more time." In the end, he writes, "we had to launch into Early Access before the game was where we wanted it to be and with far fewer people knowing about it than we had hoped." By the end of October, he says, everyone at Bonfire knew the studio's future was riding on the launch.
 
@@ -27,25 +27,25 @@ The part that stings is that the people who found it seemed to like it. Pardo po
 
 He also takes the blame himself. "There are many decisions I wish I'd made differently over the years. I take responsibility for where we've ended up, and I'll always wish I could have given this team and Arkheron a better future."
 
-## The studio behind it
+## The Studio Behind It
 
 [PC Gamer reported in January 2025](https://www.pcgamer.com/games/action/9-years-after-launching-his-own-studio-former-world-of-warcraft-lead-designer-rob-pardo-finally-reveals-what-hes-doing-with-it/) that Pardo, the former World of Warcraft lead designer, announced the studio in 2016 with former Blizzard colleagues and former Nexon CEO Min Kim. Arkheron, a team-based PvP game set in a dark fantasy world, was its first project. Pardo told PC Gamer the game had been in proper development since 2018.
 
 Pardo explains the studio's name in the farewell. The fire is the games, and the people gathered around it are the players. "We spent years building our first bonfire, Arkheron, looking forward to the day when players would gather around it and make the game their own."
 
-## What Arkheron is
+## What Arkheron Is
 
 Arkheron is a competitive PvP game built for teams of three, climbing a mysterious Tower. There are no fixed heroes or roles. You build your loadout on the fly from items you loot, and those items unlock your abilities, so your build can change from floor to floor. It launched with two main modes: **Ascension**, the tower climb, and **Spires**, plus custom games.
 
 At Early Access launch it cost $24.99 for the Standard Edition, with a $49.99 Supporter Edition that added two cosmetic packs, according to Bonfire's [pricing announcement](https://www.arkheron.com/en_US/news/pricing-announcement/).
 
-## If you bought it: refunds and free play
+## If You Bought It: Refunds and Free Play
 
 - **Refunds:** Bonfire intends to provide full refunds for all purchases of Arkheron and its additional content, including the Supporter Edition. It's working with its platform partners on how and when refunds go out, and says it will share more when it has it.
 - **Free until the end:** through December 31, everyone can play all of Arkheron's game modes for free through the **Friend Pass** on Steam, PS5 and Xbox Series X|S.
 - **Don't buy it now:** Bonfire says paid editions may still show up on storefronts while it works with its partners to remove them, and asks players to download the free Friend Pass instead of buying.
 
-## One last update on December 9
+## One Last Update on December 9
 
 Before the lights go out, Arkheron gets one final update on **Wednesday, December 9**. It adds two new Eternals:
 
@@ -56,14 +56,14 @@ In Ascension, Derus and Horizon join the rotation of 10 Eternals, replacing Dahl
 
 Pardo says Bonfire was "already well into developing the content for our first year of live service," with new Eternals, encounters and artwork players will never see. "One of the hardest parts of shutting down Arkheron is knowing how much of that work you'll never get to experience."
 
-## Key dates
+## Key Dates
 
 - **November 27, 2026:** Arkheron enters Early Access on Steam, PS5 and Xbox Series X|S
 - **December 7, 2026:** Bonfire announces the studio is closing and servers will shut down December 31
 - **December 9, 2026:** one final update with Derus, Horizon and free cosmetics
 - **December 31, 2026:** Arkheron servers shut down
 
-## The PPR take
+## The PPR Take
 
 Man, this one hurts. A studio founded in 2016, a game in development since 2018, and the whole thing goes from Early Access launch to shutdown announcement in ten days. Pardo's line about marketing is the one that sticks with me. When the players who do find a game love it and then ask why they never heard of it, that's a discoverability problem, and it's brutal for a small studio with one shot at launch. And by Pardo's own account, they had to launch into Early Access before the game was where they wanted it to be.
 

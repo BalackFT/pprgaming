@@ -17,15 +17,15 @@ sources:
 ---
 **Nave is getting a card room.** Star Vault posted [Into the Vault #164](https://www.mortalonline2.com/into-the-vault-164-era-of-refinement-patch-3) on Friday, previewing the third **Era of Refinement** patch for Mortal Online 2. The **PTR opens December 11**, with the live release planned for later this month. Star Vault is upfront that this one had a shorter turnaround than the [Patch 2 update](/news/mortal-online-2-era-of-refinement-patch-2-live-3-1-21-aggressive-flag/) that went live November 25, so expect fewer small tweaks in the notes, but a few of the changes are big ones.
 
-## Table Games, and nobody can kill you while you play
+## Table Games, and Nobody Can Kill You While You Play
 
 The headline is the feature Star Vault [announced on stream in November](https://www.mortalonline2.com/development-livestream-recap-table-games-and-ships-announcements). Every major town's tavern gets an **underground area with tables for Blackjack and Poker**, plus a banker for gold and dancers and musicians who give you a buff for hanging around. The important part: **you can't harm other players down there**, so people can sit at a table with a big pile of gold without worrying about a knife in the back. Star Vault is also planning a **poker event** at a chosen tavern after the patch goes live.
 
-## Standing finally comes back on its own
+## Standing Finally Comes Back on Its Own
 
 Lost standing will now **regenerate toward zero over time**, the same way murder counts work. The planned PTR rate is 1 standing every 60 minutes online, and six times slower while offline. Star Vault says it started slower but realized that would take weeks or months of daily play to fix small losses.
 
-## Combat changes
+## Combat Changes
 
 - **Weapon heads get rebalanced** so more of them are worth using. Damage types will lean on actual shape, so a curved blade like the Heavy Great Blade should do less piercing while pointed blades do more.
 - A new **Dispel** spell strips a relevant buff, such as Magic Reflection, off a target.

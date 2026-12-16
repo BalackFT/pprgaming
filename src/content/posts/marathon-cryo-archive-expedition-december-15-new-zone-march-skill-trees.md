@@ -15,11 +15,11 @@ sources:
 ---
 **Marathon's PvE mode is about to get its toughest map.** Bungie's latest dev update, [From Symbiosis to Evolved](https://www.bungie.net/7/en/news/article/symbiosis_to_evolved), says **Cryo Archive** comes to the Expedition mode on **Monday, December 15**. The same post lays out a much bigger March update, including a new zone and a rework of how Runner Shells get stronger.
 
-## Cryo Archive goes co-op
+## Cryo Archive Goes Co-Op
 
 Cryo Archive has been Marathon's endgame zone in Extraction. In Expedition, Bungie says crews will work alongside other crews to break into vaults, grab the loot and get out, and it calls this a different experience from the normal Extraction run. It's the last big piece of [Symbiosis](/news/marathon-symbiosis-december-8-expedition-pve-open-play-week/), the update that added Expedition on December 8.
 
-## What's coming in March
+## What's Coming in March
 
 Expedition lead Ryan Paradis says March adds a brand new zone for both Expedition and Extraction. It doesn't have a name yet, but Bungie describes it as leaning "alien and weird," with its own events, Crew Objectives, enemies and Challenge Run. Bungie also shared a work-in-progress collage that, as [PC Gamer points out](https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/), shows strange blue and black growths spreading over the walls.
 
@@ -32,7 +32,7 @@ The changes players will notice most:
 
 Before then, Deathmatch map rotations drop from 90 minutes to 45 starting next week. Free For All goes live mid-Symbiosis, and the 3x-damage Inferno mode and the one-shot-revolver Deadeye mode follow at the end of the season. Systems lead Brenton Woodrow adds that by March, each mode should support its own custom loadouts, vaults and armories. The full breakdown is in the [Steam post](https://steamcommunity.com/app/3065800/announcements/).
 
-## The PPR take
+## The PPR Take
 
 The skill trees are the real news here. Marathon's biggest wall for newer players has always been losing everything on one bad extract and starting your build from scratch. Moving a Shell's power into a tree you keep is Bungie admitting that, and it should make losing a run sting less without making it meaningless. Separate Flash Boost slots and Bring Your Own Gear say the same thing: Bungie is giving players more control over what's actually at risk.
 

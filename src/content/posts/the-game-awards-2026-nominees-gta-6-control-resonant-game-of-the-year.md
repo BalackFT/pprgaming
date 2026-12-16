@@ -27,11 +27,11 @@ Six games made the cut:
 - Resident Evil Requiem (Capcom)
 - The Legend of Zelda: Ocarina of Time (Nintendo)
 
-## GTA 6 leads, and it isn't even out yet
+## GTA 6 Leads, and It Isn't Even Out Yet
 
 The headline is Rockstar. GTA 6 doesn't launch until Thursday, November 19, but it lands just inside the eligibility window, which Variety says closes this Friday. Keighley pushed back on fans who claimed the window was moved to fit it in. By our count of the published lists, GTA 6 picked up **eight nominations**: Game of the Year, Game Direction, Narrative, Art Direction, Score and Music, Audio Design, Performance (Manni L. Perez) and Action/Adventure. Control Resonant is right behind with six. Polygon also flags Big Walk, a critics' favorite up for Best Independent Game and Best Multiplayer, as one to watch after a recent AI-related controversy.
 
-## Games we follow
+## Games We Follow
 
 Pearl Abyss gets a nod: **Crimson Desert** is up for Best Community Support next to Helldivers 2, No Man's Sky, The Witcher 3 and Warframe. That fits a year of steady patches after launch. Star Citizen, Mortal Online 2 and Starfield aren't on any of the lists we've seen.
 

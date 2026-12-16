@@ -15,13 +15,13 @@ sources:
 ---
 **Take-Two just said the quiet part in a legal filing.** While knocking down unofficial GTA VI PC port projects on GitHub this week, Take-Two's IP enforcement team described those projects as trying to build a working PC version of the game "prior to Take-Two's commercial release." [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/) spotted the line, and you can read it yourself in [GitHub's public DMCA archive](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-9.md).
 
-## What the notices actually say
+## What the Notices Actually Say
 
 GTA VI has been out on PS5 and Xbox Series X|S since November 19. Take-Two's notices say that starting around November 20, unauthorized third parties got hold of console builds of the game, and that people have been using GitHub to decompile and recompile that code into "an unauthorized, functioning PC build of GRAND THEFT AUTO VI prior to Take-Two's commercial release." With the console version already on shelves, the only commercial release a PC port could beat is a PC one.
 
 Per [TalkEsport's breakdown](https://www.talkesport.com/gta-6/gta-6-pc-take-two-dmca-commercial-release/), the wording shows up in notices GitHub published on December 1 and December 3, and it wasn't in Take-Two's first GTA VI notice on November 24. GitHub processed the notices against whole networks of forked repositories, which adds up to roughly 2,400 repos in December on top of the 3,007 taken down in November. GitHub also noted on most of the notices that it couldn't confirm Take-Two's anti-circumvention claim, but removed the repos anyway over other valid copyright claims.
 
-## What it doesn't say
+## What It Doesn't Say
 
 This isn't an announcement. The notices give no date, no price, no storefront and no system requirements. Rockstar's own channels still list GTA VI for PS5 and Xbox Series X|S only, and neither Rockstar nor Take-Two has said anything publicly about a PC version. So the honest read is: a PC release looks planned, and that's it. Anything you see claiming a date is a guess until Rockstar posts it.
 

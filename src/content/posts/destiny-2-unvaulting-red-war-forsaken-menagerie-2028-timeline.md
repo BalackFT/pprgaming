@@ -16,7 +16,7 @@ sources:
 
 The details are in the first [Bungie Community Update](https://www.bungie.net/7/en/news/article/bungiecommunityupdate_10_27), a Q&A between Bungie's dmg04 and head of product Josh Deane. Bungie says the update won't be a weekly series like the old This Week in Destiny posts, just an occasional space for Destiny, Marathon and studio news.
 
-## What's coming back first
+## What's Coming Back First
 
 The first pass of unvaulting, which Bungie says will be available to all players, focuses on making the campaign slate whole again:
 
@@ -29,11 +29,11 @@ The first pass of unvaulting, which Bungie says will be available to all players
 
 Bungie lists free-roam destinations (public events, Lost Sectors, Escalation Protocol), seasonal activities from the Sundial through The Coil, raid and raid lair weapon updates, and PvP maps as stretch goals that could come at launch or after. It says an updated New Light experience, seasonal story missions, the Kell's Grave Gambit map and seasonal hubs like the Eliksni Quarter currently have no path back, for technical or strategic reasons.
 
-## The timeline
+## The Timeline
 
 According to [FullCleared](https://fullcleared.com/news/destiny-2-unvaulting-will-take-about-a-year-of-production/), Bungie got an initial greenlight in June to scope the work and find a porting partner, then fully greenlit the project in September. It's now in a pre-production, proof-of-work stage expected to run until roughly January or February 2027. After that, Deane says full production should take about 12 months. Bungie hasn't named its partner studio or given a release date.
 
-## What else Bungie mentioned
+## What Else Bungie Mentioned
 
 Deane named three "anchors" for Destiny's future: a Destiny 2 "Celebration" that goes beyond the Monument of Triumph update, a Destiny "Legacy" project about bringing "the whole experience" to where people play today, and a third item listed only as redacted. Bungie says it will check in on the first two in February. Deane also said not to expect a Destiny announcement at The Game Awards this year.
 

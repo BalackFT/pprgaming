@@ -29,7 +29,7 @@ CIG first flagged a behind-the-scenes film from the October event in late Octobe
 
 Watch it here: [Squadron 42 | Inside CIG: Community Gameplay Event](https://www.youtube.com/watch?v=6JHK6KPap-M) (18 minutes).
 
-## What's in the video
+## What's in the Video
 
 It opens in the room before people sit down to play. The staff are buzzing, and **Chris Roberts** tells the attendees that Squadron 42 is "really very much the Wing Commander that I dreamed I could have made back when I was a 20-year-old kid." He talks about wanting a fully immersive game, and says you're "the main character of the biggest summer blockbuster you've ever experienced." Another speaker, standing with him, calls what they're about to play "a really good chunk of the game," and tells everyone not to rush it: sit down, put the headphones on, tune everyone out, and enjoy it.
 
@@ -37,7 +37,7 @@ Then it cuts into the play sessions themselves. You can hear people in the room 
 
 The last stretch is the behind-the-scenes glimpse, including **Mark Hamill** talking about his character, Lt. Cdr. Steve "Old Man" Colton. Attendees talk about how emotional the weekend was, and one says the favorite part was getting to chat with Chris, and how unexpected it was to see him spend so much time with every person there. A developer says the team has "achieved a level of stability and speed and performance in the game that allows Chris's vision to come to life. Finally," and thanks the people in the room and the rest of the community.
 
-## The event this looks back on
+## The Event This Looks Back On
 
 This is the invite-only Squadron 42 hands-on at CIG's Manchester studio, October 9-11 ([our story](/news/squadron-42-manchester-hands-on-event/)). In its October 12 [This Week in Star Citizen](https://robertsspaceindustries.com/en/comm-link/transmission/21374-This-Week-In-Star-Citizen), CIG said it "welcomed around 140 community members to Manchester for the first hands-on experience." Attendees spent five hours playing Squadron 42, plus an extra hour in a unique story chapter aboard an adrift Xi'an ship.
 

@@ -19,7 +19,7 @@ sources:
 
 We first covered the December 9 mobile date in October, when AdHoc [marked the game's first anniversary](/news/dispatch-one-year-anniversary-commentary-storyboard-modes-mobile/), and it came up again on December 7 when [Season 2 was confirmed](/news/dispatch-season-2-confirmed-aaron-paul-season-1-choices-carry-over/). Now it's live.
 
-## Free to start, $19.99 to finish
+## Free to Start, $19.99 to Finish
 
 The first four episodes, the first half of the story, are free. AdHoc's pitch for that: "you can play the first half of the story, then the choice is yours: keep going, or leave the team hanging." Unlocking the full mobile game costs **$19.99 USD**, with prices varying by region, through the mobile storefronts on Android and iOS.
 
@@ -30,7 +30,7 @@ There are launch discounts on both stores:
 - **Android:** a 10% launch discount on Google Play, which ends **December 16, 2026**.
 - **iOS:** AdHoc says App Store players "will have a chance to secure an upgrade discount as long as you do it before completing the first four episodes." The US [App Store listing](https://apps.apple.com/us/app/dispatch/id6803199638) shows two in-app purchases: "Full Game Upgrade - Early Mover" at **$17.99** and "Dispatch Full Game Upgrade" at **$19.99**.
 
-## Built for touch and vertical play
+## Built for Touch and Vertical Play
 
 Players can pick "Cinematic mode" for the full widescreen experience, or "Dynamic mode," which shifts into vertical when you turn your phone upright. AdHoc notes that certain game modes still require horizontal play, like the dispatching and hacking missions.
 
@@ -38,7 +38,7 @@ On Apple devices, Dispatch mobile needs **iOS 26.0 or later** on iPhone and **iP
 
 The mobile release is available in the same regions as the PC and console versions, except China, Japan, Cuba, Iran, Sudan, Saudi Arabia and Afghanistan. The voice-over is in English, with localized subtitles in English, French, Italian, German, Spanish (Spain), Spanish (Latin America), Japanese, Korean, Simplified Chinese, Traditional Chinese, Russian, Polish, Portuguese (Brazil), Thai, Turkish and Ukrainian.
 
-## Where this fits with Season 2
+## Where This Fits With Season 2
 
 AdHoc confirmed on December 3 that Dispatch Season 2 is in early development, with Aaron Paul returning as Robert Robertson III and your Season 1 choices carrying over. There's still no release date, window or platform list for Season 2. With the first half of Season 1 free on mobile, a phone is now one more way to play through the story before that sequel shows up.
 

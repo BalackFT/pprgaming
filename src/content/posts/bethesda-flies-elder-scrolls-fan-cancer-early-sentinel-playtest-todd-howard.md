@@ -24,7 +24,7 @@ sources:
 
 "I got to not only meet Todd Howard, but playtest an early version of elder scrolls 6. It was AMAZING and I had such a good time," he wrote. "The fact they flew me out and let me play test an early build of the game is a dream come true."
 
-## How it started
+## How It Started
 
 On November 5, kingvince1512 [posted on r/skyrim](https://www.reddit.com/r/skyrim/comments/1xobsvl/im_scared_i_wont_be_able_to_play_tes_6/) under the title "I'm scared I won't be able to play TES 6." He opened by saying it probably wasn't the usual post for the subreddit, but "I just need to vent and get this off my chest and to talk to some people."
 
@@ -40,7 +40,7 @@ The post drew thousands of upvotes and hundreds of comments. In an edit to that 
 
 > "To anyone keeping up with this, I'm officially going to Maryland, playing a very early version of the game and touring the studio. Thank you to everyone and thank you to Bethesda for being so unbelievably amazing for doing this 🙏"
 
-## The visit
+## The Visit
 
 According to [PC Gamer](https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/), someone at Bethesda saw the original post, and he and his wife were flown to Maryland. [Vice reports](https://www.vice.com/en/article/bethesda-gives-fan-with-cancer-an-early-look-at-elder-scrolls-6-a-dream-come-true/) that the studio is in Rockville. There he got a tour of the studio, met the team and Todd Howard, and played an early build of [The Elder Scrolls VI: Sentinel](/news/elder-scrolls-vi-sentinel-officially-named-bethesda-40th-anniversary/). In a reply on his follow-up post, he said he got "around 1 hour and 40 mins of playtime (they let me play way over the time that I was supposed to)."
 
@@ -52,7 +52,7 @@ In his December 5 post, he also answered a complaint he's seen from others: "I k
 
 He had good things to say about Todd Howard too. In the comments, he wrote that Howard "was a great guy and very happy and proud to show me the studio and the game," and that "You could tell he was very happy to show me the game."
 
-## What he can say about the game
+## What He Can Say About the Game
 
 Not much, and he's fine with that. In the comments he confirmed he signed an NDA, and said he wouldn't break Bethesda's trust even if it didn't matter much to him: "I wouldn't do it, specifically because I don't want to break their trust."
 
@@ -66,15 +66,15 @@ His wife stopped by the thread too, as [PC Gamer](https://www.pcgamer.com/games/
 
 In another comment, kingvince1512 listed the visit alongside the other big moments of his life: getting married, meeting the Seattle Seahawks, honeymooning in Hawaii. The last thing on his list was to "visit my favorite game company and accomplish the last thing I wanted to do: Play the elder scrolls 6." He also said he'll "fight tooth and nail to be there" when Sentinel launches.
 
-## Bethesda has done this before
+## Bethesda Has Done This Before
 
 This isn't the first time Bethesda has brought a sick Elder Scrolls fan into the studio. According to [UESP](https://en.uesp.net/wiki/General:Erik_West), Erik J. West, a longtime fan known online as ImmokTheSlayer, was diagnosed with Ewing sarcoma in 2009. Through Make-A-Wish, he went to Bethesda's headquarters and spent time with Todd Howard, including a day modeling for Skyrim. The studio was so impressed with his knowledge of Oblivion that it gave him an in-depth tour and created a character named Erik, who became Erik the Slayer in Rorikstead. West died in May 2011 at 18, six months before Skyrim came out.
 
-## Where Sentinel stands
+## Where Sentinel Stands
 
 Bethesda [officially named the game](/news/elder-scrolls-vi-sentinel-officially-named-bethesda-40th-anniversary/) The Elder Scrolls VI: Sentinel on November 3, more than eight years after the 2018 teaser that first announced it. In a Washington Post interview later in November, [Todd Howard said](/news/elder-scrolls-vi-sentinel-todd-howard-really-good-clip-hammerfell/) most of the studio is on it, that the team is "where we planned to be," and confirmed the setting is Hammerfell. There's still no gameplay footage, no platforms and no release date or window.
 
-## The PPR take
+## The PPR Take
 
 Man, I love this one. In his first post, kingvince1512 said he just needed to vent and talk to some people. He never asked Bethesda for anything in it. And somebody at Bethesda saw it and flew him and his wife out to Maryland to play the one game he was afraid he'd miss.
 

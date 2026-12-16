@@ -20,7 +20,7 @@ sources:
 
 Luminalia itself, the holiday, falls on December 22. As CIG's [Spectrum announcement](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/luminalia-2956-celebrate-the-glow-festival-with-us) puts it, "the party starts early." It grew out of the Banu festival tsikti efanga, the Glow Festival, where ceremonial lamps are lit and gifts get passed around to friends and strangers alike.
 
-## 13 days of gifts
+## 13 Days of Gifts
 
 The [Luminalia Calendar](https://robertsspaceindustries.com/en/comm-link/transmission/21461-Luminalia-2956) runs from December 10 through 22, with "a new gift to unwrap each day." CIG says to check back from 16:00 UTC each day for the surprise, which is 11:00 AM ET. CIG hasn't said what's inside any of the days ahead of time, so I'm not going to guess.
 

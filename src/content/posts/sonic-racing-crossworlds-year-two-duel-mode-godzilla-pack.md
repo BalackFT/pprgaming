@@ -15,11 +15,11 @@ sources:
 ---
 **Sonic Racing: CrossWorlds is a year old, and SEGA is marking it with a big free update.** Version 2.0.0 went out today, November 3, and starts the game's official Year Two, [Push Square reports](https://www.pushsquare.com/news/2026/11/sonic-racing-crossworlds-gets-massive-update-godzilla-dlc-today-as-year-two-begins). The first paid pack of Season Pass Two, the Godzilla Pack, launched alongside it.
 
-## Duel Mode is the headline
+## Duel Mode Is the Headline
 
 The main addition is **Duel Mode**, a 1v1 race against one opponent. You can see your rival's items, gadgets and race position at all times, so it plays more like a chess match than a normal 12-racer pileup. A new Duel Boost gauge fills over time and as you use items, and you can spend it on big bursts of speed. SEGA's [Japanese announcement](https://www.sega.jp/topics/detail/261013_3/) adds that the gauge fills faster the further behind you are, so a duel can still swing late. [Insider Gaming](https://insider-gaming.com/sonic-racing-crossworlds-year-two/) lists four ways to play: offline Rival Duels against CPU rivals, free online matches, limited-time Best-of-10 ranked events, and Friend Matches with custom rules.
 
-## Gadgets, Festivals and online play
+## Gadgets, Festivals and Online Play
 
 The other changes players will feel right away:
 
@@ -30,7 +30,7 @@ The other changes players will feel right away:
 
 SEGA's Japanese site also says the base and Deluxe digital editions have been given lower prices.
 
-## The Godzilla Pack and what's next
+## The Godzilla Pack and What's Next
 
 The Godzilla Pack adds the Godzilla Escape course, three machines (Godzilla Cruiser, King Ghidorah Coupe and Mothra Surf), plus new Jukebox music and sounds. It doesn't add a racer. It's included in the $29.99 Season Pass Two, or $5.99 on its own, per Final Weapon. Next up is the Evangelion Pack in January 2027 with Rei and Asuka, followed by Virtual Sanrio Puroland, SEGALAND, a Final Fantasy VII Remake pack and a Persona pack through 2027. Bayonetta is the first free racer of Year Two.
 

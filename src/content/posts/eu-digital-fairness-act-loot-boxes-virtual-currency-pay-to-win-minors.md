@@ -33,6 +33,6 @@ The draft treats a game as aimed at minors if its age rating, PEGI included, say
 
 **Nothing changes tomorrow.** This is still a proposal. The European Parliament and the Council have to negotiate and adopt it, and if it passes as written it would apply 12 months after entering into force, [per iGaming Business](https://igamingbusiness.com/legal-compliance/eu-digital-fairness-act-tighten-rules-loot-boxes-gambling-influencer-marketing/).
 
-## PPR take
+## PPR Take
 
 For players, most of this sounds good on paper. Seeing drop rates before you open your wallet and seeing what a skin really costs in euros instead of "1,200 gems" are things a lot of us have wanted for years, and an opt-out for loot boxes costs nobody anything. The part to watch is the definitions. If "pay-to-progress" ends up meaning any XP boost or time-saver, and if a PEGI 16 rating counts as "aimed at children," publishers won't rebuild their games for Europe. They'll age-gate, strip features, or keep separate EU versions, and teens will feel that first. The industry's warning is self-interested, sure, but it's not wrong that vague rules backed by 6% fines lead to cautious, worse games. The good news is there's a long negotiation ahead, and the end result could look very different. And because Europe is too big a market to ignore, whatever survives will probably shape how live-service games sell to the rest of us too.

@@ -25,7 +25,7 @@ That's Jax McCleary, the silver-tongued host who used to walk us through ships w
 
 Watch it here: [Star Citizen | Galactic Gear: RSI Galaxy](https://www.youtube.com/watch?v=XspOuBBVlaw) (about 7 minutes).
 
-## A reboot, a new Jimmy, and a med-ship showdown
+## A Reboot, a New Jimmy, and a Med-Ship Showdown
 
 Jax opens by savoring the line. This is "the triumphant, yearned for soon to be sensational return of Galactic Gear." He says the old IP "was worth about as much as I could pay for it," and now it's "back where it belongs" with him and Jimmy ("the mute in a suit"), and waves off the obvious question of where he's been "in the hellscapes of Pyro" as a long story. What matters, he says, is that they're back at this year's IAE, here to "fly the latest ships and separate true potential from unfounded malarkey."
 

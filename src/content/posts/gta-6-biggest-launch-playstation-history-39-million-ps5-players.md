@@ -17,7 +17,7 @@ sources:
 ---
 **Now Sony has a number too, and it's a big one.** In a [PlayStation.Blog post](https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/) Monday, Sony Interactive Entertainment's Tim Turi says Grand Theft Auto VI is "the biggest game launch in PlayStation history, across three decades and five console generations." [@PlayStation](https://x.com/PlayStation/status/2125009125322957131) followed at 6:30 PM ET: more than **39 million unique players** have jumped into GTA VI on PS5.
 
-## What Sony shared
+## What Sony Shared
 
 All of it is SIE internal data from **November 19 to November 22**, launch day through the opening weekend:
 
@@ -29,11 +29,11 @@ All of it is SIE internal data from **November 19 to November 22**, launch day t
 
 Sony also pointed to its two limited-edition Vice City DualSense controllers and Grand Theft Auto VI: The Festival in Miami this past weekend.
 
-## Players, not sales
+## Players, Not Sales
 
 Keep the labels straight. Sony is counting people who played on PS5, not copies sold, and it's PlayStation only. The only official sales numbers are still Take-Two's: [**$3.79 billion** in day-one retail sales and **32.5 million** units before launch](https://pprgaming.com/news/gta-6-3-79-billion-day-one-sales-32-5-million-pre-release-take-two/), both company estimates. It also fits what Circana saw on launch day, when [61% of active US PS5 players were in the game](https://pprgaming.com/news/gta-6-comcast-record-traffic-circana-61-percent-launch-day-engagement/). Rockstar still hasn't shared a week-one count of its own. Everything else we have is on the [GTA 6 hub](/gta-6/).
 
-## PPR take
+## PPR Take
 
 So yeah, the victory laps have started. Take-Two had its billions on Friday, Comcast had its traffic record, and now Sony gets its turn. Everybody wants a piece of this one, and honestly I get it - they've been waiting over a decade to brag about this one.
 

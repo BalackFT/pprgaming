@@ -21,7 +21,7 @@ sources:
 
 The Creation Kit itself has been a free download on Steam since 2024. Bethesda's pitch hasn't changed: "It's the same tool our own developers used to make Starfield." What's new is a proper wiki explaining how that tool actually works, something modders have mostly had to piece together from Fallout 4 and Skyrim know-how and community guides.
 
-## What's in it
+## What's in It
 
 The site is split into four big buckets: **Basics** (setup, the interface, a Form reference, tutorials and a glossary), **Design** (audio, characters, combat, level design, quests and dialogue, worldbuilding and more), **Graphics and Art** (animation, lighting, materials, visual effects, 3D modeling) and **Scripting**, which covers an intro to Papyrus plus the full language reference.
 

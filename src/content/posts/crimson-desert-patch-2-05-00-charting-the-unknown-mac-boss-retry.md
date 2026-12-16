@@ -15,7 +15,7 @@ sources:
 ---
 **Mac players finally get to set sail.** Pearl Abyss posted the [patch notes for Crimson Desert version 2.05.00](https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=157) on November 13 (05:50 UTC), and this one is a bigger drop than the run of small hotfixes we've been tracking since [2.04.08](/news/crimson-desert-hotfix-2-04-08-framerate-ship-wheel-leviakan/). The headline: the **Charting the Unknown** DLC is now on **Apple Mac**, and you can buy it from the "Buy DLC" menu on the title screen. The patch is listed as available now on Steam (PC and Mac), PlayStation, Xbox, the Epic Games Store and the Mac App Store.
 
-## The changes worth knowing about
+## The Changes Worth Knowing About
 
 The full list is long, so here are the ones that stand out:
 

@@ -20,7 +20,7 @@ PlayStation Blog set the start the day before. Its [December 9 post](https://blo
 
 We wrote up the December 10 date when [the Part 2 trailer was revealed](/news/gran-turismo-7-spec-iv-part-2-december-10-autumn-ring-family-mode-seven-cars/). Two things were still open then: whether Autumn Ring had reverse layouts, and whether the September plans for Shuffle Race, an online drift trial, a new Power Pack difficulty and the next GT Sophy would actually be in the notes. The release notes answer both.
 
-## Autumn Ring, now with reverse layouts
+## Autumn Ring, Now With Reverse Layouts
 
 Autumn Ring is back, and Polyphony's [content list for Update 1.73](https://www.gran-turismo.com/us/news/00_1944258.html) puts the total at **10 configurations, including reverse layouts**. The classic circuit is listed at 2,950 m, with a 25 m elevation change, 17 corners and a 425 m longest straight. Alongside the original and the shorter Mini course, the new **East** layout is 5,323 m, **West** is 6,350 m, and the **Grand Prix** layout, which combines the new sections, is 8,723 m.
 
@@ -33,7 +33,7 @@ The [update notice](https://www.gran-turismo.com/us/gt7/news/00_4188406.html) sa
 - Gr.1 Prototype Series on Autumn Ring - GP
 - World Touring Car 900 at SUGO International Racing Course
 
-## Seven new cars, and where they are sold
+## Seven New Cars, and Where They Are Sold
 
 The seven cars from the trailer are in the game, and the notes say which dealership has each one:
 
@@ -51,7 +51,7 @@ HRC is also a new brand in Brand Central. Museum sections were added for HRC and
 
 Family Mode is on the title screen. Polyphony describes it as a casual mode where players compete with friends and family for the best scores, aimed at young children and first-time players learning the controls. The map is laid out like a board game: you start in the upper-left and move clockwise through the missions. Up to eight players can be registered, each with their own icon and nickname, and the leaderboards show every registered player's records. Coffee Breaks show up along the way with mini-games, including driving through glowing rings and knocking over cones.
 
-## The September extras made it in
+## The September Extras Made It In
 
 The features Polyphony listed back in September are in the 1.73 notes:
 
@@ -60,7 +60,7 @@ The features Polyphony listed back in September are in the 1.73 notes:
 - **GT Sophy 3.0**, first introduced in the paid Power Pack, is now available across Gran Turismo 7, with rain and grid starts in Custom Races. Polyphony notes Sophy is only on the **PlayStation 5** version.
 - **Power Pack** gets a new difficulty for expert players, marked 10 chili peppers. That DLC is paid and only on PS5.
 
-## Other changes in the notes
+## Other Changes in the Notes
 
 The Café has a new **Seasonal Menu**, where different cars are collected each season for extra rewards. It appears after clearing Menu Book No. 39, "Championship: World GT Series," and watching the ending. There are also new Café conversations with Chris, Jeremy and Stella when you bring specific new cars into the Garage.
 

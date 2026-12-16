@@ -21,7 +21,7 @@ Howard told the Post's Gene Park that "the majority of the studio is on it" and 
 
 The Post's tour of the Rockville, Maryland, offices also had one room off limits. That was the auditorium, where *Sentinel* was being shown internally.
 
-## Hammerfell, said out loud
+## Hammerfell, Said Out Loud
 
 When Bethesda [officially named the game](/news/elder-scrolls-vi-sentinel-officially-named-bethesda-40th-anniversary/) earlier this month, the title pointed fans toward Hammerfell without the studio spelling it out. Howard is a lot more direct here. "We've known for a very, very, very long time that it's Hammerfell, and what the game was, and the themes and story," he said, per [GamesRadar+](https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/). "We always start with the world. What are you going to be exploring, and what is the tone?"
 

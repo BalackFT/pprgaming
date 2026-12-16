@@ -19,13 +19,13 @@ sources:
 
 That lines up with what RSI hinted at in its [November 2026 Subscriber Promotions Comm-Link](https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions), which says November is "bringing more action with the Intergalactic Aerospace Expo." The PTU itself is the 4.10.3 build that [opened to all backers this week](/star-citizen/current-patch/#notes-13093654), so anyone with a game package can hop over and walk the halls right now.
 
-## What's confirmed, and what isn't
+## What's Confirmed, and What Isn't
 
 The location is the big confirmed piece. After [IAE 2955 was held in Orison](https://starcitizenfreefly.com/iae/) last year, the expo is going back to the cold of microTech.
 
 What CIG **hasn't** announced yet is the schedule. There are no official dates, no manufacturer lineup and no word on a Free Fly. You'll see a November 13 start date going around on fan sites, but that comes from data-mined files, not from RSI, so I'd treat it as a guess for now. For reference, the last two expos ran Nov 22 to Dec 5, 2024 and Nov 20 to Dec 3, 2025, and RSI posted a "Save the Date" about two weeks before each one, according to [Star Citizen Free Fly's tracker](https://starcitizenfreefly.com/iae/). Both of those expos had a Free Fly.
 
-## What testers are finding
+## What Testers Are Finding
 
 The replies are what you'd expect from a first PTU pass. Players have reported being able to lock the display ships so nobody else can get in (one tester filed it on the Issue Council as an exploit), being able to extend ship rentals over and over, some ships showing up invisible, and doors that won't open. Others are asking whether the halls will rotate by manufacturer every couple of days like before, and whether the food and drink stalls are coming back. These are player reports, not CIG statements, so we'll see what gets fixed before it goes Live.
 

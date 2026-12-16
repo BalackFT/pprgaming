@@ -16,13 +16,13 @@ sources:
 ---
 **Banned for cheating, no explanation, so he sued.** A Battlefield 6 player who goes by Rychadv on Reddit says a Brazilian court has [thrown out EA's bans on his account](https://www.reddit.com/r/Battlefield/comments/1xqz976/remember_my_post_about_getting_permabanned_for/) and ordered the publisher to keep it running, licenses, progression and purchased content included. He says the account is already "back to normal."
 
-## How it got to a courtroom
+## How It Got to a Courtroom
 
 Per [TweakTown](https://www.tweaktown.com/news/114553/battlefield-6-player-and-lawyer-sues-ea-over-in-game-ban-wins-account-back-and-a-payout/index.html), Rychadv came back from a long break to check out Season 4, launched the game and was "greeted with a ban notification." His appeal came back with no explanation at all; [VGTimes](https://vgtimes.com/gaming-news/173947-battlefield-6-player-wins-court-order-reversing-his-permanent-ban.html) says the reply was literally just an ellipsis. EA later told him the ban was for cheating, which he denies.
 
 He happens to be a lawyer, so he represented himself in Brazil's Juizado Especial Cível, a fast-track court for simpler civil disputes that works a lot like small claims in the US. VGTimes reports the process cost him nothing in fees, and that he submitted Windows data showing no prohibited software or devices on his PC.
 
-## What the ruling says
+## What the Ruling Says
 
 The excerpt he shared names EA Swiss Sàrl as the defendant and confirms an emergency injunction granted earlier in the case. The court declared the bans applied on **July 28 and August 30, 2026** null and ordered EA to maintain his Battlefield 6 access. EA did show up and file a defense, but Rychadv says it backed its claims with nothing: "No justification. No evidence. Nothing. Literally nothing."
 

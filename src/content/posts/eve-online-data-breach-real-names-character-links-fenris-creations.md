@@ -14,7 +14,7 @@ sources:
 ---
 **EVE Online has a security problem, and in New Eden that hits harder than most games.** Fenris Creations, the studio formerly known as CCP Games, posted a [security update on December 11](https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026) saying a third party pulled account information from EVE Online and EVE Vanguard accounts at scale. The data that went out the door can tie a player's characters to each other, to their account and email address, and for some players, to their real name.
 
-## What happened
+## What Happened
 
 According to Fenris, on **Saturday, December 5**, someone got hold of an internal credential for the company's login service from one of its websites and used it to collect account data. The studio says it spotted the incident on **Wednesday, December 9**, closed the hole and replaced the credential across its systems the same day.
 
@@ -22,7 +22,7 @@ For **most accounts**, the exposed data is the email address, account username a
 
 A follow-up [FAQ from community manager CCP Swift](https://forums.eveonline.com/t/december-11-security-update-faq/523714) adds a few useful details. Steam-registered accounts didn't hand over Steam info, only what's on the EVE account itself. Notification emails come from no-reply@notice.ccpgames.com and may land in spam. And GMs won't be doing character renames, because a new name keeps the same character ID, so it would still trace back to the same pilot.
 
-## What players should do
+## What Players Should Do
 
 Fenris is pushing players to turn on **two-factor authentication** for both their EVE account and their email, change their password anywhere they reused it, and treat any message that uses their real name or character names to sound official with suspicion. The studio says it will never ask for passwords, authenticator codes or payment info.
 

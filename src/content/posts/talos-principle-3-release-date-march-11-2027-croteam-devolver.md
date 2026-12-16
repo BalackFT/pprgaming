@@ -17,7 +17,7 @@ sources:
 ---
 **Croteam's thinking-machine trilogy finally has an end date.** The Talos Principle 3 launches on **March 11, 2027** for PC, PlayStation 5 and Xbox Series X|S, Croteam and publisher Devolver Digital announced on December 3 in a [press release](https://www.gamespress.com/The-Talos-Principle-3-the-Grand-Finale-of-Croteams-Legendary-First-per) that came with a new [release date trailer](https://www.youtube.com/watch?v=NY58OBiBdEY). Devolver calls it the "grand finale" of the series, and Croteam's own [Steam announcement](https://steamcommunity.com/app/3703630) put it simply: every journey has a beginning, a middle and an end.
 
-## Where it's headed
+## Where It's Headed
 
 Same deal as before at the core. It's a first-person puzzle game set in a far future where humanity is gone and thinking machines have taken its place. This time the setting is the **Anomaly**, which the [Steam page](https://store.steampowered.com/app/3703630/The_Talos_Principle_3/) describes as the one place in the universe where physics doesn't behave. It works as a doorway into fragmented memories of other worlds, and Devolver names two of them: a desert planet in the middle of terraforming and the gardens of Elysium.
 

@@ -20,7 +20,7 @@ sources:
 ---
 **Two more days.** Cloud Imperium Games ended its Manchester gameplay film last month with a simple promise: new Squadron 42 news on December 16, 2026. That's Wednesday. CIG still hasn't said what the news actually is, so before the rumor mill spins up any faster, this is everything that's on the record right now.
 
-## The release window is Q2 2027
+## The Release Window Is Q2 2027
 
 Squadron 42 is officially a **Q2 2027** game. That's the window on its [Steam page](https://store.steampowered.com/app/4045720/Squadron_42/), rechecked this morning, and it's a window, not a date. Steam lists it as a single-player PC game with Windows 11 as the minimum operating system, and CIG is pointing people to wishlist it there and on squadron42.com. No price has been posted.
 
@@ -30,11 +30,11 @@ That specific date hasn't come yet. As of today, CIG has not announced one.
 
 He also gave a peek behind the curtain on staffing. For these final months, he wrote, development is split 55% to 45% in Squadron 42's favor over Star Citizen, with the goal of getting the campaign bug free, polished and optimized.
 
-## Manchester: the first real hands-on
+## Manchester: The First Real Hands-On
 
 There was no CitizenCon this year. Instead, CIG brought players to its Manchester studio in October for the first public hands-on with the campaign. In its October 12 [This Week in Star Citizen](https://robertsspaceindustries.com/en/comm-link/transmission/21374-This-Week-In-Star-Citizen), CIG said it welcomed around 140 community members. They got five hours with Squadron 42, then another hour in a separate chapter of the story aboard an adrift Xi'an ship. No release date was announced at the event. Our [Manchester hands-on story](/news/squadron-42-manchester-hands-on-event/) has more on how that weekend went.
 
-## The gameplay film that set up December 16
+## The Gameplay Film That Set Up December 16
 
 On November 11, the official Squadron 42 YouTube channel posted an 18-minute film, [Inside CIG: Community Gameplay Event](https://www.youtube.com/watch?v=6JHK6KPap-M). It isn't one clean demo. It's a cut of footage captured from attendees' own play sessions, plus a look behind the scenes of the weekend.
 
@@ -42,7 +42,7 @@ Most of it covers the opening stretch of the campaign aboard the UEES Stanton: t
 
 The last beat of the film is the one everybody latched onto. It closes on a promise of new Squadron 42 news on December 16, 2026, as [The Impound](https://theimpound.com/blogs/star-citizen-news/squadron-42-december-16-teaser-manchester-gameplay-video), [Gameblog](https://www.gameblog.fr/jeu-video/ed/news/squadron-42-community-gameplay-video-726637) and [Tom's Hardware Italia](https://www.tomshw.it/videogioco/squadron-42-e-bellissimo-nel-nuovo-trailer-ma-uscira-mai) all reported.
 
-## What CIG has and hasn't said about Wednesday
+## What CIG Has and Hasn't Said About Wednesday
 
 What CIG has said: there will be new Squadron 42 news on December 16. That's it.
 

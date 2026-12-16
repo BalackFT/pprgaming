@@ -19,7 +19,7 @@ sources:
 
 The expansion was first teased last December with a simple "coming in 2026" promise. Given that Silksong itself started life as a planned Hollow Knight DLC and turned into a years-long wait, a lot of people expected Friday's show to bring a delay. [IGN points out](https://sea.ign.com/hollow-knight/252522/hollow-knight-silksong-sea-of-sorrow-launch-trailer-finally-confirms-release-date-teases-fishing) that some fans feared the add-on would grow into a full game. Instead, Team Cherry landed it inside the year it promised.
 
-## What's in it
+## What's in It
 
 Team Cherry hasn't put out a feature list, and the launch trailer runs just over a minute. Here's what the studio has actually said. Players will "voyage above and beneath Pharloom's forgotten ocean, across islands, through forts and into deep caverns beneath the waves," and the team says it spent "the whole year" filling it with new characters and bosses. Christopher Larkin is back on the music. The trailer also closes on what looks like fishing, which [IGN](https://sea.ign.com/hollow-knight/252522/hollow-knight-silksong-sea-of-sorrow-launch-trailer-finally-confirms-release-date-teases-fishing) and others picked up on right away.
 

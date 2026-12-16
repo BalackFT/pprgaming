@@ -14,7 +14,7 @@ sources:
 ---
 SNK has a date for its Tekken crossover. Reina, the Tekken 8 fighter, joins Fatal Fury: City of the Wolves on **December 17**, and SNK also confirmed a fourth season of characters is on the way, according to [Gematsu](https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced).
 
-## Reina closes out Season 3
+## Reina Closes Out Season 3
 
 When SNK [first revealed the collab](https://www.snk-corp.co.jp/us/press/2026/from-tekken-reina-aka-the-purple-lightning-is-coming-to-fatal-fury-city-of-the-wolves-collaboration-teaser-out-now/) in October, it only said "December." Reina is the final name on Season 3's seven-character lineup, after Rick Strowd, Duck King, Kim Kaphwan, the Tokyo Revengers pair Mikey and Draken, and Laocorn. SNK says her fast, aggressive Tekken style has been blended with City of the Wolves' REV System. Kate Clarke voices her in English and Asami Seto in Japanese. A second Reina trailer went up alongside the date.
 

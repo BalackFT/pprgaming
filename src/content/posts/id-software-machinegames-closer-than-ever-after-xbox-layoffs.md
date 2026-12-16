@@ -19,7 +19,7 @@ Stratton didn't dodge the layoffs. "We're doing great," he said. "Not to handwav
 
 [Kotaku notes](https://kotaku.com/doom-director-says-were-doing-great-after-half-of-id-software-was-laid-off-2000751940) that the cuts raised questions about what the studio can still take on, and that id has previously said it's now about the size it was when it shipped Doom (2016).
 
-## The MachineGames partnership
+## The MachineGames Partnership
 
 MachineGames, the Bethesda studio behind Wolfenstein: The New Order and Indiana Jones and the Great Circle, builds its games on id's id Tech engine. Stratton framed the closer relationship around technology:
 

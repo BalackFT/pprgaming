@@ -19,13 +19,13 @@ sources:
 ---
 **The man behind Escape from Tarkov is finally showing his next game.** Nikita Buyanov [premiered the first gameplay reveal for Fragmentary Order](https://www.gamespress.com/Escape-from-Tarkov-Creator-Nikita-Buyanov-Premieres-First-Gameplay-Tra) today, with 14 minutes of in-engine footage. He [shared it on X](https://x.com/nikgeneburn/status/2118051282376372447) as a 4K gameplay reveal, and the [full video is on YouTube](https://www.youtube.com/watch?v=uh5HEaBfz2w).
 
-## What it is
+## What It Is
 
 Fragmentary Order is a hardcore, hard sci-fi tactical shooter set across the Solar System in 2251. War has been outsourced, and you fight through RepEnts, remotely operated clones. Losing one is a cost, not the end. The press release puts it bluntly: "death is a business expense, risk is an investment, and combat is labor." Press text quoted by Insider Gaming also promises no wall-hack magic, since electromagnetic sensors expose your own signature too.
 
 The studio lists large-scale maps with varying environmental conditions, vehicles, drones, smart systems and squads of up to four. [Insider Gaming](https://insider-gaming.com/nikita-buyanov-fragmentary-order-gameplay-reveal-2/) also reports it's being built in Unreal Engine, which the release doesn't mention.
 
-## Prime Batch, the paid closed test
+## Prime Batch, the Paid Closed Test
 
 Right after the reveal, Buyanov opened Prime Batch, a paid closed testing program that runs through the pre-public development phase and can't be bought afterward. There are two tiers:
 
@@ -34,7 +34,7 @@ Right after the reveal, Buyanov opened Prime Batch, a paid closed testing progra
 
 Your rank on cor3.gg, the game's ARG-style companion experience, gets you a discount, and it stacks with vouchers from the cor3.gg event. The first closed alpha wave, under NDA, is planned for later this year. Another FragOTV podcast with alpha details is on the way.
 
-## Who's making it
+## Who's Making It
 
 [GamesBeat](https://gamesbeat.com/nikita-buyanov-reveals-gameplay-trailer-for-fragmentary-order-sci-fi-tactical-shooter/) notes it's from Rant Gaming, Buyanov's independent studio, which has 150 people and plans to grow to at least 500. It's the first major title published exclusively on COR3, a direct-to-consumer PC publisher and platform. "Tarkov is still worth playing after ten years, and I want Fragmentary Order to be just as playable and engaging a decade from now," Buyanov said.
 

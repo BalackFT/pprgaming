@@ -18,14 +18,14 @@ sources:
 
 To get on, right-click Mortal Online 2 in Steam, open Properties, then Game Versions & Betas, and pick "Mortal Online Public Test Realm." Star Vault says there's limited to no GM support on the PTR, and bugs go through the in-game Report Bug button.
 
-## The big ones
+## The Big Ones
 
 - **Aggressive flag:** it replaces the Criminal Actions toggle. If you're not flagged, you can't damage innocent targets or commit criminal actions at all. Swings and spells will play out but do nothing. While flagged, anyone can legally attack and loot you.
 - **Anti-zerg damage:** the game now tracks how much health you lost in the last second and gives you a defensive bonus against all damage that scales with it. Get dogpiled and the follow-up hits won't land for full damage. It doesn't apply to normal AI, but it does apply to pets.
 - **House skins:** houses, strongholds, keeps and keep walls now have parts you can upgrade one at a time, and there are over 100 skins to find in the world. They're on the broker filters too.
 - **Concentration rework:** taking damage no longer interrupts a spell. Each hit over 10 damage cuts charged spell power by 30%, down to a 70% floor. Magic damage still interrupts.
 
-## Also in the patch
+## Also in the Patch
 
 - 10 new spells, including Mana Shield (20% of damage drained from mana instead), Repelling Ward, Levity, Beast of Burden and Breath of Efficiency for faster mining and woodcutting.
 - You can now mount Snapping Turtles, Hunter Lizards, Lynx, Coralis Crabs, Belbus and Nightsnatchers, and there are 8 new rare mount variants with different stats.

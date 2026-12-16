@@ -17,7 +17,7 @@ sources:
 
 This one is mostly about housing and camp management, which has been a sore spot since [the 2.05.00 update](/news/crimson-desert-patch-2-05-00-charting-the-unknown-mac-boss-retry/). Here's what most players will notice.
 
-## The changes that matter most
+## The Changes That Matter Most
 
 - **You don't need a stack of copies to decorate anymore.** Once you register an installable item, you can place more of it by spending Camp Resources. Anything you've already placed gets registered automatically, and if you placed two or more of the same item, you're refunded for all but one. Rare items that used to be limited to one can now go down multiple times too.
 - **Facility numbers are getting reset.** Pearl Abyss raised the requirements for facility grades tenfold and scaled up the Management stats on installables to match. The notes warn that your Placement Score, Facility Grade and Daily Upkeep Cost may change after the update even if you didn't touch anything.

@@ -21,13 +21,13 @@ sources:
 
 It lands the morning after **The Weeknd and Michael McDonald opened The Game Awards 2026** with the music of GTA VI, which we covered in our [opening segment story](/news/gta-6-the-weeknd-michael-mcdonald-open-the-game-awards-2026-music-of-gtavi/). Rockstar's own post about that segment calls it a special presentation of The Music of Grand Theft Auto VI from Justice, with the world premiere performance of "My Only Vice" with The Weeknd and "Starting from Zero" with Michael McDonald.
 
-## How long it is
+## How Long It Is
 
 The complete digital version is **51 tracks**. The Justice site says all physical formats include a bonus download card that gives access to **"the complete 51-track digital version of the Original Score."** [Consequence](https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/) published the tracklist and counts 51 tracks, running approximately three hours. The album is on [Spotify](https://open.spotify.com/album/3G4n0KMaVN3qVpUpk5Ln9B).
 
 Our October story said 30 tracks. The official Justice page now describes the complete digital version as 51 tracks.
 
-## Who's on it
+## Who's on It
 
 The Justice site highlights these collaborations from the score:
 
@@ -40,17 +40,17 @@ The Justice site highlights these collaborations from the score:
 
 Consequence adds that **Boys Noize** joins the duo on "Checked Out," and that King Gizzard & the Lizard Wizard return for the closing track, "Penthouse (Finale)." The same piece says Justice scored the pivotal moments in the game's narrative, while the British electronic duo **Overmono** contributed music for its open-world sequences.
 
-## Digital, CD and vinyl
+## Digital, CD and Vinyl
 
 The Justice site lists four editions: a **Digital Edition**, a **Double CD**, a **Triple Black Vinyl** and a **Limited Triple Crystal Clear Vinyl**. It says all physical formats include a bonus download card for the complete 51-track digital version, and that new elements will be added over time, including official downloadable high-resolution GTA VI screens tied to selected tracks.
 
 One caveat on the vinyl: the **Triple Black Vinyl** listing on the Justice site shows **"Shipping date: Jan. 8, 2027"** and is marked **sold out**. So the album itself is out now, but that particular pressing isn't shipping until January.
 
-## Not the same as The Album
+## Not the Same As The Album
 
 This is the score, the music Justice composed for the game. It's separate from [Grand Theft Auto VI: The Album](/news/gta-6-the-album-out-now-34-tracks-dua-lipa-travis-scott-lana-del-rey/), the 34-track soundtrack album that came out the day after the game's November 19 launch.
 
-## The PPR take
+## The PPR Take
 
 I said in October that a score album dropping after launch is a smart move, because by December 11 people would have heard these tracks in the game. That's where we are. And after last night's Game Awards opener, with The Weeknd and Michael McDonald on stage, the timing couldn't be better.
 

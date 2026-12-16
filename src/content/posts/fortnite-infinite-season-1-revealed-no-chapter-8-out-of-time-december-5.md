@@ -17,7 +17,7 @@ sources:
 ---
 **Chapter 8 isn't coming. Fortnite Infinite is.** Epic Games has pulled back the curtain on what follows Chapter 7, and it's not the usual new-chapter reset. The next season is **Fortnite Infinite Season 1**, and The Game Awards shared [a first look at the key art](https://x.com/thegameawards/status/2127410369551634718) Monday morning. The art carries a simple tagline: "The future has a beginning."
 
-## What Epic has shown so far
+## What Epic Has Shown So Far
 
 The key art shows a brand-new Battle Royale island with beaches, forests, a patch of red trees and snowy peaks. The big difference is the north side. Instead of open ocean all the way around, a massive wall runs across the map, with cloud-covered land stretching out beyond it. A giant glowing infinity symbol hangs in the sky above it all.
 
@@ -25,7 +25,7 @@ Epic is also running a real-world teaser hunt. Per [Polygon](https://www.polygon
 
 What Epic hasn't said yet matters just as much. There's no word on whether "Infinite" is the game's new name going forward or just this season's branding, how long Season 1 runs, or what happens to the battle pass, weapons and mechanics players have now.
 
-## Chapter 7 ends Saturday
+## Chapter 7 Ends Saturday
 
 Everything flips after the [Out of Time](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5) live event on **Saturday, December 5 at 2 PM ET**. Epic calls it "the end of Chapter 7 and the beginning of something new." Doors open at 1:20 PM ET through the Out of Time playlist in Discover, and every other By Epic playlist goes offline once the pre-show starts, so finish your matches first. Anyone who attends gets a random Solid Gold Captain outfit they don't already own. Logging in between 9 AM and 3 PM ET that day also earns the Golden Community 'Brella, the Gold Streak Wrap and Hope's Rucksack Back Bling.
 

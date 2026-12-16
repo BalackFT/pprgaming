@@ -26,7 +26,7 @@ IGN got the exclusive first look this morning, and the official upload is on the
 
 The official video runs 2 minutes and 14 seconds. Watch it here: [Voltron - Official Teaser Trailer | Prime Video](https://www.youtube.com/watch?v=4nqSLB4iz8w). Prime Video's own description is short and to the point: "No one stands alone. #VoltronMovie. May 5, 2027. Only on Prime Video."
 
-## What the studio is saying
+## What the Studio Is Saying
 
 I'm not going to recap every shot. The official logline is the lane I'm staying in.
 

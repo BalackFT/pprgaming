@@ -18,7 +18,7 @@ sources:
 ---
 **Take-Two finally put a number on it, and it's bigger than anyone's estimate.** Rockstar Games [announced Friday](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records) that Grand Theft Auto VI's day-one retail sales reached **$3.79 billion**, which the company calls "a new record for entertainment across any medium" and "the biggest entertainment launch in history."
 
-## The official numbers
+## The Official Numbers
 
 Per the release on [Business Wire](https://www.businesswire.com/news/home/20261120446139/en/), GTA VI also sold **32.5 million units pre-release**, which Take-Two calls a new record across all platforms. The release leans on the reviews too, pointing to the game's "near perfect score of 99 on Metacritic."
 
@@ -26,7 +26,7 @@ Read the asterisk. The $3.79 billion is "based on company estimates through end 
 
 Sam Houser, Rockstar's president and founder, said: "It is with immense gratitude that we enter a new chapter of Rockstar Games with the release of Grand Theft Auto VI. We are incredibly humbled by the response from players around the world and we couldn't be more excited to share this moment with you."
 
-## Way past the Sensor Tower estimate
+## Way Past the Sensor Tower Estimate
 
 This morning we ran [Sensor Tower's launch-day estimate](/news/gta-6-sensor-tower-2-36-billion-24-6-million-launch-estimate/): about $2.36 billion and 24.59 million units, pre-orders included. The official figure blew past it by roughly **$1.43 billion**, and Take-Two's pre-release units alone top Sensor Tower's full count by close to 8 million. [GameSpot](https://www.gamespot.com/articles/gta-6-hit-32-5-million-copies-sold-and-almost-4-billion-on-day-one/) makes the same point, noting Take-Two's numbers came in above the roughly 25 million Sensor Tower reported at launch.
 
@@ -34,10 +34,10 @@ For scale, [Reuters](https://www.investing.com/news/stock-market-news/taketwo-sh
 
 It's a big swing from Take-Two's usual caution. Reuters recalls CEO Strauss Zelnick on this month's earnings call: "We tend to avoid claiming success before it occurs."
 
-## What's still not official
+## What's Still Not Official
 
 A PC version and an online mode. Reuters says some analysts expect both in 2027, but Rockstar hasn't announced either. Keep an eye on the [GTA 6 hub](/gta-6/) for anything that changes.
 
-## PPR take
+## PPR Take
 
 Honestly, $3.79 billion in one day? For a video game? I'm not even surprised, I'm just kind of stunned at the size of it. They made their money - and then some. Remember, yesterday the "big" estimate was $2.36 billion and everybody thought that was nuts. BUT it's a company estimate with an asterisk, and it's retail sales, so I'd still wait for the actual earnings report before anyone starts carving statues. And yeah, this kinda explains the Game of the Year nomination before the game was even out....money talks. None of that's on the players though. Folks waited thirteen years for this thing and bought 32.5 million copies before it was even out. Good for them. Go enjoy Vice City.

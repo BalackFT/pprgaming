@@ -18,13 +18,13 @@ sources:
 ---
 **A joke mode built to troll GTA 6's launch turned into an AI mess, and it took about a day to undo.** The Binding of Isaac: Repentance+ hit PS5, Xbox Series X|S and Switch 2 on Nov. 19, the same day as GTA 6, and the Steam version got a free update with a special daily run to match. Players found that the run's music was made with the AI tool Suno. Creator Edmund McMillen says he didn't know, and publisher Nicalis has now pushed a PC patch that pulls the tracks.
 
-## What players found
+## What Players Found
 
 The parody run, which you can still start with the seed **"V1CE BSMT"**, lets you drive a cart around the basement and racks up GTA-style wanted stars and cop chases as you kill enemies, [Polygon reports](https://www.polygon.com/gta-6-parody-binding-of-isaac-ai-use/). It also had its own soundtrack.
 
 On Reddit, user ShweetsStuff posted a breakdown showing the update added **14 music files**, seven full songs plus intros and outros, and that some still carried a metadata comment reading "made with suno," with a creation date of Oct. 30, [according to Kotaku](https://kotaku.com/binding-of-isaac-update-review-bombed-over-ai-generated-music-in-gta-6-mode-woke-up-to-a-sht-show-obviously-i-had-no-idea-2000759213). Other files had that comment scrubbed. Steam reviews tanked fast, and [The Verge](https://www.theverge.com/games/1039770/binding-of-isaac-ai-music) notes the game's recent reviews were still "overwhelmingly negative" as of today. It also notes Valve requires store-page disclosure of generative AI content, and Repentance+ didn't have one.
 
-## McMillen's response and the patch
+## McMillen's Response and the Patch
 
 McMillen posted on X on Nov. 21 that he "woke up to a shit show," adding: "obviously I had no idea it featured generated music in the daily run, looking into how that happened and getting it removed, stay tuned." Kotaku points out he had told Eurogamer the GTA tie-in was Nicalis's idea.
 

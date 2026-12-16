@@ -19,7 +19,7 @@ sources:
 
 The headline is a new Challenge Level called **The Death of Wolverine**. It's permadeath, plain and simple. Die once, from a boss, a fall, anything, and your story progress resets to the beginning. Insomniac's own pitch for it is basically a list of ways you'll end up back at the main menu, which tells you how forgiving it is.
 
-## Four new Nightmare Trials and a new suit
+## Four New Nightmare Trials and a New Suit
 
 The new trials cover four different flavors:
 
@@ -27,7 +27,7 @@ The new trials cover four different flavors:
 
 Clearing most of them unlocks pieces of the **Bone Claw Animated** suit, which is inspired by the second season of X-Men '97.
 
-## Combat and quality of life
+## Combat and Quality of Life
 
 There are new Techniques, including a vault over basic enemies, a spinning combo ender, a longer combo, and Helix Conversion, which trades Rage for Special Techniques. Dodging no longer resets your combo, Hot Claws hit harder, and a perfect dodge now has its own animation. On the settings side, there's a **Cinematic Combat Camera** option that cuts down camera zooms and framing during fights, a toggle to turn off the white climbing and vault markers, and a Story Suits toggle for New Game+.
 

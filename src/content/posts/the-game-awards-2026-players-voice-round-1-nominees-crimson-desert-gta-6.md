@@ -17,13 +17,13 @@ sources:
 ---
 **The fans get their turn.** Geoff Keighley has [revealed the 30 nominees](https://x.com/geoffkeighley/status/2127453589652062677) for Round 1 of the **Players' Voice** award, the one category at the show that's 100% fan voted. The [ballot is live now](https://thegameawards.com/brackets/players-voice-1), and you can pick up to 10 games.
 
-## How the voting works
+## How the Voting Works
 
 There are three rounds. In Round 1 you choose 10 of the 30 nominees. The top 10 move on to Round 2, where you pick five. The final five go to Round 3, where you get one vote. The winner is revealed at the live show on **Thursday, December 10 at 7:30 PM ET**, which you can also [watch on Disney+](/news/the-game-awards-2026-disney-plus-december-10/).
 
 Don't sit on it. The official ballot says Round 1 ends **Tuesday, December 1 at 6 PM PT (9 PM ET)**, and Keighley says Round 2 starts later this week.
 
-## The 30 nominees
+## The 30 Nominees
 
 007 First Light, Ace Combat 8: Wings of Theve, Arc Raiders, Big Walk, Call of Duty: Modern Warfare 4, Control Resonant, **Crimson Desert**, Fire Emblem Fortune's Weave, Fortnite, Forza Horizon 6, Gears of War: E-Day, Genshin Impact, **Grand Theft Auto VI**, Helldivers 2, Mewgenics, Mina the Hollower, No Man's Sky, Phantom Blade Zero, Pokémon Pokopia, Pragmata, Queen's Domain, Resident Evil Requiem, Saros, Star Wars: Galactic Racer, The Blood of Dawnwalker, The Legend of Zelda: Ocarina of Time, Trails in the Sky 2nd Chapter, Warframe, World of Warcraft: Forever and Wuthering Waves.
 

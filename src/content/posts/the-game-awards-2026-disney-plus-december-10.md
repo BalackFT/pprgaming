@@ -16,11 +16,11 @@ sources:
 ---
 **Gaming's biggest night just picked up one of the biggest streaming services on the planet.** [Disney+ announced](https://press.disneyplus.com/news/the-game-awards) that it will stream The Game Awards live on **Thursday, December 10, at 7:30 p.m. ET / 4:30 p.m. PT**, straight from the Peacock Theater in Los Angeles. It's the first time the show has been on Disney+, and Geoff Keighley [shared the news on X](https://insider-gaming.com/the-game-awards-2026-disney-plus/) on November 12.
 
-## It's an extra place to watch, not a new home
+## It's an Extra Place to Watch, Not a New Home
 
 This isn't an exclusive. Keighley's wording was that you can "also watch" the show on Disney+, and Disney says all of last year's streaming partners are coming back. According to [Variety](https://variety.com/2026/awards/news/game-awards-disney-plus-livestream-1236946139/), the 2026 show will stream on Disney+, YouTube, Twitch, Steam, TikTok Live, X, Kick, Facebook and Instagram Live. Disney+ will carry it in the U.S. and in select international markets. So if you watch on YouTube or Twitch every year, nothing changes for you.
 
-## Why Disney wants in
+## Why Disney Wants In
 
 Disney's press release says the 2025 show pulled in **more than 171 million livestreams** across all platforms, so it's easy to see the appeal. Disney is also using the night to promote its own gaming slate. The release mentions *Disney Twisted-Wonderland: The Animation* and the upcoming anime series *Death Stranding Isolations* (on Hulu in the U.S. and Disney+ elsewhere), and it says viewers "can expect major announcements and surprises from some of Disney's most anticipated titles in gaming." Disney didn't say which games. Nominations haven't been announced yet, and voting will open on the official site once they are.
 

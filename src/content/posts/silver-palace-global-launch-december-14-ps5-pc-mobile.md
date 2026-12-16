@@ -16,11 +16,11 @@ sources:
 
 It's coming to PlayStation 5, PC, iOS and Android at the same time. [Gematsu notes](https://www.gematsu.com/2026/10/silver-palace-launches-december-14) the PC version will be available both through its own client and the Epic Games Store, and the game is developed by Silver Studio.
 
-## What it is
+## What It Is
 
 Per Elementa's press release, Silver Palace is built in Unreal Engine 5 and set in a Victorian-inspired city powered by a mysterious substance called Silverium. You play a detective, investigating cases with a cast of companions, and combat is real-time with character switching and skill synergies.
 
-## Pre-registration
+## Pre-Registration
 
 Elementa says pre-registrations have passed **15 million** worldwide. Pre-registration is open now on the [official site](https://silverpalace.elementagames.com/en-us/), the App Store and Google Play, and the game is listed on the PlayStation Store and Epic Games Store. A milestone campaign is running alongside it, with rewards including a new 4-star character and 20 Simulation Shots unlocked as pre-registration and social follower targets are hit.
 

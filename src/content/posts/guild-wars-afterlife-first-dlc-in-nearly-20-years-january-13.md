@@ -15,11 +15,11 @@ sources:
 ---
 **The original Guild Wars is getting new paid content for the first time in almost two decades.** ArenaNet announced *Guild Wars Afterlife* today, calling it "the first new DLC for the game in almost 20 years" in its [official announcement](https://www.guildwars2.com/en/news/announcing-guild-wars-afterlife-prepurchase-available-now/). It launches **January 13, 2027** on PC, Steam, the Apple App Store and Google Play. It's **$29.99** at launch, and prepurchase is open now at a discounted **$23.99**, which also gets you the ancestral-themed Vestments of the Order costume right away. You'll need *Guild Wars Reforged* to play it. As [Output Lag](https://outputlag.com/news/guild-wars-afterlife-gives-the-original-mmo-its-first-new-expansion-in-19-years-on-january-13/) points out, the last expansion was Eye of the North back in 2007.
 
-## Where you're going
+## Where You're Going
 
 *Afterlife* sends you to Xotecha, an isle deep in the Mists, to help the Order of the Moonless Night. The Order watches over the Unformed, which ArenaNet describes as a jungle of shared dreams where lost spirits work through the regrets of their lives. Spirits that stay stuck too long turn into Nightmares. Lately the Unformed is flooded with lost souls, one of the Order's elders is missing, and a group called the Cult of Odran is meddling in the afterlife.
 
-## A roguelike run, built on your own characters
+## A Roguelike Run, Built on Your Own Characters
 
 This is the big change. You take your existing characters into the Unformed, an ever-changing dungeon where, per the announcement, no two trips are the same. You pick a starting loadout, then face a different lineup of maps, encounters and bosses each run. As you go, a skill-drafting system offers new abilities, and they aren't limited to your primary and secondary professions. The [ArenaNet press release](https://www.gamespress.com/Enter-The-Mists-in-Guild-Wars-Afterlife-First-New-DLC-for-Guild-Wars-i) says that can even mean running multiple elite skills from different professions. Finished runs unlock rewards for future runs plus permanent rewards you can use in the rest of the game, and the story unfolds a little more each time. You can run it with friends or with henchmen.
 

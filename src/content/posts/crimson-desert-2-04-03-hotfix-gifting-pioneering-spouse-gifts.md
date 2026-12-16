@@ -16,7 +16,7 @@ sources:
 
 The patch notes went up at 12:00 UTC (8:00 AM ET) on October 31. Pearl Abyss says it's available now on Steam (PC and Mac), PlayStation and the Epic Games Store, while Xbox and the Mac App Store versions are still in progress and will follow later. [MP1st reports](https://mp1st.com/title-updates-and-patches/crimson-desert-hotfix-2-04-03-released-on-october-31-update-1-000-679) it shows up as patch 1.000.679 on consoles.
 
-## What's fixed
+## What's Fixed
 
 From Pearl Abyss's official notes:
 

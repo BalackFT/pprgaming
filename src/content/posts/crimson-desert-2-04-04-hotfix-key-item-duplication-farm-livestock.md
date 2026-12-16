@@ -17,13 +17,13 @@ sources:
 
 It's out now on Steam (PC and Mac), PlayStation and the Epic Games Store. Pearl Abyss lists Xbox and the Mac App Store as still in progress. [MP1st reports](https://mp1st.com/title-updates-and-patches/crimson-desert-hotfix-2-04-04-delivers-short-list-of-fixes-via-update-1-000-681) it shows up as update 1.000.681 on consoles.
 
-## The three fixes
+## The Three Fixes
 
 This one is short. The biggest fix is for equipment classified as a key item: if you equipped it on one of your Greymane comrades and then loaded a save or restarted the game, it could get unequipped and show up duplicated in your inventory. That's the kind of bug that can make a mess of your inventory, so it's good to see it gone.
 
 The second fix covers livestock registered at your farm disappearing. If you've been building up a farm since the update, that one probably hurt. The third is cosmetic: some text in the "Gift" menu was showing up in Korean. That same menu was changed in 2.04.03 to let you gift multiple items at once.
 
-## Still on the list
+## Still on the List
 
 Pearl Abyss also refreshed its [Known Issues notice](https://crimsondesert.pearlabyss.com/en-us/News/Notice/Detail?_boardNo=68) on November 1. One entry traders will want to know about: the quantity of packaged trade goods bought from the Samora island merchant can come out wrong when you move them from a ship to a wagon. Pearl Abyss says it doesn't happen if you move the goods one at a time. The list also still includes a crash during one boss fight, missing underwater sound effects, and an FSR4 upscaling problem that can make rain disappear or blur the screen.
 

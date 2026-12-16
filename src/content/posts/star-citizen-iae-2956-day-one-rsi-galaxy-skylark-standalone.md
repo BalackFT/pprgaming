@@ -23,15 +23,15 @@ sources:
 ---
 **The doors at Tobin are open, and RSI has the floor.** [@RobertsSpaceInd kicked off Day 1 of IAE 2956](https://x.com/RobertsSpaceInd/status/2121273843117334549) at 11 a.m. ET with two headliners: the debut of the modular **RSI Galaxy** and the standalone launch of the **RSI Skylark**. About an hour later they followed up with "Haul. Heal. Refine. Build." and told everyone to [test fly the Galaxy now](https://x.com/RobertsSpaceInd/status/2121287553504403955). If you've been staring at her since the [Behind the Ships episode](/news/star-citizen-behind-the-ships-rsi-galaxy-iae-2956/), today's the day to go find out.
 
-## The Galaxy, on the expo floor
+## The Galaxy, on the Expo Floor
 
 The Galaxy has technically been flyable since 4.10.3 hit Live yesterday, but RSI Day is her real coming-out party. CIG's [IAE 2956 RSI page](https://robertsspaceindustries.com/en/comm-link/transmission/21412-IAE-2956-RSI) bills her as the headline of this year's sponsor, and RSI's own pitch is that the configurable midship lets you decide what she is, backed by "serious defensive capabilities." From the Behind the Ships breakdown, that means a crew of six, a small hangar for a snub, and cargo or medical modules today, with refinery and base-building modules planned later. Per the [IAE FAQ](/news/star-citizen-iae-2956-faq-stock-limited-waves-prospector-price/), expo rentals last 48 hours, so you've got a real window to load cargo, try the med module, and see how she handles with friends aboard.
 
-## The Skylark goes solo
+## The Skylark Goes Solo
 
 Until now the [Skylark](https://robertsspaceindustries.com/en/comm-link/transmission/21347-RSI-Skylark) only came docked under the Constellation Mk V Centaurus. Starting today you can get the little prone-pilot snub on its own. RSI's tagline is "armed for the fight, shielded for the fray, and fueled to scout the frontier," and if you flew her during Discovery Month you know the two shield generators make her tougher than most snubs, if not the nimblest.
 
-## More to read today
+## More to Read Today
 
 CIG also posted a [Q&A covering every ship debuting at the show](https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships), and Freyja-CIG opened an "All in a Day's Work" video contest on the [Devtracker](https://robertsspaceindustries.com/en/community/devtracker), asking players to show what their everyday 'verse life looks like. Free Fly runs through November 27, and [Wccftech](https://wccftech.com/star-citizen-free-to-play-two-weeks-200-ships/) counts over 200 ships and vehicles on the rental kiosks. Per the manufacturer schedule tracked by [Neckarus' Hangar](https://neckarushangar.de/en/event/iae-2026/), RSI holds the floor through tomorrow, when Origin overlaps, then it's Anvil and the Liberator on the 15th.
 

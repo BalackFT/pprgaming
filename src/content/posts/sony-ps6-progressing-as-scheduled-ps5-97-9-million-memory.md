@@ -16,13 +16,13 @@ sources:
 ---
 **The next PlayStation is still on track, at least according to Sony's money people.** In the company's latest quarterly results, CFO Lin Tao said development of the next-generation platform is "progressing as scheduled," [VGC reports](https://www.videogameschronicle.com/news/sony-says-playstation-6-development-is-progressing-as-scheduled-as-ps5-sales-hit-97-9m/). Sony still hasn't named it, dated it or priced it, but this is the clearest signal yet that the money is about to start flowing.
 
-## What Sony actually said
+## What Sony Actually Said
 
 Asked directly whether next-gen hardware was on schedule, Tao told investors, "We are progressing as scheduled," adding that the larger share of that investment lands in the second half of next fiscal year, per [Game Developer](https://www.gamedeveloper.com/console/sony-insists-next-generation-consoles-are-still-on-schedule-in-new-financial-report). Sony's next fiscal year starts in April 2027. The company's own report says it intends to "make solid progress in preparing for the next generation platform" in that stretch.
 
 The other big question was memory. Prices have climbed with the global component shortage, and Sony says it has already lined up the quantity of memory it needs for its projected hardware sales next year. Executive officer Naoya Horii also pointed to Sony's arrangement with TSMC when asked about supply limits. On the PS5 side, Sony says it offset higher costs with pricing and promotion changes plus cost cuts, and expects hardware profitability to stay about where it was last year.
 
-## The PS5 and Wolverine numbers
+## The PS5 and Wolverine Numbers
 
 - **2.6 million PS5s** sold in the July to September quarter, for **97.9 million** total. That puts 100 million within reach.
 - **Marvel's Wolverine** has sold more than **2.4 million** copies in its first two months.

@@ -17,7 +17,7 @@ sources:
 ---
 **Phantom Blade Zero's launch just got a lot bigger.** S-Game says its wuxia action RPG has sold **more than 4 million copies in its first 72 hours**, as [Gematsu](https://www.gematsu.com/2026/11/phantom-blade-zero-sales-top-four-million-in-72-hours) reports. The studio celebrated on X with a short thank-you to players. The game launched digitally on PS5 and PC (Steam and Epic Games Store) on October 29, and that 4 million figure covers both platforms. It isn't on Xbox.
 
-## The numbers so far
+## The Numbers So Far
 
 When we covered launch day, Phantom Blade Zero had just passed [600,000 concurrent players on Steam](/news/phantom-blade-zero-launch-600000-steam-players-day-one-patch-nvidia-driver/). It kept climbing over the weekend. According to [GameSpot](https://www.gamespot.com/articles/phantom-blade-zero-put-up-some-massive-sales-numbers/), it hit a record **833,921 peak concurrent players on Steam on November 1**, and that's before you count anyone playing on PS5, since Sony doesn't share player counts. GameSpot also notes most pre-orders came from China, Taiwan and Hong Kong, which makes sense for a Beijing studio's game with this much buzz at home.
 

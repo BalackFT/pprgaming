@@ -18,7 +18,7 @@ sources:
 ---
 **IAE day is here, and so is the free gear.** The Intergalactic Aerospace Expo opens in New Babbage at 11 a.m. ET today, and CIG's [IAE 2956 Twitch Drops](https://robertsspaceindustries.com/en/comm-link/transmission/21434-Twitch-Drops-IAE-2956) campaign runs alongside it from November 13 to 27. RSI pitches it as a "flight-ready look" to celebrate the Galaxy finally showing up, and the official art is black armor with orange trim and an orange pack.
 
-## What you get, and when
+## What You Get, and When
 
 Watch any Star Citizen stream marked **Drops Enabled**, and the time stacks up:
 
@@ -28,7 +28,7 @@ Watch any Star Citizen stream marked **Drops Enabled**, and the time stacks up:
 
 Those item names come from the [Star Citizen Wiki's drops page](https://starcitizen.tools/Twitch_drops) and [The Impound's guide](https://theimpound.com/blogs/guides/iae-2956-twitch-drops-rewards-watch-times-and-how-to-claim), and they line up with CIG's undersuit, armor and backpack tiers. The watch time is cumulative, so six hours total over the two weeks gets you all three, and it doesn't have to be one streamer.
 
-## Make sure it actually lands
+## Make Sure It Actually Lands
 
 The step people miss every time is linking. Per the [RSI Knowledge Base](https://support.robertsspaceindustries.com/hc/en-us/articles/42123336848919-Twitch-Drops), go to your RSI Account Dashboard, then Settings, then **Linked Accounts**, and connect the Twitch account you'll actually watch on. Then, when each tier unlocks, you have to hit **Claim** in your Twitch Drops inventory. Watching alone doesn't send it. RSI says it can take up to 72 hours to show up in your hangar, so don't panic if it isn't there right away.
 

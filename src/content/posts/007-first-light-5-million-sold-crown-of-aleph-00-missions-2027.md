@@ -16,7 +16,7 @@ sources:
 ---
 **Bond is selling.** IO Interactive says **007 First Light** has passed **5 million copies sold** across all platforms since it launched on May 27, 2026. In its [official announcement](https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027), the studio calls it its fastest-selling and highest-rated game to date. [GamesBeat](https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/) reports IOI shared the milestone the day after The Game Awards, along with a thank-you to fans.
 
-## Crown of Aleph: the first 00 Mission
+## Crown of Aleph: The First 00 Mission
 
 The bigger news for anyone who already finished the campaign is what comes next. At The Game Awards, IOI [revealed](https://x.com/thegameawards/status/2131205992931295534) **Crown of Aleph**, the first **00 Mission**, coming in **February 2027**. IOI says it's the first of several 00 Missions planned through 2027, each giving Bond a new assignment now that he's earned his number.
 
@@ -24,7 +24,7 @@ Lenny Kravitz returns as **Bawma**, Aleph's Pirate King, and Doja Cat joins the 
 
 [GamesRadar+](https://www.gamesradar.com/games/action/007-first-light-is-adding-a-bunch-of-new-missions-as-it-tops-5-million-copies-sold-launch-is-just-the-beginning/), which saw a preview, describes the missions as self-contained one-shots you can finish in a sitting. It also reports IOI had about 1 million active players as recently as November, and the game is 50% off until December 16.
 
-## Where this fits
+## Where This Fits
 
 This lands right after the free You Only Live Once DLC, which [we covered on Thursday](/news/007-first-light-you-only-live-once-free-dlc-double-or-die-g2-glasses/): a one-life campaign mode, the Double or Die roguelite in TacSim and the G2 Glasses gadget. IOI also used the same week to [announce more Hitman support](https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/), including four new Elusive Targets for 2027, so the studio is clearly running both games as long-term projects.
 

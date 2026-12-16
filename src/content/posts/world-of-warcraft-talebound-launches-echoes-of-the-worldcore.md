@@ -20,7 +20,7 @@ World of Warcraft has a new way to play starting today. **Talebound**, a PvE act
 
 Blizzard calls it a mode where "you become part of the dark chronicles of a mysterious Storyteller." You can go solo or bring friends, and every tale runs on Normal, Veteran and Heroic difficulty.
 
-## How it plays
+## How It Plays
 
 Talebound launches with **four tales**: Darkhaven, Greenthistle Wood, Greywake's Expedition and Grove of the Night Court. Each has its own setting, enemies and bosses, plus puzzles, treasure and relics along the way. Between runs you head back to **Quillgrave**, a lantern-lit village that acts as your base. Four vendors there help you get stronger for the next attempt: the Arcanist (potions and flasks), the Scribe (talents and abilities), the Antiquarian (passives) and the Outfitter (starting health, damage, energy and focus).
 

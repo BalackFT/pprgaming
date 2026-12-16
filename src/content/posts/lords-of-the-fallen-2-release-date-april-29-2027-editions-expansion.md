@@ -16,13 +16,13 @@ sources:
 ---
 **CI Games kept its promise.** Back in November the studio said Lords of the Fallen II would land in April 2027 and that the [exact date would come in December](/news/lords-of-the-fallen-2-delayed-april-2027-exact-date-december/). It came at The Game Awards on Thursday night: the sequel launches **April 29, 2027** on PC (Steam and Epic Games Store), PlayStation 5, Xbox Series X|S and Nintendo Switch 2, according to [CI Games' announcement](https://cigames.com/en/lords-of-the-fallen-ii-rocks-the-game-awards-with-hard-hitting-new-trailer-revealing-april-29-2027-global-release-date-upcoming-expansion/). Pre-orders are open now on PC, PS5 and Xbox. On Switch 2 you can only wishlist it for now.
 
-## What the trailer showed
+## What the Trailer Showed
 
 The new [release date gameplay trailer](https://www.youtube.com/watch?v=32YMEyH5jls) is all about combat. CI Games points to new finishers, a perfect dodge and the **Umbral Grapple**, a new move that pulls you in on an enemy fast. You can use it to reposition or to stun a foe mid-swing. The [Epic Games Store write-up](https://store.epicgames.com/news/lords-of-the-fallen-ii-release-date-interview) adds that it was cut to Whitesnake's "Still of the Night" and shows three bosses.
 
 The story side gets a bigger push too. CI Games says the game has more than 33,000 words of voiced dialogue, NPC questlines that react to what happens in the world, three endings and a proper Quest Journal. The aim is that you can follow quests without a wiki open on your second monitor. CEO Marek Tyminski puts the main adventure at 35 to 40 hours.
 
-## Editions and the 2028 expansion
+## Editions and the 2028 Expansion
 
 There are three editions:
 

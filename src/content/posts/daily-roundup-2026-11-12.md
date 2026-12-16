@@ -16,15 +16,15 @@ sources:
 ---
 Hey everyone! Big day with IAE kicking off tomorrow, but a few more things crossed the desk today that deserve a look.
 
-<h2 id="witcher-3-songs-of-the-past-polish-geralt-ai">The Witcher 3: Songs of the Past uses AI, with consent, to match Geralt's Polish voice</h2>
+<h2 id="witcher-3-songs-of-the-past-polish-geralt-ai">The Witcher 3: Songs of the Past Uses AI, With Consent, to Match Geralt's Polish Voice</h2>
 
 CD Projekt Red worked with voice company Respeecher on Geralt's Polish lines for *Songs of the Past*, the third Witcher 3 expansion due in 2027 on PS5, Xbox Series X|S and PC, [according to Game File](https://www.gamefile.news/p/witcher-3-jacek-rozenek-voice-ai-cd-projekt-respeecher). Jacek Rozenek, the Polish voice of Geralt since the first game, still recorded every new line himself. [PC Gamer](https://www.pcgamer.com/games/the-witcher/cd-projekt-used-ai-to-modify-the-voice-of-geralts-polish-actor-after-a-stroke-left-it-significantly-changed-this-was-a-special-case/) explains that a stroke in 2019 changed his voice, and because the expansion takes place during the base game, the studio wanted Geralt to sound like he did back then. Rozenek agreed to the process. Localization producer Mikołaj Szwed called it "a special case," and PC Gamer reports the studio doesn't plan the same treatment for Doug Cockle's English performance.
 
-<h2 id="youtube-gta-vi-24-hour-launch-livestream">YouTube will run a 24-hour GTA VI launch livestream</h2>
+<h2 id="youtube-gta-vi-24-hour-launch-livestream">YouTube Will Run a 24-Hour GTA VI Launch Livestream</h2>
 
 With *Grand Theft Auto VI* out November 19, [YouTube announced](https://blog.youtube/news-and-events/youtube-rockstar-games-gta-vi-launch/) a 24-hour global stream in partnership with Rockstar, starting at **12 AM ET on November 19** on youtube.com/youtube. It promises live gameplay, creator podcasts and original content with creators including Caylus, Jelly, Jake Baldino and Cinna, kicks off with an RDCWorld pre-show at 11 PM ET on November 18, and wraps with on-the-ground coverage from Miami. YouTube says GTA content has topped 900 billion views on the platform, with pre-launch GTA VI videos already past 40 billion. There's also a "Visit Vice City" Shorts effect and the official soundtrack on YouTube Music during launch week.
 
-<h2 id="vindictus-defying-fate-ps5-steam-2027">Vindictus: Defying Fate is coming to PS5 and Steam in 2027</h2>
+<h2 id="vindictus-defying-fate-ps5-steam-2027">Vindictus: Defying Fate Is Coming to PS5 and Steam in 2027</h2>
 
 NEXON confirmed that *Vindictus: Defying Fate* will launch on PS5 alongside PC in 2027, [per Gematsu](https://www.gematsu.com/2026/11/vindictus-defying-fate-confirmed-for-ps5-cinematic-trailer-teaser). It's a medieval fantasy action RPG built on Celtic mythology, with a roster of playable heroes that includes series favorites Lann, Fiona, Karok and Delia, each with their own skills and combos, and towering Fomorian bosses to take down. The [Steam page](https://store.steampowered.com/app/2814860/Vindictus_Defying_Fate/) lists single-player and online co-op, and leans on perfect dodges, counters and heavy strikes. There's no exact date yet. NEXON released a short teaser today, and the full cinematic trailer premieres on November 13.
 

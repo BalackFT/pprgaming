@@ -16,7 +16,7 @@ sources:
 
 This is the Game Catalog for Extra and Premium, not the December Monthly Games. Those monthly games, Tony Hawk's Pro Skater 3 + 4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker, are the ones we covered in [November](/news/playstation-plus-december-2026-tony-hawks-pro-skater-3-4-dragon-ball-xenoverse-2-amnesia-the-bunker/), and they run for all PlayStation Plus members from December 1 to January 4. The catalog is the bigger library that comes with Extra and Premium.
 
-## Extra and Premium: the Game Catalog
+## Extra and Premium: The Game Catalog
 
 **Astro Bot (PS5)** is the PlayStation platformer where Astro's crew is scattered after the PS5 mothership is wrecked. Sony describes more than 50 planets, Astro's new powers, and reunions with heroes from across the PlayStation universe.
 

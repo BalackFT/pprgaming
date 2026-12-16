@@ -22,13 +22,13 @@ sources:
 ---
 **Well, Origin just gave the speed crowd something new to chase.** RSI dropped a [Comm-Link for the Origin M60](https://robertsspaceindustries.com/comm-link/transmission/21468-Origin-M60) Wednesday morning, and the pitch is right there in the headline: "Close the gap. End the chase."
 
-## What the M60 is
+## What the M60 Is
 
 Origin calls the M60 a light fighter tuned for interception. The idea is simple: get to your target fast, make quick attack runs, and keep moving. In the lore it's a design Origin built and top pilots made famous, and this version carries an updated loadout, specialized armor and a lightweight frame built for speed. The [ship page](https://robertsspaceindustries.com/pledge/ships/m60/M60) also says it comes with Grade B components, and the store copy frames it as a peacekeeping icon that criminals don't want to see in their mirror.
 
 RSI sells it as its own ship under Origin Jumpworks. In the [Origin M60 Q&A](https://robertsspaceindustries.com/comm-link/engineering/21484-Q-A-Origin-M60), the Vehicle team says the M60's exterior has lineage back to the M50, and that the two ships share a similar chassis. They also say the M60 improves on the M50 in speed and firepower, and that it makes a brief appearance in Squadron 42.
 
-## The numbers
+## The Numbers
 
 Here's the loadout from the Comm-Link:
 
@@ -40,7 +40,7 @@ Here's the loadout from the Comm-Link:
 
 That plating is the interesting one. Distortion hits go after your ship's power instead of the hull, so armor built to shrug it off makes sense on a fighter whose whole job is to keep chasing.
 
-## Price and when you can fly it
+## Price and When You Can Fly It
 
 The M60 is on the pledge store now at **$110**, or **$95** as a [warbond](https://robertsspaceindustries.com/en/pledge/Standalone-Ships/M60-Warbond) (new money only). It's also offered as an upgrade. Per the store, the M60 "arrives with Star Citizen: Alpha 5.0 upon release, but it is currently flyable in PTU." So if you've got PTU access, you can take it out today.
 

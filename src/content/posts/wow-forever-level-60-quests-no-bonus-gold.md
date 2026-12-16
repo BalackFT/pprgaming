@@ -19,13 +19,13 @@ sources:
 ---
 **Don't save your quests for 60.** The first players to hit the level cap in [World of Warcraft: Forever](/news/world-of-warcraft-forever-launches-today-november-4/) have found that a long-standing Classic habit no longer pays. In Classic Era, a quest turned in at max level can't give experience, so the game pays out bonus gold in its place. In Forever, that conversion appears to be gone.
 
-## Where this came from
+## Where This Came From
 
 Streamer Jokerd, whose group took world-first level 60 on November 6 per [Output Lag](https://outputlag.com/news/wow-forever-quests-pay-no-extra-gold-at-level-60-and-it-appears-to-be-intentional/), noticed his max-level turn-ins weren't paying out the extra gold. He said on stream that he messaged a WoW developer and was told it is an intentional change. According to [Wowhead](https://www.wowhead.com/forever/news/quests-give-no-gold-at-level-60-in-wow-forever-intentional-change-according-to-383803), the developer also floated a possible weekly quest that pays a random amount of gold instead. That has not been announced, dated or detailed.
 
 The important caveat: **Blizzard hasn't confirmed any of this on its own channels.** As of early Sunday, [Timesaver](https://timesaver.gg/blog/wow-forever-gold-farming-guide) found no staff reply in the US or EU forum threads about it and nothing on the Blue Tracker. Only a handful of players are at 60, so very few people can check it for themselves yet.
 
-## What's actually changed
+## What's Actually Changed
 
 Only the bonus is affected. As [Bolverk Games](https://bolverkgames.com/wow/max-level-quests-pay-no-bonus-gold-in-wow-forever-and-a-blizzard-dev-calls-it-intended/) points out, citing Icy Veins, a quest with a fixed coin reward still pays that coin at 60, and item and reputation rewards are still there. What's missing is the extra gold that used to stand in for experience. Wowhead also notes Blizzard has been nudging Forever's economy in other ways already, including Auction House listing price adjustments and new vendors that put a soft cap on some reagent prices.
 

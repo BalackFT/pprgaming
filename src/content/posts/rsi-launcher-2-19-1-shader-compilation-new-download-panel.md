@@ -17,7 +17,7 @@ sources:
 
 **Full details: [official RSI Launcher 2.19.1 release notes on Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/rsi-launcher-2-19-1-release-notes)** (the thread is also on the [RSI Devtracker](https://robertsspaceindustries.com/en/community/devtracker/)).
 
-## What's new
+## What's New
 
 **Shaders can be built before you log in.** When an install or update finishes, the launcher can now compile the game's shader cache up front, before you enter the 'verse. It's optional. You can skip it, launch right away and let the compiling finish on your next launch instead. According to the notes, as summarized by [Cavalera's daily brief](https://cavalera.news/?lang=en), the step can take anywhere from about 7 to more than 30 minutes depending on your machine, and it only fully works starting with game version **4.10.3**, which is still on the PTU right now.
 

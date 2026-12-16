@@ -28,7 +28,7 @@ This is Aspyr's remaster of the "Darkness Trilogy": *The Last Revelation*, *Chro
 
 The third game is Shiny Shoe's single-player deckbuilding roguelite, which launched in May 2025 [under Devolver Digital's Big Fan label](https://www.gamespress.com/All-Aboard-Monster-Train-2-Departs-for-May-Release-Date-on-PC-Consoles). This time, angels and demons team up against the Titans, who have taken over Heaven. Sony's post highlights **five new clans** and the series' three vertical levels to defend, and the game also has an Endless Mode and daily challenges, so it can stay installed for a long time.
 
-## Grab October's games first
+## Grab October's Games First
 
 You have until **Monday, November 2** to add October's lineup, **F1 25**, **Hunt: Showdown 1896** and **Earth Defense Force: World Brothers 2**, to your library.
 

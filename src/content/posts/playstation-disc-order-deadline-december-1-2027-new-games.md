@@ -15,7 +15,7 @@ sources:
 ---
 **If you like owning your games on a disc, Sony just put a date on the calendar for publishers.** On Tuesday, December 8, Sony sent an email to its publishing partners saying "the final deadline for submitting orders will be December 1, 2027" for discs for new PlayStation games. [Game File](https://www.gamefile.news/p/playstation-disc-deadline-2027) reported it first after reviewing the notice, and [VGC](https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/) says it has seen the email too. Sony hasn't posted it publicly.
 
-## What the email says
+## What the Email Says
 
 The deadline is about when a publisher places the order, not when the game comes out. VGC reports the email says that once publishers receive their discs, there's no requirement to release them within a specific time. So a new PS5 game whose discs were ordered before December 1, 2027 can still show up on shelves later in 2028, or beyond.
 
@@ -23,13 +23,13 @@ Sony also "strongly recommend"s that publishers get their game code and artwork 
 
 Reorders are a separate thing. Sony repeated that publishers can keep placing reorders for existing PlayStation disc games, including games whose first orders came in just before the deadline, even after that date. Brand-new games are the ones that lose the disc option.
 
-## How we got here
+## How We Got Here
 
 This follows Sony's [July 1 announcement](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/) on the PlayStation Blog. Sony said then that "physical game disc production for all new games releasing on PlayStation consoles will be discontinued starting January 2028," and that after that, new games "will be available on PlayStation Store and at retailers in digital formats only." It also said the change has no impact on games that already released, or will release, before January 2028 on disc. Sony put it down to consumer preference shifting toward digital.
 
 That July news drew a lot of pushback from fans of physical games. VGC says Sony's plans "show no signs of changing," and Game File says the same.
 
-## What about stores without a disc?
+## What About Stores Without a Disc?
 
 Physical doesn't have to mean a disc. [Polygon](https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/) notes PlayStation officials have said they'll offer publishers a way to keep selling games through physical retailers after discs end, and points to code-in-box releases like Grand Theft Auto VI, whose boxed copies hold a download code instead of a disc. Sony hasn't said which method it will use.
 

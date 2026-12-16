@@ -15,13 +15,13 @@ sources:
 ---
 **A million people hit the wishlist button in less than a day.** CD PROJEKT RED's official Witcher account [posted Friday evening](https://x.com/thewitcher/status/2131529138536366537) that **The Witcher 4** passed **1 million wishlists in under 24 hours**, following the World on the Brink trailer at The Game Awards and store pages going live on every platform right after it. The studio didn't say how that number splits across Steam, PlayStation and Xbox. [GamesRadar+](https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/), citing SteamDB, says the game had already climbed to around 22nd on Steam's most-wishlisted upcoming list within a few days. The release window hasn't moved: it's still **2028**.
 
-## Geralt is back, but you won't play him
+## Geralt Is Back, but You Won't Play Him
 
 The moment everyone clipped from the trailer was Geralt showing up at the end. In an interview with [GamesBeat](https://gamesbeat.com/cd-projekt-red-on-the-witcher-iv-everyone-wants-to-up-their-game-interview/), animation director Kajetan Kapuściński shut down the obvious question: Geralt is **not a playable character**, and it's too early to say how much time players will spend with him. He's framed as a mentor, and the scene that brings him in is meant as a passing of the torch.
 
 Ciri is the lead, and this isn't a one-off. Kapuściński described the game as the start of **a new trilogy** with Ciri at the center. Narrative director Gosia Mitręga said the team wanted Geralt's return to feel right while making it clear his own story is finished.
 
-## What the trailer was setting up
+## What the Trailer Was Setting Up
 
 The directors also explained the bigger picture behind the footage. A new **Conjunction of the Spheres**, the event that originally brought monsters and magic into the Witcher world, is starting to show its effects across the Continent, touching everyone from villagers to kings. The trailer also leans hard on **Cintra**, the kingdom Ciri was once meant to rule, where Lady Gaga plays Aurelia Vanderhoff, its governor. Kapuściński said every major character shown in the trailer has a substantial role, and Mitręga said the characters are written first and actors cast to fit them, not the other way around.
 

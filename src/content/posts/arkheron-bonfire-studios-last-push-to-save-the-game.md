@@ -21,7 +21,7 @@ sources:
 ---
 **"Save the Tower or die trying."** That's the message on the thumbnail of Bonfire Studios' latest video. On Monday we covered [Bonfire Studios closing](/news/arkheron-bonfire-studios-closing-servers-shut-down-december-31/), with Arkheron's servers set to shut down December 31. Two days later, the studio came back with a message titled **"3 Days to FIGHT for Arkheron,"** asking players to help keep the game alive before Bonfire is set to close on Friday, December 11.
 
-## What changed
+## What Changed
 
 The [official Arkheron account on X](https://x.com/PlayArkheron/status/2130573172600615315) posted the clip early on December 9 with a simple line: "Let's fight for Arkheron! We'll be in game with you until the very end."
 
@@ -31,7 +31,7 @@ He's honest about how they got here, too. Arkheron launched into Early Access on
 
 The plan itself is pretty simple. "As soon as this video goes live, we're going to hop on and we'll be playing Arkheron around the clock," Kim says. He believes "the numbers to keep Arkheron alive are achievable," but Bonfire hasn't said what that number is.
 
-## How you can help
+## How You Can Help
 
 The [video description](https://www.youtube.com/watch?v=g-o-IUExD0o) puts it plainly: "We're not giving up, and we need your help. If enough of us show up and play, we can show the world that Arkheron deserves to live. If we succeed, we'll find a way to keep going. If we don't, we want to go down swinging with you, our community, inside the Tower."
 
@@ -43,7 +43,7 @@ Bonfire lists three ways to help, and none of them involves money:
 
 The developers say they'll be in game with the community until the lights go out on Friday. The servers stay up through December 31, and Bonfire still intends to refund purchases.
 
-## The PPR take
+## The PPR Take
 
 I'm rooting for these folks. It's a long shot, and the team knows it. They say themselves it may not be enough to save the Tower. But a studio that already announced it's closing, then turns around and says "we're not giving up," earns a lot of respect from me. They could have quietly packed up. Instead they're logging in and playing with their community.
 

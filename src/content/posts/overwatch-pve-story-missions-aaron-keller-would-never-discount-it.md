@@ -17,13 +17,13 @@ sources:
 
 Keller was asked whether there's still room for playable story missions now that Overwatch has wrapped up its year-long narrative arc, The Reign of Talon. His answer was honest about how the last attempts went. He said the earlier Archives event missions and the more recent narrative event missions both drew plenty of excitement, but the campaign "didn't really get played the way that we wanted it to." The pattern was a big surge of players at launch followed by a fast drop-off, and PvE missions cost a lot more development time than other event types.
 
-## Why the story moved to comics and cinematics
+## Why the Story Moved to Comics and Cinematics
 
 That's the reason, Keller said, Blizzard shifted Overwatch's storytelling toward cinematics, comics and webtoons. Those formats let the team tell more story with the same resources, and the gameplay people who had been building PvE missions could go back to work on the competitive game.
 
 He didn't close the door, though. "I would never discount it," Keller said of more playable story content, as long as it doesn't pull attention from the main game. A truly big story experience, he suggested, would need to be "a whole new game" made by a whole new team.
 
-## How we got here
+## How We Got Here
 
 This is the same promise that's been shrinking since the start. Overwatch 2's PvE was a centerpiece of its 2019 reveal, with hero missions where you'd level up and customize characters. In 2023 Blizzard cut that Hero Mode. Keller told [GameSpot](https://www.gamespot.com/articles/overwatch-2s-pve-mode-is-being-scrapped-blizzard-explains-what-happened-and-why/1100-6514242/) at the time that the team couldn't keep pulling more and more resources away from the people playing the live game, and [PC Gamer reported](https://www.pcgamer.com/blizzard-is-scrapping-overwatch-2-co-op-missions-and-hero-progression-its-clear-that-we-cant-deliver-on-the-original-vision-for-pve/) that development had "no end in sight." What was left were standalone co-op story missions that didn't sound built for replay the way hero missions were.
 

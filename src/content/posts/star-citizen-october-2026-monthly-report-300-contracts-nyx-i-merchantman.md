@@ -16,11 +16,11 @@ sources:
 
 That lands one day after CIG [renamed Alpha 4.11 to Alpha 5.0](/news/star-citizen-alpha-4-11-renamed-alpha-5-0-genesis-nyx-i/), with Genesis tech and Nyx I leading the way. The report fills in some of what's behind that. Mission Design says Contract Boards are meant to keep players "moving around locations without having to use quantum travel." Core Gameplay added polish to the boards too: rank and faction icons, labels for new, accepted and unavailable contracts, and sorting by required rank. For Starchitect missions, contract generation is now about **15x faster**, and ships at mission locations can be crewed by the local faction. Narrative also says it added more personal contracts on Nyx I, with descriptions that don't follow the usual guild style.
 
-## The Merchantman is moving again
+## The Merchantman Is Moving Again
 
 This one surprised me. After "many months of discussion," **two artists were assigned to the Banu Merchantman to help restart development.** The ship was paused in a mix of whitebox interior and greybox exterior, and the team will now look over the whole ship as it plans changes to support the latest design of Player Trading. No release window was given.
 
-## Liberator and Galaxy hit final reviews
+## Liberator and Galaxy Hit Final Reviews
 
 In the UK, the **Anvil Liberator** had its final review "in preparation for release at IAE." The **RSI Galaxy** had its final review too, and it's getting an updated RSI-branded UI for its control panels that CIG says will start showing up on other ships soon. The report doesn't give IAE dates or say which patch either ship lands in, so we'll wait on that. Elsewhere, the Kraken is working through its LOD0 phase ahead of a gate review in mid-November, and a new unannounced vehicle entered production that's meant to give solo players a progression option in an existing career without flying a big multi-crew ship alone.
 

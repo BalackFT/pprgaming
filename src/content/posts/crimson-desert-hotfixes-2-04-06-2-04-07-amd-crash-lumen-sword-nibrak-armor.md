@@ -15,7 +15,7 @@ sources:
 ---
 **Two more Crimson Desert hotfixes landed on Wednesday.** Pearl Abyss posted the [patch notes for version 2.04.06](https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=150) at 05:10 UTC on November 4 (just after midnight ET), then followed with [version 2.04.07](https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=151) at 00:00 UTC on November 5, which is 7 PM ET Wednesday. Both are out on Steam (PC and Mac), PlayStation, Xbox and the Epic Games Store, with the Mac App Store still in progress. [MP1st reports](https://mp1st.com/title-updates-and-patches/crimson-desert-update-1-000-689-adds-more-fixes-november-4) 2.04.06 shows up as update 1.000.689 on consoles.
 
-## The fixes that matter most
+## The Fixes That Matter Most
 
 2.04.06 is the big one, with more than 20 fixes. A few stand out:
 

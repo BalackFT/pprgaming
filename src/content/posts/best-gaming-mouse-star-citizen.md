@@ -14,15 +14,15 @@ updatedDate: 2026-12-16T14:20:00-05:00
 # Guide mode (PPR-183, Dec 16, 2026): jump-to box, Article + ItemList JSON-LD, visible Last updated.
 guide: true
 toc:
-  - { id: "mouse-in-star-citizen", label: "What the mouse does in Star Citizen" }
-  - { id: "what-to-look-for", label: "What to look for in a Star Citizen mouse" }
-  - { id: "compare-picks", label: "Compare the picks" }
-  - { id: "gravastar-mercury-x-pro", label: "GravaStar Mercury X Pro: the mouse I use now" }
-  - { id: "logitech-g502-x-plus", label: "Logitech G502 X PLUS: my previous mouse" }
-  - { id: "best-budget-mouse", label: "Best budget gaming mouse for Star Citizen" }
-  - { id: "corsair-scimitar", label: "Corsair Scimitar RGB Elite: the many-button mouse" }
-  - { id: "lightweight-fps-mouse", label: "Lightweight FPS mouse: Logitech G PRO X Superlight 2" }
-  - { id: "which-mouse-for-star-citizen", label: "Which gaming mouse should you get?" }
+  - { id: "mouse-in-star-citizen", label: "What the Mouse Does in Star Citizen" }
+  - { id: "what-to-look-for", label: "What to Look for in a Star Citizen Mouse" }
+  - { id: "compare-picks", label: "Compare the Picks" }
+  - { id: "gravastar-mercury-x-pro", label: "GravaStar Mercury X Pro: The Mouse I Use Now" }
+  - { id: "logitech-g502-x-plus", label: "Logitech G502 X PLUS: My Previous Mouse" }
+  - { id: "best-budget-mouse", label: "Best Budget Gaming Mouse for Star Citizen" }
+  - { id: "corsair-scimitar", label: "Corsair Scimitar RGB Elite: The Many-Button Mouse" }
+  - { id: "lightweight-fps-mouse", label: "Lightweight FPS Mouse: Logitech G PRO X Superlight 2" }
+  - { id: "which-mouse-for-star-citizen", label: "Which Gaming Mouse Should You Get?" }
 itemList:
   name: "Best gaming mice for Star Citizen"
   items:
@@ -53,11 +53,11 @@ The mouse doesn't get as much attention as the stick in Star Citizen, but it sti
 <p><a class="btn" href="https://www.amazon.com/dp/B0DRJ8FC3B?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
-<h2 id="mouse-in-star-citizen">What the mouse does in Star Citizen</h2>
+<h2 id="mouse-in-star-citizen">What the Mouse Does in Star Citizen</h2>
 
 Star Citizen moves between ship flight, FPS combat on foot, mining and salvage beams, and a lot of clicking through terminals and the mobiGlas. A stick handles most of the flying for stick users, but the mouse is still there for everything else, and plenty of players fly with mouse and keyboard. That makes a few things matter more here than in a pure shooter.
 
-<h2 id="what-to-look-for">What to look for in a Star Citizen gaming mouse</h2>
+<h2 id="what-to-look-for">What to Look for in a Star Citizen Gaming Mouse</h2>
 
 Look at wireless or wired, extra buttons, weight and shape, the sensor and polling rate, and whether the mouse can save bindings on board.
 
@@ -69,7 +69,7 @@ Look at wireless or wired, extra buttons, weight and shape, the sensor and polli
 
 Star Citizen supports custom bindings, so anything you put on the mouse can be remapped. RSI's [keybinding guide for peripherals](https://support.robertsspaceindustries.com/hc/en-us/articles/360000134267-Set-up-keybindings-for-your-peripherals) covers selecting a profile and changing bindings.
 
-<h2 id="compare-picks">Compare the best gaming mice for Star Citizen</h2>
+<h2 id="compare-picks">Compare the Best Gaming Mice for Star Citizen</h2>
 
 There are five picks here, from a wired mouse with extra buttons up to a many-button setup, each matched to a kind of play in the table below.
 
@@ -86,37 +86,37 @@ There are five picks here, from a wired mouse with extra buttons up to a many-bu
 </table>
 </div>
 
-<h2 id="gravastar-mercury-x-pro">GravaStar Mercury X Pro: the mouse I use now</h2>
+<h2 id="gravastar-mercury-x-pro">GravaStar Mercury X Pro: The Mouse I Use Now</h2>
 
 This is my current mouse, and it's listed on our [Gear page](/gear/) under "What I fly with." It's an ultralight mouse at 49 g, built on a magnesium-alloy frame with an open skeleton design. It uses the PAW3950 sensor, rated up to 32,000 DPI, and polls at up to 8,000 Hz with the included 8K dongle. It connects over 2.4 GHz wireless, Bluetooth 5.1 or USB-C wired, and GravaStar rates the battery at up to 110 hours depending on RGB use. It has customizable RGB lighting and 5 programmable buttons, and it can be configured on the mouse or through a web-based tool.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B0DRJ8FC3B?tag=pprgaming-20" target="_blank" rel="noopener sponsored">GravaStar Mercury X Pro on Amazon →</a></p>
 
-<h2 id="logitech-g502-x-plus">Logitech G502 X PLUS: my previous mouse</h2>
+<h2 id="logitech-g502-x-plus">Logitech G502 X PLUS: My Previous Mouse</h2>
 
 This is the mouse I flew with before switching to the GravaStar, and it's listed on our Gear page under Recommended as my previous mouse. It's the wireless, RGB version of the G502 X. Logitech lists LIGHTSPEED wireless, 11 buttons with 13 programmable controls, the HERO sensor with up to 25,600 DPI, a weight of 106 g, and a battery rated up to 500 hours in performance mode. It charges over USB-C and works with Logitech's POWERPLAY wireless charging mat. The scroll wheel switches between a free-spinning mode and a ratcheted mode and tilts left and right, and the thumb button can be turned around or swapped for a cover that extends the grip area.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B092CB69Q4?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Logitech G502 X PLUS on Amazon →</a></p>
 
-<h2 id="best-budget-mouse">Best budget gaming mouse for Star Citizen: Razer Basilisk V3</h2>
+<h2 id="best-budget-mouse">Best Budget Gaming Mouse for Star Citizen: Razer Basilisk V3</h2>
 
 If you want extra buttons without spending much, this is the wired option. Razer lists 10+1 programmable buttons, including a multi-function trigger on the side, and a Focus+ 26K optical sensor. The HyperScroll tilt wheel can switch between free-spinning and tactile scrolling. It's an ergonomic right-handed shape. The trade-off is the cable.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B097F8H1MC?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Razer Basilisk V3 on Amazon →</a></p>
 
-<h2 id="corsair-scimitar">Corsair Scimitar RGB Elite: the many-button mouse</h2>
+<h2 id="corsair-scimitar">Corsair Scimitar RGB Elite: The Many-Button Mouse</h2>
 
 This one is for players who would rather keep ship, mobiGlas or on-foot functions on the mouse. Corsair lists 17 programmable buttons, 12 of them on a side panel that slides forward and back so you can line it up with your thumb. It uses the PMW3391 sensor rated at 18,000 DPI, weighs 122 g without the cable, and stores up to 3 profiles on the mouse. It's wired, and it's a heavier mouse than the ultralight picks.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B082LRMY53?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Corsair Scimitar RGB Elite on Amazon →</a></p>
 
-<h2 id="lightweight-fps-mouse">Best lightweight FPS mouse for Star Citizen: Logitech G PRO X Superlight 2</h2>
+<h2 id="lightweight-fps-mouse">Best Lightweight FPS Mouse for Star Citizen: Logitech G PRO X Superlight 2</h2>
 
 This is built for fast aiming. Logitech lists a weight of 60 g, LIGHTSPEED wireless, the HERO 2 sensor with up to 44,000 DPI in its spec sheet, LIGHTFORCE hybrid switches on the main buttons, and up to 95 hours of battery in constant motion. It has fewer buttons than the G502 or the Scimitar, so it suits players who care more about on-foot gunfights than about putting lots of binds on the mouse.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B09NBWL8J5?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Logitech G PRO X Superlight 2 on Amazon →</a></p>
 
-<h2 id="which-mouse-for-star-citizen">Which gaming mouse should you get for Star Citizen?</h2>
+<h2 id="which-mouse-for-star-citizen">Which Gaming Mouse Should You Get for Star Citizen?</h2>
 
 It depends on what you want: the Razer Basilisk V3 on a budget if a cable is fine, the Logitech G502 X PLUS for lots of buttons without a cable, the Corsair Scimitar RGB Elite for as many thumb buttons as possible, or the GravaStar Mercury X Pro or Logitech G PRO X Superlight 2 for ultralight and wireless.
 
@@ -127,7 +127,7 @@ It depends on what you want: the Razer Basilisk V3 on a budget if a cable is fin
 
 Prices and availability on Amazon change, so check the listing for current details. If your mouse already does what you need, you don't have to replace it.
 
-## More gear guides
+## More Gear Guides
 
 - [Best HOTAS and flight sticks for Star Citizen](/news/best-hotas-star-citizen/)
 - [Best gaming keyboard for Star Citizen](/news/best-gaming-keyboard-star-citizen/)

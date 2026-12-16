@@ -16,7 +16,7 @@ sources:
 ---
 **Photo Mode has arrived.** Remedy released [CONTROL Resonant Update 1.5](https://steamcommunity.com/games/3669870/announcements/detail/1851729137114228) this morning, and [@ControlRemedy posted on X](https://x.com/ControlRemedy/status/2130997205922091068) that it's "out now on all platforms." The notes list the builds: 01.500.100 on PlayStation 5, 1.5.1.0 on Xbox Series X|S and 1.5.2.0 on Windows PC. Along with Photo Mode, the update adds a Story Mode difficulty, QSSR upscaling on the base PS5, new outfits for Dylan and a long list of quest and progression fixes. Remedy also put up a free demo on Steam the same day.
 
-## Photo Mode, with up to three lights
+## Photo Mode, With Up to Three Lights
 
 Photo Mode is the headline. In a [Photo Mode guide on Steam](https://steamcommunity.com/games/3669870/announcements/detail/1851729137114227), Remedy Lead UI/UX Designer Riho Kroll says you open it from the Pause menu, where a tab of curated presets gets you shooting quickly, and you can tweak or reset any of them.
 
@@ -27,11 +27,11 @@ A few details from that guide:
 - The **Lighting** tab lets you add up to three light sources at once, which Kroll calls "probably the biggest addition compared to Alan Wake 2's Photo Mode," and says players had asked for it.
 - Grid overlays, including a golden ratio grid, and a **Precision Mode** that slows the camera for fine framing. Precision Mode also works with the lights.
 
-## Story Mode for players who want less combat
+## Story Mode for Players Who Want Less Combat
 
 [Story Mode](https://steamcommunity.com/games/3669870/announcements/detail/1851729137114228) is a new difficulty aimed at players "who want less combat and more focus on the story." You can pick it when starting a new game, and it's also a preset inside Assist Mode, so you don't have to tune individual settings yourself. The notes add, with a wink, that it "also helps you get back to GTAVI faster once you have done all the Achievements / Trophies in CONTROL Resonant."
 
-## A free demo on Steam
+## A Free Demo on Steam
 
 The [demo announcement](https://steamcommunity.com/games/3669870/announcements/detail/1851729137114229) says the free demo is "available now on Steam," and [Remedy on X](https://x.com/remedygames/status/2131041537148526626) says it's "coming to consoles in early 2027."
 
@@ -42,7 +42,7 @@ In the demo you play the opening chapter and the first main story mission, "Wake
 
 You can pick Story Mode or Normal in the demo. Your save from the end of "Wake Up" carries over to the full game, but progress in the Training Arena and Into the Sinkhole does not.
 
-## Other changes players will notice
+## Other Changes Players Will Notice
 
 - **QSSR on base PS5.** A new upscaling option, on by default on the base PlayStation 5.
 - **Prayer Wheel artifact.** Sold by vendors, it helps detect lore collectibles on the mini map.

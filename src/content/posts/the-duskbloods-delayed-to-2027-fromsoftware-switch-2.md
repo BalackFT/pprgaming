@@ -18,19 +18,19 @@ sources:
 ---
 **Not this year.** FromSoftware has pushed **The Duskbloods**, its Nintendo Switch 2 exclusive, from 2026 to **2027**. The studio [posted the news on X](https://x.com/fromsoftware_pr/status/2115805872190603677) on Thursday at 10 a.m. ET, and a [notice on the official site](https://www.theduskbloods.jp/article/261029_1.html) confirms the change. There's no specific date yet.
 
-## Why it slipped
+## Why It Slipped
 
 In FromSoftware's statement, as [quoted in English by Nintendo Life](https://www.nintendolife.com/news/2026/10/the-duskbloods-switch-2-release-has-been-delayed-to-2027), the studio says development "is at the final adjustment stage" and that the network test showed "active interest in the core concepts of the game, including combat, strategic depth, and player expression." The extra time is meant for "final adjustments to game rules and balancing." It also apologized to players who have been waiting.
 
 So the reason given is polish, not a rebuild. FromSoftware is specifically talking about rules and balance, which is exactly what you'd expect to need tuning in a competitive game.
 
-## How we got here
+## How We Got Here
 
 FromSoftware [announced The Duskbloods in April 2025](https://www.fromsoftware.jp/ww/pressrelease/20250402_theduskbloods_debut.html) as a 2026 release, published by Nintendo and FromSoftware. It's a PvPvE multiplayer action game where **up to eight players** fight each other and tough enemies as the "Bloodsworn," people with special blood that makes them stronger than human. Hidetaka Miyazaki is directing. He told [Nintendo's Creator's Voice](https://www.nintendo.com/en-gb/News/2025/April/Creator-s-Voice-The-Duskbloods-2796823.html) the project started small as a Switch game before Nintendo brought up Switch 2, which let the team lean harder into the online side.
 
 The closed network test ran **August 21–24**, and players had to be picked by lottery and subscribe to Nintendo Switch Online ([Famitsu](https://www.famitsu.com/article/202607/81523)). Nintendo Life says the first test sessions were rough, with frequent crashes and many players unable to get in, but things got better in later sessions. [Gematsu](https://www.gematsu.com/2026/10/the-duskbloods-delayed-to-2027) also reported the 2027 move.
 
-## What to watch
+## What to Watch
 
 The next things to look for are a specific 2027 date and any word on another test. FromSoftware hasn't announced either yet.
 

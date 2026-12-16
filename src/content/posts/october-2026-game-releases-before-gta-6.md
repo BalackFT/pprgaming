@@ -14,11 +14,11 @@ sources:
 ---
 [GameSpot](https://www.gamespot.com/articles/the-biggest-new-game-releases-of-october-2026/) calls October 2026 "absolutely stacked," and the reason is simple: publishers are trying to stay out of the blast radius of **Grand Theft Auto VI**, which launches **November 19**. That leaves a crowded few weeks for everyone else, so here's how the month shakes out from our halfway point.
 
-## What's already out
+## What's Already Out
 
 The month opened with Xbox's big one. **Gears of War: E-Day** landed October 6 on Xbox Series X|S and PC, the series' first new game in seven years and a prequel about humanity's first encounter with the Locust. It's also on Game Pass from day one, per [Pixel Herald](https://pixelherald.com/october-2026-game-releases/). **Star Wars: Galactic Racer** arrived the same day, **Dragon's Dogma 2: Dark Arisen** added a new region on October 9, and **Valor Mortis**, a first-person soulslike from the Ghostrunner studio, launched October 13 at $40 alongside **Planet Zoo 2**. Today brings a new 2D Castlevania, [Belmont's Curse](/news/castlevania-belmonts-curse-launches/).
 
-## The big three still to come
+## The Big Three Still to Come
 
 **Final Fantasy Resonance (October 22)** is the month's big RPG. It's an HD-2D game from Square Enix that GameSpot says revives a shut-down mobile game as a traditional RPG, with characters from across the series, from Final Fantasy VI's Terra to Final Fantasy XVI's Clive, joining as "Visions." A Steam demo is out now.
 

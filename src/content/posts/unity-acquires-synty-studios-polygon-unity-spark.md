@@ -16,17 +16,17 @@ sources:
 ---
 If you've played an indie game in the last decade, there's a decent chance you've seen Synty's work, even if you didn't know the name. Those chunky, colorful low-poly towns, knights and sci-fi corridors from the POLYGON packs show up everywhere. Now they belong to Unity.
 
-## The deal
+## The Deal
 
 Unity [announced the acquisition](https://unity.com/blog/synty-studios-acquisition) in a blog post from VP of Marketing Chris Gfroehrer, and Synty co-founders Andrew Stairs and Mike Clephane joined Unity onstage at Unite Tokyo to make it official, per Unity's [keynote recap](https://unity.com/blog/unite-tokyo-2026-keynote-recap). Financial terms weren't disclosed, [Mobile Marketing Reads](https://www.mobilemarketingreads.com/unity-acquires-synty-studios/) notes.
 
 Synty started in 2014, when its two founders made one asset pack over a weekend and put it on the Unity Asset Store. Unity says the library has since grown past 60,000 stylized 3D assets. The founders and most of the artists are joining Unity full time.
 
-## Where it's going: Unity Spark
+## Where It's Going: Unity Spark
 
 The real reason for the buy is Unity Spark, which Unity calls its "upcoming AI-native game creation platform." The pitch is that "anyone with an idea for a game can make it," and Synty's library will be available in Spark starting with a closed beta later this year. Clephane said joining Unity lets the team reach "a new generation of creators through Unity Spark," as quoted by [GamingOnLinux](https://www.gamingonlinux.com/2026/11/unity-acquired-synty-studios-to-power-unity-spark-their-ai-game-creation-platform/).
 
-## What Unity says won't change
+## What Unity Says Won't Change
 
 - Existing packs, licenses and workflows carry on, and free Synty assets stay free.
 - The Synty Store and Synty Pass keep running, and there are "no plans to change Synty's pricing at this time."

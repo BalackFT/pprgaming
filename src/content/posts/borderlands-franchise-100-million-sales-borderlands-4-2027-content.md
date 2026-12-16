@@ -15,11 +15,11 @@ sources:
 ---
 **Borderlands is now a 100-million-seller.** Gearbox announced on November 2 that the franchise has "officially crossed 100 million units sold," in a [message to the community](https://borderlands.2k.com/borderlands-4/news/message-to-borderlands-community/) on the Borderlands site and a [post on X](https://x.com/Borderlands/status/2117316615142580276). The number covers the whole series going back to the first game in 2009, not Borderlands 4 on its own. Gearbox and 2K haven't shared a separate sales figure for Borderlands 4, as [Gadgets 360](https://www.gadgets360.com/games/news/borderlands-franchise-sales-100-million-units-gearbox-2k-12275613) points out.
 
-## A prediction that came true
+## A Prediction That Came True
 
 This one was called in advance. [Insider Gaming](https://insider-gaming.com/borderlands-100-million-sales-randy-pitchford-promise/) interviewed Gearbox CEO Randy Pitchford at Gamescom in August 2025, just before Borderlands 4 launched, and he said the franchise would "break 100 million units with this launch, easy." Borderlands 4 came out on September 12, 2025, so the series got there a little over a year later. Insider Gaming says that puts Borderlands roughly level with Gran Turismo and Tomb Raider on the list of best-selling game franchises.
 
-## What's next for Borderlands 4
+## What's Next for Borderlands 4
 
 Gearbox says it has wrapped up the Year 1 roadmap. That year brought two Story Packs, five Bounty Packs, two new Vault Hunters and a number of new features and activities. The studio says the team is "cooking hard on more Borderlands 4 content for next year," and that Weekly Activity refreshes and Community Challenges will carry on in the meantime.
 

@@ -19,17 +19,17 @@ sources:
 ---
 **Blueprints are out of Unreal Engine 6 from day one.** Epic's EVP of development, Marcus Wassmer, confirmed it in a [Nov. 20 post on the Unreal Engine site](https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6): "UE6, including UE6 Early Access, won't include Blueprints or the Actor Gameplay Framework. Gameplay will be built in Verse and on the new Scene Graph framework." The [official Unreal Engine account](https://x.com/UnrealEngine/status/2123810138117067123) posted the same change and pointed developers to UE6 AI tools they can already try in UE 5.9.
 
-## What changed from June
+## What Changed From June
 
 This is a reversal. In June, Epic said Blueprints and Actors would live alongside the new framework in UE6 Early Access and 6.0, so studios could move a UE5 project over a piece at a time. Wassmer now says "recent advances in AI capability" mean Epic expects AI to "massively help with converting UE5 projects to UE6, if not make that process fully automatic," and that this lets Epic ship UE6 "on time (or sooner!)." As [Unreal Source](https://unrealsource.com/d/ue6-removes-blueprints-actors/) points out, Tim Sweeney had already announced the day-one removal at Unreal Fest Tokyo earlier this month. The Nov. 20 post is the written confirmation and the reasoning.
 
-## Epic's case: Fortnite
+## Epic's Case: Fortnite
 
 Epic gives two reasons, per Unreal Source's summary of the post. One is Epoch AI research saying the cost of a given task with AI is falling about 13 times year over year, a trend Epic expects to continue. The other is Fortnite itself. Epic says it used AI to turn more than 20,000 Blueprints into roughly 3 million lines of Verse in two weeks, work it expected to take years, and it now has a working prototype running fully on Verse. Epic also says it's still validating performance, memory use and architecture, so that's a prototype, not a shipped result.
 
 [PC Gamer](https://www.pcgamer.com/gaming-industry/unreal-engine-6-to-jettison-key-scripting-feature-earlier-than-planned-in-favor-of-ai-coding/) notes Blueprints aren't being deprecated in UE5, and Epic still says UE5 projects will be easy to convert.
 
-## The pushback
+## The Pushback
 
 Not everyone's buying it. Former Valve developer Chet Faliszek argued in [a video](https://youtu.be/-EPL0AxfHuc) that Blueprints gave artists and designers a middle ground between normal and expert, with deep access "in a safe way." Without them, it's learn Verse or prompt an AI. PC Gamer also talked to Eric Berger of Freshly Baked Games, who said Blueprints were a big part of how Queen's Domain got made, and that Unreal's AI push is already moving the studio to a different engine for its next project.
 

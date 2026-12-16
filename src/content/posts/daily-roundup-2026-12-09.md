@@ -20,15 +20,15 @@ sources:
 ---
 Hey all, happy Wednesday! A few more things worth a look tonight: Warframe finally heads to a whole new star system, Twin Peaks is coming back as a video game, and the Salt and Sanctuary series has a third game on the way.
 
-<h2 id="warframe-tau-live">Warframe: Tau is live</h2>
+<h2 id="warframe-tau-live">Warframe: Tau Is Live</h2>
 
 Digital Extremes' free [Warframe: Tau update](https://www.warframe.com/en/patch-notes/pc/45-0-0) (Update 45) is out today, and [Warframe says it's available on all platforms](https://x.com/PlayWarframe/status/2130702965027590435). It opens Tau, the game's first new star system, which Digital Extremes says will keep growing alongside the Origin System. The big new location is Fornax, a lawless ring city stuck under endless black rain, with new hubs like the Lastbloom Lounge, a luxury casino, and the Manifold 90-BF docks. There's also a new Warframe, the noir-inspired Brysko, who works with Albrecht Entrati alongside his rescued companion Laika. Kullervo Prime Access launched the same day. Switch and Switch 2 players got a broken build early on, but DE later [marked its PSA resolved](https://forums.warframe.com/topic/1534627-psa-nintendo-switch-tau-update-issue/).
 
-<h2 id="twin-peaks-the-game-revealed">Twin Peaks: The Game is revealed at Day of the Devs</h2>
+<h2 id="twin-peaks-the-game-revealed">Twin Peaks: The Game Is Revealed at Day of the Devs</h2>
 
 [Twin Peaks: The Game](https://store.steampowered.com/app/3886550/Twin_Peaks_The_Game/) was revealed as a world premiere at Day of the Devs: The Game Awards 2026 Edition. Publisher PM Studios [announced it](https://x.com/PMStudiosUSA/status/2130739543816991136) as developed by Observer Interactive and created alongside David Lynch's estate and Paramount. You play Special Agent Dale Cooper. The Steam page says he's trapped in the mysterious Black Lodge and can't remember the events that brought him to Twin Peaks, and the game mixes detective gameplay with survival horror: you investigate crime scenes, gather clues, interrogate suspects and build theories to work out who killed Laura Palmer. Steam also lists Radical Forge among the developers. [Store pages are live](https://x.com/PMStudiosUSA/status/2130746149443150034) on Steam, Xbox and PlayStation, and there's no release date yet.
 
-<h2 id="salt-and-sacrilege-2027">Salt and Sacrilege brings back the Salt and Sanctuary series in 2027</h2>
+<h2 id="salt-and-sacrilege-2027">Salt and Sacrilege Brings Back the Salt and Sanctuary Series in 2027</h2>
 
 Ska Studios [announced Salt and Sacrilege](https://x.com/skastudios/status/2130724709394424171), the third game in the Salt and Sanctuary series, at the same showcase, and says it's coming in 2027. [Gematsu reports](https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc) it's headed to PS5, Xbox Series, Switch 2, Switch and PC via Steam. Its [Steam page](https://store.steampowered.com/app/2784900/Salt_and_Sacrilege/) calls it a parry-heavy 2D Soulslike and "a return to the series' roots," set in one massive, interconnected world, and adds, "at long last, a map." You play a soldier from a mercenary order that was betrayed and left to rot in a dungeon far below Castle Tristin. Keepsakes from fallen foes can summon their ghosts as helpful NPCs, and there's seamless online and local co-op.
 

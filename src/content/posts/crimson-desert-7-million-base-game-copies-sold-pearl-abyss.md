@@ -19,13 +19,13 @@ sources:
 
 [Inven Global](https://www.invenglobal.com/articles/29663/crimson-desert-surpasses-7-million-base-game-copies-sold) and [Chosun Biz](https://biz.chosun.com/en/en-it/2026/12/08/3CLQQUYMYBF7VC4VOEU5SEZYYM/) report that the milestone covers sales of the base game only, not the first paid DLC, Enhanced: Charting the Unknown, which came out October 30.
 
-## How the climb went
+## How the Climb Went
 
 Crimson Desert launched on March 19 on PS5, Xbox Series X|S, Steam, Epic Games Store and Mac. The early milestones came fast. Inven Global notes it sold 2 million copies on launch day and passed 5 million in less than a month. Pearl Abyss then announced [6 million copies sold worldwide](https://pressreleases.triplepointpr.com/2026/06/11/crimson-desert-surpasses-6-million-copies-sold-worldwide/) on June 11, 83 days after release. The jump from 6 million to 7 million took about six months.
 
 That's a slower pace than the launch rush. For comparison, in Pearl Abyss's third-quarter results, [covered here when the studio confirmed a Switch 2 version for the first half of 2027](/news/crimson-desert-switch-2-first-half-2027-pearl-abyss-q3-2026/), Crimson Desert brought in 40.6 billion won, while the older Black Desert brought in 61.0 billion won.
 
-## A big awards year
+## A Big Awards Year
 
 The milestone lands in the middle of a strong awards run. Crimson Desert [won the grand prize at the 2026 Korea Game Awards](/news/crimson-desert-korea-game-awards-2026-grand-prize-eight-awards/) and took eight trophies in Busan, and it [won PC Game of the Year at the 2026 Golden Joystick Awards](/news/crimson-desert-wins-pc-game-of-the-year-golden-joystick-awards-2026/). It also [shared the Grand Award at the PlayStation Partner Awards 2026](/news/playstation-partner-awards-2026-japan-asia-winners-arc-raiders-crimson-desert-resident-evil-requiem/) with ARC Raiders and Resident Evil Requiem.
 

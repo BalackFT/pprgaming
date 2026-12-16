@@ -14,7 +14,7 @@ sources:
 ---
 If you play RuneScape, go change your password today. Jagex has [confirmed](https://secure.runescape.com/m=news/november-28-downtime) that it "detected unauthorised access to some of our systems" on November 28 and took its login servers offline while it dealt with it.
 
-## What may have been taken
+## What May Have Been Taken
 
 According to Jagex, the information that may have been accessed is:
 
@@ -24,7 +24,7 @@ According to Jagex, the information that may have been accessed is:
 
 The studio says its early investigation shows no game information, payment details or other sensitive data was exposed. It hasn't said how many accounts were affected. [Polygon](https://www.polygon.com/runescape-hack-exposes/) points out that Jagex has cited more than 300 million player accounts across the franchise in past press releases, but that is a franchise-wide number, not a count of affected players.
 
-## What Jagex did and what you need to do
+## What Jagex Did and What You Need to Do
 
 Jagex says it contained the issue, launched a full investigation and strengthened its security controls. It also **reset every authentication token**. That is the part most players will notice: if you used an authenticator app like Google Authenticator, it won't work for now. Your next login code goes to the email on your Jagex Account, and you can set your preferred multi-factor method back up through the website once you're in.
 

@@ -23,7 +23,7 @@ sources:
 
 The official video runs about three minutes. Watch it here: [Marvel's Iron Man | Official Reveal Trailer](https://www.youtube.com/watch?v=qb2ngsLuFd8).
 
-## The facts so far
+## The Facts So Far
 
 - **Release:** 2027. No exact date yet. The trailer ends on "Coming 2027," and the YouTube description says "Available 2027."
 - **Platforms:** **PC, PS5 and Xbox Series X|S**, shown on the trailer's end card. That matches what EA and Motive said yesterday.
@@ -31,7 +31,7 @@ The official video runs about three minutes. Watch it here: [Marvel's Iron Man |
 - **What you're seeing:** an on-screen note at the start says the trailer is a "Mix of gameplay and in-game cinematics," that some camera angles were adjusted for trailer use, and that it "Represents a game in development."
 - **What's next:** a **Marvel's Iron Man Direct** on **January 20, 2027**, streaming on Disney+ and YouTube. The trailer's end card calls it a "Gameplay Showcase." [@ironmangame says](https://x.com/ironmangame/status/2128519448806228006), "We'll have a lot more to show you on January 20th, 2027 in the Marvel's Iron Man Direct on Disney+ and YouTube. Mark your calendars."
 
-## What Motive and Marvel are saying
+## What Motive and Marvel Are Saying
 
 The official description opens with "Forge. Fly. Fight." and promises you'll "Unlock Tony Stark's genius, step into the armor, and harness the power of Iron Man," soaring "around the globe in the world's most advanced technology." It's built on three pillars:
 

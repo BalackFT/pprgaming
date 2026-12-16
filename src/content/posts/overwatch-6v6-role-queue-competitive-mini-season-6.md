@@ -18,7 +18,7 @@ sources:
 
 "There will be three Competitive options of the game available on Day 1 of Season 6: our standard 5v5, Open Queue 6v6, and our Role Queue 6v6 test," Keller writes. The 2-2-2 mini season starts at season launch and runs for the first four weeks. [VGC reports](https://www.videogameschronicle.com/news/overwatch-brings-back-6v6-role-queue-following-player-feedback/) that Season 6 starts on December 8.
 
-## Why now, and what's different
+## Why Now, and What's Different
 
 Keller admits Blizzard was "a little hesitant" to bring Role Queue back to 6v6 because queue times "could increase significantly." Needing two tanks per team, instead of one, is the obvious problem. He says the team ran two tests earlier this year with different queueing methods, and neither "really delivered on the promise" of what players wanted. He also says the audience turned out to be "very split."
 

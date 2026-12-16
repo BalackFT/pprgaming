@@ -14,23 +14,23 @@ sources:
 ---
 **The engineers took the questions this time.** CIG posted a new episode of [10 From the Community](https://www.youtube.com/watch?v=BA9qmg1Oz5M) today, [announced on X](https://x.com/RobertsSpaceInd/status/2113662919128826072) as a tech-focused episode on NPC behavior, social features, and performance and stability. CIG's CTO hosted, joined by two of Star Citizen's gameplay engineering directors, and they answered ten backer questions. The whole episode is worth a watch, but these are the parts I think most of us will care about.
 
-## Social tools are next
+## Social Tools Are Next
 
 The first drop is a chat revamp with **regional, location-based chat**, richer presence, a rebuilt chat widget and a new **Social app** that replaces the Comm-Link app. According to the team, the design is done, UI work has started, and in-game work is about to begin. They also expect you'll be able to chat while downed. No date was given. For anyone who's tried to find a group in Global chat, regional chat is the headline here.
 
-## A 45-page desync explainer is almost done
+## A 45-Page Desync Explainer Is Almost Done
 
 The team says a **45-page** post explaining where desync comes from is nearly finished. A targeted change to how rigid-body objects sync over the network got a positive response in a recent Tech Preview, and ships and vehicles come after that. Desync is the thing that turns a good session into a bad one, so getting a real breakdown of the causes is a big deal.
 
-## Squadron 42's AI is coming to the PU
+## Squadron 42'S AI Is Coming to the PU
 
 The upgraded NPC behaviors built for Squadron 42 are signed off and are being brought over to Star Citizen. That means more combat roles than today's pusher, defender and strafer, plus better use of cover.
 
-## Ground vehicles get a handling overhaul
+## Ground Vehicles Get a Handling Overhaul
 
 Star Citizen currently uses three different vehicle physics setups. CIG plans to unify them on the best one, then add better drivetrain, braking, engine and suspension modeling, helped along by Planet Tech v5's smoother terrain.
 
-## Fewer "feature roulette" patches
+## Fewer "Feature Roulette" Patches
 
 On testing, the team says it's doing deeper root-cause analysis on repeat offenders like freight elevators, hangars, ASOP terminals and ATC. It's also running bigger test plans **before** code is submitted, including multiplayer and server-recovery tests that used to happen afterward.
 

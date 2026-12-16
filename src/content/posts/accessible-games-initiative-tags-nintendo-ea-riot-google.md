@@ -16,11 +16,11 @@ sources:
 ---
 **Checking whether a game supports the way you play just got a lot easier on several big storefronts.** The [Accessible Games Initiative](https://accessiblegames.com/accessibility-tags/), a project run by the Entertainment Software Association (ESA), announced on November 2 that six companies are now using its standard accessibility tags: **Electronic Arts, Google (YouTube Playables), Nintendo of America, Riot Games, Ubisoft and Xbox**. EA, Nintendo, Riot and Google are the new names, joining Ubisoft and Xbox, which were already on board, according to the [ESA's announcement](https://www.theesa.com/six-companies-adopt-the-accessible-games-initiative-tags-helping-players-find-accessibility-features-in-popular-video-games/).
 
-## What the tags are
+## What the Tags Are
 
 There are 24 tags right now, covering features like large and clear subtitles, narrated menus, button remapping and difficulty levels. The important part is that every tag comes with a shared definition and criteria, so "button remapping" is supposed to mean the same thing whether you see it on Nintendo.com or the EA app. The ESA says the tags were built with feedback from players with disabilities, accessibility advocacy groups and game developers. They're U.S.-English only for now, adoption is voluntary, and they can sit alongside other tagging systems.
 
-## Where to find them
+## Where to Find Them
 
 The [press release](https://www.prnewswire.com/news-releases/six-companies-adopt-the-accessible-games-initiative-tags-helping-players-find-accessibility-features-in-popular-video-games-302926093.html) lists where each company is showing them:
 

@@ -22,21 +22,21 @@ sources:
 
 **[FILL: Hook. The headline number and what it means, in a sentence. Example shape: "Grand Theft Auto VI has a [X] Metascore on [N] reviews, and the reviews mostly agree on [Y]."]**
 
-## The scores
+## The Scores
 
 - **Metacritic (PS5):** [FILL: Metascore] from [FILL: N] critic reviews. [FILL: Xbox Series X|S Metascore if it's up.]
 - **OpenCritic:** [FILL: Top Critic Average], with [FILL: %] of critics recommending it.
 - **Highest and lowest we've seen:** [FILL: outlet and score, outlet and score. Link both.]
 
-## What reviewers keep saying
+## What Reviewers Keep Saying
 
 [FILL: two or three short paragraphs. Sort by what several reviews say, not one hot take. Paraphrase, link each review, quote only a few words. Cover the things people are actually waiting on: how it runs at the 30fps target on PS5, PS5 Pro and Series X|S, the story's pacing without spoiling anything, and the size of Leonida. Skip anything you can't link.]
 
-## How it stacks up
+## How It Stacks Up
 
 [FILL: one comparison to GTA V and Red Dead Redemption 2's Metascores. Pull the numbers from Metacritic that day, don't use memory.]
 
-## Still unlocking Thursday
+## Still Unlocking Thursday
 
 GTA VI unlocks at 12:00 AM ET on Thursday, November 19, on PS5 and Xbox Series X|S. Our [launch guide](/news/gta-6-launch-guide-midnight-et-unlock-212gb-editions-prices/) has the unlock times for every region.
 

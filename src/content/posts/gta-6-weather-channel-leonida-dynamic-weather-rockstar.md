@@ -16,11 +16,11 @@ sources:
 ---
 Rockstar's last-minute GTA VI marketing took a turn nobody had on their bingo card. [The Weather Channel](https://x.com/weatherchannel/status/2122429589326798848) posted an "exclusive look at the forecast for Leonida" on Monday afternoon, with six new screenshots Rockstar handed over and a statement on how the game's weather works.
 
-## What Rockstar said
+## What Rockstar Said
 
 The quote comes from Owen Shepherd, Rockstar's VP of Art: Light and Rendering. Leonida is modeled on modern-day Florida, which he called "a landscape with one of the most unpredictable weather systems in the US." To match that, Rockstar says it "had to completely reimagine our in-game weather systems to feel more localized, persistent, and above all dynamic," with skies that range from clear blue to "towering vertiginous cumulonimbus clouds," per the full statement quoted by [TweakTown](https://www.tweaktown.com/news/114724/gta-6s-dynamic-persistent-weather-exposed-in-new-first-look-from-the-weather-channel/index.html).
 
-## The forecasts
+## The Forecasts
 
 Instead of just dropping the images, The Weather Channel wrote each one up like a real forecast, as [GameSpot](https://www.gamespot.com/articles/gta-6-has-teamed-up-with-the-weather-channel-to-show-how-dynamic-leonida-can-be/) rounded up:
 

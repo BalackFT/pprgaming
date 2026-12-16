@@ -16,17 +16,17 @@ sources:
 ---
 **Xbox owners are sitting this one out.** Playtonic Games has confirmed that *Yooka-Laylee and the Impossible Lair: Definitive Edition* won't come to Xbox Series X|S, at least not anytime soon. The upgraded version launches **December 15** on PS5, Switch 2 and PC, and [according to The Verge](https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox) it comes as a free upgrade.
 
-## What Playtonic said
+## What Playtonic Said
 
 After Xbox players noticed their platform was missing from the announcement, the studio posted a statement on X on Friday. Playtonic said it had to "prioritise our efforts given the technical challenges and costs" of building the updated version, and that it is "unable to commit to any additional platforms for the foreseeable future." It added that "the cost of bringing it to more platforms just isn't viable for us at this time," pointed out that it's a small team, and apologized to anyone affected. You can read the [full statement at Pure Xbox](https://www.purexbox.com/news/2026/11/yooka-laylee-developer-issues-statement-on-why-definitive-edition-is-skipping-xbox).
 
 That stings a little more because, as [TrueAchievements notes](https://www.trueachievements.com/news/playtonic-yooka-laylee-and-the-impossible-lair-xbox), every Yooka-Laylee game so far has launched on Xbox.
 
-## What the Definitive Edition adds
+## What the Definitive Edition Adds
 
 The new version targets up to 120fps and brings reworked lighting and textures, and the Trowzer's Top Tonic Pack DLC is included.
 
-## Xbox players may not be missing much
+## Xbox Players May Not Be Missing Much
 
 There's a twist here. Digital Foundry's John Linneman pointed out that the Xbox One X version of the game already runs at native 4K, and that it's now locked at 4K on Series X, while the PS4 version was 1080p and Switch ran lower. In his words, "The upgrade seems minor thus it's already excellent on Xbox." Meanwhile, The Game Business editor Christopher Dring suggested that developers are finding it "harder to financially justify" Xbox releases, per [The Verge](https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox).
 

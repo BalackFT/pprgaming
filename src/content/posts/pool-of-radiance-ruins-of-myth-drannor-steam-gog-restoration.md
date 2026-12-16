@@ -16,11 +16,11 @@ sources:
 ---
 **A Forgotten Realms dungeon crawl that was stuck offline for years is finally on storefronts again.** Boutique publisher [SNEG](https://www.gamespress.com/en-US/Restoration-of-classic-Dungeons-Dragons-game-Pool-of-Radiance-SN-78970), working with **Wizards of the Coast** (Hasbro), has put the 2001 Stormfront Studios / Ubisoft title *Pool of Radiance: Ruins of Myth Drannor* on [Steam](https://store.steampowered.com/app/4834760/Pool_of_Radiance_Ruins_of_Myth_Drannor/) and GOG as a digital restoration. Launch price is **$19.99 USD / £16.75 / €19.99**, and [Steam News](https://store.steampowered.com/news/app/4834760/view/670631196372240579) marks the November 6, 2026 release.
 
-## Back into Myth Drannor
+## Back Into Myth Drannor
 
 The pitch is still the same party-based, turn-based cRPG that gold-box fans remember by name even if they never finished this sequel. A new Pool of Radiance has been found beneath New Phlan, and evil is spilling across the realm. Answering Elminster's call, you build a party and push into the haunted ruins of Myth Drannor to stop a sorceress and a dracolich from turning that power against Faerûn. You create up to **four** heroes, recruit **two** more for a party of six, cast from a list of **90+** spells, and level characters as high as **16**, with the option of classic turn-based fights or a timed-turn mode when you want more pressure.
 
-## What the restoration actually changes
+## What the Restoration Actually Changes
 
 SNEG's [Games Press release](https://www.gamespress.com/en-US/Restoration-of-classic-Dungeons-Dragons-game-Pool-of-Radiance-SN-78970) frames this as a comfort pass for modern hardware, not a remake. The build is tuned to run on current systems with original bugs cleaned up, **widescreen support up to 4K**, sharper visuals, a clearer UI with a new action bar and extra tooltips, **full controller support**, reworked camera controls, and adjustable combat animation speeds. If you want the old look and feel, an optional **Legacy** mode keeps the original gameplay and visuals, and granular settings let you decide how much modernization you keep on. The stated goal is discovery — make a large, tactical Forgotten Realms adventure easy to find and finish today without erasing the Stormfront DNA.
 

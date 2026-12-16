@@ -16,13 +16,13 @@ sources:
 ---
 **Chapter 7 is over, and Fortnite Infinite is here.** Following Saturday's [Out of Time](https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5) finale event, Epic Games has switched Battle Royale over to what it calls "the next era." Back on Monday we [covered the reveal](/news/fortnite-infinite-season-1-revealed-no-chapter-8-out-of-time-december-5/) and the big open question was how Infinite would actually play. Epic's [launch post](https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning) answers it, and the answer is a bigger change than a new map.
 
-## Winning doesn't end your match anymore
+## Winning Doesn't End Your Match Anymore
 
 Here's the core idea. Win a Battle Royale match and you become an **Infinite**: you drop straight into the middle of a live match that's already in progress, carrying the loadout you won with. Your arrival sends a shockwave across the map, and that shockwave unlocks **Infinite Rarity** weapons, the strongest gear in the game, for anyone to find. Win again and you move on to the next one. Epic calls a streak like that a Run.
 
 Everybody else has a reason to hunt you. Eliminating Infinites ends their Run and advances a new mastery track, with a reward every 10 eliminations, including the Rebloomed Night Rose Outfit and Infinite Anchor gizmos that protect your own Run even if you lose. Epic also says you can leave to the lobby mid-Run and pick it back up later. Its exact words were "Please remember to touch grass."
 
-## Barrier Bay, first person, and the rest
+## Barrier Bay, First Person, and the Rest
 
 - **Barrier Bay** is the new map: farmland, seaside towns and Slurp-soaked ground around a big lake, with that giant wall on the edge. The Storm can now split the map into separate safe zones at random, each with its own winner.
 - **Battle Royale First-Person** is a limited-time Zero Build mode, the first time BR has been fully first person, with aiming down sights, sliding and mantling.

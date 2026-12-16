@@ -19,13 +19,13 @@ sources:
 
 CFO Piotr Nielubowicz brought it up on the earnings call, per the [Investing.com transcript](https://www.investing.com/news/transcripts/earnings-call-transcript-cd-projekt-red-posts-solid-q3-2026-profit-stock-rises-93CH-5048788), saying the cooperation "will support our business and financial outlook in this and future years." CDPR didn't share the terms, which games are headed to PlayStation Plus, or what the marketing work will actually look like.
 
-## Still 2028, still multiplatform
+## Still 2028, Still Multiplatform
 
 Nothing here changes the release plan. CDPR's results again list **The Witcher 4 for 2028**, after The Witcher 3: Songs of the Past in 2027. As [Wccftech](https://wccftech.com/cd-projekt-red-sony-deal-the-witcher-4-marketing-playstation-plus/) notes, the game is still planned for PC, PS5 and Xbox Series X|S. This is a marketing deal, not an exclusivity deal.
 
 [VGC](https://www.videogameschronicle.com/news/cdpr-has-entered-a-marketing-agreement-with-sony-for-the-witcher-4/) points out the obvious comparison: Sony also has the marketing deal for GTA 6, which is why that launch has been all over the PS Store and PlayStation's own channels. It's also worth remembering CDPR has worked with Xbox before on Cyberpunk 2077 marketing.
 
-## The quarter itself
+## The Quarter Itself
 
 The numbers were solid. CDPR reported **208 million PLN in revenue** and **109 million PLN in net profit** for Q3, and 643 million PLN in revenue for the first nine months. Cyberpunk 2077 and Phantom Liberty are still the main earners, and The Witcher 3's Remastered edition launched September 29. The board also adopted a conditional advance dividend of 1.20 PLN per share.
 

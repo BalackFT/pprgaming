@@ -17,11 +17,11 @@ sources:
 ---
 **Autumn Ring is back, and Gran Turismo 7 is making room for the kids.** Polyphony Digital premiered the trailer for **Spec IV – Part 2** at the Gran Turismo World Series 2026 World Finals in Tokyo on Saturday, and the [official Gran Turismo site](https://www.gran-turismo.com/us/news/00_4671388.html) confirms the free update releases **Thursday, December 10** on PS5 and PS4. Polyphony says Part 2 brings "the new Autumn Ring circuit, seven new cars, and Family Mode," plus several other features, and it wraps up the Spec IV update that started with Part 1 in October.
 
-## Autumn Ring, five ways
+## Autumn Ring, Five Ways
 
 Autumn Ring is a fictional circuit that goes all the way back to the first Gran Turismo. [GTPlanet got an early look](https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-sneak-preview-of-almost-all-the-new-content-20261204/) on the demo rigs in Tokyo and counted **five layouts**: the classic circuit and the classic Mini, plus new **East** and **West** courses that each add a long new section, and a **Grand Prix** layout that combines both for about 8.7 km (5.42 miles). GTPlanet noted it didn't see reverse versions, wet weather or night conditions on those rigs, so that's worth watching for on the 10th.
 
-## Seven new cars
+## Seven New Cars
 
 That's one more than Polyphony promised when Spec IV was announced in September. [Push Square](https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents) lists them from the trailer:
 

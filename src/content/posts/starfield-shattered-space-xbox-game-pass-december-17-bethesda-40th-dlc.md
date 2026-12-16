@@ -14,7 +14,7 @@ sources:
 ---
 **Shattered Space is about to cost Game Pass players nothing extra.** In its [December Game Pass rundown on Xbox Wire](https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/), Xbox listed **Starfield: Shattered Space** as one of six Bethesda DLCs coming to Game Pass on **December 17**, under a "40 Years of Bethesda" banner.
 
-## Who gets it
+## Who Gets It
 
 Shattered Space is coming on console and PC for **Game Pass Ultimate, Game Pass Premium and PC Game Pass**. Game Pass Essential isn't on the list for this one. Xbox didn't give a time of day for the drop or say how long the DLC stays in the service, so don't count on it being permanent.
 
@@ -26,7 +26,7 @@ The other five Bethesda add-ons arriving the same day:
 - **The Evil Within:** Season Pass (console only)
 - **RAGE:** The Scorchers and Wasteland Sewer Missions (console only)
 
-## What Shattered Space is
+## What Shattered Space Is
 
 Shattered Space launched on [Steam](https://store.steampowered.com/app/2721670/Starfield__Shattered_Space/) on September 30, 2024, where it sells for $19.99. Bethesda calls it a story expansion set around the city of Dazra on House Va'ruun's hidden homeworld, with a new planet to explore and new weapons, spacesuits and gear. We'll leave the story there. The newer Terran Armada DLC isn't part of this Game Pass list.
 

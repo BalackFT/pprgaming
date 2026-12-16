@@ -15,7 +15,7 @@ sources:
 ---
 **Armed Fantasia has lost its publisher, but its developer isn't giving up.** Wild Bunch Productions posted an [update](https://wildbunchproductions.co.jp/eng/2026/12/11/an-update-on-armed-fantasia/) on its site and to Kickstarter backers on December 11, confirming that **505 Games** decided to cancel its plans to publish the game. In the same post, the studio said it's actively looking at every way to keep development going, including **new publishers and new development partners**.
 
-## How it got here
+## How It Got Here
 
 The bad news actually broke in September. In a financial notice from 505 Games' parent company **Digital Bros**, reported by [Nintendo Everything](https://nintendoeverything.com/wild-arms-spiritual-successor-armed-fantasia-which-was-planned-for-nintendo-platforms-has-been-cancelled/), Armed Fantasia was one of three projects the group discontinued "after multiple attempts to revise their gameplay," alongside Directorate: Novitiate and a Battle Island sequel. The company booked about €17.6 million in write-offs on those projects.
 

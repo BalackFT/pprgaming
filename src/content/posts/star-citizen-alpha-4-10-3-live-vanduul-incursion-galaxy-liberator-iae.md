@@ -21,7 +21,7 @@ sources:
 
 When we covered [RC1 on the PTU](/star-citizen/current-patch/#notes-13160301) on Tuesday, CIG was aiming for Live before IAE but hadn't promised a date. They hit it.
 
-## What's new on Live
+## What's New on Live
 
 - **InterSec Defense Solutions contracts.** Shark-CIG's [feedback post](https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-intersec-defence-solution-mis/9226298) says this new contract line takes the fight to the Vanduul and the Shattered Blade clan in deep space, not at existing locations. Expect Blades, Glaives, Scythes and Stingers. Most of it unlocks only after you finish the Vanduul Tech Smugglers work for Welcome to Nyx.
 - **The LBCO Skarnov rifle.** Like the other LBCO guns, it leaves an electrified pulse that detonates and chains to nearby targets. CIG says the recoil is consistent but has a high vertical kick, and it's an energy weapon, so heat matters. Hot environments make it overheat faster, and cold ones slow the heat build-up ([dev post](https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-lbco-skarnov-rifle/9226301)).

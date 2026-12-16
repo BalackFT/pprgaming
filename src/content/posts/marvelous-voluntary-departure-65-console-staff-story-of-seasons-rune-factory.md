@@ -18,7 +18,7 @@ sources:
 
 The consumer side is the console and PC games division, separate from Marvelous's mobile work. That's the team that makes the Story of Seasons and Rune Factory games most of us know.
 
-## How it works
+## How It Works
 
 The program is open to regular and contract employees working in the console business as of November 27 who meet criteria Marvelous set. The key dates and numbers:
 
@@ -29,7 +29,7 @@ The program is open to regular and contract employees working in the console bus
 
 The 65 figure is a target, not a confirmed count of people leaving. Marvelous says it will disclose the final number if it affects results.
 
-## Why Marvelous says it's doing this
+## Why Marvelous Says It's Doing This
 
 The company points to the same pressure we keep hearing about: console games are getting bigger and taking longer to make. Its answer is a "more flexible" setup that mixes in-house development with outside partners, and a smaller internal team to match. It expects lower fixed costs, including personnel, starting next fiscal year.
 

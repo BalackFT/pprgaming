@@ -20,17 +20,17 @@ sources:
 
 [IGN](https://in.ign.com/mortal-kombat-12/278687/ed-boon-shuts-down-mortal-kombat-reboot-rumors) reports the reboot talk kicked up late in the week and got a lot of players worried that the long wait for a new game would end with the story starting over again. Mortal Kombat has reset its story more than once. 2011's Mortal Kombat went back to the original trilogy, and 2023's **Mortal Kombat 1** started a brand-new timeline. Boon's post says the next one won't do that a third time.
 
-## The 9.5 million number
+## The 9.5 Million Number
 
 Boon didn't stop there. When a fan quoted his post and wrote that "MK1 sold 8 million copies & never got online lobbies," Boon [replied](https://x.com/noobde/status/2129415728902144459) with a correction: "Its actually about 9.5 million games now... and the online lobbies are a story for another time."
 
 That's a big jump from the 8 million mark IGN says Mortal Kombat 1 had passed in an April update, for a game that launched in September 2023. The lobby line is going to get picked apart, but Boon didn't explain it, so we won't read more into it than what he said.
 
-## What we still don't know
+## What We Still Don't Know
 
 NetherRealm hasn't announced its next game. There's no title, no platforms and no date. [GamesRadar+](https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/) notes Boon didn't say anything about the separate Injustice 3 rumors. All we have on record is that the next Mortal Kombat isn't a reboot.
 
-## The PPR take
+## The PPR Take
 
 Good. Two story resets in a little over a decade is plenty, and a lot of fans felt like Mortal Kombat 1's new timeline barely got started before people were talking about tossing it. A continuation means the characters and the world NetherRealm built in 2023 get room to actually go somewhere, and that's what a story mode needs to matter.
 

@@ -14,11 +14,11 @@ sources:
 ---
 **The Division 2 finally has crossplay.** Ubisoft's [Spearfall season post](https://news.ubisoft.com/en-us/article/7A3TP0iVVCjafKPmuTTLoS/the-division-2-spearfall-white-tusk-invades-washington-dc-crossplay-available-now-and-more) went up Thursday, and the new season is out now with a long-requested feature riding along: you can party up with anyone, no matter what platform they're on.
 
-## Crossplay, and how to turn it on
+## Crossplay, and How to Turn It On
 
 Crossplay is a toggle in the options menu from the character screen. Clans are crossplay-enabled by default, but clan leaders can still filter who joins by platform. If you leave crossplay off, leaderboards and clan spaces only show players on your own platform. Ubisoft is also pushing its New Friend Referral program alongside it, and anyone who already finished that program gets their progress refreshed on January 12.
 
-## What else Spearfall changes
+## What Else Spearfall Changes
 
 The story setup has Black Tusk leader Natalya Sokolova pulling back to New Mexico and sending her elite **White Tusk** units into D.C. For the first time, four main missions can be played on **Legendary** difficulty against them: the Air and Space Museum, Space Administration HQ, Grand Washington Hotel and Viewpoint Museum. White Tusk can also ambush you anywhere in the open world on Legendary.
 

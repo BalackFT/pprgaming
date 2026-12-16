@@ -17,7 +17,7 @@ sources:
 ---
 **Dispatch is getting a Season 2.** Aaron Paul walked on stage at the Dispatch: Night Shift anniversary concert in Los Angeles on Thursday night, December 3, and told the crowd AdHoc Studio is making it. The studio's [official announcement](https://adhocstudio.com/news/dispatch-season-2-confirmed/) went up the same night: the story continues, the choices you made in Season 1 will affect Season 2, Paul is back as Robert Robertson III, and AdHoc will develop and publish it itself again. There is no release date, window or platform list yet.
 
-## What AdHoc confirmed, and what it didn't
+## What AdHoc Confirmed, and What It Didn't
 
 The announcement is short on purpose. AdHoc says Season 2 is in "early stages," and its FAQ is mostly polite no-answers. Asked when it launches, the studio says it has no date or window to share. Asked whether it will be episodic like Season 1, it says it's "too early" to talk about the release schedule. Platforms are also still unannounced.
 

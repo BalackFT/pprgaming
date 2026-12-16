@@ -12,11 +12,11 @@ sources:
 ---
 Hey everybody, hope your Saturday's treating you right! A couple of fresh announcements from today before you settle in.
 
-<h2 id="breathless-announced">Breathless puts you at the bottom of the ocean in a capsized ship</h2>
+<h2 id="breathless-announced">Breathless Puts You at the Bottom of the Ocean in a Capsized Ship</h2>
 
 SHHHH Studio has revealed **Breathless**, a first-person underwater horror game, with an [announcement trailer](https://www.gameaction.net/breathless-official-announcement-trailer/) today. The setup is simple and nasty: a devastating storm leaves you trapped at the bottom of the ocean in a pocket of air inside a capsized ship. From there you work your way through the wreck, unlocking doors, while keeping an eye out for the predators in the water around you. It's coming to PS5, Xbox Series X|S and PC via Steam. No release date yet beyond "coming soon."
 
-<h2 id="doom-breaker-announced">Doom Breaker turns the WEBTOON series into a four-player co-op roguelike</h2>
+<h2 id="doom-breaker-announced">Doom Breaker Turns the WEBTOON Series Into a Four-Player Co-Op Roguelike</h2>
 
 **Doom Breaker**, based on the WEBTOON series by Blue-Deep, got its [announcement trailer](https://in.ign.com/video/278648/doom-breaker-official-announcement-trailer) today. It's an isometric action roguelike where you play as Zephyr, a warrior sent back in time to rewrite humanity's fate after the world falls to the Demon God Tartarus. Expect ever-changing dungeons, unlockable abilities, and co-op for up to four players. It's listed for PC and consoles, with no date or specific platforms named yet.
 

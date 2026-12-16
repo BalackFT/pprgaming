@@ -15,11 +15,11 @@ sources:
 ---
 **One of the best licensed fighting games of the GameCube era is back.** Atari, Pipeworks Studios and Toho International launched *Godzilla: Destroy All Monsters Melee Remastered* today, November 3, on PlayStation 5, Xbox Series X|S, Steam, Nintendo Switch and Nintendo Switch 2, according to Atari's [launch press release](https://www.gamespress.com/en-GB/Godzilla-Destroy-All-Monsters-Melee-Remastered-Unleashes-Today). It costs $29.99 everywhere. Atari also sells a physical edition on [its own store](https://atari.com/products/godzilla-destroy-all-monsters-melee-remastered): $29.99 on PS5 and $39.99 on Switch 2, which is a full cartridge. The Switch digital version reaches Japan and some other Asian markets on November 5.
 
-## The same studio, rebuilt from scratch
+## The Same Studio, Rebuilt From Scratch
 
 This isn't a quick port. Pipeworks made the original 2002 game, and Atari published it, so the same two companies are back together for this one. The press release describes it as a high-fidelity Unreal Engine 5 remake rather than a straight upscale. Pipeworks CEO Lindsay Gupton says the team rebuilt it "from the ground up with today's technology" to get the scale and destruction it always wanted.
 
-## What you get
+## What You Get
 
 The roster has 12 kaiju, including the Showa-era Mechagodzilla, and Atari says each one has its own moveset, special moves and Rage Mode attacks. There are 8 locations, each with day and night versions. They cover real cities like Tokyo and San Francisco, plus Monster Island and the alien Mothership. The arenas are fully destructible, and you can still pick up buildings and throw them at the other monster, which was always the best part.
 

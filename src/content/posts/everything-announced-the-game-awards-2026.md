@@ -112,7 +112,7 @@ sources:
 
 The biggest of the night: **Injustice 3** is dated for April 27, 2027, the **Star Wars: Knights of the Old Republic Remake** closed the show as the final announcement, FromSoftware revealed a new **Armored Core**, and **Judas** got a 2027 launch window.
 
-## New games revealed
+## New Games Revealed
 
 - **Injustice 3:** NetherRealm Studios' DC fighting game premiered with a reveal trailer. April 27, 2027 on PS5, Xbox Series X|S, Switch 2 and PC. [Details below](#injustice-3).
 - **Armored Core Prisoner's Vigil:** a new Armored Core from FromSoftware and Bandai Namco, coming in 2027 to PS5, Xbox Series X|S and Steam, with FromSoftware's first crossplay multiplayer. [Details below](#armored-core).
@@ -136,7 +136,7 @@ The biggest of the night: **Injustice 3** is dated for April 27, 2027, the **Sta
 - **NAUTUS:** an underwater adventure from ARC Games and Magic Design Studios, coming to Steam Early Access on March 11, 2027, per the [official post](https://x.com/thegameawards/status/2131190259866366060).
 - **Ace Attorney: Next Chapter:** Capcom revealed a completely new Ace Attorney game from series creator Shu Takumi, credited as director and writer on the trailer. The official end card says "Wishlist Now" and lists Nintendo Switch 2, PS5, Xbox Series X|S and Steam. No release date was announced. The [official Ace Attorney account](https://x.com/aceattorneygame/status/2131239672130998279) names the English cast: Kaiji Tang as the Mysterious Barman, Cory Yee as the Judge and Stephen Fu as Phoenix Wright. [The Game Awards account](https://x.com/thegameawards/status/2131242632974127399) said the announcement "fulfills a decade-long wait from fans."
 
-## New trailers and dates for games we already knew
+## New Trailers and Dates for Games We Already Knew
 
 - **Star Wars: Knights of the Old Republic Remake:** the show's final announcement, with an announcement trailer from Saber Interactive and Lucasfilm Games. PS5, Xbox Series X|S, PC and Switch 2, no release date yet. [Details below](#kotor-remake).
 - **Judas:** a "Friend or Foe" trailer from Ghost Story Games and a 2027 launch window. [Details below](#judas).
@@ -164,7 +164,7 @@ The biggest of the night: **Injustice 3** is dated for April 27, 2027, the **Sta
 - **FOR THE STARS:** a new trailer debuted during the show, and an [extended version](https://x.com/thegameawards/status/2131237541416517698) went up on the game's site. No release date in the official posts.
 - **Silver Palace:** a Game Awards trailer, and an [official launch time](https://x.com/silverpalaceEN/status/2131215260598075821) of December 14 at 11:00 UTC+8, which is Sunday, December 13 at 10:00 PM ET.
 
-## DLC, expansions, collabs and live-service updates
+## DLC, Expansions, Collabs and Live-Service Updates
 
 - **Resident Evil Requiem: Echoes of Spencer:** a new story DLC coming March 19, 2027, and a Resident Evil Requiem Anniversary Edition the same day. [Details below](#resident-evil-requiem-echoes).
 - **HITMAN: The Standoff:** a new free Elusive Target with Giancarlo Esposito, coming February 2027. [Details below](#hitman-the-standoff).
@@ -179,7 +179,7 @@ The biggest of the night: **Injustice 3** is dated for April 27, 2027, the **Sta
 - **Arknights: Endfield:** a [Version 2.0 promo trailer](https://x.com/AKEndfield/status/2131216680827433203), no date.
 - **Monster Hunter Wilds: Ascendance open beta:** Capcom's [official post](https://x.com/monsterhunter/status/2131187647829729693) said it was going live at 9 PM PT on December 10, which is midnight ET, on PS5, Xbox Series X|S and PC, running through December 14 PT.
 
-## Not games: TV, film, music and concerts
+## Not Games: TV, Film, Music and Concerts
 
 - **Cyberpunk: Night City Stories:** a new Netflix series set in the Cyberpunk 2077 universe, told through eight standalone episodes, coming in 2027. Keanu Reeves joined the show for the announcement.
 - **Secret Level season 2:** Prime Video's animated anthology returns in summer 2027 with 10 new stories set in video game worlds.
@@ -189,7 +189,7 @@ The biggest of the night: **Injustice 3** is dated for April 27, 2027, the **Sta
 - **Persona's 30th anniversary:** a performance by Lorne Balfe and The Game Awards Orchestra, with the [first-ever listen to the music of Persona 6](https://x.com/thegameawards/status/2131231721160945911). That's music only, with no Persona 6 trailer or date announced.
 - **The opener:** the show started with [The Weeknd and Michael McDonald performing music from GTA VI](/news/gta-6-the-weeknd-michael-mcdonald-open-the-game-awards-2026-music-of-gtavi/).
 
-<h2 id="new-games-detail">New games revealed: the details</h2>
+<h2 id="new-games-detail">New Games Revealed: The Details</h2>
 
 <h3 id="injustice-3">Injustice 3</h3>
 
@@ -199,7 +199,7 @@ NetherRealm Studios premiered Injustice 3 with an official reveal trailer, and W
 
 FromSoftware and Bandai Namco revealed Armored Core Prisoner's Vigil, a new Armored Core action game coming in 2027 to PlayStation 5, Xbox Series X|S and Steam, with wishlists open. You play a member of a government's prison unit, forced to fight on the frontlines against the resistance in a nation locked in civil war over an artificial sun. Steam calls it the largest entry in the franchise, with an all-new branching story, hundreds of parts for building your AC and a new online Remote Wingmate System for co-op missions, with crossplay. The new Armored Core looks fun to me.
 
-<h3 id="bioshock">BioShock Memento Mori and the BioShock remake</h3>
+<h3 id="bioshock">BioShock Memento Mori and the BioShock Remake</h3>
 
 The first new game announced in the main show was BioShock Memento Mori, the next BioShock game, set in a brand-new, impossible city and in development at Lightkeeper under studio head Rod Fergusson. No platforms or release date were given. A few minutes later, 2K announced BioShock, a ground-up remake of the original (not a remaster) coming early 2028 to Steam, PlayStation 5 and Xbox Series X|S. It's 20 years since the first BioShock, and the series hasn't had a new mainline game since BioShock Infinite in 2013.
 
@@ -235,7 +235,7 @@ Post Malone took the stage to reveal Sundown, a free-to-play, competitive tactic
 
 VOID Publishing revealed Warrants: A Ready or Not Story, a new standalone single-player FPS thriller set in the world of Ready or Not and developed by Free Range Games. You play a plainclothes warrant officer working alone, with no squad, no backup and no uniform, bringing suspects in alive. It's coming in 2027 to PlayStation 5, Xbox Series X|S, Steam and the Epic Games Store, with wishlists open.
 
-<h3 id="unbound">UNBOUND's three games</h3>
+<h3 id="unbound">UNBOUND's Three Games</h3>
 
 UNBOUND, the Tokyo studio led by Resident Evil creator Shinji Mikami and published by SHIFT UP, showed three games in one segment. Project Sanguis is a working title billed as coming from the mind of Shinji Mikami. Codename: Rain is a first look directed by Alessandro Silvestri, marked as currently in development, with no platforms or release window. LUFONA: Lior's Nocturne is UNBOUND's debut title, a 3D action-puzzle adventure coming in 2027 to Steam, PlayStation 5, Xbox Series X|S and Nintendo Switch 2.
 
@@ -251,7 +251,7 @@ Spiderling Studios, the developer of Besiege, revealed Besiege Together, a co-op
 
 Alpha Channel and Kepler Interactive showed a new TankRat trailer during the Opening Act. It's a tank-building vehicular combat game where you tear parts off the machines you destroy and graft them onto your own rig. It launches January 15, 2027 on Steam, PlayStation 5 and the Epic Games Store, and a Steam demo is out now. The indie stretch of the pre-show was lots of 2D and side-scrolling games, and TankRat was the one I liked.
 
-<h2 id="known-games-detail">Trailers and dates for games we already knew: the details</h2>
+<h2 id="known-games-detail">Trailers and Dates for Games We Already Knew: The Details</h2>
 
 <h3 id="kotor-remake">Star Wars: Knights of the Old Republic Remake</h3>
 
@@ -297,7 +297,7 @@ Mundfish showed a 2.5-minute Gameplay Reveal Trailer for Atomic Heart: The CUBE,
 
 The Astronauts brought Witchfire, the dark fantasy RPG shooter first revealed at The Game Awards 2017, back to the show with a release date trailer. Witchfire 1.0 launches February 16, 2027 on Steam and the Epic Games Store, after slipping past the earlier Q4 2026 window. Nine years after that first reveal, it finally has a date.
 
-<h2 id="dlc-detail">DLC and updates: the details</h2>
+<h2 id="dlc-detail">DLC and Updates: The Details</h2>
 
 <h3 id="resident-evil-requiem-echoes">Resident Evil Requiem: Echoes of Spencer and Resident Evil Fragments</h3>
 
@@ -307,7 +307,7 @@ Capcom revealed Resident Evil Requiem: Echoes of Spencer, a new story DLC dated 
 
 IO Interactive revealed The Standoff, a new Elusive Target for HITMAN World of Assassination starring Giancarlo Esposito as the next Celebrity Elusive Target. The official key art says it will be free to play and arrives in February 2027. It follows a run of celebrity targets this year, including Milla Jovovich, Wiz Khalifa, Snoop Dogg, Jacksepticeye and Lenny Kravitz. The character, the location and the exact date haven't been announced.
 
-## The PPR take
+## The PPR Take
 
 I know it seems like a lot of stuff, and I was actually skipping a lot while I watched. That's the reason for this list: if you missed something, it's here.
 

@@ -19,15 +19,15 @@ sources:
 
 The same post also carried a line a lot of fans didn't want to read: there's **no other Assassin's Creed remake in active development** right now.
 
-## What's in Valhalla's New Game+ update
+## What's in Valhalla's New Game+ Update
 
 New Game+ lets you start Eivor's saga over while carrying much of your progression with you, with dedicated scaling so England still pushes back. According to the [full text of the update](https://www.impulsegamer.com/assassins-creed-franchise-update/), the patch also adds an optional progression mode where your gear, runes and masteries all feed into Eivor's overall Power, plus new runes, achievements and a stash system. There's a new resource called Mithril for upgrading Divine Gear and strengthening runes, Divine Gear quality for every item, and a Master Assassin outfit inspired by Naoe's look in Assassin's Creed Shadows. Ubisoft says full patch notes are coming, along with news on current-generation console updates "in the coming days."
 
-## No more remakes, for now
+## No More Remakes, for Now
 
 Black Flag Resynced was the series' first full remake, and Guesdon said it "taught us a tremendous amount," per [VGC](https://www.videogameschronicle.com/news/ubisoft-says-no-more-assassins-creed-remakes-are-planned-as-it-gives-updates-on-invictus-and-hexe/). But he was blunt about what's next: "we currently have no other Assassin's Creed remake actively in development." The teams are focused on new games, "including projects you haven't heard about yet." He added that it isn't "a closed door," and that Ubisoft will keep looking at ways to bring older games back. [Gadgets 360](https://www.gadgets360.com/games/news/assassins-creed-fall-update-ubisoft-valhalla-black-flag-resynced-codename-hexe-12260168) notes Resynced's final major content update, with New Game+ and a Nightmare difficulty, is out now.
 
-## Invictus and Hexe check-ins
+## Invictus and Hexe Check-Ins
 
 **Codename Invictus**, the PvP multiplayer project, went through a private Insiders Session a few months ago. Ubisoft says players liked the parkour, vertical maps and playing as different AC characters, but wanted "more of the pillars that define Assassin's Creed," so the team has been reworking it. There's no release window. **Codename Hexe**, the darker single-player game that Game Informer notes is set during the 17th-century Holy Roman Empire witch hunts, is making "steady progress," but Ubisoft says there's "still work ahead" and the next major update comes in **2027**. Ubisoft's [German newsroom](https://newsroom.ubisoft-press.com/assassins-creed-herbst-update-2026-veroffentlicht) adds that the post also covered the Netflix live-action series and showed the logo for the series' 20th anniversary next year.
 

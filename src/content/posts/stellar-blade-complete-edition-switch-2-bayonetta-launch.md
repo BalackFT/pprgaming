@@ -22,11 +22,11 @@ sources:
 
 According to SHIFT UP's launch release, the Complete Edition bundles the base game with the previously released **NieR:Automata** and **GODDESS OF VICTORY: NIKKE** DLC, plus the new **Bayonetta** collaboration. The NieR pack brings Emil's Shop into the world, with 2B and A2 outfits for EVE, a 9S outfit for Lily, Emil headwear for Adam, and a Pod 042 drone skin. The NIKKE pack adds a fight against Scarlet for a costume, hairstyle and song for EVE, plus shooting-range mini-games, a shop and fishing for NIKKE collectibles. SHIFT UP's earlier [date confirmation](https://www.gamespress.com/STELLAR-BLADE-COMPLETE-EDITION-CONFIRMS-NOVEMBER-5-RELEASE-DATE-ON-NIN) also lists Complete Edition bonuses such as the Stargazer outfit set, extra cosmetics, 2,000 SP EXP and 5,000 Gold.
 
-## Bayonetta outfits are free across platforms
+## Bayonetta Outfits Are Free Across Platforms
 
 The Bayonetta collaboration adds four couture outfits for EVE: Bayonetta, Jeanne, Nun and Black Tresses. SHIFT UP says that update is free on Switch 2, PlayStation 5 and PC as of today's launch window. A [public free demo](https://www.gamespress.com/en-US/STELLAR-BLADE-COMPLETE-EDITION-NOW-AVAILABLE-GLOBALLY-ON-NINTENDO-SWIT) of the Complete Edition is also live on the eShop, covering the opening section so you can try the combat before you buy. The launch notes also call out Joy-Con 2 motion support for non-combat activities.
 
-## Full game on the cartridge
+## Full Game on the Cartridge
 
 Physical buyers get the whole game on the cart. SHIFT UP and [GoNintendo](https://www.gonintendo.com/contents/66927-stellar-blade-complete-edition-cuts-a-path-to-switch-2-today) both stress there is no game-key card and no required download just to start playing. [Nintendo Life](https://www.nintendolife.com/news/2026/09/stellar-blade-launches-on-switch-2-this-november-with-a-proper-physical-release) previously reported the cart is a 32 GB card, one of the smaller Switch 2 sizes, and that a Limited Edition SteelBook was offered through participating retailers and Panax.
 

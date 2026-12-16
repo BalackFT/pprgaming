@@ -17,13 +17,13 @@ sources:
 ---
 **Epic has put SteamOS on the list.** Asked by [GamingOnLinux](https://www.gamingonlinux.com/2026/11/epic-games-comments-on-planned-linux-distribution-support/) what its plans are for Linux packaging, Epic Games Communications Director Jake Jones said: "The new Epic Games Launcher is still in Preview and we plan to support as many Linux distributions as possible, including Fedora, SteamOS, Cachy, Omarchy, and more. We're testing and evaluating packaging formats for distribution, and we'll restore AppImage this month."
 
-## What changed, and what didn't
+## What Changed, and What Didn't
 
 The new launcher entered public Preview on October 14 for Windows, macOS and Linux, according to [VideoCardz](https://videocardz.com/newz/epic-games-launcher-officially-coming-to-steam-deck-steamos-support-is-confirmed). It first shipped on Linux as an AppImage, then that was swapped for a .deb aimed at Debian and Ubuntu. Jones' answer is the confirmation that the AppImage is coming back in November while Epic works out packaging for other distros.
 
 [TechPowerUp](https://www.techpowerup.com/354575/epic-games-names-steamos-among-planned-linux-targets-for-its-new-launcher) reads this as the first time Epic has explicitly named SteamOS, which runs on the Steam Deck and Steam Machine. It also notes that Epic hasn't said how the launcher will behave in SteamOS's Game Mode, and that Windows games still need a compatibility layer. In the current Preview, the launcher handles that by downloading GE-Proton.
 
-## Fortnite is a separate question
+## Fortnite Is a Separate Question
 
 Launcher support is not the same as Fortnite support. As [The Verge](https://www.theverge.com/games/1029557/epic-games-launcher-is-coming-to-steamos) points out, Easy Anti-Cheat Linux v2 is still the open question. When Epic announced the work, it said the Steam Deck "does not support the required features for our EAC v2 solution, but we are actively talking with Valve and hope to support it in the future." We covered [how EAC Linux v2 works](/news/epic-easy-anti-cheat-linux-v2-fortnite-linux/) back in October: it leans on Secure Boot, TPM 2.0 and a signed kernel instead of a kernel driver.
 

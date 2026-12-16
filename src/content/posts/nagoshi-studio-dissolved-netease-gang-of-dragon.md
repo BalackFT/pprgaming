@@ -16,13 +16,13 @@ sources:
 ---
 **The studio Toshihiro Nagoshi built after leaving Sega is gone.** Nagoshi Studio, the Tokyo team NetEase Games set up around the creator of the Yakuza series, was dissolved by a shareholders' resolution on **October 31**, according to a notice in Japan's official government gazette, Kanpo. [Gematsu](https://www.gematsu.com/2026/11/nagoshi-studio-shuts-down) spotted the listing, and [VGC](https://www.videogameschronicle.com/news/nagoshi-studio-officially-closes-after-netease-cuts-funding/) says it ends months of speculation about the studio's future.
 
-## What the notice says
+## What the Notice Says
 
 The dissolution notice ran in the November 2 extra edition of the gazette, issue No. 240. As [Gaming.net](https://www.gaming.net/nagoshi-studio-formally-dissolved-official-gazette-notice-shows/) reports, it names Minoru Morinaga as the representative liquidator, lists the company's Nishi-Shinjuku address, and gives anyone with a claim against the company two months to file it. That's a formal wind-down, not a pause or a rebrand.
 
 NetEase announced Nagoshi Studio in January 2022 as a wholly owned subsidiary focused on high-end console games for a worldwide audience, with Nagoshi as CEO and a team of experienced developers behind him.
 
-## How Gang of Dragon got here
+## How Gang of Dragon Got Here
 
 The studio's first and only announced game was **Gang of Dragon**, revealed at The Game Awards in December 2025. It's a Kabukicho-set action adventure starring Korean actor **Ma Dong-seok** (Don Lee), and VGC notes it was described as "deep into development" at the time.
 

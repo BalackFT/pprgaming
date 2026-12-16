@@ -18,7 +18,7 @@ sources:
 ---
 **Wikelo's shopping list just got longer.** CIG posted the [December 2 Roadmap Roundup](https://robertsspaceindustries.com/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026) late Wednesday afternoon, two weeks after the [November 18 update](/news/star-citizen-roadmap-roundup-november-18-alpha-5-0-combat-balance-loot-refresh/), and this one is mostly about ships you earn in game instead of buy.
 
-## Six ship rewards Committed for Alpha 5.0
+## Six Ship Rewards Committed for Alpha 5.0
 
 Five new Wikelo's Emporium contracts are now **Committed** for 5.0. Each one rewards a ship with a unique base livery and upgraded components:
 
@@ -30,7 +30,7 @@ Five new Wikelo's Emporium contracts are now **Committed** for 5.0. Each one rew
 
 The sixth card is a different kind of reward. Unlock the executive hangar and complete a **Contested Zone**, and you get an executive **Origin M80**. CIG didn't share contract requirements or what the "upgraded components" are, so we'll wait to see those on the PTU.
 
-## Alpha 5.1 shows up on the board
+## Alpha 5.1 Shows Up on the Board
 
 The roundup also puts six cards under Alpha 5.1, all marked **Tentative**, which means they haven't passed final review and can still move. The headliners are a **Science Guild mission pack** (research, data recovery, testing experimental equipment and supporting research ops across several locations), an **ASD Shotgun** with two heat-based fire modes that either add pellets or tighten accuracy as heat builds, and the **Joker Engineering MedPistol**, a sidearm that superheats medical gel to deal damage and can also heal you with standard med canisters. Rounding it out are art and geometry refactors for Hurston Dynamics laser repeaters (S1-3), Gallenson Tactical ballistic cannons (S1-3) and Behring laser cannons (S4-6).
 

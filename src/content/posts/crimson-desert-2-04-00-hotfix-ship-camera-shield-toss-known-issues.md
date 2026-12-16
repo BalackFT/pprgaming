@@ -19,19 +19,19 @@ sources:
 
 One thing that might throw you: Pearl Abyss says the game will **still display version 2.04.00** after you install it, but the fixes are applied anyway. The version number will catch up with a future patch.
 
-## Ships handle better
+## Ships Handle Better
 
 The fixes most players will notice are on the water. The camera distance no longer changes after you aim the ship cannon, and the camera no longer moves awkwardly when you board a ship. Sailing is the centerpiece of Charting the Unknown, so cleaning up the camera on night one makes sense.
 
-## No more underwater Shield Toss spam
+## No More Underwater Shield Toss Spam
 
 Damiane's **Shield Toss could be used over and over underwater**. That's fixed, along with certain "Ascend" skills not applying correctly. You can also now take Glowing Seeds out during combat.
 
-## Housing and quest fixes
+## Housing and Quest Fixes
 
 For the new housing, plants no longer poke through your house, and item placement is no longer misaligned when your monitor resolution differs from the in-game resolution. The quest "Footsteps in Unfamiliar Lands" can now be started from its starting location, and Kliff should no longer respawn somewhere you can't reach after dying in the desert.
 
-## Still on the known issues list
+## Still on the Known Issues List
 
 Pearl Abyss also refreshed its [known issues notice](https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=68). The ones most likely to bite:
 

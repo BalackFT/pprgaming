@@ -17,7 +17,7 @@ sources:
 ---
 **If you've been trying to get a raid in since Sunday, it isn't your connection.** Escape from Tarkov's servers have been down for roughly a full day, and Battlestate Games hasn't said when they'll be back.
 
-## How it went down
+## How It Went Down
 
 At about 12:00 PM ET on Sunday, December 13, the official Escape from Tarkov account [posted](https://x.com/tarkov/status/2132159322410856904) that it was temporarily suspending the servers for technical maintenance. The estimate was around six hours, with a note that it could run longer if needed.
 
@@ -27,7 +27,7 @@ Studio head Nikita Buyanov added on X that Battlestate "got some unexpected tech
 
 As of this writing, the [official status page](https://status.escapefromtarkov.com/) still shows the game in maintenance. We'll update when the servers return.
 
-## The PPR take
+## The PPR Take
 
 Two things matter here for players. First, your stash is safe, at least according to the studio head, and that's the scary part of any long Tarkov outage covered. Second, "indefinitely" plus "additional measures" sounds like a real backend fix, not a quick reboot, so don't plan your evening around a comeback.
 

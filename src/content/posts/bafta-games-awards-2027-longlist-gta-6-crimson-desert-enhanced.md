@@ -19,7 +19,7 @@ sources:
 
 A longlist is not the nomination list. VGC says BAFTA members start voting for the nominations in Best Game and British Game in February 2027, while specialist BAFTA juries vote on the remaining categories. The winners are announced at the 2027 BAFTA Games Awards on **Wednesday, April 14**.
 
-## Best Game, and where GTA 6 lands
+## Best Game, and Where GTA 6 Lands
 
 The Best Game longlist, as published by VGC, is 007 First Light, Big Walk, The Blood of Dawnwalker, Call of Duty: Modern Warfare 4, Control Resonant, Forza Horizon 6, Grand Theft Auto VI, Mixtape, Resident Evil Requiem and Star Wars: Galactic Racer. [BAFTA Games](https://x.com/BAFTAGames/status/2130353068575543354) posted about the Best Game longlist on X during the December 8 reveal.
 

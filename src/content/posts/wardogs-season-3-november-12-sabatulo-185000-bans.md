@@ -17,18 +17,18 @@ sources:
 ---
 **Season 2 is getting the hook early.** Bulkhead's [Road to Season 03 devlog](https://www.youtube.com/watch?v=h9RtmPSqnAg) confirms Wardogs Season 3 starts **Thursday, November 12**, only about four weeks after Season 2 went live on October 15. No start time yet, and the full patch notes preview is due early this week, per [GetRekt](https://www.getrekt.com/news/wardogs-season-3-sabatulo-changes-12-november/).
 
-## Why the reset came early
+## Why the Reset Came Early
 
 The studio is pretty blunt about it. The devlog chapter on Season 2 is called "Season 02 Overcooked?", and executive producer Joe Brammer owned a run of mistakes: a bonus for playing the losing Blue team that broke lobbies and was pulled in under a day, a Driver-role exploit that got tanks out way too early, and deliberately sped-up progression that had players in Tier 4 armor and main battle tanks within days of a wipe. [GameWatcher](https://www.gamewatcher.com/wardogs-season-3-185-000-account-ban-wave) says the date was pulled forward to give everyone a real fresh start.
 
-## What Season 3 changes
+## What Season 3 Changes
 
 - **Sabatulo**, a new urban map built for close-quarters fights around a hospital, apartment blocks and an industrial tower. That's a big change from the open fields and long sightlines Wardogs has leaned on so far.
 - **Three-month seasons** instead of monthly ones, with progression closer to Season 1's slower pace. "We can't keep up," Brammer said of the monthly plan.
 - **Limited Mode servers** capped at early-to-mid gear: FMJ ammo, Tier 2 armor and fewer attack vehicles. Cash and XP earned there carry over to the standard game.
 - **Multi-track unlocks**, so gear that fits several roles can be earned through any of them instead of grinding a role you don't want to play. A fresh economy reset comes along with it.
 
-## The ban wave
+## The Ban Wave
 
 Bulkhead says machine-learning analysis of 187 million hours of play led to bans on **185,000 accounts** for cheating, exploits, real-money trading and gold farming, and that the private servers used to farm cash and XP are shut down. Starting with Season 3, players caught using NVIDIA Inspector or similar tools to strip out smoke, grass or textures will get a warning that blocks play until the settings are restored; deliberately bypassing it can mean a ban. A player trust score and a bigger progression overhaul are planned for 2027.
 

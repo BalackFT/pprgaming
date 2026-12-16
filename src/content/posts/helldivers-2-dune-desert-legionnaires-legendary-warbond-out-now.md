@@ -16,7 +16,7 @@ sources:
 ---
 **The spice is flowing on Super Earth.** Arrowhead's [Steam announcement](https://steamcommunity.com/games/553850/announcements/detail/1851729137133407) this morning confirms that the **Helldivers 2 x Dune** crossover warbond, **Desert Legionnaires**, is live and available to buy in your ship's Acquisition Center. It's a Legendary Warbond, and it showed up right on the December 15 date Arrowhead gave when the [Wings of Annihilation major update](https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/) launched last week, which we noted in the [December 8 Daily Roundup](/news/daily-roundup-2026-12-08/).
 
-## What's in the warbond
+## What's in the Warbond
 
 Going by the PlayStation Blog breakdown and the [Dune warbond trailer](https://www.youtube.com/watch?v=CBOPO-C3wbE), this one leans hard into Arrakis:
 
@@ -27,10 +27,10 @@ Going by the PlayStation Blog breakdown and the [Dune warbond trailer](https://w
 - Two armor sets, the light **Death Commando** and the medium **Interplanetary Soldier**, both with a new **Personal Shield** passive.
 - Vehicle patterns, capes, player titles and a **Long Live the Fighters** salute emote.
 
-## Hold the line on Emeria
+## Hold the Line on Emeria
 
 The warbond drops in the middle of a new fight. Today's announcement says the Cyborg Legion is going after **Emeria**, and Arrowhead wants the community to keep the "Flame of Freedom" burning. Part of that plays out on the official Helldivers Discord. Players there pick a Super Earth city to represent (Prosperity City, New York Supreme or Equality-on-Sea) and back up the divers on the front by saluting the flag, raising shields around the voting machine and typing stratagem codes to beat Minidivers attacks.
 
-## The PPR take
+## The PPR Take
 
 A Dune crossover in Helldivers 2 just makes sense. Both are about soldiers thrown at a hostile planet by a government that doesn't care much whether they come back. What I like is that Arrowhead didn't just make a skin pack. The Lasgun and Personal Shield rule is a real Dune idea built into the gameplay, and in a game where friendly fire already ends half the runs, I can see that Lasgun causing a lot of chaos with four players on comms. The Crysknife and that salute emote are the fan service, and that's fine too. Putting it out on the same day as a community push on Emeria is smart timing, because everybody's already logging in to hold the line.

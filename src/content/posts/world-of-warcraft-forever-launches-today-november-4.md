@@ -19,7 +19,7 @@ sources:
 
 You don't need to buy anything new to play. Blizzard's [pre-purchase page](https://news.blizzard.com/en-us/article/24301508/pre-purchase-world-of-warcraft-forever-upgrades-and-begin-your-next-journey-in-azeroth) says access is included with a World of Warcraft subscription or Game Time. The paid upgrade packs mostly matter for one thing: as [Wowhead's editions guide](https://www.wowhead.com/forever/guide/pre-order-packs-rewards) points out, you need at least the Skyborne Heroic Pack to play the new Skyborne race and its starting zone.
 
-## What's actually new
+## What's Actually New
 
 **A bigger old world.** Forever adds new and reimagined zones and more than 1,000 new quests across the 1–60 journey. Mount Hyjal deals with the aftermath of Archimonde's defeat, Shen'dralas turns a hidden area between Mulgore and Desolace into a new adventure, and the Riverglades alone has more than 150 quests covering much of the mid-30s to mid-40s.
 

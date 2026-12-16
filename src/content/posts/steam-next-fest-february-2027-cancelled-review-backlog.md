@@ -20,7 +20,7 @@ There won't be a Steam Next Fest in February. Valve posted [an update on the Ste
 
 Valve isn't running a fill-in event later in the spring either. The next target is the **June 2027** Next Fest.
 
-## Why Valve pulled it
+## Why Valve Pulled It
 
 Valve lists three problems. The first is volume. A "recent substantial increase in games and their associated content (like demos and DLCs)" has caused "significant delays" in the review process, and Valve says those delays get worse right before every Next Fest as demos rush to get approved in time.
 
@@ -28,7 +28,7 @@ The second is the fest itself. With so many more games taking part, Valve says i
 
 This lines up with what we covered in October, when that [Next Fest topped 8,000 demos](/news/steam-next-fest-october-2026-8000-demos/). [PC Gamer](https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/) and [The Verge](https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop) both point out that Valve's post doesn't say where all those new games are coming from.
 
-## What changes for developers and players
+## What Changes for Developers and Players
 
 - **Registered games are pulled automatically.** Valve will deregister every game signed up for February, which frees them to register for June right away.
 - **Shipping early has a catch.** Only unreleased games can join Next Fest, so a game that launches before June loses its shot.

@@ -14,7 +14,7 @@ sources:
 ---
 **More Chaos to purge.** Saber Interactive and Focus Entertainment released the [Decimation Update](https://www.focus-entmt.com/en/news/warhammer-40000-space-marine-2s-decimation-update-is-out) for Warhammer 40,000: Space Marine 2 on Thursday. It's patch 16.0, it's free, and it's live now on PlayStation 5, Xbox Series X|S and PC.
 
-## What's new
+## What's New
 
 - **Weekly Clash, a new PvP mode.** It puts special rules on top of Eternal War, like matches locked to a single class or a single weapon, or near-unlimited grenades. Focus says more modifiers are coming.
 - **Chaos Siege Sector 3.** The Chaos Siege mode from last month's Anniversary Update gets its third sector, covering waves 11 to 15. The [patch notes](https://community.focus-entmt.com/focus-entertainment/space-marine-2/blogs/482-patch-notes-16-0) call it the final part of the "Hive" map, where loyalists try to stop a Daemon Host ritual in the hive city of Avarax.

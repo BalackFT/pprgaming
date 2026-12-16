@@ -22,13 +22,13 @@ We already knew from the [October Monthly Report](/news/star-citizen-october-202
 
 Watch it here: [Star Citizen | Behind the Ships: RSI Galaxy](https://www.youtube.com/watch?v=1YzZqThl2k8) (about 9 minutes).
 
-## Multi-role on purpose
+## Multi-Role on Purpose
 
 The team frames the Galaxy the way RSI always sold her: a **large modular multi-role** ship built so a crew can stay out in the 'verse for extended runs and switch what she's doing without swapping hulls. She's a civilian ship, not a warship, but the episode still talks up meaningful armor and shielding, plus firepower the pilot and remote turret gunners can share — forward guns and full **360°** coverage once the turrets are manned.
 
 On paper she's built for a **crew of six**. Bridge sits set back at the top of that familiar RSI arrowhead silhouette. Habitation covers a mess / relaxation space, individual crew rooms, and a dedicated captain's cabin. The designers say the interior layout moved a lot since whitebox so traversal feels cleaner and more welcoming, and she has **more windows than the original concept**, especially along the sides and upper decks.
 
-## Hangar, turrets, and a real "pocket carrier" trick
+## Hangar, Turrets, and a Real "Pocket Carrier" Trick
 
 The rear **XX-Small hangar** is still a headline feature. In the episode it comes with **repair, refuel, and rearm**, a door straight into that bay, and room to park a small utility ship for jobs like a quick salvage run before docking it again. Hangar cargo stays at **64 SCU** on grids that don't block the pad, so you can keep an XXS ship *and* that cargo at the same time.
 
@@ -36,7 +36,7 @@ Weapon layout from the video: the pilot owns the missiles, and there are **three
 
 And then there's the base module. It fills the mid-ship void without the fancy cargo or med gear, but if you can thread snubs through the rear hangar into that center section, the designers flat-out call her a **pocket carrier**. Even without a specialty module, they say she can still run a wide range of mission content.
 
-## Cargo and medical at IAE — refinery and base-building later
+## Cargo and Medical at IAE — Refinery and Base-Building Later
 
 **At launch / at IAE this year, two modules ship with her: cargo and medical.** Refinery and base-building modules are called out for later, once those gameplay systems are actually online in the PU.
 
@@ -44,7 +44,7 @@ The **cargo module** is the big number change from concept. Capacity went from t
 
 The **medical module** also gained space from the interior redesign. The lift is more comfortable for bringing medical vehicles aboard for triage, and bed capacity is up. Per the episode: **three Tier 3, three Tier 2, and two Tier 1** beds, with storage for them. (Same idea as the old brochure pitch — dedicated med facility, not a tiny sickbay bolted on — just with more beds than the earlier layout.)
 
-## RSI's year, and why this one hits different
+## RSI's Year, and Why This One Hits Different
 
 The episode opens by stacking RSI's 2026 run: Hermes in January, Aurora Mk II and the Aurora Gold Standard, then the Constellation Mk V Centaurus and Skylark....and now the Galaxy. That tracks with what we've been watching all year. For a manufacturer week that opens IAE, putting the modular big sister of the Connie on the show floor is exactly the kind of drop the Tobin halls were built for.
 

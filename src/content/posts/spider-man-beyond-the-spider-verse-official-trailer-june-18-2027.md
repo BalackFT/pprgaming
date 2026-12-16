@@ -32,7 +32,7 @@ The official upload is on the [Sony Pictures Entertainment YouTube channel](http
 
 Watch it here: [Spider-Man: Beyond the Spider-Verse - Official Trailer](https://www.youtube.com/watch?v=pDFKv81BxFU). The IMAX-framed version is here: [Official Trailer (IMAX 1.43:1)](https://www.youtube.com/watch?v=XfoUcZpzOFg).
 
-## What Sony is saying
+## What Sony Is Saying
 
 I'm not going to recap the trailer shot by shot. If you want to go in as cold as possible, skip the write-ups and the trailer itself. They show a lot.
 
@@ -50,7 +50,7 @@ Lord added, "The one thing that's unique about Miles is he has an intact family.
 
 [TheWrap](https://www.thewrap.com/creative-content/movies/spider-man-beyond-the-spider-verse-trailer-phil-lord-chris-miller/) reports that Miller also said the entire movie will be formatted for IMAX screens, not just select sequences, and that the trailer played over the weekend ahead of the *Spider-Man: Brand New Day* re-release after that Friday preview. I'm leaving the IMAX formatting detail as TheWrap's reporting. Sony's own phrase remains "the first animated movie filmed for IMAX."
 
-## Cast and crew
+## Cast and Crew
 
 Per the [official site](https://beyondthespiderverse.movie/), the film is directed by **Bob Persichetti** and **Justin K. Thompson**, from a screenplay by **Phil Lord**, **Christopher Miller**, and **David Callaham**. The producers are Lord, Miller, **Amy Pascal**, **Avi Arad**, and **Jinko Gotoh**. Executive producers listed are Persichetti, Thompson, Aditya Sood, Nikki Baida, and Christina Steinberg.
 

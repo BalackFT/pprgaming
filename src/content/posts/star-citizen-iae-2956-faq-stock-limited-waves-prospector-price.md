@@ -17,15 +17,15 @@ sources:
 ---
 **Three days out, and the IAE rulebook just dropped.** BigTO-CIG posted the [IAE 2956 "Choose Your Adventure" FAQ](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure) on Spectrum this afternoon (it's on the [Devtracker](https://robertsspaceindustries.com/en/community/devtracker) too). We already had the [dates and manufacturer days](/news/star-citizen-iae-2956-official-november-13-27-new-babbage-free-fly/). This one fills in the stuff you actually need to plan around: rental rules, limited-ship timing, and one price change worth knowing about.
 
-## Doors, Free Fly and getting to Tobin
+## Doors, Free Fly and Getting to Tobin
 
 IAE opens **November 13 at 16:00 UTC (11 a.m. ET)** and runs through November 27, with Free Fly starting at the same moment. New players pick Stanton and New Babbage as home, then it's the Metroloop over to Tobin Expo Center. If you're flying in, land at the New Babbage spaceport and follow the signs. CIG says **every account gets an RSI Aurora Mk II** for the event, pulled from any ASOP terminal, so nobody's stuck on foot on microTech.
 
-## Rentals: 48 hours, once per ship
+## Rentals: 48 Hours, Once Per Ship
 
 This is the big one for planning. Rent at the **Traveler Rentals** terminals in the main hall during that ship's manufacturer day, and you keep it for **48 hours**. You can rent every flyable or drivable vehicle on display, plus some that aren't on the floor, but **each vehicle can only be rented once**. So don't burn your Idris rental on a ten-minute joyride. The four Best in Show ships (Perseus, M80, Corsair and Ironclad Assault) are free to fly from **November 22 to 27**.
 
-## Limited ships drop in six waves
+## Limited Ships Drop in Six Waves
 
 Stock-limited ships are one per account, released in six waves. In Eastern time that's **11 a.m., 3 p.m., 7 p.m., 11 p.m., 3 a.m. and 7 a.m.** The schedule:
 
@@ -34,7 +34,7 @@ Stock-limited ships are one per account, released in six waves. In Eastern time 
 - **Nov. 18:** Consolidated Outland Pioneer
 - **Nov. 20:** Aegis Idris-P and Javelin
 
-## Best in Show paints and the Prospector bump
+## Best in Show Paints and the Prospector Bump
 
 If you own one of the Best in Show hulls, the exclusive livery, coin and coin case show up after IAE ends, free, but only if that exact ship (not a variant) is **active in your hangar**, not sitting in buyback. Melt it first and you lose it. The Perseus, as champ, also gets a bomber jacket. And heads up, miners: the **MISC Prospector goes from $155 to $175 on MISC Day**. Twitch Drops are back as well, with two, four and six hours of watching unlocking the Venture undersuit, armor and a MacFlex backpack.
 

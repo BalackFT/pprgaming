@@ -23,7 +23,7 @@ Per [Team NINJA's Complete Edition page](https://www.teamninja-studio.com/nioh3/
 
 Digital pre-orders are open only on Xbox right now. The [Xbox Store listing](https://www.xbox.com/en-US/games/store/nioh-3-complete-edition/9p97zmgbtpds) shows **$59.99**, Xbox Play Anywhere, online co-op for two to three players and cross-platform play. KOEI TECMO says PS5 and Steam won't have digital pre-orders.
 
-## Bloody Insurrection arrives first, December 17
+## Bloody Insurrection Arrives First, December 17
 
 Before all that, the second DLC drops **December 17** on PS5 and Steam. It sends Takechiyo to **Shimabara in 1638**, caught between rebel forces, alchemists, yokai and the shogunate army, and KOEI TECMO says it wraps up the story running through both DLCs. Tachibana Muneshige is back, and rebel leader Amakusa Shiro is one of the new faces.
 

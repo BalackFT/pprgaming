@@ -18,7 +18,7 @@ sources:
 
 To get on, right-click Mortal Online 2 in Steam, open Properties, then Game Versions & Betas, and pick "Mortal Online Public Test Realm." Star Vault says if the servers are up already you can log in as normal. There's limited to no Game Master support on the PTR. Bugs go through the in-game Report Bug button, from the ESC menu.
 
-## What Star Vault wants tested
+## What Star Vault Wants Tested
 
 **Table games, on a UI that isn't finished.** Taverns now have an open entrance to an underground area with tables for poker. Star Vault is blunt that the UI and the current experience "is not at all final, and not representative of what will be released." The UI is extremely basic and only there as a testing environment. They still want feedback on it. The December 6 preview talked about Blackjack and Poker under every major tavern, plus a no-PvP rule down there. This PTR post is specifically about poker tables, and about the interface being a placeholder.
 

@@ -24,11 +24,11 @@ The Comm-Link keeps it simple: **November 13 to 27** at **Tobin Expo Center** up
 
 If you've walked New Babbage in the snow before, you already know the vibe. RSI is calling this the biggest ship show in the 'verse, and for two weeks you can jump in **for free**, rent from the show-floor kiosks, hunt exclusive IAE armor and paints, and see what each manufacturer actually parks in the halls. The page also teases brand-new vehicle announcements and live releases — but the Comm-Link still doesn't name those hulls. RSI's X post just says "New ship releases," so that's the line until the pledge pages drop.
 
-## What the official promo actually shows
+## What the Official Promo Actually Shows
 
 The 30-second video on [RSI's announcement](https://x.com/RobertsSpaceInd/status/2118736577425719759) is a New Babbage flyover packed with fleet shots. RSI headlines the show, but there are several new ships sneaking in with that Perseus, Polaris and Galaxy shot — plus that awesome small carrier, the Anvil Liberator. This expo is going to be one to remember!
 
-## Manufacturer schedule is up; full ship lineup still TBA
+## Manufacturer Schedule Is Up; Full Ship Lineup Still TBA
 
 The Comm-Link drops the official **IAE 2956 pledge and free rental schedule** graphic and tells players to check back for the full list of ships and ground vehicles you can obtain and try. Manufacturer days run like this:
 

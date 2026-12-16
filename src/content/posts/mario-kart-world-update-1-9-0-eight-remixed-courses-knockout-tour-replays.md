@@ -16,7 +16,7 @@ sources:
 ---
 **Mario Kart World just got its biggest content drop in a while.** Nintendo released the **Ver. 1.9.0** update for the Switch 2 kart racer on November 24, and it adds **eight new courses**, **two new Knockout Tour routes** and a proper **Replay** option on the main menu. Nintendo laid it out in its [announcement post](https://www.nintendo.com/us/whatsnew/mario-kart-world-update-adds-eight-courses-and-more/), and the full change list is on the [Nintendo Support page](https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580/~/how-to-update-mario-kart-world).
 
-## Eight "2" courses
+## Eight "2" Courses
 
 The new tracks are remixes of courses that are already in Mario Kart World. Nintendo says they take you down routes you haven't driven before, and some run the familiar course in the opposite direction. Here's the lineup:
 
@@ -27,11 +27,11 @@ The new tracks are remixes of courses that are already in Mario Kart World. Nint
 
 They show up in VS Race, Time Trials and online and wireless races. You pick each one from the menu of the course it remixes.
 
-## Two new Knockout Tour rallies
+## Two New Knockout Tour Rallies
 
 Knockout Tour is the 24-driver elimination mode that runs across the open world, with checkpoints cutting the field as you go. Version 1.9.0 adds the **Feather Rally** (Mario Bros. Circuit to Boo Cinema) and the **Lucky Cat Rally** (Great ? Block Ruins to Sky-High Sundae). You unlock both by playing any existing rally. Nintendo also says **more Knockout Tour routes are planned** for future updates.
 
-## The other changes worth knowing
+## The Other Changes Worth Knowing
 
 - **Replays save automatically.** Recent races and battles are stored for later viewing, and the oldest get deleted when you hit the limit. Replays from 1.8.0 and earlier don't carry over.
 - **P Switch missions now work in online Free Roam**, plus wireless and LAN play (not in 2-player or events).

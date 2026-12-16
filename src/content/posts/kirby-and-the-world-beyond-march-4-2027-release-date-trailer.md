@@ -23,7 +23,7 @@ Nintendo dropped a new trailer for **Kirby and the World Beyond** this morning, 
 
 HAL Laboratory's game was first shown in a Nintendo Direct back in September. Nintendo calls it a free-roaming 3D adventure, and it looks like the next step after 2022's Kirby and the Forgotten Land. Pre-orders are open on the [Nintendo store page](https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-125703/). [Polygon](https://www.polygon.com/kirby-and-the-world-beyond-nintendo-switch-2-release-date-announced/) reports the eShop lists the digital version at $69.99 and the physical version at $79.99, with an estimated download size of 9.7 GB.
 
-## What the trailer shows
+## What the Trailer Shows
 
 Nintendo's own rundown says the trailer covers a "diverse and expansive world," some of Kirby's powered-up Copy Abilities, new and familiar enemies, and a new form called **Titan Star**. Polygon describes that one as Kirby turning into a huge boulder, which explains the headline on Nintendo's post. It also spotted the Ultra Sword form and two Copy Abilities: Ranger, which uses a grappling hook, and Plasma, which can zip along cables.
 

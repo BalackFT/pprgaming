@@ -17,7 +17,7 @@ sources:
 
 That lines up with what developers had already been saying. [The Verge reported](https://www.theverge.com/games/1025596/valve-steam-indie-games-missing-launch-dates) that indie studios were missing planned launch dates because their games were stuck waiting on Steam's review, and Valve's post went up after that story ran.
 
-## What's changing for developers
+## What's Changing for Developers
 
 Valve's fix is a longer release checklist, aimed at catching basic problems before a build ever reaches a reviewer.
 

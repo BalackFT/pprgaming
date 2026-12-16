@@ -18,13 +18,13 @@ sources:
 ---
 **The one we flagged out of The Game Awards is here.** Tickets for A Painted Symphony's grand finale, the last stop of the official Clair Obscur: Expedition 33 concert tour, went on sale Monday, December 14 at 11 AM ET, and Sandfall Interactive marked the moment with a simple ["Tickets are now on sale!"](https://x.com/SandfallGames/status/2132505908210999739) on X.
 
-## The show
+## The Show
 
 The finale is set for Saturday, July 29, 2028 at the Stade de France in Paris. It was revealed during The Game Awards last week, and we had it in our [rundown of everything announced at The Game Awards 2026](/news/everything-announced-the-game-awards-2026/). The [official concert page](https://apaintedsymphony.expedition33.com/stadedefrance) bills it as the largest concert ever dedicated to video game music, and The Game Awards' [announcement post](https://x.com/thegameawards/status/2131238537173647840) put the number at 80,000 seats.
 
 Composers Lorien Testard and Alice Duport-Percier will be there, with the Orchestre Curieux playing under conductor Daniel Sicard, per the [Stade de France listing](https://www.stadefrance.com/en/ticket/clair-obscur-expedition-33). Sandfall is promising a stage production built for the stadium, new symphonic arrangements and a few surprises, and it caps off three straight years of sold-out tour dates across France, the rest of Europe and the United States. The official FAQ says the concert runs about two and a half hours.
 
-## Tickets and prices
+## Tickets and Prices
 
 There was no presale. This is a general sale only, through the official concert site, the venue's own box office and the usual official retailers, with a cap of four tickets per purchase. The Stade de France price list breaks down like this:
 
@@ -38,7 +38,7 @@ A few details from the FAQ are worth knowing before you click buy. The show is f
 
 Demand showed up right on time. [Instant Gaming News](https://news.instant-gaming.com/en/articles/23578-tickets-for-the-final-clair-obscur-expedition-33-concert-are-on-sale-now) reported within the first hour that the €33 seats had already sold out, leaving the €73 to €183 tiers. As of this writing, neither Sandfall nor the official Expedition 33 account has posted anything about the show itself selling out.
 
-## The PPR take
+## The PPR Take
 
 A video game soundtrack in the national stadium of France. This is the place where France won the 1998 World Cup Final, the place that has hosted Champions League finals and the Paris 2024 Olympics, and now an orchestra is going to play Expedition 33 there. That's wild.
 

@@ -15,13 +15,13 @@ sources:
 ---
 Phantom Blade Zero's second big post-launch patch is here, and if you've been flattening bosses with one skill, enjoy it while it lasts. S-Game's [notes for version 1.0304629](https://pbz.s-game.com/en-US/news/patch-notes-1-0304629/) list a November 28 release and a **7 GB** download. [Game Rant](https://gamerant.com/phantom-blade-zero-update-patch-notes-november-28/) puts that size on both PC and PS5.
 
-## The big fixes
+## The Big Fixes
 
 The headline is a balance fix that's really a bug fix. **Earthshaking Slam**, a skill for the War Wagon Phantom Edge, could hit over and over and stack damage, which S-Game says could defeat "most enemies in one use." It now deals its damage once per use, as designed.
 
 Two accessories got the same treatment. The **Dance Fan's** damage bonus was staying active and applying to every skill, stacking as it went. It now applies once to skills that move your character a single time. The **Nuo Mask** was also cutting the Remnant Spark cost of Artifice-type Phantom Edges, letting players spam them for free. That discount is meant for Summon-type Phantom Edges only.
 
-## Camera, memory and that missing achievement
+## Camera, Memory and That Missing Achievement
 
 On the friendlier side, there's a new **Combat Assist** section in Settings with an **Automatic Strong Camera Assist** option. Turn it off and the camera only reframes hard while you're attacking an enemy; the rest of the time it makes small adjustments. PC players also get a mouse lock-on target switching sensitivity slider, and setting it to 0 turns mouse target switching off.
 

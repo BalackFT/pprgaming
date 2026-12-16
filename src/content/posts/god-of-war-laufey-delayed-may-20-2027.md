@@ -21,7 +21,7 @@ sources:
 
 The game had been set for **February 16, 2027** on PlayStation 5. That's the date Santa Monica's Communications Director gave in the [pre-order post on PlayStation.Blog](https://blog.playstation.com/2026/09/28/god-of-war-laufey-pre-orders-available-starting-september-29-editions-detailed/) back in September, so the delay is a little over three months.
 
-## What the studio said
+## What the Studio Said
 
 The statement thanks fans for the excitement "since the reveal of God of War Laufey in June" and for following "Faye's journey through the Everywhen." Then it gets to the point:
 
@@ -29,7 +29,7 @@ The statement thanks fans for the excitement "since the reveal of God of War Lau
 
 It closes by thanking players for their patience and promising "more updates soon." That's all it says. It gives no specific reason beyond polish. PlayStation has only announced the game for PS5.
 
-## A quick refresher
+## A Quick Refresher
 
 God of War Laufey was the closer of the [June 2 State of Play](https://blog.playstation.com/2026/06/02/state-of-play-june-2026-all-announcements-trailers/). In Santa Monica's [first look](https://blog.playstation.com/2026/06/02/first-look-at-god-of-war-laufey/), the studio calls it the next mainline entry in the series. You play as Laufey, better known as Faye, Kratos's wife and Atreus's mother. She wakes up after her own funeral in the Everywhen, the afterlife of the gods, where gods from across mythology fight for power. Deborah Ann Woll is back as Faye, with Jack Quaid as Phranque, a cosmic cube, and Perlina Lau as Rue.
 

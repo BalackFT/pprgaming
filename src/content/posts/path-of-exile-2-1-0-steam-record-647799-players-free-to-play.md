@@ -15,7 +15,7 @@ sources:
 ---
 **Path of Exile 2 didn't just survive the jump out of Early Access, it blew past its own launch hype.** Grinding Gear Games released version 1.0 on **Friday, December 11**, and switched the game to free-to-play on PC, Mac, PlayStation 5 and Xbox Series X|S at the same time. We covered what 1.0 brings [when GGG announced it in November](/news/path-of-exile-2-1-0-december-11-exilecon-2026/). Three days in, the Steam numbers are the story.
 
-## The climb
+## The Climb
 
 On Thursday, the last full day of Early Access, the game peaked at **14,892** players on Steam, according to [Steam Dashboard](https://steamdb.com/en/steam/path-of-exile-2-steam-record). GGG then took the servers down for about 12 hours so players could download the update. Launch day peaked at **573,331**, just short of the **578,569** record from December 2024, when Early Access opened as a $29.99 purchase, per [PC Games Hardware](https://www.pcgameshardware.de/Path-of-Exile-2-Spiel-72499/News/Release-Steam-Player-Counts-Hotfix-Crashes-PS5-1562442/).
 
@@ -23,7 +23,7 @@ Saturday broke it. The game hit **629,372** players at once, which [GamesRadar+]
 
 The important caveat: **these are Steam-only numbers.** Anyone playing on GGG's standalone client, Epic, PS5 or Xbox isn't counted, and GGG hasn't published a combined figure. Game director Jonathan Rogers had talked about a one-million target on Steam before launch, but didn't say whether he meant concurrent players or total.
 
-## Not totally smooth
+## Not Totally Smooth
 
 It wasn't a flawless launch. PC Games Hardware counted **five hotfixes** in the first stretch, which is about what you'd expect when a game goes from 15,000 players to over half a million overnight.
 

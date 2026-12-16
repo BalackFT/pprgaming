@@ -24,11 +24,11 @@ There's a hopeful part too. Wada pointed out that the systems in Persona 1 and 2
 
 Asked about Shin Megami Tensei remakes in the same question, Wada passed: "I might get in trouble if I say the wrong thing, so I will keep quiet."
 
-## Persona 3 Reload is past 4 million
+## Persona 3 Reload Is Past 4 Million
 
 When the interviewer brought up Persona 3 Reload's 3 million sales, Wada corrected it: "sales of Persona 3 Reload have surpassed 4 million copies, not 3 million." Persona Central notes the last reported milestone was 3 million in June 2026.
 
-## The PPR take
+## The PPR Take
 
 This is a step up from where Wada was. In August he told GamerBraves revisiting the first two games was something Atlus "has to do," as [The Kon Network](https://thekonnetwork.com/persona-1-and-2-wada/) covered, and now it's being reviewed in-house. That's still a long way from a reveal, and he was honest about the problem: almost nobody who made those games is still there.
 

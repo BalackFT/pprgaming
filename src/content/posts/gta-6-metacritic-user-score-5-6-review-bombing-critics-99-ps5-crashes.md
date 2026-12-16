@@ -21,7 +21,7 @@ sources:
 ---
 **The critics gave GTA 6 a 99. Metacritic's users are a lot less sure.** When we checked this morning, the PS5 version's [user score on Metacritic](https://www.metacritic.com/game/grand-theft-auto-vi/user-reviews/) was **5.6 out of 10**, "Mixed or average," from 84,742 ratings: 41,836 positive, 6,037 mixed and 36,869 negative. The Xbox Series X|S page is at 5.3 from about 6,100 ratings. The [Metascore](https://www.metacritic.com/game/grand-theft-auto-vi/) hasn't moved. It's still 99 from 158 critic reviews, up from the 115 it had when [the reviews dropped on Wednesday](/news/gta-6-reviews-score-metacritic-99-opencritic-98/).
 
-## Why outlets are calling it review bombing
+## Why Outlets Are Calling It Review Bombing
 
 Anyone can rate a game on Metacritic without proving they own it. [Forbes' Paul Tassi](https://www.forbes.com/sites/paultassi/2026/11/21/grand-theft-auto-6-is-being-review-bombed-on-metacritic/) says he sees two main groups. One is Zelda fans trying to keep GTA 6 from beating Ocarina of Time's user score record. He points to lots of accounts with exactly two ratings, a 10 for Ocarina and a 0 for GTA 6, and says GTA fans have since fired back at Ocarina. The other is a loud crowd online calling the game a "life simulator" and complaining about how Jason treats Lucia. Tassi also lists reviews that are gibberish, AI text with the prompt left in, admissions from people who haven't played it, and some that are flat-out misogynist or racist.
 
@@ -29,7 +29,7 @@ Anyone can rate a game on Metacritic without proving they own it. [Forbes' Paul 
 
 Ratings that need a purchase look nothing like that. Forbes counted **4.83 out of 5 on PlayStation and 4.9 on Xbox**, and Push Square had the PS Store at 4.84 from about 170,000 ratings.
 
-## The complaints that hold up
+## The Complaints That Hold Up
 
 Not every low score is fake. The most common real gripe, per Forbes, is the 30fps cap on console, which Rockstar has said won't change, even on PS5 Pro.
 

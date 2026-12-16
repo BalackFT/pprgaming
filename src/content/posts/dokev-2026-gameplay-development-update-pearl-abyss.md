@@ -21,13 +21,13 @@ sources:
 <iframe src="https://www.youtube.com/embed/wFZ0w9mhCec" title="Development Update: 2026 Gameplay | DokeV" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-## What Pearl Abyss said
+## What Pearl Abyss Said
 
 The studio kept its message short. In the video description and in its [post on X](https://x.com/DokeVGame/status/2133200531619508647), the DokeV team said it is hard at work on the game and wanted to share a quick update with a look at its latest development progress and gameplay. It added that there's more to reveal before the 2028 release, and that it looks forward to sharing more when it's ready.
 
 Pearl Abyss also labeled the footage plainly. The description says the video contains actual in-game and gameplay footage and that, as a work in progress, the content is subject to change. An early shot carries the same "Actual in-game & gameplay footage" and "Work in progress" text on screen.
 
-## What the video shows
+## What the Video Shows
 
 The video opens on a story moment. A young girl named Summer is told she'll make new friends in no time, and she pushes back that she doesn't want to move. From there it moves into the world, with narration explaining that Dokebi are all around you, that grown-ups have lost their curiosity and can't see them, and that wherever there's Dreamdust, Dokebi spring back to life.
 
@@ -41,10 +41,10 @@ After that it plays as a tour of the game's world and activities:
 
 The end card shows the DokeV logo, "Coming 2028" and the [official site](https://dokev.pearlabyss.com). Its fine print notes that the footage was captured on PC. **No platforms were announced** in the video or the post.
 
-## Where this fits
+## Where This Fits
 
 In November, Pearl Abyss said DokeV was aimed at the second half of 2028 and promised a development update before the end of the quarter, as we covered in our [Q3 results story](/news/crimson-desert-switch-2-first-half-2027-pearl-abyss-q3-2026/). This video is that update. Today's official wording is simply "2028," with no month or half of the year given.
 
-## The PPR take
+## The PPR Take
 
 It's good to see DokeV moving again. After years of mostly quiet, getting real gameplay with the work-in-progress label right on it feels honest, and the world looks as bright and weird as I remembered from the old trailers. The mix of a normal town, the Dokebi and all those side activities like baseball and arcade games is what makes it stand out to me. Still, 2028 is a long way off, and there's no word on platforms yet....so I'm glad we got a look, and I'll be keeping an eye out for whatever Pearl Abyss shows next.

@@ -17,7 +17,7 @@ sources:
 ---
 **The era of Star Trek on TV that Alex Kurtzman built is coming to a close.** Kurtzman will leave CBS Studios when his current overall deal runs out at the end of 2026, and with it goes his role as the creative lead of the Star Trek franchise on television.
 
-## What was announced
+## What Was Announced
 
 Deadline, Variety and The Hollywood Reporter all reported the news on Monday, December 14. Kurtzman and his production company, Secret Hideout, have an overall deal with CBS Studios that runs through the end of the year, and he will be free to look for new work once it ends. Deadline reports he is expected to sign a new film and TV deal somewhere else and is said to be deep in negotiations.
 
@@ -25,13 +25,13 @@ According to Deadline, this wasn't a sudden decision. Kurtzman told CBS Studios 
 
 In a statement, Kurtzman thanked the studio's leadership and called his time there a real partnership, saying, "I got fifteen years. I will never be able to thank them enough."
 
-## His Star Trek run
+## His Star Trek Run
 
 Kurtzman has been at CBS Studios for 15 years. He started with the studio's 2010 Hawaii Five-0 reboot, signed an overall deal there with his former partner Roberto Orci in 2013, and launched Secret Hideout in 2016. Before running Trek on TV, he co-wrote the 2009 film Star Trek and 2013's Star Trek: Into Darkness.
 
 On the small screen, he led the franchise's return starting with Star Trek: Discovery in 2017. That was followed by Star Trek: Picard, Short Treks, Lower Decks, Prodigy, Strange New Worlds and Starfleet Academy, plus Star Trek: Section 31, which began as a series and was reworked into a streaming movie with Michelle Yeoh. Variety puts the total at 24 seasons and more than 250 episodes.
 
-## What happens to the current shows
+## What Happens to the Current Shows
 
 Kurtzman isn't walking away from everything right away. He will stay on as an executive producer for the final seasons of Star Trek: Strange New Worlds and Star Trek: Starfleet Academy, both set to arrive on Paramount+ in 2027.
 
@@ -39,6 +39,6 @@ Those two seasons are the only Star Trek TV left on the schedule. Strange New Wo
 
 No one has been named to take over as the head of Star Trek. The franchise's new owners at Skydance have made getting a new Star Trek movie going their priority, and that film is in development from Jonathan Goldstein and John Francis Daley.
 
-## The PPR take
+## The PPR Take
 
 Some people are going to disagree with me on this one, but I think it's for the best. Once Strange New Worlds and Starfleet Academy wrap in 2027, Star Trek won't have an ongoing show on Paramount+, and nobody has been named to take over yet. That leaves the door wide open, and I hope Terry Matalas gets a well-deserved shot to run the show now. And he's not a one-trick pony. He co-created and ran 12 Monkeys, he steered Picard through its second and third seasons, he ran VisionQuest for Marvel, which has been well received, and he's the showrunner on Planeswalker, Netflix's Magic: The Gathering animated series coming in 2027. Whoever ends up in the captain's chair, the next chapter of Trek on TV starts here.

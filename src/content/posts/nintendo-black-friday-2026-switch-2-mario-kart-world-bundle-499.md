@@ -18,7 +18,7 @@ sources:
 ---
 **The first real Switch 2 hardware deal of the holidays started this morning.** Nintendo's [Black Friday offers](https://www.nintendo.com/us/whatsnew/nintendo-announces-black-friday-offers-to-help-spread-joy-this-holiday-season/), announced on Nov. 12, kicked in today, Nov. 22, and the headline is the **Nintendo Switch 2 + Mario Kart World Bundle at $499.99**, which Nintendo calls a $50 savings off its suggested price. The bundle price runs **through Dec. 5**, while supplies last.
 
-## What you get for $499.99
+## What You Get for $499.99
 
 Per [Nintendo's bundle listing](https://www.nintendo.com/us/store/products/nintendo-switch-2-mario-kart-world-bundle-128067/), the box has the Switch 2 console and dock, a pair of Joy-Con 2 controllers with the grip and straps, the AC adapter and HDMI cable, a **digital download of Mario Kart World**, and a code for **three months of Nintendo Switch Online** (Individual). That membership auto-renews at the regular price after the first term unless you cancel, so set a reminder if you don't want it.
 
@@ -26,7 +26,7 @@ Nintendo says the deal is at participating retailers, its Nintendo New York and 
 
 There's a second bundle in the announcement too: **Switch 2 + Nintendo Switch Sports Resort for $529.99**, which Nintendo says saves $27.98.
 
-## The game deals
+## The Game Deals
 
 From **Nov. 22 through Nov. 29**, select physical games are **$20 off** at retailers including Amazon, Best Buy, GameStop, Target and Walmart. Nintendo's list:
 
@@ -37,7 +37,7 @@ From **Nov. 22 through Nov. 29**, select physical games are **$20 off** at retai
 
 Separately, a digital sale on the eShop and Nintendo Store has been running since Nov. 19 and ends **Dec. 2 at 11:59 p.m. PT**.
 
-## Context: this mostly undoes September's price bump
+## Context: This Mostly Undoes September's Price Bump
 
 The Verge points out that the $50 off [temporarily rolls back](https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale) the Switch 2 price increase that took effect in early September. The Mario Kart World bundle had been $549.99. So this is a real discount from where the bundle sits today, but it lands right back at a price that used to be normal.
 

@@ -19,7 +19,7 @@ sources:
 
 That's a lot more than we got with the [first patch on November 23](/news/gta-6-first-post-launch-patch-01-002-002-ps5-xbox-no-patch-notes/), which landed with no notes at all until later that morning. This list runs across ten sections, from player and partner behavior to police, stores, graphics and vehicles.
 
-## The fixes that matter most
+## The Fixes That Matter Most
 
 Here's what stands out, in our words. The [full notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) have everything.
 

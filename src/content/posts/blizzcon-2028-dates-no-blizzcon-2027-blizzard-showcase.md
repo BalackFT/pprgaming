@@ -17,13 +17,13 @@ sources:
 ---
 **If you were already planning a trip to Anaheim next fall, hold off.** Blizzard confirmed Monday that there will be no BlizzCon in 2027. The next one is **November 18-19, 2028**, back at the Anaheim Convention Center. The news came at the end of Blizzard's [year-end thank-you post](https://news.blizzard.com/en-us/article/24315747/celebrating-2026-thank-you-for-an-incredible-year): "BlizzCon returns to the Anaheim Convention Center on November 18–19, 2028!"
 
-## What happens in 2027 instead
+## What Happens in 2027 Instead
 
 Blizzard isn't going quiet for two years. The same post says the **Blizzard Showcase** returns in the first half of 2027, described as "a series of developer-led spotlights" where the game teams share "news, updates, and closer looks" at what's coming. Blizzard says dates and times for each Showcase are still to come.
 
 So if you're a World of Warcraft, Overwatch or Diablo player, your 2027 news is coming through those streams, not a convention hall.
 
-## Why the gap
+## Why the Gap
 
 Blizzard didn't give a reason in the post, and [Inven Global](https://www.invenglobal.com/articles/29673/blizzcon-will-skip-2027-and-return-in-november-2028) notes it also didn't say whether BlizzCon is now an every-other-year thing or when tickets go on sale. The date was announced on X at 1 PM ET Monday with a short video of footage from this year's show that ends on a "To Anaheim" card.
 

@@ -15,7 +15,7 @@ sources:
 ---
 **So yeah, this one's about jobs.** CIG posted a new episode of [10 From the Community](https://robertsspaceindustries.com/comm-link/transmission/21466-10-From-The-Community) called Professional Pursuits, and it covers mining, medicine, bounty hunting, salvage, crafting and commerce. In the [video](https://www.youtube.com/watch?v=Tho2qES1ZJ0), a system designer and an assistant design director work through ten (or eleven, as CIG puts it) backer questions. No dates anywhere, but plenty of direction.
 
-## Medics get their own missions
+## Medics Get Their Own Missions
 
 The team admits medicine is different from most careers right now. Miners and haulers can go find work on their own, but medics mostly wait for someone else to get hurt. The plan is **NPC-driven medical missions** built around rescue and investigation, with some jobs needing specific tiers of medical bed. That gives dedicated medical ships something only they can do. Medical armor is also planned so you actually look the part.
 
@@ -23,7 +23,7 @@ The team admits medicine is different from most careers right now. Miners and ha
 
 **Bounty Hunting 1.5** is in active work as a step between today's missions and the bigger V2 concept, which is still planned. Contracts get phases: a setup where you dig up info on your target (talking to a bartender or another NPC, for example), the hunt itself, and then the kill. Bringing back proof of the job is being discussed, but the team says that isn't locked in yet.
 
-## Trading, salvage and mining
+## Trading, Salvage and Mining
 
 - **Player auction houses** are in active development and treated as a priority. Trading starts in existing commerce areas, with some goods only sold at certain hubs, and player shops at your own base come later with base building.
 - **Bricked ships** will be fixable through legal and illegal routes tied to reputation, including towing them to insurance locations.

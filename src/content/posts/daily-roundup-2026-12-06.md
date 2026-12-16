@@ -15,15 +15,15 @@ sources:
 ---
 Hello all, happy Sunday! A few more things from around the verse and beyond that are worth a look before the week kicks off.
 
-<h2 id="star-citizen-sneak-peek-tis-almost-the-season">Star Citizen's Sunday Sneak Peek is wrapped and ready</h2>
+<h2 id="star-citizen-sneak-peek-tis-almost-the-season">Star Citizen's Sunday Sneak Peek Is Wrapped and Ready</h2>
 
 RSI's weekly **Sneak Peek** landed on X today with a simple caption: ["'Tis Almost the Season."](https://x.com/RobertsSpaceInd/status/2129606890808115584) The image shows a blue gift box, stars on the paper and a big ribbon bow on top, sitting on a red and grey cargo crate in the snow, surrounded by frosted shrubs. That's all RSI shared. No name, no date and no word on what's inside or how you'd get it in the game. Sneak Peeks are usually just a tease of something the team is working on, so we're not going to guess. If RSI says more about it, we'll pass it along.
 
-<h2 id="power-rangers-battle-for-the-grid-online-shutdown-december-31">Power Rangers: Battle for the Grid goes offline December 31</h2>
+<h2 id="power-rangers-battle-for-the-grid-online-shutdown-december-31">Power Rangers: Battle for the Grid Goes Offline December 31</h2>
 
 nWay has [pulled Power Rangers: Battle for the Grid](https://battleforthegrid.com/blogs/news/an-update-on-power-rangers-battle-for-the-grid) and all of its DLC from the PlayStation Store, Microsoft Store, Nintendo eShop and Steam as of December 4, with timing varying by platform. Online services end **December 31, 2026**, which takes out ranked and casual matchmaking, online lobbies, crossplay and leaderboards. If you already own it, Arcade, Story, Training and local versus keep working, purchased DLC fighters stay available offline and you can still re-download it from your library. [Polygon](https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/) notes no reason was given and the last big update came in June 2022.
 
-<h2 id="kitaria-fables-2-april-22-2027">Kitaria Fables 2 is dated for April 22, 2027</h2>
+<h2 id="kitaria-fables-2-april-22-2027">Kitaria Fables 2 Is Dated for April 22, 2027</h2>
 
 PQube, Secret Level Studios and Twin Hearts have set [Kitaria Fables 2](https://pqube.co.uk/news/kitaria-fables-2-launches-22nd-april-2027-on-pc-consoles/) for **April 22, 2027** on PC via Steam, Nintendo Switch 2, PlayStation 5 and Xbox Series X|S, with physical editions for Switch 2 and PS5 the same day. It's the sequel to the 2021 action RPG, mixing combat with farming and crafting, and per the overview [Gematsu](https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027) shared, you can play alone or with friends online or in couch co-op. You play as two new heroes, Alice Skylar and Dusty Tuftkin, exploring the Arkadera Peninsula, and the sequel adds a free camera, larger areas with less grinding and better fast travel.
 

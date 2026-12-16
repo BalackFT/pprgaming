@@ -18,7 +18,7 @@ sources:
 ---
 **This is the Patch Watch for anybody who actually gets shot at.** Nicou-CIG posted the [second Alpha 5.0 Patch Watch on Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/alpha-5-0-patch-watch-combat-gear-and-clarity/9245471) at about 3:40 PM ET on December 3. Patch Watch posts cover features and fixes that don't always show up on the Public Roadmap, and this one is about how fights, gear, and a few key interfaces actually feel in 5.0: FPS combat and AI balancing, loot and inventory, missile targeting, mining and salvage HUDs, plus some ship and vehicle updates. It follows the [first Patch Watch](/news/star-citizen-alpha-5-0-patch-watch-guild-ranks-starmap-routes-ground-vehicles-freight-elevators/), which was about Guild Halls, contract boards, Starmap routing and Freight Elevators. CIG says balance, functionality, and gameplay behavior can still change through the PTU, so treat all of this as where things stand right now, not final.
 
-## FPS combat and AI rebalance
+## FPS Combat and AI Rebalance
 
 A lot of factions now carry a combat experience rating that changes how tough they are and how they react when you hit them. CIG's current list is **Elite** for First Legion, **Veteran** for Nine Tails, Shattered Blade and Salamanders, **Seasoned** for Moraine, Shubin, Rayari and Covalex, and **Inexperienced** for Outlaws and the People's Alliance. Health scales with that rating and with armor, so a lightly armored, inexperienced outlaw goes down faster than a heavily armored elite soldier or captain.
 
@@ -26,7 +26,7 @@ Hit reactions got a pass too. Inexperienced enemies stagger more easily and can 
 
 Loadouts were reviewed to better match each faction's wealth, technology, and allegiance. The example CIG gives is First Legion riflemen now carrying ASD rifles. Weapons that can kill a player in one shot have been pulled from AI loadouts, including most sniper rifles and certain shotguns. Engagement ranges were tuned by weapon type, armed NPCs now carry two spare magazines that match the gun they're holding (and you can loot those off the body), and a duplicate ammunition stack bug on NPCs is fixed. Camera shake when you take damage is also smoother, so the hit reaction is less abrupt.
 
-## Loot and inventory
+## Loot and Inventory
 
 CIG went back through loot tags and rarity on weapons, armor, and clothing. Items that weren't meant to drop are out of the pool, some that couldn't drop before can now, and looted weapons should more consistently come with the right ammo. They're also expanding weapon skins you can find in the world, including new ones and older variants that previously couldn't be looted.
 
@@ -34,7 +34,7 @@ Armor weight is standardized within each class, so light, medium, and heavy piec
 
 Clothing gets a slight inventory-space bump. Shirts, pants, jackets, gloves, and hats fit in armor or undersuit pockets; shoes still need a backpack. All magazines take less space now, with the weight tied to weapon class, and magazines that used to take no inventory space at all have been corrected. Light backpacks can also hold longer weapons, including rifles, shotguns, SMGs, the GP-33, and the Novian Crossbow.
 
-## Missile lock, mining, and salvage HUDs
+## Missile Lock, Mining, and Salvage HUDs
 
 The missile targeting interface is getting clearer feedback when you acquire and hold a lock. CIG lists improved visual confirmation when a lock is acquired, a clearer look at the active lock area, and a new range bar for distance to the target. We first saw a new missile lock interface land in [PTU 13189690](/star-citizen/current-patch/#notes-13189690); this Patch Watch is about making that lock status easier to read.
 
@@ -42,7 +42,7 @@ Mining and salvage HUDs get a readability pass. On the Drake Vulture, structural
 
 The Argo MOLE's mining turret interface is reorganized, with scan results, material composition, and cargo grouped more clearly, and mining module info moved so it doesn't overlap other HUD elements. Color indicators for asteroid mass (relative to the equipped mining laser), resistance, and instability are clearer, the optimal and overcharge zones on the charge indicator are easier to see, and cargo readouts show SCU, material name, and quality. The MISC Fortune hides several flight HUD elements while you're in salvage mode and moves the salvage head selector under the radar so it doesn't overlap. The Salvage Filler Station interface also gets a visual update.
 
-## Ship panels and a few vehicle extras
+## Ship Panels and a Few Vehicle Extras
 
 CIG is updating the tech and UI on several interactive ship panels, including Room, Light, Door, and Elevator Controls. Those new panels show up on the RSI Galaxy first, with a plan to roll them out to other ships in later updates. The Anvil Carrack, Drake Ironclad Assault, and Drake Clipper are also getting functional fabrication machines in Alpha 5.0, and paints in the Anvil HM6 family can now be shared across the Ballista, Centurion, and Spartan instead of being locked to one vehicle.
 

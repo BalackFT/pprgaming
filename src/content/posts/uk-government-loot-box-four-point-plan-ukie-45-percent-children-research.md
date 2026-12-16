@@ -16,7 +16,7 @@ sources:
 ---
 **The UK government says loot box self-regulation hasn't done enough.** In an [announcement on December 4](https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections), the Department for Culture, Media and Sport told the games industry it has to strengthen protections around paid loot boxes, after independent research it commissioned found current measures "have not been fully effective" at protecting children. The government's stated goal: no child should be able to get at loot boxes without a parent's permission, and that permission should come from actually understanding what loot boxes are.
 
-## The four-point plan
+## The Four-Point Plan
 
 The government met industry leaders, regulators and UK trade body Ukie, and published a plan covering:
 
@@ -27,7 +27,7 @@ The government met industry leaders, regulators and UK trade body Ukie, and publ
 
 Ukie has agreed to drive the industry to put it in place. Ukie CEO Nick Poole said the industry shares the goal that no child should buy a paid random item without a parent or carer knowing, and pointed to the PEGI age rating changes from earlier this year.
 
-## What the research found
+## What the Research Found
 
 The headline is that 45% of children had spent money on loot boxes. The [full report](https://www.gov.uk/government/publications/understanding-player-experiences-of-loot-box-protections/understanding-player-experiences-of-loot-box-protections-report) gives more context. It's **1,127 of 2,493** students aged 11 to 17 who said they'd spent money in the past year on loot boxes, randomised rewards or premium currency used for them. Loot boxes on their own were 29.3%. The report also notes the student survey was a convenience sample taken in February 2025, so it can't be used to estimate the national rate. Some other findings: a third of parents still lack a basic understanding of loot boxes, most parents hit by unauthorised purchases didn't get a refund, and some spending controls could be circumvented in a few cases.
 

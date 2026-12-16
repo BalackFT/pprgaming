@@ -15,21 +15,21 @@ sources:
 ---
 **First cleanup pass on the new combat.** Star Vault pushed **Hotfix 3.1.20.32** for **Mortal Online 2** in the early hours of Wednesday, October 28 (ET), per its [Steam announcement](https://store.steampowered.com/news/app/1170950/view/1847920302229934). It's the first fix-up since [Era of Refinement Patch 1](/news/mortal-online-2-era-of-refinement-patch-1-live/) went live on October 21.
 
-## Why ripostes were the big one
+## Why Ripostes Were the Big One
 
 Patch 1 reworked how parrying works. Per the [3.1.20 patch notes](https://store.steampowered.com/news/app/1170950/view/1847286114028037), blocking no longer costs 10 stamina to start and instead drains stamina while you hold it, you don't have to reset your parry input every two seconds anymore, and global weapon charge and release speeds were adjusted. That's a lot of moving parts in one patch, and the riposte, the attack you throw right after a successful parry, is where it all comes together.
 
 The hotfix says ripostes were charging **longer than intended**, and Star Vault notes it was especially noticeable on heavier weapons after the last patch. That's now fixed. If you main a big two-hander and your counterattacks felt sluggish this past week, this is why.
 
-## Reliquary Siphons are faster now
+## Reliquary Siphons Are Faster Now
 
 The other notable change is to Reliquary Siphons. A siphon that's turned on and not interrupted now drains a Reliquary Shield in **30 minutes**, down from 45. A siphon that's turned off and not interrupted now deteriorates in **20 minutes**.
 
-## The smaller fixes
+## The Smaller Fixes
 
 Pet bandages were ignoring the Corrupt debuff, which is fixed. Star Vault also fixed a UI issue with claiming account items and a minor issue in the Sator Vessel boss room, and it added more analytics. That's the whole list, and the [full hotfix notes are on Steam](https://store.steampowered.com/news/app/1170950/view/1847920302229934) (also mirrored on [SteamDB](https://steamdb.info/patchnotes/26236003/)).
 
-## What's next
+## What's Next
 
 *Update, October 31:* Star Vault has since outlined Era of Refinement Patch 2, with an Aggressive Flag and a PTR on November 18. [Our story has the details](/news/mortal-online-2-era-of-refinement-patch-2-aggressive-flag-housing-ptr-november-18/).
 

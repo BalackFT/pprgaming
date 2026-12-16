@@ -19,11 +19,11 @@ sources:
 
 Soulframe is Digital Extremes' fantasy sister project to Warframe. Preludes is their pre-alpha label for the live build the community has been shaping for months. Creative Director Geoff Crookes said in the DE post that the closed Preludes crowd got the game far enough that the studio can now refine mounts, combat, and more with a much wider PC audience on the road to a broader public launch.
 
-## What you can do right now
+## What You Can Do Right Now
 
 Per Digital Extremes' launch write-up, Envoys head into Midrath to cleanse the soul-torn land of Alca: redeem corrupted Omen Beasts, rescue wildlife, raise an Omen Wolf mount, train Virtues across combat, stealth, and magic, collect weapons and armor, forge Pacts with Ancestors, and party up with as many as four players across the overworld and dungeons. Supporting as a **Founder** still unlocks special in-game Pacts and equipment if you want to back the project while you play.
 
-## What's still locked behind the gate
+## What's Still Locked Behind the Gate
 
 The [Soulframe FAQ](https://www.soulframe.com/en/game/faq), updated for November 6, keeps the boundaries clear. Preludes stays on the official site for now so the team can iterate quickly - **no Steam or Epic storefront yet**, though DE says that comes later when it's ready. **Consoles are out for Preludes**; those platforms are expected closer to a fuller release. The build is still pre-alpha. DE says it aspires to avoid future wipes and preserve progress, but major changes can still force adjustments, and those would be communicated ahead of time. Streaming and sharing gameplay is explicitly allowed.
 

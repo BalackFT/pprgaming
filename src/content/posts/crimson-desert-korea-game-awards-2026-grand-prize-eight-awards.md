@@ -18,7 +18,7 @@ sources:
 ---
 **Busan delivered.** Pearl Abyss's **Crimson Desert** won the grand prize, the Presidential Award, at the 2026 Korea Game Awards on Wednesday, November 18, at BEXCO in Busan, [per Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/pearl-abysss-crimson-desert-takes-top-honor-at-2026-korea-game-awards/12980170). It didn't stop at one. The game walked out with eight awards.
 
-## What it won
+## What It Won
 
 The Korea Game Awards are hosted by the Ministry of Culture, Sports and Tourism and organized by the Korea Association of Game Industry, and they're the country's biggest game awards. Twelve titles were up for the main awards this year, NCSOFT's Aion 2 among them. Here's Crimson Desert's haul, going by [The Korea Times](https://www.koreatimes.co.kr/business/tech-science/20261118/crimson-desert-sweeps-2026-korea-game-awards-with-8-honors) and [Inven Global](https://www.invenglobal.com/articles/28764/crimson-desert-wins-8-awards-at-2026-korea-game-awards):
 
@@ -31,7 +31,7 @@ It's Pearl Abyss's first grand prize since Black Desert Mobile in 2018. The Kore
 
 CEO Heo Jin-young kept it short: the team made the game "with the sole aim of giving players an unforgettable experience."
 
-## The trophy shelf is filling up
+## The Trophy Shelf Is Filling Up
 
 This lands a week after Crimson Desert [won PC Game of the Year at the Golden Joysticks](/news/crimson-desert-wins-pc-game-of-the-year-golden-joystick-awards-2026/), and on the same day the official account [asked fans to vote](https://x.com/CrimsonDesert_/status/2123053617573990779) for its Best Community Support nomination at The Game Awards 2026. Per JoongAng, the game sold 2 million copies on day one and passed 6 million within 83 days of its March launch.
 

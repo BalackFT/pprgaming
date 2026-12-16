@@ -13,7 +13,7 @@ sources:
 ---
 **Another Crimson Desert hotfix landed today.** Pearl Abyss posted the [patch notes for version 2.04.08](https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=152) on November 6 (09:50 UTC), and Steam already has it for PC and Mac. PlayStation is listed as available now too. Xbox, the Epic Games Store and the Mac App Store were still in progress when the notes went up.
 
-## The fixes players will feel
+## The Fixes Players Will Feel
 
 Pearl Abyss lists a long set of fixes. A few stand out for Charting the Unknown time:
 

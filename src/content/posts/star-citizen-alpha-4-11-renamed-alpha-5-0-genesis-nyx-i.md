@@ -21,7 +21,7 @@ sources:
 
 The [Release View](https://robertsspaceindustries.com/roadmap/release-view) now lists **Alpha 5.0 for Q4 2026**. CIG hasn't given a specific date, and no 5.0 PTU has been announced yet.
 
-## What's actually in 5.0
+## What's Actually in 5.0
 
 The Roundup calls Genesis CIG's "initiative to transform how we create, populate, and bring planetary environments to life." Here's how CIG describes the pieces, all marked **Committed** on the Release View:
 
@@ -31,13 +31,13 @@ The Roundup calls Genesis CIG's "initiative to transform how we create, populate
 - **Contract Boards:** new to the roadmap today, and straight in as Committed. Guild Halls at regional hubs let you browse contracts, complete them and build reputation with different guilds. Boards offer faction and guild missions at local, regional, global and solar-system levels, with a brand-new interface and faction filtering. CIG ties it to its "Hub and Spoke" gameplay vision.
 - **DGS Planet Subdivision:** splits planets and moons into smaller, dynamically assigned server territories, so one server never has to run an entire planetary body.
 
-## Nyx I goes first, and Nyx II and III wait
+## Nyx I Goes First, and Nyx II and III Wait
 
 **Nyx I** is the first planet to get all of this. CIG describes it as a coreless planet closest to Nyx's sun, once thought impossible to terraform, now home to "a robust ecosphere." The Roundup says the plan is to bring these technologies to Nyx II, Nyx III, "and other existing locations and planets throughout the 'verse." Evocati testers already got a taste in October's [Nyx I tech preview](/news/star-citizen-nyx-starchitect-guild-halls-tech-preview/), which split one planet across three servers for the first time.
 
 The trade-off: **Nyx II and Nyx III**, previously aimed at this release, are now **tentatively scheduled for Alpha 5.1**, which the Release View lists for Q1 2027.
 
-## The rest of today's Roadmap moves
+## The Rest of Today's Roadmap Moves
 
 - **Lightning Bolt Co. "Skarnov" DMR** moves up from 5.0 into 4.10.3 as Committed. It's already in the [4.10.3 PTU](/star-citizen/current-patch/#notes-13055118).
 - **S3 & S10 Bomb Racks** were added as Committed, and the Kastak Arms **"Hellion" pistol** and **"Verdict" LMG** flipped to Committed.
