@@ -17,8 +17,9 @@ const GUIDES = {
 const guides = GUIDES[cat];
 ---
 <Base title={cat==="screen" ? "Screen News" : name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
+{cat==="star-citizen" && <figure class="sq42-banner"><img src="/images/star-citizen/star-citizen-banner.webp" alt="Star Citizen key art" width="1792" height="1008" fetchpriority="high" style="aspect-ratio:1792/1008"/></figure>}
 {cat==="squadron-42" && <figure class="sq42-banner"><img src="/images/sq42/squadron-42-banner.webp" alt="Squadron 42 key art" width="1391" height="760" fetchpriority="high"/></figure>}
-<section class={cat==="squadron-42" ? "hero sr-only" : "hero"}><h1>{name}</h1></section>
+<section class={(cat==="squadron-42"||cat==="star-citizen") ? "hero sr-only" : "hero"}><h1>{name}</h1></section>
 {cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {guides ? <div class="cat-with-side">
