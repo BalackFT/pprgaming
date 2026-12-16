@@ -467,3 +467,7 @@ article.guide{max-width:800px;margin:30px auto 0}
 }
 /* Guide posts (PPR-183): keep anchored headings clear of the sticky header when jumped to from the TOC or a search link. */
 .guide-post .post-body h2[id],.guide-post .post-body h3[id]{scroll-margin-top:84px}
+
+/* Screen hub cleanup (Dec 16, 2026): compact header, no date strip */
+.screen.screen-compact{padding:22px 26px;margin:20px 0 26px}
+.screen.screen-compact .gta-lede{margin-bottom:0}
