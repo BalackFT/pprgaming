@@ -1,5 +1,5 @@
 {
-  "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes.",
+  "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes. Dec 16, 2026: 'liveHistory' lists the main Star Citizen Live releases for the Past Patch History box on the Patch Watch page, newest first. Each entry: version = display name; date = the day it went Live in ET (YYYY-MM-DD), checked against RSI Status deployment posts, the RSI Spectrum Live release notes thread and the Star Citizen wiki; headline = one short line in our own words on what it brought; spectrum = RSI Spectrum Live release notes thread URL. Hotfix-only point releases (4.7.1, 4.7.2, 4.8.1 to 4.8.3) are left out. Add new Live releases at the top.",
   "checked": "2026-12-16",
   "status": {
     "live": {
@@ -283,10 +283,12 @@
       "story": null,
       "notes": [
         "Reputation multipliers stay at 2x and claim timers 4x faster in this build.",
+        "The testing focus lists the Origin M60 as a new vehicle on the PTU, alongside the Anvil Auxilia, Greycat MFC, MISC Raptor and the Pelican.",
         "Very Easy Bounty Hunters Guild contracts are now offered to new players, and bounty ships were rebalanced to match their difficulty rating.",
         "Refining Torite no longer fails with error code 18, and child rocks from a fractured deposit can be fractured again.",
         "Transit gateway doors no longer get stuck closed, and turbulence in Orison's atmosphere is reduced.",
-        "Unattended ships impounded at Nyx I settlements are now stored at People's Service Station Delta."
+        "Unattended ships impounded at Nyx I settlements are now stored at People's Service Station Delta.",
+        "Cliff faces on Genesis and Nyx I now line up with the collision underneath, and destroyed life support filters can be repaired and replaced."
       ]
     }
   ],
@@ -374,6 +376,92 @@
         "A final performance and logging pass with eight potential fixes.",
         "They include stuck hangar platforms, Levski hangars with no elevator, Battaglia salvage contracts and the Drake Golem's missing Quantanium alarm."
       ]
+    }
+  ],
+  "liveHistory": [
+    {
+      "version": "Alpha 4.10.3",
+      "date": "2026-11-12",
+      "headline": "Vanduul Incursion: InterSec Defense Solutions missions and the Skarnov rifle",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-3-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.10.2",
+      "date": "2026-10-09",
+      "headline": "RSI Discovery Month and the reworked Constellation Mk IV",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-2-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.10.1",
+      "date": "2026-09-16",
+      "headline": "Orison Relief Support missions and ground vehicle soft death",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-1-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.10",
+      "date": "2026-08-26",
+      "headline": "Siege of Orison returns, with the first instancing",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.9",
+      "date": "2026-07-15",
+      "headline": "Recco Battaglia support missions and vehicle combat hit markers",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-9-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.8",
+      "date": "2026-05-14",
+      "headline": "Tactical Strike Groups, the Drake Ironclad and refueling missions",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-8-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.7",
+      "date": "2026-03-25",
+      "headline": "First crafting, an inventory rework and the Aurora Mk II",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-7-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.6",
+      "date": "2026-01-28",
+      "headline": "LAMP low-light vision and the Clearing the Air missions",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-6-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.5",
+      "date": "2025-12-17",
+      "headline": "Engineering gameplay, ship armor and experimental VR support",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-5-0-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.4",
+      "date": "2025-11-19",
+      "headline": "The Nyx system arrives, with Levski and Delamar",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-4-0-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.3",
+      "date": "2025-08-16",
+      "headline": "Onyx facilities and missions, plus dynamic snow",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-3-0-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.2",
+      "date": "2025-06-19",
+      "headline": "Storm Breaker, radiation hazards and dynamic rain",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-2-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.1",
+      "date": "2025-03-27",
+      "headline": "Align and Mine, the Hathor sites and the Valakkar",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-1-live-release-notes"
+    },
+    {
+      "version": "Alpha 4.0",
+      "date": "2024-12-19",
+      "headline": "Pyro, jump points and server meshing, launched on the 4.0 Preview channel",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-0-release-notes"
     }
   ]
 }
