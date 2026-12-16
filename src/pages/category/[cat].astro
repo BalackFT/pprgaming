@@ -13,16 +13,16 @@ const { cat } = Astro.params; const name = CATEGORIES[cat];
 const posts = (await getCollection('posts', p=>!p.data.draft && p.data.category===cat)).sort((a,b)=>b.data.date-a.data.date);
 const GUIDES = {
   'star-citizen': ['<a class="btn" href="/star-citizen/beginners-guide/">Star Citizen Beginner\'s Guide (2026)</a>', '<a class="btn" href="/news/best-hotas-star-citizen/">Best HOTAS / Flight Sticks for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-mouse-star-citizen/">Best Gaming Mice for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-keyboard-star-citizen/">Best Gaming Keyboards for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-headset-star-citizen/">Best Gaming Headset for Star Citizen</a>'],
-  'squadron-42': ['<a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a>'],
 };
 const guides = GUIDES[cat];
 ---
 <Base title={cat==="screen" ? "Screen News" : name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
 {cat==="squadron-42" && <figure class="sq42-banner"><img src="/images/sq42/squadron-42-banner.webp" alt="Squadron 42 key art" width="1391" height="760" fetchpriority="high"/></figure>}
 <section class={cat==="squadron-42" ? "hero sr-only" : "hero"}><h1>{name}</h1></section>
+{cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {guides ? <div class="cat-with-side">
-<aside class={cat==="squadron-42" ? "guides-side side-plain" : "guides-side"} aria-label={cat==="squadron-42" ? "Squadron 42 links" : "Guides"}>{cat!=="squadron-42" && <h2>Guides</h2>}<ul class="guides-side-list">{guides.map(g=><li set:html={g}/>)}</ul></aside>
+<aside class="guides-side" aria-label="Guides"><h2>Guides</h2><ul class="guides-side-list">{guides.map(g=><li set:html={g}/>)}</ul></aside>
 <div class="cat-main">{posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}</div>
 </div> : (posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>)}
 <Ad unit="category"/>
@@ -33,6 +33,7 @@ const guides = GUIDES[cat];
 .sq42-banner + .hero{padding-top:22px}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .sq42-banner{margin-bottom:22px}
-:global(.guides-side.side-plain){border:0;padding:0;background:none}
+.sq42-link{margin:0 0 20px}
+.sq42-link .btn{display:inline-block;text-decoration:none;font-weight:600}
 @media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}.sq42-banner + .hero{padding-top:16px}}
 </style>
