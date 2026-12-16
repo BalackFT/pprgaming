@@ -1,0 +1,226 @@
+---
+// Star Citizen funding tracker (/star-citizen/funding/). Built around tracking from December 2026 onward.
+// Live numbers come from RSI's public crowdfund stats feed at BUILD time, so every deploy refreshes them.
+// If the fetch fails, the last known snapshot in src/data/sc-funding.json is used, so the build never breaks.
+// The daily history lives in src/data/sc-funding-log.json (append one snapshot per day; see its "about" line).
+// RSI returns money in US cents. The feed's charts only cover the last 7 completed hours/days/weeks/months, and only pledges (no citizen history).
+import GuideLayout from '../../components/GuideLayout.astro';
+import GuideToc from '../../components/GuideToc.astro';
+import fallback from '../../data/sc-funding.json';
+import log from '../../data/sc-funding-log.json';
+
+const API = 'https://robertsspaceindustries.com/api/stats/getCrowdfundStats';
+async function getChart(chart) {
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), 8000);
+  try {
+    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ chart, fans: true, funds: true, alpha_slots: false, fleet: false }), signal: ctl.signal });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    if (!j?.success || !j?.data?.chart || !(Number(j.data.funds) > 0) || !(Number(j.data.fans) > 0)) throw new Error('bad payload');
+    return j.data;
+  } finally { clearTimeout(t); }
+}
+
+let live = true;
+let day, week, month;
+let fetchedAt = new Date();
+try {
+  [day, week, month] = await Promise.all([getChart('day'), getChart('week'), getChart('month')]);
+} catch (e) {
+  live = false;
+  day = fallback.day; week = fallback.week; month = fallback.month;
+  fetchedAt = new Date(fallback.fetchedAt);
+}
+const fundsCents = live ? Number(day.funds) : fallback.funds;
+const fans = live ? Number(day.fans) : fallback.fans;
+const total = fundsCents / 100;
+
+const usd = (n, d = 0) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: d, maximumFractionDigits: d });
+const num = (n) => n.toLocaleString('en-US');
+const millions = (n) => '$' + (n / 1e6).toFixed(1) + 'M';
+const etFmt = (d, o) => new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', ...o }).format(d);
+const updatedText = etFmt(fetchedAt, { month: 'short', day: 'numeric', year: 'numeric' }) + ', ' + etFmt(fetchedAt, { hour: 'numeric', minute: '2-digit' }) + ' ET';
+const todayUTC = fetchedAt.toISOString().slice(0, 10);
+const PUBLISHED = '2026-12-16T16:00:00-05:00';
+const MODIFIED = fetchedAt.toISOString();
+
+const shortDay = (key) => new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric' }).format(new Date(key + 'T12:00:00Z'));
+const longDay = (key) => new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(key + 'T12:00:00Z'));
+
+// Daily pledges: logged days plus any newer completed days from the live feed, plus today so far.
+const grossMap = new Map();
+for (const g of log.dailyGross) grossMap.set(g.date, g.grossCents);
+for (const [k, v] of Object.entries(day.chart)) grossMap.set(k, Number(v.gross));
+const completed = [...grossMap.entries()].filter(([k]) => k < todayUTC).sort().map(([k, c]) => ({ date: k, label: shortDay(k), value: c / 100 }));
+const baseline = log.baseline.funds;
+const completedSum = completed.reduce((a, d) => a + Math.round(d.value * 100), 0);
+const sinceStart = (fundsCents - baseline) / 100;
+const dailyRows = completed;
+const dayMax = Math.max(...dailyRows.map(d => d.value));
+
+// Snapshots: logged plus the current reading (replaces a same-day log entry).
+const snaps = log.snapshots.map(s => ({ ...s })).sort((a, b) => a.at.localeCompare(b.at));
+const last = snaps[snaps.length - 1];
+if (live && (!last || fetchedAt.toISOString().slice(0, 10) > new Date(last.at).toISOString().slice(0, 10))) snaps.push({ date: todayUTC, at: fetchedAt.toISOString(), funds: fundsCents, fans, current: true });
+const firstSnap = snaps[0];
+const newCitizens = snaps[snaps.length - 1].fans - firstSnap.fans;
+const firstSnapText = etFmt(new Date(firstSnap.at), { month: 'short', day: 'numeric', year: 'numeric' }) + ', ' + etFmt(new Date(firstSnap.at), { hour: 'numeric', minute: '2-digit' }) + ' ET';
+const snapRows = snaps.map((s, i) => ({ ...s, dFans: i ? s.fans - snaps[i - 1].fans : null }));
+
+const milestones = log.milestones.map(m => ({ ...m, dateText: longDay(m.date) }));
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const months = Object.entries(month.chart).map(([k, v]) => { const [y, m] = k.split('-'); return { key: k, label: MONTHS[+m - 1] + ' ' + y, value: Number(v.gross) / 100 }; });
+const monthMax = Math.max(...months.map(m => m.value));
+const mayVal = months.find(m => m.key.endsWith('-05'))?.value ?? 0;
+const novVal = months.find(m => m.key.endsWith('-11'))?.value ?? 0;
+
+// Year-by-year: CIG's own "Pledges / Counter" figures for 2012-2024; 2025 from community trackers reading the year-end counter.
+// 2026 YTD = live total minus the Jan 1, 2026 checkpoint ($929,263,673, Simulation Daily).
+const JAN1_2026_TOTAL = 929263673;
+const JAN1_2026_FANS = 6200394;
+const END_2024_FANS = 5489966;
+const years = [
+  [2012, 7.226, 'CIG financials'], [2013, 28.367, 'CIG financials'], [2014, 32.939, 'CIG financials'], [2015, 35.944, 'CIG financials'],
+  [2016, 36.113, 'CIG financials'], [2017, 34.909, 'CIG financials'], [2018, 37.8, 'CIG CFO report'], [2019, 47.6, 'CIG CFO report'],
+  [2020, 77, 'CIG CFO report (rounded)'], [2021, 86, 'CIG CFO report (rounded)'], [2022, 114, 'CIG CFO report (rounded)'],
+  [2023, 119.4, 'Implied by CIG 2024 report'], [2024, 116.3, 'CIG CFO report'], [2025, 155.1, 'Tracker estimate'],
+];
+const ytd2026 = total - JAN1_2026_TOTAL;
+const yearMax = Math.max(...years.map(y => y[1]), ytd2026 / 1e6);
+const newFans2025 = JAN1_2026_FANS - END_2024_FANS;
+const newFans2026 = fans - JAN1_2026_FANS;
+
+const TITLE = 'Star Citizen Funding Tracker: Total Pledged and Yearly Totals';
+const DESC = 'Star Citizen funding tracker from December 2026 on: total pledged on the RSI counter, citizen count, daily pledges, new accounts, monthly totals and funding by year since 2012.';
+const toc = [
+  { id: 'since-december-2026', label: 'Star Citizen funding since December 2026' },
+  { id: 'star-citizen-daily-pledges', label: 'Star Citizen daily pledges' },
+  { id: 'new-star-citizen-accounts', label: 'How many new Star Citizen accounts are created?' },
+  { id: 'star-citizen-funding-by-month', label: 'Star Citizen funding by month' },
+  { id: 'star-citizen-funding-by-year', label: 'Star Citizen funding by year' },
+  { id: 'what-does-star-citizen-funding-count', label: 'What does the Star Citizen funding total count?' },
+];
+const src = [
+  { name: 'Roberts Space Industries: Funding Stats counter', url: 'https://robertsspaceindustries.com/en/funding-goals' },
+  { name: 'CIG: Financials from 2012 to 2017 (PDF)', url: 'https://media.robertsspaceindustries.com/p0m91lj9qfpof/source.pdf' },
+  { name: 'CIG: CFO Comment on the 2024 Accounting', url: 'https://www.cloudimperiumgames.com/blog/corporate/cfo-comment-on-the-2024-accounting' },
+  { name: 'Simulation Daily: 2024 second-best crowdfunding year (year-end account count)', url: 'https://simulationdaily.com/news/star-citizen-2024-second-best-crowdfunding-yearq/' },
+  { name: "Simulation Daily: Star Citizen's 2025 record crowdfunding year (Jan 1, 2026 checkpoint)", url: 'https://simulationdaily.com/news/star-citizen-best-crowdfunding-year-ever-2025/' },
+  { name: 'The Nosy Gamer: $155.1 million in 2025 cash shop sales', url: 'https://nosygamer.blogspot.com/2026/01/cloud-imperium-games-records-1551.html' },
+  { name: 'CCU Game (Sycend): Star Citizen Funding Dashboard', url: 'https://ccugame.app/star-citizen-funding-dashboard/funding-dashboard' },
+  { name: 'PPRGaming: Squadron 42 release date June 30, 2027', url: 'https://pprgaming.com/news/squadron-42-release-date-june-30-2027/' },
+];
+---
+<GuideLayout title={TITLE} description={DESC} path="/star-citizen/funding/" published={PUBLISHED} modified={MODIFIED}
+  crumbs={[{ name: 'Star Citizen', href: '/category/star-citizen/' }]} section="Star Citizen"
+  keywords={['star citizen funding', 'star citizen funding tracker', 'star citizen total pledged', 'star citizen crowdfunding', 'how much has star citizen raised']}>
+<Fragment slot="head">
+  <h1>Star Citizen Funding Tracker</h1>
+  <p class="guide-meta">By <a href="/about/">Editor in Chief - Ron Carter Jr.</a> · <b>Last updated {updatedText}</b> · Numbers from RSI's public funding counter</p>
+</Fragment>
+
+<p>Star Citizen has been crowdfunded by its players since 2012, and RSI keeps a public counter of every pledge. This page reads that counter each time the site updates. We're tracking it day by day from December 2026, the month CIG announced the Squadron 42 release date, with the longer history further down.</p>
+
+<div class="fund-hero">
+  <div class="fund-stat fund-main"><span class="fund-label">Total pledged</span><span class="fund-value">{usd(total, 2)}</span></div>
+  <div class="fund-stat"><span class="fund-label">Star Citizens</span><span class="fund-value">{num(fans)}</span><span class="fund-sub">registered accounts</span></div>
+  <div class="fund-stat"><span class="fund-label">2026 so far</span><span class="fund-value">{millions(ytd2026)}</span><span class="fund-sub">since Jan 1, 2026</span></div>
+</div>
+<p class="small fund-note">Last updated {updatedText}.{!live && ' RSI\'s counter could not be reached on the latest update, so these are the last numbers we saved.'} The 2026 figure is the live total minus the {usd(JAN1_2026_TOTAL)} lifetime total recorded on Jan 1, 2026.</p>
+
+<GuideToc items={toc} title="On this page" />
+
+<h2 id="since-december-2026">How much has Star Citizen raised since December 2026?</h2>
+<p><b>{usd(sinceStart)} in pledges has come in since the start of Dec 9, 2026 (UTC), bringing the total to {usd(total, 2)}.</b></p>
+<div class="fund-since">
+  <div><span class="fund-label">Pledges since Dec 9</span><b>{usd(sinceStart)}</b></div>
+  <div><span class="fund-label">Counter on Dec 9</span><b>{usd(baseline / 100, 2)}</b></div>
+  <div><span class="fund-label">Counter now</span><b>{usd(total, 2)}</b></div>
+</div>
+<p>RSI's daily chart only reaches back 7 days, so Dec 9 is the earliest day we can pin down for this stretch. We don't have a reading from Dec 1. From here on, we log the counter every day.</p>
+{milestones.length > 0 && <div class="fund-miles"><b>Milestones</b><ul>{milestones.map(m => <li><span class="fm-date">{m.dateText}</span> <a href={m.story}>{m.label}</a></li>)}</ul></div>}
+
+<h2 id="star-citizen-daily-pledges">What are the recent Star Citizen daily pledges?</h2>
+<p><b>Pledges have averaged {usd(completedSum / 100 / completed.length)} a day over the {completed.length} full days from {completed[0].label} to {completed[completed.length - 1].label}.</b></p>
+<ul class="fund-bars">
+{dailyRows.map(d => <li><span class="fb-label">{d.label}</span><span class="fb-track"><span class={`fb-bar${d.partial ? ' partial' : ''}`} style={`width:${(d.value / dayMax * 100).toFixed(1)}%`}></span></span><span class="fb-val">{usd(d.value)}</span></li>)}
+</ul>
+<p class="small">Source: RSI funding counter, daily chart. RSI counts days in UTC, so each day runs from 7 PM to 7 PM ET (8 PM to 8 PM during daylight time). Only completed days are shown. The pledges since Dec 9 figure above includes today so far.</p>
+
+<h2 id="new-star-citizen-accounts">How many new Star Citizen accounts are created?</h2>
+<p><b>{newCitizens > 0 ? `${num(newCitizens)} new accounts have been created since our log started on ${firstSnapText}.` : `Our daily log of new accounts starts on ${firstSnapText}, when the count was ${num(firstSnap.fans)}.`}</b></p>
+<p>RSI's counter only shows the current number of accounts, not a history, so we can't look back at new accounts per day or per event before our log began. We're recording the count every day from now on, and this table will fill in as the days go by.</p>
+<div class="fund-scroll"><table class="guide-tbl"><thead><tr><th>Reading (ET)</th><th>Total pledged</th><th>Accounts</th><th>New accounts</th></tr></thead><tbody>
+{snapRows.map(s => <tr><td>{etFmt(new Date(s.at), { month: 'short', day: 'numeric' })}, {etFmt(new Date(s.at), { hour: 'numeric', minute: '2-digit' })}</td><td>{usd(s.funds / 100, 2)}</td><td>{num(s.fans)}</td><td>{s.dFans === null ? 'Log start' : (s.dFans >= 0 ? '+' : '') + num(s.dFans)}</td></tr>)}
+</tbody></table></div>
+<p>"Star Citizens" counts registered accounts, not paying players. Free Fly events bring in guests, and some people keep more than one account.</p>
+
+<h3 id="new-accounts-by-year">New Star Citizen accounts by year</h3>
+<p>Year-end checkpoints recorded by Simulation Daily let us work out new accounts for 2025 and for 2026 so far.</p>
+<div class="fund-scroll"><table class="guide-tbl"><thead><tr><th>Period</th><th>Accounts at start</th><th>Accounts at end</th><th>New accounts</th></tr></thead><tbody>
+<tr><td>2025</td><td>{num(END_2024_FANS)}</td><td>{num(JAN1_2026_FANS)}</td><td><b>{num(newFans2025)}</b></td></tr>
+<tr><td>2026 so far</td><td>{num(JAN1_2026_FANS)}</td><td>{num(fans)}</td><td><b>{num(newFans2026)}</b></td></tr>
+</tbody></table></div>
+<p class="small">Start counts: end of 2024, {num(END_2024_FANS)}; Jan 1, 2026, {num(JAN1_2026_FANS)}. The 2026 end count is the live RSI counter.</p>
+
+<h2 id="star-citizen-funding-by-month">How much does Star Citizen raise each month?</h2>
+<p><b>RSI's monthly chart shows the last 7 completed months, {months[0].label} through {months[months.length - 1].label}.</b></p>
+<ul class="fund-bars">
+{months.map(m => <li><span class="fb-label">{m.label}</span><span class="fb-track"><span class="fb-bar" style={`width:${(m.value / monthMax * 100).toFixed(1)}%`}></span></span><span class="fb-val">{usd(m.value)}</span></li>)}
+</ul>
+<p class="small">Source: RSI funding counter, monthly chart.</p>
+
+<h2 id="star-citizen-funding-by-year">How much has Star Citizen raised each year?</h2>
+<p><b>2025 was the record full year at $155.1 million, and 2026 has already passed it with about {millions(ytd2026)} so far.</b></p>
+<div class="fund-scroll"><table class="guide-tbl fund-years"><thead><tr><th>Year</th><th>Pledges</th><th class="fy-bar-h"></th><th>Source</th></tr></thead><tbody>
+{years.map(([y, v, s]) => <tr><td><b>{y}</b></td><td class="fy-val">${v}M</td><td class="fy-bar-c"><span class="fb-bar" style={`width:${(v / yearMax * 100).toFixed(1)}%`}></span></td><td class="small">{s}</td></tr>)}
+<tr class="fy-now"><td><b>2026</b></td><td class="fy-val">{millions(ytd2026)}</td><td class="fy-bar-c"><span class="fb-bar" style={`width:${(ytd2026 / 1e6 / yearMax * 100).toFixed(1)}%`}></span></td><td class="small">Year to date, RSI counter</td></tr>
+</tbody></table></div>
+<p class="small">2012 to 2024 are CIG's own "Pledges / Counter" figures from its published financials and CFO reports; 2020 to 2022 were published rounded to the nearest million. 2023 is implied by CIG's 2024 report, which said pledges fell $3.1 million to $116.3 million; some community write-ups use $117 million. 2025 is a community tracker reading of the year-end counter. For another view of the yearly history, see <a href="https://ccugame.app/star-citizen-funding-dashboard/funding-dashboard" rel="noopener" target="_blank">Sycend's Star Citizen Funding Dashboard on CCU Game</a>.</p>
+
+<h2 id="what-does-star-citizen-funding-count">What does the Star Citizen funding total count?</h2>
+<p><b>It counts pledges to RSI, mostly game packages, ships and other digital items, after sales tax. It is not CIG's full revenue or profit.</b></p>
+<p>CIG's own financial reports use this same counter as their "Pledges / Sales" line. Subscriptions, partnerships and some other income are listed separately, so the company's total income is higher than the counter. Pledges rise around the big sales. In 2026, May, when Drake DefenseCon ran in place of Invictus Launch Week, was the biggest month on RSI's chart at {millions(mayVal)}, and November, with IAE 2956 from Nov 13 to 27, came next at {millions(novVal)}.</p>
+
+<div class="sources"><strong>Sources</strong><ul>{src.map(s => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>
+<p class="small">All our Star Citizen coverage lives on the <a href="/category/star-citizen/">Star Citizen hub</a>. See also the <a href="/star-citizen/current-patch/">patch notes tracker</a>.</p>
+</GuideLayout>
+
+<style>
+.fund-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fund-hero{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;margin:18px 0 8px}
+.fund-stat{display:flex;flex-direction:column;justify-content:center;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.fund-main{border-color:#e8481a;box-shadow:0 0 0 1px rgba(232,72,26,.25)}
+.fund-label{color:var(--mut);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.fund-value{font-size:1.7rem;font-weight:800;color:#fff;line-height:1.15}
+.fund-main .fund-value{font-size:2.1rem;color:#ff7a45}
+.fund-sub{color:var(--mut);font-size:.82rem}
+.fund-note{margin:4px 0 0}
+.fund-since{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.fund-since div{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:rgba(255,255,255,.02)}
+.fund-since b{font-size:1.2rem;color:#fff}
+.fund-miles{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:10px 16px;margin:16px 0;background:rgba(255,255,255,.03)}
+.fund-miles ul{margin:.3em 0;padding-left:1.2rem}
+.fm-date{color:var(--mut);font-size:.88rem;margin-right:6px}
+.fund-bars{list-style:none;padding:0!important;margin:14px 0}
+.fund-bars li{display:grid;grid-template-columns:120px 1fr 110px;align-items:center;gap:10px;margin:7px 0!important}
+.fb-label{font-size:.9rem;color:var(--txt)}
+.fb-track{display:block;background:rgba(255,255,255,.05);border-radius:6px;height:18px;overflow:hidden}
+.fb-bar{display:block;height:18px;border-radius:6px;background:linear-gradient(90deg,#e8481a,#ff7a45)}
+.fb-bar.partial{background:repeating-linear-gradient(135deg,#e8481a 0 8px,#c93c14 8px 16px)}
+.fb-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;font-size:.92rem}
+.fund-years .fy-val{white-space:nowrap;font-variant-numeric:tabular-nums}
+.fund-years .fy-bar-c{width:38%}
+.fund-years .fy-now td{border-top:1px solid #e8481a}
+@media(max-width:620px){
+  .fund-hero,.fund-since{grid-template-columns:1fr}
+  .fund-bars li{grid-template-columns:86px 1fr 84px;gap:8px}
+  .fb-label,.fb-val{font-size:.8rem}
+  .fund-years .fy-bar-c,.fund-years .fy-bar-h{display:none}
+  .fund-years th,.fund-years td{padding:8px 6px}
+  .fund-scroll .guide-tbl{font-size:.82rem}
+  .fund-scroll .guide-tbl th,.fund-scroll .guide-tbl td{padding:8px 6px}
+}
+</style>

@@ -1,0 +1,150 @@
+{
+  "note": "Last known good snapshot of the RSI crowdfund stats feed (POST https://robertsspaceindustries.com/api/stats/getCrowdfundStats). Used by /star-citizen/funding/ only when the live fetch fails at build time. Money values are US cents, as RSI returns them.",
+  "fetchedAt": "2026-12-16T15:41:54-05:00",
+  "funds": 109515002103,
+  "fans": 6795898,
+  "day": {
+    "chart": {
+      "2026-12-09": {
+        "gross": "21984949",
+        "axis": "09"
+      },
+      "2026-12-10": {
+        "gross": "23197932",
+        "axis": "10"
+      },
+      "2026-12-11": {
+        "gross": "21917329",
+        "axis": "11"
+      },
+      "2026-12-12": {
+        "gross": "22411471",
+        "axis": "12"
+      },
+      "2026-12-13": {
+        "gross": "20406389",
+        "axis": "13"
+      },
+      "2026-12-14": {
+        "gross": "15225128",
+        "axis": "14"
+      },
+      "2026-12-15": {
+        "gross": "16125959",
+        "axis": "15"
+      }
+    },
+    "fans": 6795898,
+    "funds": 109515002103,
+    "fleet": null,
+    "alpha_slots_left": 0
+  },
+  "week": {
+    "chart": {
+      "2026-44": {
+        "gross": "227431636",
+        "axis": "44"
+      },
+      "2026-45": {
+        "gross": "108019845",
+        "axis": "45"
+      },
+      "2026-46": {
+        "gross": "763249945",
+        "axis": "46"
+      },
+      "2026-47": {
+        "gross": "1363845533",
+        "axis": "47"
+      },
+      "2026-48": {
+        "gross": "893904395",
+        "axis": "48"
+      },
+      "2026-49": {
+        "gross": "155171088",
+        "axis": "49"
+      },
+      "2026-50": {
+        "gross": "154871235",
+        "axis": "50"
+      }
+    },
+    "fans": 6795898,
+    "funds": 109515002103,
+    "fleet": null,
+    "alpha_slots_left": 0
+  },
+  "month": {
+    "chart": {
+      "2026-05": {
+        "gross": "4462682557",
+        "axis": "05"
+      },
+      "2026-06": {
+        "gross": "1181967606",
+        "axis": "06"
+      },
+      "2026-07": {
+        "gross": "812249561",
+        "axis": "07"
+      },
+      "2026-08": {
+        "gross": "854765816",
+        "axis": "08"
+      },
+      "2026-09": {
+        "gross": "815602371",
+        "axis": "09"
+      },
+      "2026-10": {
+        "gross": "1068090935",
+        "axis": "10"
+      },
+      "2026-11": {
+        "gross": "3176498260",
+        "axis": "11"
+      }
+    },
+    "fans": 6795898,
+    "funds": 109515002103,
+    "fleet": null,
+    "alpha_slots_left": 0
+  },
+  "hour": {
+    "chart": {
+      "2026-12-16 13:00": {
+        "gross": "484907",
+        "axis": "13"
+      },
+      "2026-12-16 14:00": {
+        "gross": "728740",
+        "axis": "14"
+      },
+      "2026-12-16 15:00": {
+        "gross": "651053",
+        "axis": "15"
+      },
+      "2026-12-16 16:00": {
+        "gross": "9359702",
+        "axis": "16"
+      },
+      "2026-12-16 17:00": {
+        "gross": "7091578",
+        "axis": "17"
+      },
+      "2026-12-16 18:00": {
+        "gross": "5256076",
+        "axis": "18"
+      },
+      "2026-12-16 19:00": {
+        "gross": "3792368",
+        "axis": "19"
+      }
+    },
+    "fans": 6795898,
+    "funds": 109515002103,
+    "fleet": null,
+    "alpha_slots_left": 0
+  }
+}

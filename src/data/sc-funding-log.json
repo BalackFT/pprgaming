@@ -1,0 +1,66 @@
+{
+  "about": "Daily log for /star-citizen/funding/. Append one object to snapshots per day. funds and daily grossCents are US cents as RSI returns them (divide by 100 for dollars). fans is the Star Citizens (registered accounts) count.",
+  "baseline": {
+    "label": "Start of Dec 9, 2026 (UTC)",
+    "funds": 109373732946,
+    "note": "Earliest point we can pin down: live total at fetch time minus the 7 daily gross values (Dec 9-15). No citizen count is known for this moment."
+  },
+  "dailyGross": [
+    {
+      "date": "2026-12-09",
+      "grossCents": 21984949,
+      "source": "RSI daily chart (UTC day)"
+    },
+    {
+      "date": "2026-12-10",
+      "grossCents": 23197932,
+      "source": "RSI daily chart (UTC day)"
+    },
+    {
+      "date": "2026-12-11",
+      "grossCents": 21917329,
+      "source": "RSI daily chart (UTC day)"
+    },
+    {
+      "date": "2026-12-12",
+      "grossCents": 22411471,
+      "source": "RSI daily chart (UTC day)"
+    },
+    {
+      "date": "2026-12-13",
+      "grossCents": 20406389,
+      "source": "RSI daily chart (UTC day)"
+    },
+    {
+      "date": "2026-12-14",
+      "grossCents": 15225128,
+      "source": "RSI daily chart (UTC day)"
+    },
+    {
+      "date": "2026-12-15",
+      "grossCents": 16125959,
+      "source": "RSI daily chart (UTC day)"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-16",
+      "at": "2026-12-16T15:41:54-05:00",
+      "funds": 109515002103,
+      "fans": 6795898,
+      "source": "RSI crowdfund stats feed"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-12-16",
+      "label": "Squadron 42 release date announced: June 30, 2027",
+      "story": "/news/squadron-42-release-date-june-30-2027/"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Origin M60 on the RSI pledge store, flyable on the Alpha 5.0 PTU",
+      "story": "/news/origin-m60-light-fighter-star-citizen-pledge-store-alpha-5-0-ptu/"
+    }
+  ]
+}

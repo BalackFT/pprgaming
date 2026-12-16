@@ -23,7 +23,7 @@ const guides = GUIDES[cat];
 {cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {guides && <div class="cat-btns" role="group" aria-label="Guides">{guides.map(g=><Fragment set:html={g}/>)}</div>}
-{cat==="star-citizen" && <div class="sc-boxes"><a class="sc-box" href="/star-citizen/current-patch/"><span>Patch Watch</span></a><a class="sc-box" href="/news/star-citizen-2026-record-crowdfunding-year-iae-2956/"><span>Funding</span></a></div>}
+{cat==="star-citizen" && <div class="sc-boxes"><a class="sc-box" href="/star-citizen/current-patch/"><span>Patch Watch</span></a><a class="sc-box" href="/star-citizen/funding/"><span>Funding</span></a></div>}
 {posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}
 <Ad unit="category"/>
 </Base>
