@@ -8,7 +8,7 @@ const posts = (await getCollection('posts', p => !p.data.draft && isScreen(p))).
 <section class="screen screen-compact" id="screen">
   <p class="gta-kicker">Sci-fi &amp; fantasy · movies and shows</p>
   <h1>Screen</h1>
-  <p class="gta-lede">Our home for the sci-fi and fantasy movies and shows we cover, Star Wars and Star Trek included. Trailers, release dates and casting news, and we stay out of spoilers.</p>
+  <p class="gta-lede">Our home for the sci-fi and fantasy movies and shows we cover. Trailers, release dates and casting news, and we stay out of spoilers.</p>
 </section>
 
 {posts.length>0 ? <><h2 class="sec">Latest Screen Stories</h2><div class="grid">{posts.map(p=><Card post={p}/>)}</div></> : <p>No Screen stories yet, check back soon.</p>}

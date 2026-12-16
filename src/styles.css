@@ -471,3 +471,4 @@ article.guide{max-width:800px;margin:30px auto 0}
 /* Screen hub cleanup (Dec 16, 2026): compact header, no date strip */
 .screen.screen-compact{padding:22px 26px;margin:20px 0 26px}
 .screen.screen-compact .gta-lede{margin-bottom:0}
+.screen.screen-compact h1,.screen.screen-compact .gta-lede{text-align:center;margin-left:auto;margin-right:auto}
