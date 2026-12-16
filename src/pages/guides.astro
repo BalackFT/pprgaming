@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import Ad from '../components/Ad.astro';
+// Guides index, linked from the header "Guides" item. Only list pages that are real guides on the site
+// (GuideLayout pages, the GTA 6 tips page, and the Star Citizen buyer's guides). Add new guides here when they publish.
+const groups = [
+  { name: 'Star Citizen', links: [
+    { href: '/star-citizen/beginners-guide/', text: "Star Citizen Beginner's Guide (2026)" },
+    { href: '/star-citizen/current-patch/', text: 'Star Citizen patch notes: Alpha 5.0 PTU build tracker' },
+  ] },
+  { name: 'Star Citizen gear', links: [
+    { href: '/news/best-hotas-star-citizen/', text: 'Best HOTAS and flight sticks for Star Citizen' },
+    { href: '/news/best-gaming-mouse-star-citizen/', text: 'Best gaming mouse for Star Citizen' },
+    { href: '/news/best-gaming-keyboard-star-citizen/', text: 'Best gaming keyboard for Star Citizen' },
+    { href: '/news/best-gaming-headset-star-citizen/', text: 'Best gaming headset for Star Citizen' },
+  ] },
+  { name: 'Squadron 42', links: [
+    { href: '/squadron-42/release-date/', text: 'Squadron 42 release date: everything confirmed' },
+  ] },
+  { name: 'GTA 6', links: [
+    { href: '/gta-6/release-date/', text: 'GTA 6 release date, platforms and editions' },
+    { href: '/gta-6/pc-release-date/', text: 'Is GTA 6 on PC?' },
+    { href: '/gta-6/file-size/', text: 'GTA 6 file size and storage' },
+    { href: '/gta-6/ps5-vs-ps5-pro/', text: 'GTA 6 on PS5 vs PS5 Pro' },
+    { href: '/gta-6/controls-accessibility/', text: 'GTA 6 controls and accessibility' },
+    { href: '/gta-6/tips/', text: 'GTA 6 Tips & Tricks (No Spoilers)' },
+  ] },
+];
+---
+<Base title="Guides" description="Every PPRGaming guide in one place: Star Citizen beginner's guide and patch tracker, Star Citizen gear buyer's guides, the Squadron 42 release date, and spoiler-free GTA 6 guides.">
+<section class="hero"><h1>Guides</h1><p>Our guides and buyer's guides for Star Citizen, Squadron 42 and GTA 6, all in one place. Guides are updated in place as things change.</p></section>
+{groups.map(g => <section class="guides-group">
+  <h2 class="sec">{g.name}</h2>
+  <ul class="guide-chips">{g.links.map(l => <li><a class="btn" href={l.href}>{l.text}</a></li>)}</ul>
+</section>)}
+<Ad unit="guides"/>
+</Base>
