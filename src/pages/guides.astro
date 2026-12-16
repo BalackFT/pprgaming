@@ -1,29 +1,74 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
+import Card from '../components/Card.astro';
+import GuideCard from '../components/GuideCard.astro';
+import { getCollection } from 'astro:content';
+import tracker from '../data/sc-patch-tracker.json';
 // Guides index, linked from the header "Guides" item. Only list pages that are real guides on the site
 // (GuideLayout pages, the GTA 6 tips page, and the Star Citizen buyer's guides). Add new guides here when they publish.
+// Shown as story preview cards (James, Dec 16, 2026). Standalone guide cards use each page's own title,
+// meta description, image and last-updated date.
+const posts = await getCollection('posts', p => !p.data.draft);
+const post = (slug) => { const p = posts.find(x => x.slug === slug); if (!p) throw new Error('guides.astro: missing post ' + slug); return p; };
+const GTA_IMG = '/og-gta6.jpg';
+const GTA_ALT = 'Grand Theft Auto VI official key art with the text GTA 6 Launch Week, PPRGaming';
 const groups = [
-  { name: 'Star Citizen', links: [
-    { href: '/star-citizen/beginners-guide/', text: "Star Citizen Beginner's Guide (2026)" },
-    { href: '/star-citizen/current-patch/', text: 'Star Citizen patch notes: Alpha 5.0 PTU build tracker' },
+  { name: 'Star Citizen', items: [
+    // Card image: cover of the Origin M60 story (Dec 16, 2026), also this guide's og image.
+    { kind: 'guide', href: '/star-citizen/beginners-guide/', label: 'Star Citizen', sc: true,
+      image: '/images/posts/origin-m60-light-fighter-star-citizen-pledge-store-alpha-5-0-ptu.webp',
+      imageAlt: 'Official RSI art of the Origin M60 light fighter, white and red with black wings, flying low over a forested valley with blue engine trails',
+      title: "Star Citizen Beginner's Guide (2026): Your First Hours",
+      description: "How to start Star Citizen on Live 4.10.3: what to buy, the referral code, spawning, your hab, claiming your ship and your first aUEC. Checked Nov 25, 2026.",
+      date: new Date('2026-11-28T09:05:00-05:00') },
+    // Card image: cover of the Alpha 5.0 PTU build 13416434 story (Dec 12, 2026), also this page's og image.
+    { kind: 'guide', href: '/star-citizen/current-patch/', label: 'Star Citizen', sc: true,
+      image: '/images/posts/star-citizen-alpha-5-0-ptu-13416434-missile-torpedo-damage-raptor-pelican-fixes-tire-grip.webp',
+      imageAlt: 'A dark Star Citizen ship flying low past a range of snowy mountains under a large pale moon in a teal sky',
+      title: 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker',
+      description: `Star Citizen patch notes tracker: all ${tracker.builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`,
+      date: new Date('2026-12-14T17:45:00-05:00') },
   ] },
-  { name: 'Star Citizen gear', links: [
-    { href: '/news/best-hotas-star-citizen/', text: 'Best HOTAS and flight sticks for Star Citizen' },
-    { href: '/news/best-gaming-mouse-star-citizen/', text: 'Best gaming mouse for Star Citizen' },
-    { href: '/news/best-gaming-keyboard-star-citizen/', text: 'Best gaming keyboard for Star Citizen' },
-    { href: '/news/best-gaming-headset-star-citizen/', text: 'Best gaming headset for Star Citizen' },
+  { name: 'Star Citizen gear', items: [
+    { kind: 'post', post: post('best-hotas-star-citizen') },
+    { kind: 'post', post: post('best-gaming-mouse-star-citizen') },
+    { kind: 'post', post: post('best-gaming-keyboard-star-citizen') },
+    { kind: 'post', post: post('best-gaming-headset-star-citizen') },
   ] },
-  { name: 'Squadron 42', links: [
-    { href: '/squadron-42/release-date/', text: 'Squadron 42 release date: everything confirmed' },
+  { name: 'Squadron 42', items: [
+    { kind: 'guide', href: '/squadron-42/release-date/', label: 'Squadron 42', sc: true,
+      title: 'Squadron 42 Release Date: June 30, 2027',
+      description: 'Squadron 42 launches June 30, 2027 on PC via Steam and the RSI Platform, with full virtual reality support at launch, CIG announced on December 16, 2026. Here is everything confirmed, including how the date came together.',
+      image: '/images/posts/squadron-42-release-date-june-30-2027.webp',
+      imageAlt: 'Space battle frame from the Squadron 42 release date trailer: red laser fire streaking past a large capital ship, with smaller ships and a cloud-covered planet on the right',
+      date: new Date('2026-12-16T11:20:00-05:00') },
   ] },
-  { name: 'GTA 6', links: [
-    { href: '/gta-6/release-date/', text: 'GTA 6 release date, platforms and editions' },
-    { href: '/gta-6/pc-release-date/', text: 'Is GTA 6 on PC?' },
-    { href: '/gta-6/file-size/', text: 'GTA 6 file size and storage' },
-    { href: '/gta-6/ps5-vs-ps5-pro/', text: 'GTA 6 on PS5 vs PS5 Pro' },
-    { href: '/gta-6/controls-accessibility/', text: 'GTA 6 controls and accessibility' },
-    { href: '/gta-6/tips/', text: 'GTA 6 Tips & Tricks (No Spoilers)' },
+  { name: 'GTA 6', items: [
+    { kind: 'guide', href: '/gta-6/release-date/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
+      title: 'GTA 6 Release Date, Platforms, and Editions',
+      description: 'GTA 6 is out now: November 19, 2026 on PS5 and Xbox Series X|S, $79.99 Standard and $99.99 Ultimate, plus what Rockstar still has not announced.',
+      date: new Date('2026-11-30T10:00:00-05:00') },
+    { kind: 'guide', href: '/gta-6/pc-release-date/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
+      title: 'Is GTA 6 on PC? Release Date Status',
+      description: "Rockstar has not announced a PC version of GTA 6. Here is what is official as of December 13, 2026, what Take-Two's December takedown notices say, what has only been reported, and answers to common PC questions.",
+      date: new Date('2026-12-13T11:00:00-05:00') },
+    { kind: 'guide', href: '/gta-6/file-size/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
+      title: 'GTA 6 File Size and Storage Requirements',
+      description: 'GTA 6 needs up to 212GB of free space, depending on your device, according to Rockstar. How to check storage, where the game can be installed, and how to keep it updated.',
+      date: new Date('2026-11-30T10:00:00-05:00') },
+    { kind: 'guide', href: '/gta-6/ps5-vs-ps5-pro/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
+      title: 'GTA 6 PS5 vs PS5 Pro: Performance, Settings and Modes',
+      description: 'GTA 6 on PS5 vs PS5 Pro: resolution, frame rate, ray tracing, why there is no performance mode, and the display setting worth changing. Sourced.',
+      date: new Date('2026-11-25T14:00:00-05:00') },
+    { kind: 'guide', href: '/gta-6/controls-accessibility/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
+      title: 'GTA 6 Controls and Accessibility Options Explained',
+      description: 'GTA 6 controls and accessibility, sourced: Default, Classic and Left-Handed schemes, PS5 button remapping, subtitles, colorblind modes, Auto Drive and more.',
+      date: new Date('2026-11-25T14:00:00-05:00') },
+    { kind: 'guide', href: '/gta-6/tips/', label: 'GTA 6', image: GTA_IMG, imageAlt: GTA_ALT,
+      title: 'GTA 6 Tips & Tricks (No Spoilers)',
+      description: 'Spoiler-free GTA 6 tips and tricks: settings, camera, money, driving and the cops, each one sourced. Includes the first-person workaround, updated through launch week.',
+      date: new Date('2026-11-19T18:05:00-05:00') },
   ] },
 ];
 ---
@@ -31,7 +76,7 @@ const groups = [
 <section class="hero"><h1>Guides</h1><p>Our guides and buyer's guides for Star Citizen, Squadron 42 and GTA 6, all in one place. Guides are updated in place as things change.</p></section>
 {groups.map(g => <section class="guides-group">
   <h2 class="sec">{g.name}</h2>
-  <ul class="guide-chips">{g.links.map(l => <li><a class="btn" href={l.href}>{l.text}</a></li>)}</ul>
+  <div class="grid">{g.items.map(it => it.kind === 'post' ? <Card post={it.post}/> : <GuideCard {...it}/>)}</div>
 </section>)}
 <Ad unit="guides"/>
 </Base>

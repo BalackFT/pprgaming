@@ -1,0 +1,20 @@
+---
+// Story-preview card for standalone .astro guide pages (which aren't content-collection posts).
+// Same markup and classes as Card.astro so it looks identical in a .grid.
+// image is optional: without one it shows Card's existing thumb fallback.
+const { href, title, description, label, image, imageAlt, date, sc = false } = Astro.props;
+const words = (description ?? '').replace(/<[^>]*>/g, '').trim().split(/\s+/).filter(Boolean);
+const excerpt = words.length > 60 ? words.slice(0, 60).join(' ').replace(/[,;:.!?\-–—]+$/, '') + '…' : words.join(' ');
+---
+<a class="card" href={href} data-pagefind-ignore>
+  <div class="thumb">
+    {image
+      ? <img src={image} alt={imageAlt ?? title} loading="lazy" decoding="async" width="1600" height="900"/>
+      : <div class={`thumb-fallback ${sc ? 'sc' : ''}`}><span>{label}</span></div>}
+  </div>
+  <span class="tag">{label}</span>
+  <h3>{title}</h3>
+  <p>{excerpt}</p>
+  {date && <time>{date.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'America/New_York'})}</time>}
+  <span class="read-more">Read more →</span>
+</a>
