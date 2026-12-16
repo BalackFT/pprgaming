@@ -450,3 +450,21 @@ article.guide{max-width:800px;margin:30px auto 0}
 
 /* Header nav: keep the 13 items on one line on desktop (added Guides item) */
 @media(min-width:1121px){nav{gap:12px}nav a{white-space:nowrap}}
+
+/* Category guides sidebar (Star Citizen, Squadron 42) */
+.cat-with-side{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.cat-with-side .cat-main{grid-column:1;grid-row:1;min-width:0}
+.cat-with-side .guides-side{grid-column:2;grid-row:1;position:sticky;top:78px}
+.cat-main .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.guides-side{border:1px solid var(--line);border-top:3px solid var(--cyan);border-radius:8px;padding:14px;background:rgba(255,255,255,.03)}
+.guides-side h2{margin:0 0 12px;font-size:1.15rem;color:#fff}
+.guides-side-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.guides-side-list li{margin:0}
+.guides-side-list a.btn{display:block;text-align:left;text-decoration:none;font-size:.92rem;line-height:1.35;font-weight:600}
+.guides-side-list a.btn:hover,.guides-side-list a.btn:focus-visible{text-decoration:none}
+@media(max-width:1000px){
+  .cat-with-side{grid-template-columns:minmax(0,1fr)}
+  .cat-with-side .guides-side{grid-column:1;grid-row:1;position:static;margin-bottom:4px}
+  .cat-with-side .cat-main{grid-column:1;grid-row:2}
+  .cat-main .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+}

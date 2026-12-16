@@ -11,12 +11,18 @@ const CAT_DESC = {
 };
 const { cat } = Astro.params; const name = CATEGORIES[cat];
 const posts = (await getCollection('posts', p=>!p.data.draft && p.data.category===cat)).sort((a,b)=>b.data.date-a.data.date);
+const GUIDES = {
+  'star-citizen': ['<a class="btn" href="/star-citizen/beginners-guide/">Star Citizen Beginner\'s Guide (2026)</a>', '<a class="btn" href="/news/best-hotas-star-citizen/">Best HOTAS / Flight Sticks for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-mouse-star-citizen/">Best Gaming Mice for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-keyboard-star-citizen/">Best Gaming Keyboards for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-headset-star-citizen/">Best Gaming Headset for Star Citizen</a>'],
+  'squadron-42': ['<a class="btn" href="/squadron-42/release-date/">Squadron 42 release date: everything confirmed</a>'],
+};
+const guides = GUIDES[cat];
 ---
 <Base title={cat==="screen" ? "Screen News" : name} description={CAT_DESC[cat] ?? `Latest ${name} news on PPRGaming.`}>
 <section class="hero"><h1>{name}</h1></section>
-{cat==="star-citizen" && <div class="callout cyan guide-box guide-chips-box"><ul class="guide-chips"><li class="guide-label"><b>Guides:</b></li><li><a class="btn" href="/star-citizen/beginners-guide/">Star Citizen Beginner's Guide (2026)</a></li><li><a class="btn" href="/star-citizen/current-patch/">Star Citizen patch notes: Alpha 5.0 PTU build tracker</a></li><li><a class="btn" href="/squadron-42/release-date/">Squadron 42 release date: everything confirmed</a></li><li><a class="btn" href="/news/best-hotas-star-citizen/">Best HOTAS and flight sticks for Star Citizen</a></li><li><a class="btn" href="/news/best-gaming-mouse-star-citizen/">Best gaming mouse for Star Citizen</a></li><li><a class="btn" href="/news/best-gaming-keyboard-star-citizen/">Best gaming keyboard for Star Citizen</a></li><li><a class="btn" href="/news/best-gaming-headset-star-citizen/">Best gaming headset for Star Citizen</a></li></ul></div>}
-{cat==="squadron-42" && <div class="callout cyan guide-box guide-chips-box"><ul class="guide-chips"><li class="guide-label"><b>Guides:</b></li><li><a class="btn" href="/squadron-42/release-date/">Squadron 42 release date: everything confirmed</a></li></ul></div>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
-{posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}
+{guides ? <div class="cat-with-side">
+<aside class="guides-side" aria-label="Guides"><h2>Guides</h2><ul class="guides-side-list">{guides.map(g=><li set:html={g}/>)}</ul></aside>
+<div class="cat-main">{posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}</div>
+</div> : (posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>)}
 <Ad unit="category"/>
 </Base>
