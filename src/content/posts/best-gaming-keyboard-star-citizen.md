@@ -10,6 +10,24 @@ category: star-citizen
 tags: [star citizen, gaming keyboard, keyboard, macro keys, buyers guide, gear, logitech g910, razer, hyperx, steelseries]
 starCitizen: true
 draft: false
+updatedDate: 2026-12-16T14:20:00-05:00
+# Guide mode (PPR-183, Dec 16, 2026): jump-to box, Article + ItemList JSON-LD, visible Last updated.
+guide: true
+toc:
+  - { id: "what-to-look-for", label: "What to look for in a Star Citizen keyboard" }
+  - { id: "compare-picks", label: "Compare the picks" }
+  - { id: "logitech-g910", label: "Logitech G910 Orion Spectrum: the keyboard I use" }
+  - { id: "compact-keyboard", label: "Compact keyboard: HyperX Alloy Origins Core" }
+  - { id: "razer-blackwidow-v4", label: "Razer BlackWidow V4: macro keys and a wrist rest" }
+  - { id: "steelseries-apex-pro-tkl", label: "SteelSeries Apex Pro TKL: adjustable actuation" }
+  - { id: "which-keyboard-for-star-citizen", label: "Which gaming keyboard should you get?" }
+itemList:
+  name: "Best gaming keyboards for Star Citizen"
+  items:
+    - { name: "Logitech G910 Orion Spectrum", anchor: "logitech-g910" }
+    - { name: "HyperX Alloy Origins Core", anchor: "compact-keyboard" }
+    - { name: "Razer BlackWidow V4", anchor: "razer-blackwidow-v4" }
+    - { name: "SteelSeries Apex Pro TKL", anchor: "steelseries-apex-pro-tkl" }
 sources:
   - { name: "Amazon - Logitech G910 Orion Spectrum (B01GAONOAC)", url: "https://www.amazon.com/dp/B01GAONOAC" }
   - { name: "Logitech Support - G910 Orion Spectrum technical specifications", url: "https://support.logi.com/hc/en-us/articles/360023302274-G910-Orion-Spectrum-RGB-Mechanical-Gaming-Keyboard-Technical-Specifications" }
@@ -31,7 +49,9 @@ Star Citizen has a lot of keybinds. Between flying, mining, scanning, salvage, F
 <p><a class="btn" href="https://www.amazon.com/dp/B01GAONOAC?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
-## What to look for
+<h2 id="what-to-look-for">What to look for in a Star Citizen gaming keyboard</h2>
+
+Look at macro keys, layout and desk space, the feel of the mechanical switches, media and volume controls, and whether it comes with a wrist rest.
 
 - **Macro keys.** Dedicated programmable keys give extra binds their own spot, so you don't have to reach for awkward key combinations. They're most useful if your stick and mouse don't already cover everything you use.
 - **Layout and desk space.** A full-size board has a numpad and usually more keys. A tenkeyless (TKL) board drops the numpad, which leaves more room on the desk for a HOTAS or a second stick.
@@ -41,7 +61,9 @@ Star Citizen has a lot of keybinds. Between flying, mining, scanning, salvage, F
 
 Star Citizen supports custom bindings, so you can map keys however you like. RSI's [keybinding guide for peripherals](https://support.robertsspaceindustries.com/hc/en-us/articles/360000134267-Set-up-keybindings-for-your-peripherals) covers selecting a profile, changing bindings and importing or exporting your own.
 
-## Compare the picks
+<h2 id="compare-picks">Compare the best gaming keyboards for Star Citizen</h2>
+
+There are four picks here, from a compact board that leaves room for a stick up to a full-size board with dedicated macro keys, each matched to a kind of setup in the table below.
 
 <div class="hotas-compare">
 <table>
@@ -55,33 +77,33 @@ Star Citizen supports custom bindings, so you can map keys however you like. RSI
 </table>
 </div>
 
-## Our picks
-
-### Logitech G910 Orion Spectrum: the keyboard I use
+<h2 id="logitech-g910">Logitech G910 Orion Spectrum: the keyboard I use</h2>
 
 This is my keyboard, and it's listed on our [Gear page](/gear/) under "What I fly with." It's a full-size wired mechanical board with Logitech's Romer-G switches. Logitech lists nine G-keys, three M-keys for switching macro modes and an MR key for recording macros, plus dedicated media keys, a mute key, a volume wheel and a key that turns off the Windows key while you play. It has selectable-color backlighting and measures about 505 mm wide, so plan desk space for it next to a stick and throttle.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B01GAONOAC?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Logitech G910 Orion Spectrum on Amazon →</a></p>
 
-### HyperX Alloy Origins Core: the compact pick
+<h2 id="compact-keyboard">Best compact keyboard for Star Citizen: HyperX Alloy Origins Core</h2>
 
 If your desk is crowded by a stick and throttle, a tenkeyless board frees up room. The Alloy Origins Core is a tenkeyless mechanical keyboard in a full aluminum body, with HyperX mechanical switches rated for 80 million keypresses and two-step feet with three angle settings. It doesn't have dedicated macro keys, so binds stay on the regular keys.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B07YMHGP86?tag=pprgaming-20" target="_blank" rel="noopener sponsored">HyperX Alloy Origins Core on Amazon →</a></p>
 
-### Razer BlackWidow V4: macro keys and a wrist rest
+<h2 id="razer-blackwidow-v4">Razer BlackWidow V4: macro keys and a wrist rest</h2>
 
 This is a full-size mechanical board with six dedicated macro keys, a multi-function roller, four media keys and a magnetic plush leatherette wrist rest. It has an aluminum alloy top plate and comes with either clicky Razer Green switches or linear, quieter Yellow switches. It's a good fit if you want extra macro keys and a full numpad.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B0C6RK64Z2?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Razer BlackWidow V4 on Amazon →</a></p>
 
-### SteelSeries Apex Pro TKL: adjustable actuation
+<h2 id="steelseries-apex-pro-tkl">SteelSeries Apex Pro TKL: adjustable actuation</h2>
 
 The Apex Pro TKL uses OmniPoint magnetic switches, which let you set how far each key has to travel before it registers. It has an OLED smart display for changing settings and profiles, double-shot PBT keycaps and an aluminum top plate. It's tenkeyless and doesn't have dedicated macro keys. Check the listing for whether the version you're looking at is wired or wireless.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B0BF64DN6H?tag=pprgaming-20" target="_blank" rel="noopener sponsored">SteelSeries Apex Pro TKL on Amazon →</a></p>
 
-## So which one?
+<h2 id="which-keyboard-for-star-citizen">Which gaming keyboard should you get for Star Citizen?</h2>
+
+It depends on what you want: the Logitech G910 or the Razer BlackWidow V4 for extra macro keys, a tenkeyless board like the HyperX Alloy Origins Core or the SteelSeries Apex Pro TKL for more desk room for a stick, or the SteelSeries Apex Pro TKL for adjustable key feel.
 
 - **Extra macro keys:** the Logitech G910 or the Razer BlackWidow V4.
 - **More desk room for a stick:** a tenkeyless board like the HyperX Alloy Origins Core or the SteelSeries Apex Pro TKL.

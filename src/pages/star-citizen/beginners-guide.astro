@@ -22,7 +22,21 @@ const src = [
   { name: 'Third-party, for the first-contract ideas: LTI Hangar cargo hauling guide (Alpha 4.10)', url: 'https://www.ltihangar.com/blogs/star-citizen-guides/cargo-hauling-guide' },
   { name: 'Third-party, for the first-contract ideas: sc-start first missions guide', url: 'https://sc-start.com/en/erste-missionen/' },
 ];
-const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy (and skip)'], ['referral', 'The referral code'], ['hours', 'Your first hours'], ['ships', 'Claims and insurance'], ['money', 'Your first aUEC'], ['skip', 'Mistakes to skip']];
+// Search-worded headings and jump-to labels (PPR-183, Dec 16, 2026). Anchor ids kept as they were.
+const toc = [['version', 'Which Star Citizen version are you playing?'], ['buy', 'What to buy to start Star Citizen'], ['referral', 'Star Citizen referral code'], ['hours', 'Star Citizen first hours, step by step'], ['ships', 'How to claim a ship in Star Citizen'], ['money', 'How to make your first aUEC'], ['skip', 'Star Citizen beginner mistakes to avoid']];
+const howtoLd = {
+  '@context': 'https://schema.org', '@type': 'HowTo',
+  name: 'Star Citizen first hours, step by step',
+  url: `${SITE.url}/star-citizen/beginners-guide/#hours`,
+  step: [
+    ['Check the basics before you download', 'step-basics'],
+    ['Pick where you wake up', 'step-wake-location'],
+    ['Wake up in your hab', 'step-hab'],
+    ['Get to the spaceport', 'step-spaceport'],
+    ['Retrieve your ship', 'step-retrieve-ship'],
+    ['Board, power up and take off', 'step-takeoff'],
+  ].map(([name, id], i) => ({ '@type': 'HowToStep', position: i + 1, name, url: `${SITE.url}/star-citizen/beginners-guide/#${id}` })),
+};
 ---
 <GuideLayout title={TITLE} description={DESC} path="/star-citizen/beginners-guide/" published={PUBLISHED} modified={UPDATED} sc={true}
   image="/images/guides/star-citizen-beginners-guide-cover.webp" imageAlt="Star Citizen Beginners Guide cover: a dark ship with orange accents flying over a sprawling city in golden haze, with the text Star Citizen Beginners Guide in white and orange" imageWidth={1792} imageHeight={1008}
@@ -37,14 +51,17 @@ const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy 
 
 <p>I've been backing Star Citizen since 2013, and I'll be straight with you: day one can be a mess. The game doesn't explain itself. So here's a plain walk-through for the patch that's live right now, from the download to your first paycheck. Facts come from RSI's own pages and patch notes wherever I could, I flag the few spots where I'm leaning on third-party guides, and everything is linked at the bottom.</p>
 
+<script type="application/ld+json" set:html={JSON.stringify(howtoLd)}></script>
 <div class="guide-toc"><b>In this guide</b><ol>{toc.map(([id, t]) => <li><a href={`#${id}`}>{t}</a></li>)}</ol></div>
 
-<h2 id="version">Which version you are playing</h2>
+<h2 id="version">Which Star Citizen version are you playing?</h2>
+<p>If you're starting today, you're starting on Live Alpha 4.10.3. Alpha 5.0 is only on the PTU, and there's no Live date yet.</p>
 <p><b>Live is Alpha 4.10.3.</b> It went live on November 12, and RSI's patch notes say Long Term Persistence is preserved and the starting aUEC is 20,000. Two hotfixes have followed. A server one on November 16 and a client one on November 19, which RSI says fixes the top three client crashes, including the number one Vulkan crash. Our <a href="/news/star-citizen-alpha-4-10-3-live-vanduul-incursion-galaxy-liberator-iae/">4.10.3 Live story</a> has the full rundown.</p>
 <p><b>Alpha 5.0 is only on the PTU.</b> That's the public test channel, and it's the big Genesis and Nyx I update. Since November 25, the PTU (build 13284307) is open to all backers on the US-only PTU channel. RSI's Release View lists 5.0 for Q4 2026, but there's no Live date yet. So if you're starting today, you're starting on 4.10.3, and you shouldn't plan around a 5.0 date. Our <a href="/star-citizen/current-patch/">current patch page</a> tracks both.</p>
 <p>A word on wipes, since everybody asks: nobody at CIG has said whether 5.0 comes with one, so treat any wipe talk as unconfirmed. RSI's currency page also says plainly that aUEC is temporary during the alpha, and that your balance can change or reset.</p>
 
-<h2 id="buy">What to buy (and what to skip)</h2>
+<h2 id="buy">What to buy to start Star Citizen (and what to skip)</h2>
+<p>You need a game package to play outside a Free Fly, and RSI's starter game package right now is the Star Citizen First Flight Pack. My advice: skip everything else on day one.</p>
 <p>You need a game package to play outside a Free Fly. RSI's starter game package right now is the <a href="https://robertsspaceindustries.com/en/pledge/Packages/Star-Citizen-First-Flight-Pack" rel="noopener" target="_blank">Star Citizen First Flight Pack</a>. Here's what RSI's store page lists:</p>
 <ul>
   <li><b>Price:</b> $60 list. The page showed it at $45 (25% off) on November 25. That's a promotion and it will end, so check the store for today's price.</li>
@@ -59,7 +76,8 @@ const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy 
 <p><b>My advice: skip everything else on day one.</b> Play a few weeks first. The 4.10.3 notes list new ships you can buy in game with aUEC, and a big sale price is not a reason to buy a ship you haven't flown. Our <a href="/news/star-citizen-iae-2956-faq-stock-limited-waves-prospector-price/">IAE FAQ</a> covers what's actually stock-limited. Picking a stick? See our <a href="/news/best-hotas-star-citizen/">Star Citizen HOTAS guide</a>.</p>
 <p class="small">Older starter packs like the Mustang Alpha and Aurora MR no longer show up as game packages according to third-party trackers. I couldn't confirm that from RSI's own store listing, so check the store before you assume.</p>
 
-<h2 id="referral">The referral code</h2>
+<h2 id="referral">Star Citizen referral code: bonus starting credits</h2>
+<p>If you're making a new RSI account, use a referral code. RSI's Referral Program FAQ says a new account registered with a code gets 50,000 UEC to start.</p>
 <p>If you're making a new RSI account, use a referral code. RSI's Referral Program FAQ says a new account registered with a code gets 50,000 UEC to start. The rules that matter:</p>
 <ul>
   <li>Enter the code <b>when you create the account</b>, or within 24 hours of creating it in your account panel. After that, nobody can add it, and RSI support can't either.</li>
@@ -69,23 +87,25 @@ const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy 
 <p>It's my code, so I'll be upfront that it helps me too. RSI gives the person who referred you a Recruitment Point once you get a game package and spend $40 or more in the Pledge Store (store credit doesn't count). It costs you nothing extra.</p>
 <div class="ref"><div>Starting Star Citizen? Referral code <code>{SITE.rsiReferral}</code> gets you bonus starting credits.</div><a class="btn" href="https://robertsspaceindustries.com/enlist?referral=STAR-KRBQ-RNS9" rel="nofollow">Enlist →</a></div>
 
-<h2 id="hours">Your first hours, step by step</h2>
+<h2 id="hours">Star Citizen first hours, step by step</h2>
+<p>Your first hours go from checking your PC and picking where you wake up, to leaving your hab, getting to the spaceport, retrieving your ship and taking off.</p>
 <p>This follows RSI's own "Getting Started in the 'Verse" guide. Keybinds and menus change between patches, so if something on your screen doesn't match, go with the game. You can check and change binds under Options, Keybindings.</p>
-<h3>1. Check the basics before you download</h3>
+<h3 id="step-basics">1. Check the basics before you download</h3>
 <p>RSI's store lists these PC requirements: Windows 10 Anniversary Update (64-bit), a DirectX 12 graphics card with 4GB of VRAM, a quad-core CPU with AVX, 16GB or more of RAM and a 150GB or larger SSD. The <a href="/news/rsi-launcher-2-19-1-shader-compilation-new-download-panel/">RSI Launcher 2.19.1 update</a> can build the game's shader cache before you log in. Also turn on two-step sign-in on your RSI account. It takes two minutes.</p>
-<h3>2. Pick where you wake up</h3>
+<h3 id="step-wake-location">2. Pick where you wake up</h3>
 <p>The first time you load into Stanton, you choose a major city: <b>New Babbage, Area18, Lorville or Orison</b>. RSI warns that from then on you wake up at the last landing zone you flew to that has hab facilities, so choose carefully. RSI's guide sticks to Stanton for beginners because the laws are laxer in other systems. After you choose, the game offers the <b>New Player Experience</b> tutorial. RSI highly recommends it. Skip it and you start in your personal hangar, standing in front of a ship terminal.</p>
-<h3>3. Wake up in your hab</h3>
+<h3 id="step-hab">3. Wake up in your hab</h3>
 <p>A hab is a small apartment. Press <b>Y</b> to get out of bed, then move with WASD. <b>F</b> is how you interact with everything. Hold it and anything you can use lights up green. There's a storage kiosk right in your room, and you can also press <b>I</b> to open your inventory, though you may not reach everything you've stored unless you're at a kiosk. Walk to the door and use the panel to head out.</p>
-<h3>4. Get to the spaceport</h3>
+<h3 id="step-spaceport">4. Get to the spaceport</h3>
 <p>Follow the in-game signs and markers. In most cities that means taking a tram. <a href="https://support.robertsspaceindustries.com/hc/en-us/articles/360025028633-Getting-Started-in-the-Verse" rel="noopener" target="_blank">RSI's Getting Started guide</a> links hab-to-hangar walkthroughs for Lorville, Area18, New Babbage and Orison.</p>
-<h3>5. Retrieve your ship</h3>
+<h3 id="step-retrieve-ship">5. Retrieve your ship</h3>
 <p>At the spaceport, find a vehicle retrieval console. Players call them <b>ASOP terminals</b>. Pick your ship and use <b>Deliver</b>, then <b>Retrieve</b>, and the game assigns you a hangar. Take a nearby hangar elevator to it, and once the ship has been delivered, head over to board.</p>
-<h3>6. Board, power up and take off</h3>
+<h3 id="step-takeoff">6. Board, power up and take off</h3>
 <p>Every ship has its own way in: a ramp, a ladder, an elevator or side doors. If you're unsure, hold F near the hull and look for the highlight. In the pilot seat, hold F again to find <b>Flight Ready</b>. Before you leave the hangar, open the mobiGlas with <b>F1</b>, go to Comms and contact the spaceport to ask for takeoff authorization. Check that the doors are open and your path is clear. RSI suggests <b>F4</b> for third person and tapping <b>Z</b> to unlock the camera so you can see your exit.</p>
 <p>Lift off with Space (Left Ctrl to go down), and don't ramp up your speed too fast, because RSI says that can overheat your engines. Once you're far enough from the pad, raise your landing gear. To leave a planet, fly straight up until the altitude marker on your HUD disappears. Then you're free to quantum travel.</p>
 
-<h2 id="ships">Claims and insurance</h2>
+<h2 id="ships">How to claim a ship in Star Citizen</h2>
+<p>To claim a lost ship, go to an ASOP terminal, find the ship, click Claim, then File a Claim. If you changed its equipment, use Insure Loadout afterward, because a claim returns the last loadout you insured.</p>
 <p>Odds are you'll lose a ship at some point..lol. Here's what RSI's Ship Insurance FAQ says about getting it back:</p>
 <ul>
   <li>At an ASOP terminal, find the ship, click <b>Claim</b>, then <b>File a Claim</b>. There may be an aUEC fee to file a claim or to <b>expedite</b> the replacement.</li>
@@ -93,7 +113,8 @@ const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy 
   <li>If a claim won't go through, RSI suggests switching regions and trying again.</li>
 </ul>
 
-<h2 id="money">Your first aUEC</h2>
+<h2 id="money">How to make your first aUEC in Star Citizen</h2>
+<p>You start with 20,000 aUEC on 4.10.3, and RSI says the way to earn more is to check your mobiGlas for missions. I'd start with simple delivery contracts, an intro hauling contract, and trying a career with your loaners.</p>
 <p>The 4.10.3 patch notes list the starting aUEC at 20,000. RSI says the way to earn more is to check your mobiGlas for missions. These are the places I'd start, and the third-party guides linked below lean the same way. Contract names, pickup spots and payouts change, so trust your own contract screen over any article, including this one.</p>
 <ol>
   <li><b>Simple delivery contracts.</b> Read the pickup, destination and time limit before you hit Accept. Short, lawful runs teach you routes, landing, picking up a package and hand-in. Check the contract status afterward, because seeing a package at the destination doesn't mean the job is done.</li>
@@ -102,7 +123,8 @@ const toc = [['version', 'Which version you are playing'], ['buy', 'What to buy 
 </ol>
 <p>I'd hold off on bounties and bunker missions until flying and combat feel comfortable. One of those guides calls them riskier and more prone to bugs. And I'm not putting a payout number on anything, because RSI doesn't publish one and every patch moves them.</p>
 
-<h2 id="skip">Mistakes to skip</h2>
+<h2 id="skip">Star Citizen beginner mistakes to avoid</h2>
+<p>The big ones: buying a ship before you can fly one, adding the referral code after the 24-hour window, assuming your aUEC is forever, skipping Insure Loadout after you change gear, and trusting an old guide.</p>
 <ul>
   <li><b>Buying a ship before you can fly one.</b> Unlock the game first, spend later.</li>
   <li><b>Adding the referral code after the 24-hour window.</b> It can't be done, and RSI support can't do it for you.</li>
