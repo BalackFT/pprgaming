@@ -23,6 +23,7 @@ const guides = GUIDES[cat];
 {cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {guides && <div class="cat-btns" role="group" aria-label="Guides">{guides.map(g=><Fragment set:html={g}/>)}</div>}
+{cat==="star-citizen" && <div class="sc-boxes"><a class="sc-box" href="/star-citizen/current-patch/"><span>Patch Watch</span></a><a class="sc-box" href="/news/star-citizen-2026-record-crowdfunding-year-iae-2956/"><span>Funding</span></a></div>}
 {posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}
 <Ad unit="category"/>
 </Base>
@@ -40,4 +41,8 @@ const guides = GUIDES[cat];
 @media(max-width:760px){.cat-btns{overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.cat-btns :global(.btn){flex:0 0 165px;font-size:.8rem}}
 .cat-btns :global(.btn){flex-direction:column}
 .cat-btns :global(.b1),.cat-btns :global(.b2){display:block;white-space:nowrap}
+.sc-boxes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 26px}
+.sc-box{display:flex;align-items:center;justify-content:center;min-height:120px;background:var(--panel);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--txt);font-size:1.6rem;font-weight:800;letter-spacing:.02em;transition:.2s}
+.sc-box:hover{border-color:#e8481a;box-shadow:0 0 0 1px rgba(232,72,26,.35),0 6px 18px rgba(232,72,26,.18)}
+@media(max-width:620px){.sc-boxes{gap:12px}.sc-box{min-height:90px;font-size:1.2rem}}
 </style>
