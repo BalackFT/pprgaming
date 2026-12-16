@@ -12,7 +12,7 @@ const CAT_DESC = {
 const { cat } = Astro.params; const name = CATEGORIES[cat];
 const posts = (await getCollection('posts', p=>!p.data.draft && p.data.category===cat)).sort((a,b)=>b.data.date-a.data.date);
 const GUIDES = {
-  'star-citizen': ['<a class="btn" href="/star-citizen/beginners-guide/">Star Citizen Beginner\'s Guide (2026)</a>', '<a class="btn" href="/news/best-hotas-star-citizen/">Best HOTAS / Flight Sticks for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-mouse-star-citizen/">Best Gaming Mice for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-keyboard-star-citizen/">Best Gaming Keyboards for Star Citizen</a>', '<a class="btn" href="/news/best-gaming-headset-star-citizen/">Best Gaming Headset for Star Citizen</a>'],
+  'star-citizen': ['<a class="btn" href="/star-citizen/beginners-guide/"><span class="b1">Beginner\'s Guide 2026</span><span class="b2">Star Citizen</span></a>', '<a class="btn" href="/news/best-hotas-star-citizen/"><span class="b1">Best HOTAS / Flight Sticks</span><span class="b2">Star Citizen</span></a>', '<a class="btn" href="/news/best-gaming-mouse-star-citizen/"><span class="b1">Best Gaming Mice</span><span class="b2">Star Citizen</span></a>', '<a class="btn" href="/news/best-gaming-keyboard-star-citizen/"><span class="b1">Best Gaming Keyboards</span><span class="b2">Star Citizen</span></a>', '<a class="btn" href="/news/best-gaming-headset-star-citizen/"><span class="b1">Best Gaming Headset</span><span class="b2">Star Citizen</span></a>'],
 };
 const guides = GUIDES[cat];
 ---
@@ -38,4 +38,6 @@ const guides = GUIDES[cat];
 .cat-btns{display:flex;flex-wrap:nowrap;gap:8px;margin:0 0 22px}
 .cat-btns :global(.btn){flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;font-size:.84rem;line-height:1.25;padding:8px 10px}
 @media(max-width:760px){.cat-btns{overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.cat-btns :global(.btn){flex:0 0 165px;font-size:.8rem}}
+.cat-btns :global(.btn){flex-direction:column}
+.cat-btns :global(.b1),.cat-btns :global(.b2){display:block;white-space:nowrap}
 </style>
