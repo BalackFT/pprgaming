@@ -5,9 +5,10 @@ import { MY_GEAR, RECOMMENDED } from '../gear.js';
 const link = (asin) => `https://www.amazon.com/dp/${asin}${SITE.amazonTag ? `?tag=${SITE.amazonTag}` : ''}`;
 ---
 <Base title="Gaming Gear" description="The Star Citizen gear PPRGaming uses, plus recommended HOTAS, mice and keyboards for space sims.">
+<figure class="gear-banner"><img src="/images/gear/gaming-gear-banner.webp" alt="PPRGaming Gaming Gear: Built for players. Gear up. Stay focused. Performance gear for every player." width="1792" height="1008" fetchpriority="high" /></figure>
 <div class="prose">
 <p class="gear-disclosure small">As an Amazon Associate I earn from qualifying purchases.</p>
-<h1>Gaming Gear</h1>
+<h1 class="sr-only">Gaming Gear</h1>
 <p>Here's the gear we at PPRGaming prefer for our sessions. If you're considering putting together your own space-sim setup, please consider these as an option! Prices and availability change, so check Amazon for current details.</p>
 
 <h2>What I Fly With</h2>
@@ -45,3 +46,10 @@ const link = (asin) => `https://www.amazon.com/dp/${asin}${SITE.amazonTag ? `?ta
   </section>
 ))}
 </Base>
+
+<style>
+.gear-banner{margin:18px 0 0;max-width:100%}
+.gear-banner img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1792/1008;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.gear-banner{margin-top:12px}.gear-banner img{border-radius:10px}}
+</style>
