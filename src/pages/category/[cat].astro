@@ -22,10 +22,8 @@ const guides = GUIDES[cat];
 <section class={(cat==="squadron-42"||cat==="star-citizen") ? "hero sr-only" : "hero"}><h1>{name}</h1></section>
 {cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
-{guides ? <div class="cat-with-side">
-<aside class="guides-side" aria-label="Guides"><h2>Guides</h2><ul class="guides-side-list">{guides.map(g=><li set:html={g}/>)}</ul></aside>
-<div class="cat-main">{posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}</div>
-</div> : (posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>)}
+{guides && <nav class="cat-btns" aria-label="Guides">{guides.map(g=><Fragment set:html={g}/>)}</nav>}
+{posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No posts yet — check back soon.</p>}
 <Ad unit="category"/>
 </Base>
 <style>
@@ -37,4 +35,7 @@ const guides = GUIDES[cat];
 .sq42-link{margin:0 0 20px}
 .sq42-link .btn{display:inline-block;text-decoration:none;font-weight:600}
 @media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}.sq42-banner + .hero{padding-top:16px}}
+.cat-btns{display:flex;flex-wrap:nowrap;gap:8px;margin:0 0 22px}
+.cat-btns .btn{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;font-size:.84rem;line-height:1.25;padding:8px 10px}
+@media(max-width:760px){.cat-btns{overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.cat-btns .btn{flex:0 0 165px;font-size:.8rem}}
 </style>
