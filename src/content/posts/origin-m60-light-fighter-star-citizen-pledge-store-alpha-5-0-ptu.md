@@ -5,6 +5,7 @@ imageCredit: "Image: Cloud Imperium Games"
 title: "Origin M60 lands on the RSI store: a light fighter with four S2 guns and distortion-resistant plating, flyable now on the Alpha 5.0 PTU"
 description: "RSI's December 16 Comm-Link introduces the Origin M60, an interceptor-tuned light fighter with four S2 weapons, two S2 dual missile racks, Grade B components and Distortion-Resistant Plating. It's $110 on the pledge store or $95 as a warbond, flyable on the PTU now and arriving with Alpha 5.0."
 date: 2026-12-16T11:28:00-05:00
+updatedDate: 2026-12-16T13:40:00-05:00
 author: "Ron Carter Jr."
 category: star-citizen
 tags: [star citizen, origin jumpworks, origin m60, light fighter, ship sale, pledge store, alpha 5.0, ptu]
@@ -16,6 +17,8 @@ sources:
   - { name: "RSI Pledge Store - Standalone Ships: M60 Warbond", url: "https://robertsspaceindustries.com/en/pledge/Standalone-Ships/M60-Warbond" }
   - { name: "RSI Pledge Store - M60 Agent Noir Paint", url: "https://robertsspaceindustries.com/en/pledge/Paint/M60-Agent-Noir-Paint" }
   - { name: "RSI Comm-Link - Q&A: Origin M60 (Dec 16, 2026)", url: "https://robertsspaceindustries.com/comm-link/engineering/21484-Q-A-Origin-M60" }
+  - { name: "RSI Comm-Link - Behind the Ships - Origin M60 (Dec 16, 2026)", url: "https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships" }
+  - { name: "Star Citizen on YouTube - Behind the Ships: Origin M60", url: "https://www.youtube.com/watch?v=tA_WeaJbqmg" }
 ---
 **Well, Origin just gave the speed crowd something new to chase.** RSI dropped a [Comm-Link for the Origin M60](https://robertsspaceindustries.com/comm-link/transmission/21468-Origin-M60) Wednesday morning, and the pitch is right there in the headline: "Close the gap. End the chase."
 
@@ -43,4 +46,16 @@ The M60 is on the pledge store now at **$110**, or **$95** as a [warbond](https:
 
 Three paints went up with it: **Agent Noir** (black with gold, carrying the UEE Advocacy logo, $7), **Sunblur** (yellow and white over blue and black, $4.50) and **Vireo Camo** (gray camo over desaturated green, $7). They follow the same rule as the ship, usable on the PTU now and live with 5.0. The Q&A adds that, to celebrate Squadron 42 reaching one million copies presold, all existing Squadron 42 owners will receive the Agent Noir paint at no cost. It is also sold in the pledge store.
 
-RSI didn't post a sale end date or tie the M60 to any event, and there's no ship trailer on the RSI YouTube channel as of this writing.
+RSI didn't post a sale end date or tie the M60 to any event.
+
+## Behind the Ships: Origin M60
+
+*Updated 1:40 PM ET:* RSI has now posted [Behind the Ships: Origin M60](https://www.youtube.com/watch?v=tA_WeaJbqmg) on YouTube and the [Comm-Link](https://robertsspaceindustries.com/comm-link/transmission/21493-Behind-The-Ships). The blurb: "In Squadron 42, the Origin M60 belongs to Humanity's most capable pilots."
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5em 0;border-radius:12px;">
+<iframe src="https://www.youtube.com/embed/tA_WeaJbqmg" title="Star Citizen | Behind the Ships: Origin M60" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+Watch it here: [Star Citizen | Behind the Ships: Origin M60](https://www.youtube.com/watch?v=tA_WeaJbqmg) (about 4.5 minutes).
+
+The team is upfront about why this ship exists. The M50 has bounced from racer to interceptor to Arena Commander favorite, through nerfs and buffs, and has mostly settled as a racer. That left a gap for a race-car-styled ship that can actually fight. The M60 fills it: an up-gunned interceptor from Squadron 42, inspired by the original M50. Interceptor tuning puts the focus on forward thrust, with very high forward G's to close the gap and engage or disengage when you want, and you trade away some angular rotation and acceleration for it. Durability is the cost, since a small frame has to stay light to stay fast. The cockpit puts the main controls on a central console between your legs so everything is within reach. And the devs say plainly it's built for very experienced pilots, not beginners.
