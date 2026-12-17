@@ -1,6 +1,6 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes. Dec 16, 2026: 'liveHistory' lists the main Star Citizen Live releases for the Past Patch History box on the Patch Watch page, newest first. Each entry: version = display name; date = the day it went Live in ET (YYYY-MM-DD), checked against RSI Status deployment posts, the RSI Spectrum Live release notes thread and the Star Citizen wiki; headline = one short line in our own words on what it brought; spectrum = RSI Spectrum Live release notes thread URL. Hotfix-only point releases (4.7.1, 4.7.2, 4.8.1 to 4.8.3) are left out. Add new Live releases at the top.",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
@@ -289,6 +289,25 @@
         "Transit gateway doors no longer get stuck closed, and turbulence in Orison's atmosphere is reduced.",
         "Unattended ships impounded at Nyx I settlements are now stored at People's Service Station Delta.",
         "Cliff faces on Genesis and Nyx I now line up with the collision underneath, and destroyed life support filters can be repaired and replaced."
+      ]
+    },
+    {
+      "build": "13459838",
+      "published": "2026-12-17T16:22:33+00:00",
+      "audience": "All Backers",
+      "label": "Release Candidate 1",
+      "summary": "Release Candidate 1. Guild and notice board terminals populate properly again, ship mining rocks can now appear anywhere boulders do on Nyx I after about 12% of the planet could never produce them, the Origin M60 is reclassified as a Combat Interceptor, and interaction delays on busy Nyx shards during login waves are fixed.",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-3",
+      "story": null,
+      "notes": [
+        "CIG titles this build Release Candidate 1 (RC1), the first 5.0 PTU build with that label. It is open to all backers on the US-only PTU channel, with long term persistence enabled.",
+        "Reputation multipliers stay at 2x and claim timers 4x faster in this build.",
+        "Guild and notice board terminals populate properly again. Contracts were being matched against a list built from whichever shard loaded first, so players on other shards found the boards nearly empty.",
+        "A substantial pass on mining rock coverage on Nyx I: about 12% of the planet could never produce ship mining rocks, and ship ore can now appear anywhere boulders do, including limestone and saturated ground.",
+        "The Origin M60's boosted speed was adjusted and the ship is now classified as a Combat Interceptor, with cleanup on its lower hull paint linework.",
+        "Fixed interaction delays on busy Nyx shards during login waves, an audio request queue client crash, and a server crash when refunding a cargo order with a container smaller than 1 SCU.",
+        "Other fixes: courier contracts that could use the same location for pickup and drop-off, vehicles retrieved from an ASOP lobby spawning under the hangar pad, cargo on freight elevator platforms vanishing, unattended vehicles impounded while the owner was still on the server, and crimestat not applying for illegal actions around the Stanton moons.",
+        "RSI's notes for this build list no known issues section."
       ]
     }
   ],

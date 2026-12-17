@@ -10,8 +10,8 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-16T16:15:00-05:00';
-const UPDATED_TEXT = 'Dec 16, 2026';
+const UPDATED = '2026-12-17T15:55:00-05:00';
+const UPDATED_TEXT = 'Dec 17, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
@@ -24,6 +24,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 17, 2026', 'Alpha 5.0 PTU Release Candidate 1, build 13459838 (Dec 17), added. Open to all backers. Live unchanged at 4.10.3.'],
   ['Dec 16, 2026', 'Past Patch History box added under the LIVE and PTU boxes, listing the main Live releases from Alpha 4.0 (Dec 2024) to Alpha 4.10.3.'],
   ['Dec 16, 2026', 'Page redesign: Patch Watch banner on top, with LIVE and PTU boxes side by side below it. Origin M60 added to the notes for PTU build 13441759. No newer PTU build or Live hotfix on RSI Spectrum as of Dec 16.'],
   ['Dec 16, 2026', 'PTU build 13441759 (Dec 15) added. Live unchanged at 4.10.3.'],
@@ -42,7 +43,7 @@ const LOG = [
 ];
 const glance = [
   ['Live', tracker.status.live.version, tracker.status.live.note],
-  ['PTU (latest)', `Alpha 5.0, build ${latest.build}`, `Posted ${dayET(latest.published)}, ${timeET(latest.published)} ET. ${latest.audience}, US-only PTU channel.`],
+  ['PTU (latest)', `Alpha 5.0${latest.label ? ' ' + latest.label : ''}, build ${latest.build}`, `Posted ${dayET(latest.published)}, ${timeET(latest.published)} ET. ${latest.audience}, US-only PTU channel.`],
   ['Alpha 5.0 on RSI\'s roadmap', tracker.status.roadmap.label, tracker.status.roadmap.note],
 ];
 const SPEC = 'https://robertsspaceindustries.com/spectrum/community/SC/forum';
@@ -86,7 +87,7 @@ const src = [
   <section class="pw-box pw-ptu" aria-labelledby="pw-ptu-h">
     <header class="pw-head">
       <p class="pw-kicker" id="pw-ptu-h">PTU</p>
-      <p class="pw-ver">Alpha 5.0 · build {latest.build}</p>
+      <p class="pw-ver">Alpha 5.0{latest.label ? ' ' + latest.label : ''} · build {latest.build}</p>
       <p class="pw-sub">Posted {dayET(latest.published)}, {timeET(latest.published)} ET · {latest.audience} · US-only PTU channel</p>
     </header>
     {latest.notes && <ul class="pw-notes">{latest.notes.map(n => <li>{n}</li>)}</ul>}
@@ -121,7 +122,7 @@ const src = [
 <h2 id="builds">Alpha 5.0 PTU Patch Notes by Build</h2>
 <p>{builds.length} builds so far, newest first. The date is when CIG posted the notes on Spectrum. "Wave 1" and "Wave 3" were limited tester groups. "All Backers" means anyone with PTU access. Every build ran on the US-only PTU channel.</p>
 <table class="guide-tbl"><thead><tr><th>Build</th><th>Posted (ET)</th><th>Who could test</th><th>What changed</th><th>Links</th></tr></thead><tbody>
-{builds.map(b => <tr id={`build-${b.build}`}><td><b>{b.build}</b></td><td>{dayET(b.published)}</td><td>{b.audience.replace(' testers', '')}</td><td>{b.summary}</td><td><a href={b.spectrum} rel="noopener" target="_blank">RSI notes</a>{b.notes ? <> · <a href={'#notes-' + b.build}>Build notes</a></> : ''}{b.story ? <> · <a href={`/news/${b.story}/`}>Our story</a></> : ''}</td></tr>)}
+{builds.map(b => <tr id={`build-${b.build}`}><td><b>{b.build}</b>{b.label ? <><br /><small>{b.label}</small></> : ''}</td><td>{dayET(b.published)}</td><td>{b.audience.replace(' testers', '')}</td><td>{b.summary}</td><td><a href={b.spectrum} rel="noopener" target="_blank">RSI notes</a>{b.notes ? <> · <a href={'#notes-' + b.build}>Build notes</a></> : ''}{b.story ? <> · <a href={`/news/${b.story}/`}>Our story</a></> : ''}</td></tr>)}
 </tbody></table>
 <p class="small">This follows the patch notes threads CIG has posted on Spectrum. If CIG pushes a build without a thread, it won't show here. Where a row has no "Build notes" link, we haven't written notes for that build.</p>
 </div>
@@ -130,7 +131,7 @@ const src = [
 <h2 id="build-notes">Build Notes: Alpha 5.0 PTU</h2>
 <p>A short list of what each build changed, newest first, for the builds we wrote up. The date is when CIG posted the notes on Spectrum, and the table above links to RSI's full notes for every build.</p>
 {builds.filter(b => b.notes).map(b => <>
-<h3 id={'notes-' + b.build}>Build {b.build} <small>{dayET(b.published)} · {b.audience}</small></h3>
+<h3 id={'notes-' + b.build}>Build {b.build}{b.label ? ' (' + b.label + ')' : ''} <small>{dayET(b.published)} · {b.audience}</small></h3>
 <ul>{b.notes.map(n => <li>{n}</li>)}</ul>
 </>)}
 </div>
