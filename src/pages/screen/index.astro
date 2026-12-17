@@ -5,13 +5,16 @@ import { isScreen } from '../../screen.js';
 const posts = (await getCollection('posts', p => !p.data.draft && isScreen(p))).sort((a,b)=>b.data.date-a.data.date);
 ---
 <Base title="Screen" image="/og-screen.jpg" imageWidth={1200} imageHeight={630} imageAlt="Official Star Wars: Starfighter teaser poster art with the text Screen, PPRGaming" description="PPRGaming's Screen hub: news on the sci-fi and fantasy movies and shows we cover, from Star Wars and Star Trek to Dune and beyond. Trailers, release dates and casting news, with no spoilers.">
-<section class="screen screen-compact" id="screen">
-  <p class="gta-kicker">Sci-fi &amp; fantasy · movies and shows</p>
-  <h1>Screen</h1>
-  <p class="gta-lede">Our home for the sci-fi and fantasy movies and shows we cover. Trailers, release dates and casting news, and we stay out of spoilers.</p>
-</section>
+<figure class="sq42-banner"><img src="/images/banners/screens-banner.webp" alt="PPRGaming Screens: Our home for the sci-fi and fantasy movies and shows we cover. Trailers, release dates and casting news, and we stay out of spoilers." width="1792" height="1008" fetchpriority="high" style="aspect-ratio:1792/1008"/></figure>
+<section class="hero sr-only" id="screen"><h1>Screen</h1></section>
 
 {posts.length>0 ? <><h2 class="sec">Latest Screen Stories</h2><div class="grid">{posts.map(p=><Card post={p}/>)}</div></> : <p>No Screen stories yet, check back soon.</p>}
 <Ad unit="category"/>
 <Newsletter/>
 </Base>
+<style>
+.sq42-banner{margin:22px 0 22px;max-width:100%}
+.sq42-banner img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1792/1008;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}}
+</style>
