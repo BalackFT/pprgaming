@@ -269,5 +269,24 @@
         "url": "https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027"
       }
     ]
+  },
+  {
+    "slug": "blight-survival",
+    "name": "Blight: Survival",
+    "developer": "Haenir Studio",
+    "publisher": "Behaviour Interactive",
+    "platforms": "PC (Steam) and consoles",
+    "released": "TBA (not 2027)",
+    "blurb": "Haenir Studio and Behaviour Interactive's co-op PvE medieval action-horror game. We track dev updates, teasers and release news as it moves toward launch.",
+    "sources": [
+      {
+        "name": "Blight: Survival on Steam",
+        "url": "https://store.steampowered.com/app/1774880/Blight_Survival/"
+      },
+      {
+        "name": "Behaviour Interactive - Blight: Survival",
+        "url": "https://media.bhvr.com/blight-survival/"
+      }
+    ]
   }
 ]

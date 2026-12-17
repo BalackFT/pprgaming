@@ -7,6 +7,7 @@ description: "Haenir Studio and Behaviour Interactive released a new Blight: Sur
 date: 2026-12-16T17:30:00-05:00
 category: news
 tags: [blight survival, haenir studio, behaviour interactive, teaser, co-op, horror]
+games: [blight-survival]
 starCitizen: false
 sources:
   - { name: "Blight: Survival on X - A glimpse into a ravaged world (December 16, 2026)", url: "https://x.com/BlightSurvival/status/2133200489239957780" }
