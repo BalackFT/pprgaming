@@ -44,10 +44,17 @@ const groups = [
 ];
 ---
 <Base title="Guides" description="PPRGaming's gaming guides, grouped by game.">
-<section class="hero"><h1>Gaming Guides</h1></section>
+<figure class="sq42-banner"><img src="/images/banners/gaming-guides-banner.webp" alt="PPRGaming Gaming Guides: Guides for Games We Love to Play" width="1792" height="1008" fetchpriority="high" style="aspect-ratio:1792/1008"/></figure>
+<section class="hero sr-only"><h1>Gaming Guides</h1></section>
 {groups.map(g => <section class="guides-group">
   <h2 class="sec">{g.name}</h2>
   <div class="grid">{g.items.map(it => it.kind === 'post' ? <Card post={it.post}/> : <GuideCard {...it}/>)}</div>
 </section>)}
 <Ad unit="guides"/>
 </Base>
+<style>
+.sq42-banner{margin:22px 0 22px;max-width:100%}
+.sq42-banner img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1792/1008;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}}
+</style>
