@@ -5,7 +5,7 @@ imageCredit: "Image: Gage Skidmore / Wikimedia Commons (CC BY-SA 2.0), cropped"
 title: "Alex Kurtzman is leaving CBS Studios, ending his run as Star Trek's TV lead"
 description: "Alex Kurtzman will leave CBS Studios when his overall deal ends at the close of 2026, stepping away as the creative lead of Star Trek on TV. He stays on as an executive producer for the final 2027 seasons of Strange New Worlds and Starfleet Academy, and no replacement has been named."
 date: 2026-12-14T18:15:00-05:00
-category: industry
+category: screen
 tags: [star trek, alex kurtzman, cbs studios, paramount+, strange new worlds, starfleet academy, terry matalas]
 starCitizen: false
 author: "Ron Carter Jr."
