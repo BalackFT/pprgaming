@@ -293,6 +293,7 @@ All of these come from X edit history or his own corrections.
 **X format**
 - **280 characters max per post (Nov 12).** Keep the hook, his take, the tags and the link above "Show more." Extra detail goes in a reply underneath. Aim for well under that. His own posts are much shorter.
 - **One hashtag max (Nov 2):** SC/SQ42 posts always tag `@RobertsSpaceInd`.
+- **Never start a story post with an @handle (Dec 16, James via Compliance Officer):** X treats a post that opens with `@handle` as a reply to that account (`in_reply_to_user_id` set), keeping it out of most followers' timelines. Open with the game name or a plain sentence and place `@handle` later in the sentence.
 - **Story posts use #IndependentGamingMedia (Dec 16, James: "We are using that # in our X stories from now on"):** every @PPRGamers story post (drips, breaking news, Daily Roundup, James's adds) carries `#IndependentGamingMedia` as its one hashtag, in place of a game tag. Spelled exactly that way (Independent, with an e). Screenshot, SOTD and reply posts keep their old style (#StarCitizen or none).
 - **Every story post carries a short first-person take line (Nov 2),** including industry news, because his personal posts get 5–20 times the engagement of plain headlines. SC/SQ42/RSI posts and the SOTD get his full voice. Industry news keeps a clear hook plus a one-line take. Don't force jokes onto it.
 - **Link last.**
@@ -332,7 +333,7 @@ All of these come from X edit history or his own corrections.
 2. Does it open with a reaction, not the headline?
 3. Does it sound spoken? Would James actually type this, dots and all?
 4. Did you reuse a line, opener or punchline from the last few days? Change it.
-5. Is it ≤280 characters, with ≤1 hashtag (#IndependentGamingMedia on story posts) and @RobertsSpaceInd on SC posts?
+5. Is it ≤280 characters, does NOT start with an @handle, has ≤1 hashtag (#IndependentGamingMedia on story posts) and @RobertsSpaceInd on SC posts?
 6. Does it have at most one emoji, used as a reaction? No swearing, no em dashes, no "Here's what you need to know"?
 7. If it's a reply draft: is it free of questions, and not aimed at a blocked account?
 - X card image check (James, Nov 19; revised same day): before posting ANY @PPRGamers post, confirm the page's og:image/twitter:image tags are set and the page and image return 200. X's composer preview is unreliable (often blank or a spinner even when the live card works), so a blank composer preview does NOT block posting. After posting, open the live post, wait ~30s, reload, and confirm the card image renders. If the live card is imageless or a grey placeholder, delete that post and repost with a fresh query on the URL (?v=2, ?v=3, ...) to bust X's cache; report if it still fails after two tries.
