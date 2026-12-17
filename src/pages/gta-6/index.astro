@@ -1,78 +1,32 @@
 ---
 import Base from '../../layouts/Base.astro'; import Card from '../../components/Card.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro';
 import { getCollection } from 'astro:content';
-import GtaCountdown from '../../components/GtaCountdown.astro';
 import { isGta6 } from '../../gta6.js';
 const posts = (await getCollection('posts', p => !p.data.draft && isGta6(p))).sort((a,b)=>b.data.date-a.data.date);
-const latest = posts.slice(0,3); const rest = posts.slice(3);
-const L = (href, text) => ({ href, text });
-const confirmed = [
-  { fact: 'GTA VI is out now on PlayStation 5 and Xbox Series X|S. It launched Thursday, November 19, 2026.', src: [L('https://x.com/RockstarGames/status/2123417684985495637','Rockstar on X'), L('https://www.rockstargames.com/VI','Rockstar'), L('https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-pre-orders-grand-theft-auto-vi/','Take-Two')] },
-  { fact: 'It unlocked at midnight local time, country by country. In the US that was one moment for everyone: 12:00 AM ET Thursday, November 19 (9:00 PM PT Wednesday).', src: [L('https://www.playstation.com/en-us/support/games/gta-vi-support/','PlayStation Support'), L('https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/','PlayStation Blog'), L('https://in.ign.com/grand-theft-auto-vi/276047/gta-6-preload-times-and-install-size-confirmed-rockstar-announces-physical-cover-art-poster-and-map','IGN, relaying Rockstar\'s list')] },
-  { fact: 'Standard Edition is $79.99. The digital-only Ultimate Edition is $99.99. Boxed copies are code-in-box, with no disc.', src: [L('https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-pre-orders-grand-theft-auto-vi/','Take-Two'), L('https://www.playstation.com/en-us/support/games/gta-vi-support/','PlayStation Support')] },
-  { fact: 'Anything bought before November 20 includes the Vintage Vice City Pack (the \'55 Vapid Stanier and garage, Jason and Lucia outfits and hairstyles, and a weapon pattern), so that offer closed after Thursday, November 19.', src: [L('https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-pre-orders-grand-theft-auto-vi/','Take-Two')] },
-  { fact: 'Xbox Cloud Gaming is live on Xbox One and Series X|S. Microsoft said streaming would start at 1:00 AM ET on November 19, and Xbox\'s official game and store pages now list Grand Theft Auto VI as available and cloud playable on Xbox consoles, at Xbox Series S settings. The game is bought separately.', src: [L('https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/','Xbox Wire'), L('https://www.xbox.com/en-US/games/grand-theft-auto-vi','Xbox'), L('https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9nl3wwnzlzzn','Xbox Store')] },
-  { fact: 'GTA VI targets 30fps on every console, and Rockstar says there will be no 60fps or 40fps mode on PS5 Pro. The Pro adds ray-traced shadows and PSSR upscaling instead.', src: [L('https://kotaku.com/gta-6-wont-get-a-60-fps-mode-even-on-ps5-pro-because-its-not-powerful-enough-2000755979','Kotaku, quoting Rockstar'), L('https://gameinformer.com/2026/11/10/grand-theft-auto-vi-will-run-at-30-fps-on-all-consoles-but-ps5-pro-will-feature-improved','Game Informer')] },
-  { fact: 'Take-Two says GTA VI hit $3.79 billion in day-one retail sales, a company estimate through the end of November 19 worldwide, and sold 32.5 million units before release. It calls that the biggest entertainment launch in history.', src: [L('https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records','Take-Two'), L('https://www.businesswire.com/news/home/20261120446139/en/','Business Wire')] },
-  { fact: 'Sony says GTA VI is the biggest game launch in PlayStation history. From November 19 to 22, more than 39 million unique players played it on PS5 (players, not copies sold), logging 683 million hours, an average of 17.4 hours each. Sony also says it set a new record for concurrent players on PlayStation, without giving the number.', src: [L('https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/','PlayStation Blog'), L('https://x.com/PlayStation/status/2125009125322957131','@PlayStation on X')] },
-  { fact: 'GTA+ ($7.99 a month in the US) now includes optional GTA VI benefits: a bonus sports car and garage, discounts and other bonuses. They only last while the membership is active, and you can switch the boosts off in the pause menu under Account.', src: [L('https://www.rockstargames.com/gta-plus/benefits','Rockstar GTA+'), L('https://store.playstation.com/en-us/product/UP1004-PPSA16755_00-GTAPLUS00001T01M','PlayStation Store'), L('https://www.polygon.com/gta-6-plus-membership-benefits-exclusive-car-garage/','Polygon')] },
-  { fact: 'Rockstar\'s first post-launch update went out Monday morning, November 23, on PS5 and Xbox Series X|S. Its notes list fixes for several crashes, weather not changing for long stretches, autosave not working correctly, story phone calls not triggering, a Wanted Level you couldn\'t lose, the gym deadlift bar, and partners not handing over bags for fences.', src: [L('https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/','Rockstar Support: Launch Updates'), L('https://x.com/RockstarSupport/status/2124876263357648915','@RockstarSupport')] },
-  { fact: 'Rockstar\'s second post-launch update, Title Update 930.087.001 (1.003.000 on PS5), went out Monday, November 30, on PS5 and Xbox Series X|S. Its notes list fixes for progress blockers across all chapters, stuck or fast-changing weather, black screens, crashes, missing or out of sync audio, the frame rate after resuming on Xbox Series X|S, BuckMe interest payments and Stunt Jump rewards.', src: [L('https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s','Rockstar Support: Title Update 930.087.001')] },
-  { fact: 'Rockstar\'s third post-launch update went out Tuesday, December 8, on PS5 and Xbox Series X|S. Its notes list fixes for missions that could stop progress (Fully Catered, Power Play and The Cartel Heist), improved autosaves, a heat haze graphics issue, player models appearing merged or invisible, getting stuck in Joey\'s Mod Shop, Wanted levels not being applied correctly and LOD pops.', src: [L('https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s','Rockstar Support: Title Update notes, December 8'), L('https://x.com/RockstarSupport/status/2130346176981402105','@RockstarSupport')] },
-  { fact: 'Since Tuesday, December 8, GTA VI can be streamed on select Samsung Smart TVs released from 2021 onward through the XBOX app and XBOX Cloud Gaming, with no console needed. If you already own GTA VI on XBOX you don\'t need to buy it again; new players can buy it in the XBOX app on the TV. Cloud playtime comes from Game Pass\'s included monthly allowance, hours bought as needed, or a free ad-supported tier. Starting the same day, Grand Theft Auto V, Red Dead Redemption 2 and more games are also available for cloud streaming.', src: [L('https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/','Xbox Wire')] },
-  { fact: 'Xbox Support said early Monday, December 14, that some Xbox accounts were wrongly suspended after achievements containing profanity were automatically shared to players\' activity feeds and reported by other players. Microsoft says it has issued a fix and is removing those suspensions. The Verge reports the trigger was GTA VI\'s Chapter 2 story achievement.', src: [L('https://x.com/XBOXSupport/status/2132340890689585367','@XBOXSupport on X'), L('https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban','The Verge')] },
-  { fact: 'PlayStation says Grand Theft Auto VI was voted the Players\' Choice winner for November 2026, PlayStation Blog\'s monthly poll for the best new game of that month.', src: [L('https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/','PlayStation Blog'), L('https://x.com/PlayStation/status/2130687202573328833','@PlayStation on X')] },
-  { fact: 'Grand Theft Auto VI won Game of the Year at The Game Awards 2026 on Thursday, December 10, and finished the night with eight awards.', src: [L('https://x.com/thegameawards/status/2131243243039756779','The Game Awards on X')] },
-  { fact: 'GTA VI leads the 2027 BAFTA Games Awards longlist with 12 entries, including Best Game. A longlist is not the nomination list. The winners are announced April 14, 2027.', src: [L('https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/','BAFTA'), L('https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/','VGC')] },
-  { fact: 'Grand Theft Auto VI: The Album (Deluxe Edition) is out now, adding 23 bonus tracks from across the game, including The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip and Real Dimez x Sexyy Red.', src: [L('https://x.com/RockstarGames/status/2124867612450386302','Rockstar on X')] },
-  { fact: 'Grand Theft Auto VI: Original Score, composed by Justice, is out now on digital, CD and vinyl, with 51 tracks, including "My Only Vice" featuring The Weeknd and "Starting from Zero" featuring Michael McDonald. Rockstar posted it as out now on Friday, December 11.', src: [L('https://x.com/RockstarGames/status/2131403636005605496','Rockstar on X'), L('https://justice.church/pages/gtavi','Justice')] },
-  { fact: 'The free printable cover art poster and map of Leonida are now on Rockstar\'s downloads page, both at 19.25 x 26.33 inches. They went up Thursday morning, November 19.', src: [L('https://www.rockstargames.com/VI/downloads','Rockstar downloads')] },
-];
-const open = [
-  { fact: 'Reviews.', note: 'Reviews went up Wednesday, November 18. Metacritic shows a 99 Metascore from 158 critic reviews (checked Friday morning), and OpenCritic showed a 98 Top Critic Average on Wednesday.', src: [L('https://www.metacritic.com/game/grand-theft-auto-vi/','Metacritic'),L('https://opencritic.com/game/15398/grand-theft-auto-vi','OpenCritic')] },
-  { fact: 'A PC version.', note: 'Not announced. One report points to early 2027, and Rockstar hasn\'t said a word about it.', src: [L('https://www.usatoday.com/story/tech/gaming/2026/11/16/gta-6-everything-to-know-preorder-story-actors-cost/92711409007/','USA Today')] },
-  { fact: 'Multiplayer.', note: 'Rockstar still calls GTA VI a single-player experience and hasn\'t announced an online mode. GTA Online in GTA V keeps running.', src: [L('https://uk.pcmag.com/games/168419/felony-fun-with-friends-can-you-play-gta-6-online-at-launch-this-week','PCMag')] },
-];
-const official = [
-  L('https://www.rockstargames.com/VI','Rockstar: Grand Theft Auto VI'), L('https://www.rockstargames.com/newswire','Rockstar Newswire'),
-  L('https://x.com/RockstarGames','@RockstarGames'), L('https://x.com/RockstarSupport','@RockstarSupport'),
-  L('https://www.playstation.com/en-us/support/games/gta-vi-support/','PlayStation GTA VI support'), L('https://news.xbox.com/en-us/','Xbox Wire'),
-  L('https://ir.take2games.com/','Take-Two investor relations'),
+const GUIDES = [
+  ['/gta-6/tips/', 'Tips &amp; Tricks'],
+  ['/gta-6/release-date/', 'Release Date'],
+  ['/gta-6/pc-release-date/', 'Is It on PC?'],
+  ['/gta-6/file-size/', 'File Size'],
+  ['/gta-6/ps5-vs-ps5-pro/', 'PS5 vs PS5 Pro'],
+  ['/gta-6/controls-accessibility/', 'Controls &amp; Accessibility'],
 ];
 ---
-<Base title="GTA 6 Hub" image="/og-gta6.jpg" imageWidth={1200} imageHeight={630} imageAlt="Grand Theft Auto VI official key art with the text GTA 6 Launch Week, PPRGaming" description="Everything PPRGaming has on Grand Theft Auto VI: official sales and player numbers, patches, editions and price, Xbox Cloud Gaming, tips, and every story we've written.">
-<section class="gta" id="gta-6">
-  <p class="gta-kicker">Out now · PS5 and Xbox Series X|S</p>
-  <h1>Grand Theft Auto <em>VI</em></h1>
-  <p class="gta-lede">GTA VI has been out since Thursday, Nov 19, on PS5 and Xbox Series X|S, with Xbox Cloud Gaming on Xbox One too. Rockstar's first patch landed Monday, Nov 23, the second, with a full list of fixes, on Monday, Nov 30, and the third, aimed at mission blockers and autosaves, on Tuesday, Dec 8. Everything we have on it lives on this page. The facts up top are only things Rockstar, Sony or Microsoft have put in writing, and anything still unconfirmed is marked that way.</p>
-  <GtaCountdown/>
-  <div class="status gta-status">
-    <div><b>Nov 19, 2026</b><span>PS5 and Xbox Series X|S</span></div>
-    <div><b>Third patch out</b><span>Dec 8: mission blocker, autosave and heat haze fixes</span></div>
-    <div><b>$3.79B day one</b><span>Take-Two estimate through Nov 19, 32.5M sold pre-release</span></div>
-    <div><b>39M+ PS5 players</b><span>Sony, Nov 19 to 22: biggest PlayStation launch ever</span></div>
-    <div><b>Metacritic 99</b><span>Metascore from 158 critic reviews</span></div>
-    <div><b>$79.99 / $99.99</b><span>Standard / Ultimate (digital only)</span></div>
-    <div><b>Cloud Gaming</b><span>Xbox One and Series X|S, at Series S settings</span></div>
-    <div><b>PC: not announced</b><span>Nothing official from Rockstar</span></div>
-  </div>
-  <p class="small gta-asof">Facts checked Dec 14, 2026, Metacritic rechecked Nov 24. Take-Two's day-one sales added Nov 20, Sony's PS5 player numbers added Nov 23, Rockstar's first patch added Nov 23, Title Update 930.087.001 added Nov 30, the December 8 update added Dec 8, Samsung Smart TV cloud streaming added Dec 9, PlayStation's November Players' Choice and the BAFTA 2027 longlist added Dec 9, the Game Awards 2026 Game of the Year win added Dec 11, and Xbox's fix for wrongful achievement-profanity suspensions added Dec 14. We keep this page updated as Rockstar, Sony and Microsoft confirm more.</p>
-  <p class="gta-tipsbox"><b><a href="/gta-6/tips/">GTA 6 Tips &amp; Tricks (No Spoilers)</a></b>. Settings, camera, money, driving and the cops, each one sourced, plus the first-person workaround. No story, nothing you haven't played yet.</p>
-  <p class="gta-tipsbox"><b>Guides:</b> <a href="/gta-6/release-date/">Release date, platforms and editions</a> · <a href="/gta-6/pc-release-date/">Is it on PC?</a> · <a href="/gta-6/file-size/">File size and storage</a> · <a href="/gta-6/ps5-vs-ps5-pro/">PS5 vs PS5 Pro performance</a> · <a href="/gta-6/controls-accessibility/">Controls and accessibility</a>. Sourced, spoiler-free.</p>
-</section>
-
-{latest.length>0 && <><h2 class="sec">Latest GTA 6 Stories</h2><div class="grid">{latest.map(p=><Card post={p}/>)}</div></>}
-
-<div class="gta-two">
-  <section><h2 class="sec">Confirmed</h2><ul class="gta-list">{confirmed.map(c=><li>{c.fact} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul></section>
-  <section><h2 class="sec">Not Confirmed Yet</h2><ul class="gta-list gta-open">{open.map(c=><li><b>{c.fact}</b> {c.note} <span class="gta-src">{c.src.map((s,i)=><>{i>0 && ', '}<a href={s.href} rel="noopener" target="_blank">{s.text}</a></>)}</span></li>)}</ul>
-  <h3 class="gta-h3">Official Sources</h3><ul class="gta-links">{official.map(s=><li><a href={s.href} rel="noopener" target="_blank">{s.text}</a></li>)}</ul></section>
-</div>
-
-<h2 class="sec">{rest.length>0 ? 'More GTA 6 Coverage' : 'GTA 6 Coverage'}</h2>
-{(rest.length>0 ? rest : posts).length>0
-  ? <div class="grid">{(rest.length>0 ? rest : posts).map(p=><Card post={p}/>)}</div>
-  : <p>No GTA 6 stories yet, check back soon.</p>}
+<Base title="GTA 6" image="/og-gta6.jpg" imageWidth={1200} imageHeight={630} imageAlt="Grand Theft Auto VI official key art with the text GTA 6 Launch Week, PPRGaming" description="GTA 6 news and guides from PPRGaming: patches, sales and player numbers, editions and price, tips, and every Grand Theft Auto VI story we've written.">
+<figure class="sq42-banner"><img src="/images/gta-6/gta-6-banner.webp" alt="Official Grand Theft Auto VI key art with Jason, Lucia and the GTA VI logo" width="1792" height="1008" fetchpriority="high" style="aspect-ratio:1792/1008"/></figure>
+<section class="hero sr-only"><h1>GTA 6</h1></section>
+<div class="cat-btns" role="group" aria-label="GTA 6 Guides">{GUIDES.map(([href,label])=><a class="btn" href={href}><span class="b1" set:html={label}/><span class="b2">GTA 6</span></a>)}</div>
+{posts.length ? <div class="grid">{posts.map(p=><Card post={p}/>)}</div> : <p>No GTA 6 stories yet, check back soon.</p>}
 <Ad unit="category"/>
 <Newsletter/>
 </Base>
+<style>
+.sq42-banner{margin:22px 0 22px;max-width:100%}
+.sq42-banner img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1391/760;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}}
+.cat-btns{display:flex;flex-wrap:nowrap;gap:8px;margin:0 0 22px}
+.cat-btns :global(.btn),.cat-btns .btn{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;font-size:.84rem;line-height:1.25;padding:8px 10px}
+@media(max-width:760px){.cat-btns{overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.cat-btns .btn{flex:0 0 165px;font-size:.8rem}}
+.cat-btns .b1,.cat-btns .b2{display:block;white-space:nowrap}
+</style>
