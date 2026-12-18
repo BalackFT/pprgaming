@@ -567,3 +567,4 @@ https://pprgaming.com/news/origin-m60-qa-interceptor-tuning-distortion-armor-age
 https://pprgaming.com/news/ray-gunn-brad-bird-now-streaming-netflix/ | Brad Bird's animated sci-fi noir Ray Gunn is now streaming on Netflix | https://x.com/PPRGamers/status/2133918829969617149
 https://pprgaming.com/news/dune-part-three-december-18-before-you-go-no-spoilers/ | Dune: Part Three opening day | https://x.com/PPRGamers/status/2133927076918972848
 https://pprgaming.com/news/mortal-online-2-patch-3-1-22-era-of-refinement-patch-3-live-poker-krampos-weapon-rebalance/ | Mortal Online 2's Era of Refinement Patch 3 (3.1.22) is live: tavern poker, Krampos in Tindrem, 400+ weapon head changes, and Fallowborn mounts | https://x.com/PPRGamers/status/2133932848369549758
+https://pprgaming.com/news/star-citizen-stardeck-free-stream-deck-plugin-telemetry-api/ | Star Citizen free StarDeck Stream Deck plugin and Telemetry API | https://x.com/PPRGamers/status/2133976592825094300
