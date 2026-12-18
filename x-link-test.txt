@@ -123,3 +123,4 @@
 2026-12-18 13:00 | normal | https://x.com/PPRGamers/status/2133985818645557649 | - | IO Interactive confirms 007 First Light sequel with Amazon MGM Studios, Patrick Gibson returning as Bond
 2026-12-18 14:30 | normal | https://x.com/PPRGamers/status/2134008341286281556 | - | Epic pulls Palworld from the Epic Games Store 3 days after launch and cancels the Fortnite Depresso crossover
 2026-12-18 17:00 | normal | https://x.com/PPRGamers/status/2134046250508881962 | - | Ace Combat 8: Wings of Theve launches a free four-mission demo on PS5, Xbox Series X|S, and Steam
+2026-12-18 18:35 | normal | https://x.com/PPRGamers/status/2134069972431467003 | - | Valve updates the Steam client so Offline Mode finally works without an internet connection
