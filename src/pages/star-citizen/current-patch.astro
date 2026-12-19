@@ -10,7 +10,7 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-18T19:55:00-05:00';
+const UPDATED = '2026-12-18T20:25:00-05:00';
 const UPDATED_TEXT = 'Dec 18, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
@@ -21,9 +21,10 @@ const hist = (tracker.liveHistory || []).slice().sort((a, b) => b.date.localeCom
 const histDay = (d) => new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(d + 'T12:00:00Z'));
 const dayET = (iso) => et(iso, { month: 'short', day: 'numeric' });
 const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
-const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
+const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 LIVE and PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 18, 2026', 'Alpha 5.0 is LIVE. RSI posted the Alpha 5.0 LIVE release notes on Spectrum Friday evening: VERSION 5.0.0-LIVE, Long Term Persistence preserved, starting aUEC 20,000. LIVE box, 5.0 block, Past Patch History and FAQ updated, and 4.10.3 moved to Previous. Formal launch celebration Tuesday, Dec 22.'],
   ['Dec 18, 2026', 'CIG says Alpha 5.0 moves to LIVE today, Friday, Dec 18, with the formal launch celebration on Tuesday, Dec 22. Roadmap row and FAQ updated. As of about 7:45 PM ET, Live is still 4.10.3 and no 5.0 Live deployment shows on RSI Status.'],
   ['Dec 17, 2026', 'Alpha 5.0 PTU Release Candidate 1, build 13459838 (Dec 17), added. Open to all backers. Live unchanged at 4.10.3.'],
   ['Dec 16, 2026', 'Past Patch History box added under the LIVE and PTU boxes, listing the main Live releases from Alpha 4.0 (Dec 2024) to Alpha 4.10.3.'],
@@ -44,8 +45,8 @@ const LOG = [
 ];
 const glance = [
   ['Live', tracker.status.live.version, tracker.status.live.note],
-  ['PTU (latest)', `Alpha 5.0${latest.label ? ' ' + latest.label : ''}, build ${latest.build}`, `Posted ${dayET(latest.published)}, ${timeET(latest.published)} ET. ${latest.audience}, US-only PTU channel.`],
-  ['Alpha 5.0 on RSI\'s roadmap', tracker.status.roadmap.label, tracker.status.roadmap.note],
+  ['Last PTU build before Live', `Alpha 5.0${latest.label ? ' ' + latest.label : ''}, build ${latest.build}`, `Posted ${dayET(latest.published)}, ${timeET(latest.published)} ET. ${latest.audience}, US-only PTU channel.`],
+  ['Alpha 5.0 Live release', tracker.status.roadmap.label, tracker.status.roadmap.note],
 ];
 const SPEC = 'https://robertsspaceindustries.com/spectrum/community/SC/forum';
 const src = [
@@ -66,7 +67,7 @@ const src = [
   keywords={['star citizen patch notes', 'star citizen 5.0 patch notes', 'star citizen alpha 5.0 ptu', 'star citizen current patch', 'star citizen alpha 4.10.3', 'star citizen live version']}>
 <Fragment slot="head">
   <figure class="pw-banner"><img src="/images/star-citizen/patch-watch-banner.webp" alt="Patch Watch: Star Citizen Updates" width="1792" height="1008" fetchpriority="high" /></figure>
-  <h1 class="sr-only">Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker</h1>
+  <h1 class="sr-only">Star Citizen Patch Notes: Alpha 5.0 LIVE and PTU Build Tracker</h1>
 </Fragment>
 
 <div class="pw-split">
@@ -74,20 +75,20 @@ const src = [
     <header class="pw-head">
       <p class="pw-kicker" id="pw-live-h">LIVE</p>
       <p class="pw-ver">{tracker.status.live.version}</p>
-      <p class="pw-sub">Live since Nov 12 · Launcher shows VERSION 4.10.3-LIVE.12650677</p>
+      <p class="pw-sub">Live since Dec 18 · Launcher should show VERSION 5.0.0-LIVE</p>
     </header>
     <ul class="pw-notes">
-      <li>4.10.3, the Vanduul Incursion patch, went Live on November 12 with Long Term Persistence preserved and a starting 20,000 aUEC.</li>
-      <li>It brought InterSec Defense Solutions missions against the Vanduul around Nyx, the LBCO Skarnov electric-chain rifle, and the RSI Galaxy and Anvil Liberator for aUEC in game.</li>
-      <li>RSI's notes list 129 issues closed, including multiple exploits and 14 fixes for hangar and ASOP terminal flow.</li>
-      <li><b>Nov 19:</b> client hotfix 13220821 reached Live with fixes for the top three client crashes, including the number one Vulkan crash. RSI's Hotfix Central lists the hotfix channel as closed.</li>
-      <li><b>Nov 16:</b> server build 13165946 was deployed to Live without downtime, per RSI Status.</li>
+      <li>Alpha 5.0 reached the LIVE servers on Friday, December 18. RSI's LIVE notes say Long Term Persistence is preserved and the starting aUEC is 20,000.</li>
+      <li>RSI's abridged notes list Genesis (Planet Tech V5), the new planet Nyx I, Starchitect and Points of Interest, Career Boards and Personal Contracts, Population Manager and ship weapon TTK changes.</li>
+      <li>Also listed: 5 new ships and vehicles, new armor, weapons and clothing, backpack and inventory size adjustments, Starmap contract tracking, updated graphics and lighting, Arena Commander updates, Freight Elevator updates and large VR updates.</li>
+      <li>RSI says 5.0 closes over 260 issues encountered in 4.10.3, 74 of them from Issue Council reports.</li>
+      <li>CIG plans to spend the weekend and Monday monitoring 5.0 on LIVE and fixing issues. The formal launch celebration starts Tuesday, December 22.</li>
     </ul>
-    <p class="pw-more"><a href="#live-4-10-3">Full 4.10.3 Live notes ↓</a> · <a href={`${SPEC}/190048/thread/star-citizen-alpha-4-10-live-hotfix-central`} rel="noopener" target="_blank">RSI Hotfix Central</a></p>
+    <p class="pw-more"><a href="#live-5-0">Full 5.0 Live notes ↓</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes" rel="noopener" target="_blank">RSI LIVE notes</a> · <a href="/news/star-citizen-alpha-5-0-moving-to-live-today-december-18-launch-celebration-december-22/">Our Live story</a></p>
   </section>
   <section class="pw-box pw-ptu" aria-labelledby="pw-ptu-h">
     <header class="pw-head">
-      <p class="pw-kicker" id="pw-ptu-h">PTU</p>
+      <p class="pw-kicker" id="pw-ptu-h">PTU · Last Build Before Live</p>
       <p class="pw-ver">Alpha 5.0{latest.label ? ' ' + latest.label : ''} · build {latest.build}</p>
       <p class="pw-sub">Posted {dayET(latest.published)}, {timeET(latest.published)} ET · {latest.audience} · US-only PTU channel</p>
     </header>
@@ -110,7 +111,7 @@ const src = [
 
 <p class="guide-meta pw-meta">By <a href="/about/">Editor in Chief - Ron Carter Jr.</a> · <b>Last updated {UPDATED_TEXT}</b> · One page, updated with every build</p>
 
-<p>"What's in the current patch?" never goes away, and with 5.0 on the PTU the answer moves almost every day. So this is the one page I keep current: every Alpha 5.0 PTU build, newest first, with RSI's own patch notes linked and short build notes of our own. Same link, new builds. Everything here comes from RSI's Spectrum patch notes, status page and Release View. Starting out? The <a href="/star-citizen/beginners-guide/">beginner's guide</a> covers your first hours.</p>
+<p>"What's in the current patch?" never goes away, and with 5.0 now on LIVE the answer can still move with each hotfix. So this is the one page I keep current: every Alpha 5.0 PTU build, newest first, with RSI's own patch notes linked and short build notes of our own. Same link, new builds. Everything here comes from RSI's Spectrum patch notes, status page and Release View. Starting out? The <a href="/star-citizen/beginners-guide/">beginner's guide</a> covers your first hours.</p>
 
 <div class="callout"><p><b>Looking for a HOTAS or dual-stick setup?</b> <a href="/news/best-hotas-star-citizen/">See our Star Citizen flight stick guide →</a></p></div>
 
@@ -147,9 +148,9 @@ const src = [
 </div>
 
 <div class="ver">
-<h3 id="ptu-5-0">What Alpha 5.0 Is <span class="stat ptu">PTU only</span></h3>
+<h3 id="live-5-0">Alpha 5.0 <span class="stat">Live</span></h3>
 <p><b>What it is.</b> CIG renamed Alpha 4.11 to Alpha 5.0 on November 4, saying the number reflects "the significance of the new technologies and features coming together." It's the first release where the Genesis technologies come together, with <b>Nyx I</b> going first. Our <a href="/news/star-citizen-alpha-4-11-renamed-alpha-5-0-genesis-nyx-i/">rename story</a> has the full list.</p>
-<p><b>Where it stands.</b> The latest PTU build is <b>{latest.build}</b> (VERSION 5.0.0-PTU.{latest.build}), posted {dayET(latest.published)}. Long Term Persistence is on. The test focus list in the latest notes: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
+<p><b>Live since December 18.</b> RSI's <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes" rel="noopener" target="_blank">Alpha 5.0 LIVE release notes</a> say the launcher should show VERSION 5.0.0-LIVE, Long Term Persistence is preserved and the starting aUEC is 20,000. RSI says 5.0 closes over 260 issues encountered in 4.10.3, 74 of them from Issue Council reports. Our <a href="/news/star-citizen-alpha-5-0-moving-to-live-today-december-18-launch-celebration-december-22/">Live story</a> has the rundown. The last PTU build before Live was <b>{latest.build}</b> (VERSION 5.0.0-PTU.{latest.build}), posted {dayET(latest.published)}. Long Term Persistence was on during testing. The test focus list in the latest notes: Genesis (Planet Tech V5), Nyx I, Starchitect points of interest, mission boards and local missions, intraplanetary server meshing, vehicle TTK balance, the missile lock interface update and VOIP reliability.</p>
 <p><b>What CIG has committed for 5.0 (per RSI's Release View).</b></p>
 <ul>
   <li><b>Starchitect:</b> procedural, faction-owned ground locations built from modular tiles, plus a mission pack meant to keep players planetside longer.</li>
@@ -159,11 +160,11 @@ const src = [
   <li><b>Wikelo's Emporium ship rewards and an executive Origin M80:</b> RSI's December 2 Roadmap Roundup set five new Wikelo ship cards (Aegis Tiburon, Drake Pitbull, Drake Ironclad, Drake Ironclad Assault, MISC Starlite) and the Contested Zone M80 card to Committed for 5.0.</li>
 </ul>
 <p><b>Not 5.0:</b> Nyx II and Nyx III slid to Alpha 5.1, tentatively Q1 2027.</p>
-<p><b>Unconfirmed, so take it with salt:</b> RSI hasn't said whether 5.0 comes with a wipe, though it now says 5.0 moves to LIVE on Friday, December 18. A list of subscriber perks (Centurion and Imperator) surfaced from the PTU files, and CIG's Big T-O answered on Spectrum that there are no plans to introduce them. Our <a href="/news/star-citizen-cig-no-plans-subscriber-perks-reputation-boost-claim-discount/">story on that</a> has the quote.</p>
+<p><b>Wipe:</b> RSI's LIVE notes say Long Term Persistence is preserved, so 5.0 did not come with a wipe. A list of subscriber perks (Centurion and Imperator) surfaced from the PTU files, and CIG's Big T-O answered on Spectrum that there are no plans to introduce them. Our <a href="/news/star-citizen-cig-no-plans-subscriber-perks-reputation-boost-claim-discount/">story on that</a> has the quote.</p>
 </div>
 
 <div class="ver">
-<h3 id="live-4-10-3">Alpha 4.10.3 <span class="stat">Live</span></h3>
+<h3 id="live-4-10-3">Alpha 4.10.3 <span class="stat old">Previous</span></h3>
 <p><b>Live since November 12.</b> The launcher shows VERSION 4.10.3-LIVE.12650677. RSI's notes say Long Term Persistence is preserved and the starting aUEC is 20,000. Our <a href="/news/star-citizen-alpha-4-10-3-live-vanduul-incursion-galaxy-liberator-iae/">Live story</a> has the full rundown.</p>
 <ul>
   <li><b>InterSec Defense Solutions missions.</b> A new contract line against the Vanduul in deep space around Nyx. Per CIG, most of it unlocks after the Vanduul Tech Smugglers work for Welcome to Nyx.</li>
@@ -192,9 +193,9 @@ const src = [
 
 <h2 id="faq">Quick Answers</h2>
 <ul>
-  <li><b>What version is Star Citizen Live right now?</b> Alpha 4.10.3, with client hotfix 13220821.</li>
-  <li><b>Is 5.0 out?</b> CIG says Alpha 5.0 moves to LIVE on Friday, December 18, and the formal launch celebration starts Tuesday, December 22. Until RSI confirms the deployment, Live is still 4.10.3.</li>
-  <li><b>Will there be a wipe?</b> RSI hasn't said. 4.10.3 preserved Long Term Persistence.</li>
+  <li><b>What version is Star Citizen Live right now?</b> Alpha 5.0, live since December 18. The launcher should show VERSION 5.0.0-LIVE.</li>
+  <li><b>Is 5.0 out?</b> Yes. Alpha 5.0 went LIVE on Friday, December 18. CIG's formal launch celebration starts Tuesday, December 22.</li>
+  <li><b>Was there a wipe?</b> No. RSI's 5.0 LIVE notes say Long Term Persistence is preserved.</li>
   <li><b>Where do I check live status?</b> <a href="https://status.robertsspaceindustries.com/" rel="noopener" target="_blank">RSI Status</a>.</li>
 </ul>
 

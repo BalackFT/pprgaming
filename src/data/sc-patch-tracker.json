@@ -3,12 +3,12 @@
   "checked": "2026-12-18",
   "status": {
     "live": {
-      "version": "Alpha 4.10.3",
-      "note": "Live since Nov 12. Latest client hotfix 13220821 (Nov 19), latest server build 13165946."
+      "version": "Alpha 5.0",
+      "note": "Live since Friday, Dec 18. RSI's LIVE notes say the launcher should show VERSION 5.0.0-LIVE, Long Term Persistence is preserved and the starting aUEC is 20,000. Formal launch celebration Tuesday, Dec 22."
     },
     "roadmap": {
-      "label": "Moving to LIVE Friday, Dec 18",
-      "note": "Zyloh-CIG said on Spectrum on Dec 17 that Alpha 5.0 moves to LIVE on Friday, December 18, with the formal launch celebration on Tuesday, December 22. As of about 7:45 PM ET Dec 18, RSI Status shows no 5.0 Live deployment yet."
+      "label": "Live since Dec 18",
+      "note": "Alpha 5.0 reached the LIVE servers on Friday, December 18. CIG's formal launch celebration with trailers and announcements starts Tuesday, December 22."
     }
   },
   "builds": [
@@ -398,6 +398,12 @@
     }
   ],
   "liveHistory": [
+    {
+      "version": "Alpha 5.0",
+      "date": "2026-12-18",
+      "headline": "Genesis, Nyx I, Starchitect locations and career boards, with Long Term Persistence preserved",
+      "spectrum": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes"
+    },
     {
       "version": "Alpha 4.10.3",
       "date": "2026-11-12",

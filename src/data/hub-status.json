@@ -3,14 +3,14 @@
   "checked": "2026-12-18",
   "starCitizen": [
     {
-      "value": "Alpha 4.10.3",
-      "note": "Live now, client hotfix 13220821 out Nov 19",
-      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-live-hotfix-central"
+      "value": "Alpha 5.0",
+      "note": "Live since Dec 18, Long Term Persistence preserved. Formal launch celebration Tuesday, Dec 22",
+      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes"
     },
     {
-      "value": "Alpha 5.0 PTU",
-      "note": "CIG says 5.0 moves to LIVE Friday, Dec 18; formal launch celebration Tuesday, Dec 22. Latest PTU build: RC1 13459838",
-      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/alpha-5-0-will-be-moving-to-live-late-friday-decem"
+      "value": "Alpha 5.0 PTU builds",
+      "note": "Every 5.0 PTU build, from Wave 1 to Release Candidate 1 (13459838), on our patch tracker",
+      "url": "https://pprgaming.com/star-citizen/current-patch/"
     },
     {
       "value": "Luminalia 2956",
