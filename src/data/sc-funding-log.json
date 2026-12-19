@@ -50,6 +50,11 @@
       "date": "2026-12-17",
       "grossCents": 29492282,
       "source": "RSI crowdfund stats feed"
+    },
+    {
+      "date": "2026-12-18",
+      "grossCents": 24853892,
+      "source": "RSI crowdfund stats feed"
     }
   ],
   "snapshots": [
@@ -73,6 +78,13 @@
       "funds": 109568893673,
       "fans": 6797079,
       "source": "RSI crowdfund stats feed"
+    },
+    {
+      "date": "2026-12-19",
+      "at": "2026-12-19T09:12:00-05:00",
+      "funds": 109602566091,
+      "fans": 6797880,
+      "source": "RSI crowdfund stats feed"
     }
   ],
   "milestones": [
@@ -85,6 +97,11 @@
       "date": "2026-12-16",
       "label": "Origin M60 on the RSI pledge store, flyable on the Alpha 5.0 PTU",
       "story": "/news/origin-m60-light-fighter-star-citizen-pledge-store-alpha-5-0-ptu/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Alpha 5.0 goes Live",
+      "story": "/news/star-citizen-alpha-5-0-moving-to-live-today-december-18-launch-celebration-december-22/"
     }
   ]
 }
