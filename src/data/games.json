@@ -288,5 +288,20 @@
         "url": "https://media.bhvr.com/blight-survival/"
       }
     ]
+  },
+  {
+    "slug": "halo",
+    "name": "Halo",
+    "developer": "Halo Studios",
+    "publisher": "Xbox Game Studios",
+    "platforms": "Xbox, PC, and PlayStation 5",
+    "released": "November 15, 2001 (Halo: Combat Evolved)",
+    "blurb": "Xbox's flagship sci-fi shooter franchise, now developed by Halo Studios. We cover its updates, studio news and the Halo feature film in development with Skydance.",
+    "sources": [
+      {
+        "name": "XBOX Wire - Expanding the Worlds of Halo and Warcraft with Skydance",
+        "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+      }
+    ]
   }
 ]

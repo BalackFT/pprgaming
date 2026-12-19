@@ -7,6 +7,7 @@ description: "Halo Studios has dated the free Firefight Winter Update for Halo: 
 date: 2026-12-13T07:51:00-05:00
 category: news
 tags: [halo, halo campaign evolved, firefight, halo studios, xbox, free update, co-op, playstation 5]
+games: ["halo"]
 sources:
   - { name: "Halo Waypoint - Firefight Winter Update: Firefight, Theater, and more", url: "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more" }
   - { name: "Xbox Wire - Firefight Returns in a Free Update to Halo: Campaign Evolved (Official Xbox Podcast)", url: "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/" }

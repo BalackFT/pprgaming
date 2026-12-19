@@ -7,6 +7,7 @@ description: "Xbox's 25th anniversary brought a confirmed new id Software game d
 date: 2026-11-12T16:40:00-05:00
 category: news
 tags: [xbox, xbox 25th anniversary, id software, doom, fable, playground games, halo, halo campaign evolved, backward compatibility, kotor]
+games: ["halo"]
 sources:
   - { name: "Asha Sharma on X - id Software is already working on its next game", url: "https://x.com/asha_shar/status/2120969774062817747" }
   - { name: "id Software on X - Next project from Texas and Frankfurt, directed by Hugo Martin", url: "https://x.com/idSoftware/status/2120970306227495319" }

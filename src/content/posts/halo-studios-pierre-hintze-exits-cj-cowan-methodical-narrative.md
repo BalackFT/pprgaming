@@ -8,6 +8,7 @@ date: 2026-12-16T16:45:00-05:00
 category: industry
 tags: [halo, halo studios, methodical games, activision, xbox, bungie, gaming industry]
 starCitizen: false
+games: ["halo"]
 sources:
   - { name: "Variety - Xbox's Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New 'Halo' Game Studio Methodical as Narrative Lead", url: "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/" }
   - { name: "GameSpot - Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves", url: "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/" }
