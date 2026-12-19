@@ -10,8 +10,8 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-17T15:55:00-05:00';
-const UPDATED_TEXT = 'Dec 17, 2026';
+const UPDATED = '2026-12-18T19:55:00-05:00';
+const UPDATED_TEXT = 'Dec 18, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
@@ -24,6 +24,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 18, 2026', 'CIG says Alpha 5.0 moves to LIVE today, Friday, Dec 18, with the formal launch celebration on Tuesday, Dec 22. Roadmap row and FAQ updated. As of about 7:45 PM ET, Live is still 4.10.3 and no 5.0 Live deployment shows on RSI Status.'],
   ['Dec 17, 2026', 'Alpha 5.0 PTU Release Candidate 1, build 13459838 (Dec 17), added. Open to all backers. Live unchanged at 4.10.3.'],
   ['Dec 16, 2026', 'Past Patch History box added under the LIVE and PTU boxes, listing the main Live releases from Alpha 4.0 (Dec 2024) to Alpha 4.10.3.'],
   ['Dec 16, 2026', 'Page redesign: Patch Watch banner on top, with LIVE and PTU boxes side by side below it. Origin M60 added to the notes for PTU build 13441759. No newer PTU build or Live hotfix on RSI Spectrum as of Dec 16.'],
@@ -158,7 +159,7 @@ const src = [
   <li><b>Wikelo's Emporium ship rewards and an executive Origin M80:</b> RSI's December 2 Roadmap Roundup set five new Wikelo ship cards (Aegis Tiburon, Drake Pitbull, Drake Ironclad, Drake Ironclad Assault, MISC Starlite) and the Contested Zone M80 card to Committed for 5.0.</li>
 </ul>
 <p><b>Not 5.0:</b> Nyx II and Nyx III slid to Alpha 5.1, tentatively Q1 2027.</p>
-<p><b>Unconfirmed, so take it with salt:</b> RSI hasn't said whether 5.0 comes with a wipe, and it hasn't given a Live date beyond Q4 2026. A list of subscriber perks (Centurion and Imperator) surfaced from the PTU files, and CIG's Big T-O answered on Spectrum that there are no plans to introduce them. Our <a href="/news/star-citizen-cig-no-plans-subscriber-perks-reputation-boost-claim-discount/">story on that</a> has the quote.</p>
+<p><b>Unconfirmed, so take it with salt:</b> RSI hasn't said whether 5.0 comes with a wipe, though it now says 5.0 moves to LIVE on Friday, December 18. A list of subscriber perks (Centurion and Imperator) surfaced from the PTU files, and CIG's Big T-O answered on Spectrum that there are no plans to introduce them. Our <a href="/news/star-citizen-cig-no-plans-subscriber-perks-reputation-boost-claim-discount/">story on that</a> has the quote.</p>
 </div>
 
 <div class="ver">
@@ -192,7 +193,7 @@ const src = [
 <h2 id="faq">Quick Answers</h2>
 <ul>
   <li><b>What version is Star Citizen Live right now?</b> Alpha 4.10.3, with client hotfix 13220821.</li>
-  <li><b>Is 5.0 out?</b> Not on Live. It's on the PTU, and RSI's Release View lists it for Q4 2026.</li>
+  <li><b>Is 5.0 out?</b> CIG says Alpha 5.0 moves to LIVE on Friday, December 18, and the formal launch celebration starts Tuesday, December 22. Until RSI confirms the deployment, Live is still 4.10.3.</li>
   <li><b>Will there be a wipe?</b> RSI hasn't said. 4.10.3 preserved Long Term Persistence.</li>
   <li><b>Where do I check live status?</b> <a href="https://status.robertsspaceindustries.com/" rel="noopener" target="_blank">RSI Status</a>.</li>
 </ul>

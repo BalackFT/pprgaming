@@ -1,14 +1,14 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes. Dec 16, 2026: 'liveHistory' lists the main Star Citizen Live releases for the Past Patch History box on the Patch Watch page, newest first. Each entry: version = display name; date = the day it went Live in ET (YYYY-MM-DD), checked against RSI Status deployment posts, the RSI Spectrum Live release notes thread and the Star Citizen wiki; headline = one short line in our own words on what it brought; spectrum = RSI Spectrum Live release notes thread URL. Hotfix-only point releases (4.7.1, 4.7.2, 4.8.1 to 4.8.3) are left out. Add new Live releases at the top.",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "status": {
     "live": {
       "version": "Alpha 4.10.3",
       "note": "Live since Nov 12. Latest client hotfix 13220821 (Nov 19), latest server build 13165946."
     },
     "roadmap": {
-      "label": "Committed, Q4 2026",
-      "note": "RSI's Release View lists Alpha 5.0 as Committed for Q4 2026. RSI has not given a Live date."
+      "label": "Moving to LIVE Friday, Dec 18",
+      "note": "Zyloh-CIG said on Spectrum on Dec 17 that Alpha 5.0 moves to LIVE on Friday, December 18, with the formal launch celebration on Tuesday, December 22. As of about 7:45 PM ET Dec 18, RSI Status shows no 5.0 Live deployment yet."
     }
   },
   "builds": [
