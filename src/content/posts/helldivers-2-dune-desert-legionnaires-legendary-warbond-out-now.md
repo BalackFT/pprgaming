@@ -7,6 +7,7 @@ description: "Arrowhead's Dune crossover warbond for Helldivers 2 is live in the
 date: 2026-12-15T08:45:00-05:00
 category: releases
 tags: [helldivers 2, dune, arrowhead, warbond, crossover, playstation]
+games: ["helldivers-2"]
 starCitizen: false
 sources:
   - { name: "Helldivers 2 on Steam - Citizens, Emeria needs your help to fly the Flame of Freedom! (December 15, 2026, 8:00 AM ET)", url: "https://steamcommunity.com/games/553850/announcements/detail/1851729137133407" }

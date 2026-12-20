@@ -303,5 +303,24 @@
         "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
       }
     ]
+  },
+  {
+    "slug": "helldivers-2",
+    "name": "Helldivers 2",
+    "developer": "Arrowhead Game Studios",
+    "publisher": "PlayStation Publishing LLC",
+    "platforms": "PS5, PC and Xbox Series X|S (Xbox release August 26, 2025)",
+    "released": "February 8, 2024 (PS5 and PC)",
+    "blurb": "Arrowhead Game Studios' co-op third-person shooter, where squads of Helldivers fight a galaxy-wide war for Super Earth. We cover its major updates, warbonds and developer blogs.",
+    "sources": [
+      {
+        "name": "Helldivers 2 on Steam",
+        "url": "https://store.steampowered.com/app/553850/Helldivers_2/"
+      },
+      {
+        "name": "XBOX Wire - Helldivers 2 is Coming to Xbox on August 26",
+        "url": "https://news.xbox.com/en-us/2025/07/03/helldivers-2-xbox-release-date-pre-order/"
+      }
+    ]
   }
 ]
