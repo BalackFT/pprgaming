@@ -1,0 +1,927 @@
+{
+  "_note": "Release calendar data. One file per month (release-calendar-YYYY-MM.json), rendered by src/pages/release-calendar/[month].astro. group: games | theaters | streaming | events (used by the filter pills). kind: label on the card pill. sort: day of month used to order date groups. Only add entries whose dates are verified.",
+  "slug": "january-2027",
+  "month": "January 2027",
+  "title": "January 2027 Release Calendar",
+  "subtitle": "Verified Games, Movies, Streaming Shows and Gaming Events for January 2027",
+  "description": "PPRGaming's January 2027 release calendar: Stranger Than Heaven, Ananta, Until Dawn 2, Metroid Ravenous and Witchbrook on the games side, plus Ahsoka season 2, 3 Body Problem season 2, Neuromancer and Children of Blood and Bone on Screen, with dates, platforms and services.",
+  "verified": "December 20, 2026",
+  "headliners": [
+    "stranger-than-heaven",
+    "ananta",
+    "until-dawn-2",
+    "metroid-ravenous",
+    "ahsoka-season-2",
+    "3-body-problem-season-2"
+  ],
+  "items": [
+    {
+      "id": "pendulum",
+      "sort": 1,
+      "day": "1",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Pendulum",
+      "badges": [
+        "Vertical"
+      ],
+      "blurb": "A horror mystery from Black Swan writer-director Mark Heyman, starring Joseph Gordon-Levitt and Phoebe Dynevor."
+    },
+    {
+      "id": "harry-potter",
+      "sort": 3,
+      "day": "3–31",
+      "dow": "Sundays",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "badges": [
+        "HBO Max"
+      ],
+      "blurb": "HBO's new series continues with new episodes every Sunday through January."
+    },
+    {
+      "id": "sc-buy-back-token",
+      "sort": 4,
+      "day": "4",
+      "dow": "Monday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Star Citizen 2027 Buy Back Token",
+      "badges": [
+        "Star Citizen"
+      ],
+      "blurb": "The first 2027 Buy Back Token lands. Tokens don't stack, so use any unused one before then.",
+      "href": "/news/star-citizen-2027-buy-back-token-schedule-january-4/"
+    },
+    {
+      "id": "war-between-land-sea",
+      "sort": 6,
+      "day": "6",
+      "dow": "Wednesday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "The War Between the Land and the Sea",
+      "badges": [
+        "Disney+"
+      ],
+      "blurb": "The Doctor Who spinoff comes to U.S. Disney+ with all five episodes at once."
+    },
+    {
+      "id": "vindictus-beta",
+      "sort": 6,
+      "day": "6",
+      "dow": "Wednesday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Vindictus: Defying Fate Beta",
+      "badges": [
+        "Beta"
+      ],
+      "blurb": "The beta for Vindictus: Defying Fate begins."
+    },
+    {
+      "id": "armatus",
+      "sort": 7,
+      "day": "7",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Armatus",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "Switch 2",
+        "PC",
+        "Game Pass"
+      ],
+      "blurb": "A third-person roguelite shooter set in a demon-infested, ruined Paris, on Game Pass from day one."
+    },
+    {
+      "id": "brokenlore-ascend",
+      "sort": 7,
+      "day": "7",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "BrokenLore: ASCEND",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "PC"
+      ],
+      "blurb": "First-person psychological horror about two rooftop climbers attempting a forbidden nighttime ascent of a mysterious Tokyo tower."
+    },
+    {
+      "id": "emberville",
+      "sort": 7,
+      "day": "7",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Emberville",
+      "badges": [
+        "PC",
+        "Early Access"
+      ],
+      "blurb": "The PC Early Access launch, delayed from October while the team reworked systems like bow combat."
+    },
+    {
+      "id": "dark-heresy-beta-closes",
+      "sort": 7,
+      "day": "7",
+      "dow": "Thursday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Dark Heresy Founders Beta Closes",
+      "badges": [
+        "Beta"
+      ],
+      "blurb": "The founders beta for Warhammer 40,000: Dark Heresy closes, three weeks before launch."
+    },
+    {
+      "id": "metroid-ravenous-direct",
+      "sort": 7,
+      "day": "7",
+      "dow": "Thursday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Metroid Ravenous Direct",
+      "badges": [
+        "Nintendo Direct"
+      ],
+      "blurb": "Nintendo gives Metroid Ravenous its own Direct, airing at 9 AM ET.",
+      "href": "/news/daily-roundup-2026-12-15/"
+    },
+    {
+      "id": "light-pillar",
+      "sort": 8,
+      "day": "8",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Light Pillar",
+      "badges": [
+        "Greenwich Entertainment",
+        "Select Theaters"
+      ],
+      "blurb": "A hand-drawn sci-fi debut from Chinese animator Xu Zao, mixing animation with live action inside a VR headset."
+    },
+    {
+      "id": "marvel-rivals-s12",
+      "sort": 8,
+      "day": "8",
+      "dow": "Friday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Marvel Rivals Season 12: The Emperor Returns",
+      "badges": [
+        "Season Start"
+      ],
+      "blurb": "Marvel Rivals Season 12, The Emperor Returns, begins (January 8 UTC)."
+    },
+    {
+      "id": "guild-wars-afterlife",
+      "sort": 13,
+      "day": "13",
+      "dow": "Wednesday",
+      "group": "games",
+      "kind": "DLC",
+      "title": "Guild Wars Afterlife",
+      "badges": [
+        "PC",
+        "Steam",
+        "iOS",
+        "Android"
+      ],
+      "blurb": "Guild Wars' first new content in nearly 20 years, built around an ever-changing roguelike dungeon.",
+      "href": "/news/guild-wars-afterlife-first-dlc-in-nearly-20-years-january-13/"
+    },
+    {
+      "id": "yfns-season-2",
+      "sort": 13,
+      "day": "13",
+      "dow": "Wednesday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Your Friendly Neighborhood Spider-Man Season 2",
+      "badges": [
+        "Disney+"
+      ],
+      "blurb": "Marvel Animation's 10-episode season follows Peter Parker into sophomore year as an alien symbiote causes trouble."
+    },
+    {
+      "id": "fallout-shelter-experiment",
+      "sort": 13,
+      "day": "13",
+      "dow": "Wednesday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Fallout Shelter: The Experiment",
+      "badges": [
+        "Prime Video"
+      ],
+      "blurb": "Prime Video's Vault-Tec reality competition premieres with its first four episodes and a $1 million prize.",
+      "href": "/news/fallout-day-2026-fallout-shelter-the-experiment-january-13-fallout-76-25-million/"
+    },
+    {
+      "id": "danganronpa-2x2",
+      "sort": 14,
+      "day": "14",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Danganronpa 2x2",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ],
+      "blurb": "Returns to Jabberwock Island with an all-new murder mystery built on Danganronpa 2: Goodbye Despair."
+    },
+    {
+      "id": "terranigma",
+      "sort": 14,
+      "day": "14",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Terranigma",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ],
+      "blurb": "The Super Famicom action RPG returns to modern platforms more than 30 years after it first came out."
+    },
+    {
+      "id": "13z-zodiac-trials",
+      "sort": 14,
+      "day": "14",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "13Z: The Zodiac Trials",
+      "badges": [
+        "PS5",
+        "Switch 2"
+      ],
+      "blurb": "A fast 3D action roguelike with animal-spirit warriors and co-op for up to four players."
+    },
+    {
+      "id": "3-body-problem-season-2",
+      "sort": 14,
+      "day": "14",
+      "dow": "Thursday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "3 Body Problem Season 2",
+      "badges": [
+        "Netflix"
+      ],
+      "blurb": "The alien invasion nears as humanity prepares to meet it, more than two years after season 1."
+    },
+    {
+      "id": "back-4-blood-2-direct",
+      "sort": 14,
+      "day": "14",
+      "dow": "Thursday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Back 4 Blood 2 Direct",
+      "badges": [
+        "Direct"
+      ],
+      "blurb": "The Back 4 Blood 2 Direct airs."
+    },
+    {
+      "id": "stranger-than-heaven",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Stranger Than Heaven",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "PC",
+        "Game Pass"
+      ],
+      "blurb": "RGG Studio's 50-year saga follows Makoto Daito across five eras of modern Japan, from 1915 to 1965.",
+      "href": "/news/stranger-than-heaven-act-1-kokura-story-trailer/"
+    },
+    {
+      "id": "ananta",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Ananta",
+      "badges": [
+        "PS5",
+        "PC",
+        "iOS",
+        "Android",
+        "Free-to-Play"
+      ],
+      "blurb": "NetEase's free-to-play urban open-world RPG set in Nova City, with martial arts combat."
+    },
+    {
+      "id": "tankrat",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "games",
+      "kind": "Game",
+      "title": "TankRat",
+      "badges": [
+        "PS5",
+        "PC"
+      ],
+      "blurb": "A single-player tank adventure where a small drone takes over armored tanks in a ruined wasteland.",
+      "href": "/news/everything-announced-the-game-awards-2026/"
+    },
+    {
+      "id": "children-of-blood-and-bone",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Children of Blood and Bone",
+      "badges": [
+        "Paramount Pictures"
+      ],
+      "blurb": "Paramount's fantasy adaptation of Tomi Adeyemi's novel, starring Thuso Mbedu, Idris Elba and Viola Davis."
+    },
+    {
+      "id": "beekeeper-2",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "The Beekeeper 2",
+      "badges": [
+        "Amazon MGM Studios"
+      ],
+      "blurb": "Jason Statham returns as Adam Clay, trying to save the President from his own rogue organization."
+    },
+    {
+      "id": "river",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "River",
+      "badges": [
+        "Universal / Blumhouse"
+      ],
+      "blurb": "A Blumhouse slasher about estranged siblings hunted by faceless killers while scattering their father's ashes."
+    },
+    {
+      "id": "the-take",
+      "sort": 15,
+      "day": "15",
+      "dow": "Friday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "The Take",
+      "badges": [
+        "Netflix",
+        "Select Theaters"
+      ],
+      "blurb": "A heist thriller starring Denzel Washington as a master thief and Robert Pattinson as the ex-Army captain he recruits."
+    },
+    {
+      "id": "madoka-walpurgisnacht",
+      "sort": 16,
+      "day": "16–19",
+      "dow": "Sat–Tue",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "badges": [
+        "Fathom Events"
+      ],
+      "blurb": "The new Madoka Magica film plays in U.S. theaters for four days, in subtitled and dubbed versions."
+    },
+    {
+      "id": "sakamoto-days-season-2",
+      "sort": 18,
+      "day": "18",
+      "dow": "Monday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Sakamoto Days Season 2",
+      "badges": [
+        "Netflix"
+      ],
+      "blurb": "The retired hitman goes undercover at an elite assassin academy, with new episodes weekly on Mondays."
+    },
+    {
+      "id": "titan-quest-ii",
+      "sort": 19,
+      "day": "19",
+      "dow": "Tuesday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Titan Quest II (1.0)",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "PC"
+      ],
+      "blurb": "The mythology action RPG leaves Early Access with its 1.0 launch on consoles and PC.",
+      "href": "/news/daily-roundup-2026-12-17/"
+    },
+    {
+      "id": "blue-eye-samurai-season-2",
+      "sort": 19,
+      "day": "19",
+      "dow": "Tuesday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Blue Eye Samurai Season 2",
+      "badges": [
+        "Netflix"
+      ],
+      "blurb": "All six episodes of Mizu's quest, now set in London, arrive at once."
+    },
+    {
+      "id": "usual-june",
+      "sort": 20,
+      "day": "20",
+      "dow": "Wednesday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Usual June",
+      "badges": [
+        "Xbox Series X|S",
+        "PC"
+      ],
+      "blurb": "Finji's supernatural action adventure about fighting monsters and talking to ghosts in Fen Harbor."
+    },
+    {
+      "id": "ahsoka-season-2",
+      "sort": 20,
+      "day": "20",
+      "dow": "Wednesday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Ahsoka Season 2",
+      "badges": [
+        "Disney+"
+      ],
+      "blurb": "Returns with a two-episode premiere, with Ahsoka and Sabine stranded beyond the known galaxy."
+    },
+    {
+      "id": "iron-man-direct",
+      "sort": 20,
+      "day": "20",
+      "dow": "Wednesday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Marvel's Iron Man Direct",
+      "badges": [
+        "Disney+",
+        "YouTube"
+      ],
+      "blurb": "The Marvel's Iron Man gameplay showcase streams on Disney+ and YouTube.",
+      "href": "/news/marvels-iron-man-official-reveal-trailer-coming-2027-direct-january-20/"
+    },
+    {
+      "id": "panzer-dragoon-zwei",
+      "sort": 21,
+      "day": "21",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Panzer Dragoon Zwei: Remake",
+      "badges": [
+        "Switch 2",
+        "PS5",
+        "Xbox Series X|S",
+        "PC"
+      ],
+      "blurb": "Forever Entertainment's remake of the Sega Saturn rail shooter finally arrives, now on Switch 2.",
+      "href": "/news/panzer-dragoon-zwei-remake-release-date-january-21-2027-switch-2/"
+    },
+    {
+      "id": "hark-the-ghoul",
+      "sort": 21,
+      "day": "21",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "HARK THE GHOUL",
+      "badges": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Switch",
+        "Switch 2"
+      ],
+      "blurb": "A first-person dungeon crawler from a three-person team, with freeform exploration and a harpoon gun.",
+      "href": "/news/hark-the-ghoul-release-date-january-21-2027-consoles-demo-update/"
+    },
+    {
+      "id": "broken-sword-reforged",
+      "sort": 21,
+      "day": "21",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Broken Sword: The Smoking Mirror - Reforged",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "Switch 2",
+        "PC"
+      ],
+      "blurb": "Revolution Software's remake of the 1997 point-and-click adventure, with repainted backgrounds and 4K presentation.",
+      "href": "/news/daily-roundup-2026-12-03/"
+    },
+    {
+      "id": "frostrail",
+      "sort": 21,
+      "day": "21",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Frostrail",
+      "badges": [
+        "PC",
+        "Early Access",
+        "Game Pass"
+      ],
+      "blurb": "A co-op survival shooter built around running a steam-powered train across a frozen wasteland."
+    },
+    {
+      "id": "third-parent",
+      "sort": 22,
+      "day": "22",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "The Third Parent",
+      "badges": [
+        "Bleecker Street"
+      ],
+      "blurb": "Crispin Glover plays Tommy Taffy, the creepypasta character who takes over a suburban family."
+    },
+    {
+      "id": "neuromancer",
+      "sort": 22,
+      "day": "22",
+      "dow": "Friday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Neuromancer",
+      "badges": [
+        "Apple TV"
+      ],
+      "blurb": "Apple TV's adaptation of William Gibson's cyberpunk novel, starring Callum Turner as Case."
+    },
+    {
+      "id": "hope",
+      "sort": 22,
+      "day": "22",
+      "dow": "Friday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Hope",
+      "badges": [
+        "Hulu"
+      ],
+      "blurb": "Na Hong-jin's monster movie, from the director of The Wailing, makes its subscription streaming debut."
+    },
+    {
+      "id": "valorant-nightfall",
+      "sort": 22,
+      "day": "22",
+      "dow": "Friday",
+      "group": "events",
+      "kind": "Event",
+      "title": "VALORANT: Operation Nightfall",
+      "badges": [
+        "Event"
+      ],
+      "blurb": "VALORANT's OPERATION NIGHTFALL begins."
+    },
+    {
+      "id": "daymar-rally",
+      "sort": 23,
+      "day": "23",
+      "dow": "Saturday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Daymar Rally",
+      "badges": [
+        "Star Citizen"
+      ],
+      "blurb": "The community-run Daymar Rally returns to Star Citizen.",
+      "href": "/news/star-citizen-daymar-rally-2957-january-23-sign-ups-squadron-42-event-film/"
+    },
+    {
+      "id": "forza-horizon-6-ps5",
+      "sort": 26,
+      "day": "26",
+      "dow": "Tuesday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Forza Horizon 6 (PS5 Version)",
+      "badges": [
+        "PS5"
+      ],
+      "blurb": "The Japan-set racer reaches PlayStation, with Premium Edition early access from January 21.",
+      "href": "/news/everything-announced-the-game-awards-2026/"
+    },
+    {
+      "id": "everything-is-crab",
+      "sort": 26,
+      "day": "26",
+      "dow": "Tuesday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Everything is Crab",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "Switch 2",
+        "Switch"
+      ],
+      "blurb": "The animal evolution roguelite, already on PC, comes to consoles."
+    },
+    {
+      "id": "sf6-tifa",
+      "sort": 26,
+      "day": "26",
+      "dow": "Tuesday",
+      "group": "events",
+      "kind": "Event",
+      "title": "Tifa Joins Street Fighter 6",
+      "badges": [
+        "DLC Character"
+      ],
+      "blurb": "Tifa from the Final Fantasy VII Remake series joins Street Fighter 6."
+    },
+    {
+      "id": "rockbeasts",
+      "sort": 27,
+      "day": "27",
+      "dow": "Wednesday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Rockbeasts (Episodes 1–5)",
+      "badges": [
+        "PS5",
+        "PC"
+      ],
+      "blurb": "Critical Role's episodic band management RPG begins, with new episodes weekly through February 24."
+    },
+    {
+      "id": "until-dawn-2",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Until Dawn 2",
+      "badges": [
+        "PS5"
+      ],
+      "blurb": "The standalone sequel follows the Dead True ghost-hunting crew to an abandoned tropical island."
+    },
+    {
+      "id": "metroid-ravenous",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Metroid Ravenous",
+      "badges": [
+        "Switch 2"
+      ],
+      "blurb": "The next 2D Metroid, from Metroid Dread developer MercurySteam, is a Switch 2 exclusive.",
+      "href": "/news/daily-roundup-2026-12-15/"
+    },
+    {
+      "id": "witchbrook",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Witchbrook",
+      "badges": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Switch 2",
+        "Switch",
+        "Game Pass"
+      ],
+      "blurb": "Chucklefish's long-awaited witch life sim, set at Witchbrook College in the town of Mossport.",
+      "href": "/news/nintendo-indie-world-october-2026-witchbrook-date-city-of-none-slime-rancher-2/"
+    },
+    {
+      "id": "dark-heresy",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Warhammer 40,000: Dark Heresy",
+      "badges": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "blurb": "Owlcat Games' Inquisition cRPG has you leading a warband of zealots and outcasts through the Calixis Sector.",
+      "href": "/news/warhammer-40000-dark-heresy-release-date-january-28-2027/"
+    },
+    {
+      "id": "tropico-7",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Tropico 7",
+      "badges": [
+        "PS5",
+        "Xbox Series X|S",
+        "PC",
+        "Game Pass"
+      ],
+      "blurb": "El Presidente returns with archipelago islands, terraforming that lets you move mountains, and a new nemesis."
+    },
+    {
+      "id": "fate-extra-record",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Fate/EXTRA Record",
+      "badges": [
+        "PS5",
+        "PS4",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ],
+      "blurb": "The long-awaited remake of the PSP dungeon RPG from TYPE-MOON launches worldwide."
+    },
+    {
+      "id": "nioh-3-xbox",
+      "sort": 28,
+      "day": "28",
+      "dow": "Thursday",
+      "group": "games",
+      "kind": "Game",
+      "title": "Nioh 3 (Xbox Debut)",
+      "badges": [
+        "Xbox Series X|S"
+      ],
+      "blurb": "Team NINJA's action RPG comes to Xbox for the first time in the series' history.",
+      "href": "/news/nioh-3-xbox-complete-edition-january-28-bloody-insurrection-december-17/"
+    },
+    {
+      "id": "slayground",
+      "sort": 29,
+      "day": "29",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Slayground",
+      "badges": [
+        "A24"
+      ],
+      "blurb": "Jeremy Saulnier's action horror film follows a scare actor with amnesia investigating murders at a haunted attraction."
+    },
+    {
+      "id": "witch-on-the-holy-night",
+      "sort": 29,
+      "day": "29",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Witch on the Holy Night",
+      "badges": [
+        "Crunchyroll"
+      ],
+      "blurb": "ufotable's anime film of TYPE-MOON's visual novel opens in the U.S. and Canada."
+    },
+    {
+      "id": "visitation",
+      "sort": 29,
+      "day": "29",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "Visitation",
+      "badges": [
+        "Lionsgate",
+        "Limited"
+      ],
+      "blurb": "A horror thriller from Nicolas Pesce, starring Olivia Cooke, about a teenage girl sent to live in a nunnery."
+    },
+    {
+      "id": "the-prestige",
+      "sort": 29,
+      "day": "29",
+      "dow": "Friday",
+      "group": "theaters",
+      "kind": "Theaters",
+      "title": "The Prestige",
+      "badges": [
+        "Walt Disney Studios",
+        "Re-Release"
+      ],
+      "blurb": "Christopher Nolan's 2006 film returns to theaters in a limited re-release."
+    },
+    {
+      "id": "it-ends",
+      "sort": 29,
+      "day": "29",
+      "dow": "Friday",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "It Ends",
+      "badges": [
+        "Hulu"
+      ],
+      "blurb": "A genre-bending horror film about four friends stuck on a road that seems to have no end."
+    }
+  ],
+  "tbd": [
+    {
+      "id": "caladrius-2",
+      "group": "games",
+      "kind": "Game",
+      "title": "Caladrius 2/Dark Element",
+      "badges": [
+        "PS5",
+        "Switch",
+        "PC"
+      ],
+      "blurb": "The bullet-hell sequel was delayed from December 10 into late January 2027, but the exact day is TBD."
+    },
+    {
+      "id": "slime-rancher-2-switch-2",
+      "group": "games",
+      "kind": "Game",
+      "title": "Slime Rancher 2 (Switch 2)",
+      "badges": [
+        "Switch 2"
+      ],
+      "blurb": "The Switch 2 version arrives in January 2027 with an exclusive in-game toy, with no exact day announced.",
+      "href": "/news/nintendo-indie-world-october-2026-witchbrook-date-city-of-none-slime-rancher-2/"
+    },
+    {
+      "id": "sekiro-no-defeat",
+      "group": "streaming",
+      "kind": "Streaming",
+      "title": "Sekiro: No Defeat",
+      "badges": [
+        "Crunchyroll"
+      ],
+      "blurb": "The eight-episode anime adaptation of Sekiro: Shadows Die Twice premieres sometime in January outside Asia."
+    }
+  ],
+  "moved": [
+    {
+      "title": "Final Fantasy XIV: Evercold",
+      "group": "games",
+      "note": "Moved from its January 2027 window to February 23, 2027, with early access from February 19.",
+      "href": "/news/final-fantasy-xiv-evercold-february-23-2027-zephyr-job-35-million/"
+    },
+    {
+      "title": "Fable",
+      "group": "games",
+      "note": "Moved from January to February 23, 2027."
+    },
+    {
+      "title": "Wandering Sword (Console Versions)",
+      "group": "games",
+      "note": "Moved from January 21 to March 18, 2027. The PC version is already out."
+    },
+    {
+      "title": "Shenmue III Enhanced",
+      "group": "games",
+      "note": "Still only dated for “early 2027,” with no exact day.",
+      "href": "/news/shenmue-3-enhanced-delayed-early-2027/"
+    }
+  ]
+}

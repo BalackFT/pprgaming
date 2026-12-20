@@ -1,0 +1,185 @@
+---
+// Monthly release calendar, visual layout (cards grouped by date). Data: src/data/release-calendar-YYYY-MM.json.
+// To add a month: add its JSON file and one line to CALENDARS below. /release-calendar/ itself redirects via src/data/redirects.json.
+import Base from '../../layouts/Base.astro';
+import { SITE, BYLINE } from '../../site.js';
+import jan2027 from '../../data/release-calendar-2027-01.json';
+
+export function getStaticPaths() {
+  const CALENDARS = { 'january-2027': jan2027 };
+  return Object.entries(CALENDARS).map(([month, cal]) => ({ params: { month }, props: { cal } }));
+}
+const { cal } = Astro.props;
+
+const FILTERS = [
+  { key: 'all', label: 'All' },
+  { key: 'games', label: 'Games' },
+  { key: 'theaters', label: 'Theaters' },
+  { key: 'streaming', label: 'Streaming' },
+  { key: 'events', label: 'Events' },
+];
+const MON = cal.month.split(' ')[0].slice(0, 3).toUpperCase();
+const byId = new Map([...cal.items, ...cal.tbd].map((i) => [i.id, i]));
+const headliners = cal.headliners.map((id) => byId.get(id));
+const sorts = [...new Set(cal.items.map((i) => i.sort))].sort((a, b) => a - b);
+const days = sorts.map((s) => {
+  const items = cal.items.filter((i) => i.sort === s);
+  return { sort: s, day: items[0].day, dow: items[0].dow, items };
+});
+const dateText = (i) => (i.day ? `${MON} ${i.day}` : 'TBD');
+const url = `${SITE.url}/release-calendar/${cal.slug}/`;
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: cal.title, description: cal.description, url,
+  isPartOf: { '@id': `${SITE.url}/#website` }, author: { '@type': 'Person', name: BYLINE.name, jobTitle: BYLINE.title, url: SITE.url + BYLINE.url },
+  mainEntity: { '@type': 'ItemList', itemListElement: cal.items.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: `${i.title} (${cal.month.split(' ')[0]} ${i.day})` })) } };
+---
+<Base title={cal.title} description={cal.description}>
+<script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+
+<header class="rc-head" id="rc-top">
+  <p class="rc-kicker">Release Calendar</p>
+  <h1>{cal.title}</h1>
+  <p class="rc-sub">{cal.subtitle}</p>
+  <p class="rc-meta">By <a href={BYLINE.url}>{BYLINE.display}</a> · Dates verified as of {cal.verified}</p>
+  <div class="rc-filters" role="group" aria-label="Filter by type">
+    {FILTERS.map((f) => <button type="button" class="rc-filter" data-filter={f.key} aria-pressed={f.key === 'all' ? 'true' : 'false'}>{f.label}</button>)}
+  </div>
+</header>
+
+<section class="rc-block" data-rc-block aria-labelledby="rc-headliners">
+  <h2 class="sec" id="rc-headliners">{cal.month} Headliners</h2>
+  <div class="rc-grid rc-grid-head">
+    {headliners.map((i) => (
+      <article class={`rc-card rc-hl rc-${i.group}`} data-group={i.group}>
+        <div class="rc-hl-date"><b>{i.day}</b><span>{MON}</span></div>
+        <div class="rc-body">
+          <div class="rc-pills"><span class="rc-pill">{i.kind}</span>{i.badges.map((b) => <span class={`rc-badge${b === 'Game Pass' ? ' rc-gp' : ''}`}>{b}</span>)}</div>
+          <h3>{i.title}</h3>
+          <p>{i.blurb}</p>
+          {i.href && <a class="rc-link" href={i.href}>Read PPR Coverage →</a>}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section class="rc-block" data-rc-block aria-labelledby="rc-bydate">
+  <h2 class="sec" id="rc-bydate">{cal.month}, Day by Day</h2>
+  {days.map((d) => (
+    <div class="rc-day" data-rc-day id={`jan-${d.sort}`}>
+      <div class="rc-date"><span class="rc-date-badge"><small>{MON}</small><b>{d.day}</b></span><span class="rc-dow">{d.dow}</span></div>
+      <div class="rc-grid">
+        {d.items.map((i) => (
+          <article class={`rc-card rc-${i.group}`} data-group={i.group}>
+            <div class="rc-pills"><span class="rc-pill">{i.kind}</span>{i.badges.map((b) => <span class={`rc-badge${b === 'Game Pass' ? ' rc-gp' : ''}`}>{b}</span>)}</div>
+            <h3>{i.title}</h3>
+            <p>{i.blurb}</p>
+            {i.href && <a class="rc-link" href={i.href}>Read PPR Coverage →</a>}
+          </article>
+        ))}
+      </div>
+    </div>
+  ))}
+</section>
+
+<section class="rc-block" data-rc-block aria-labelledby="rc-tbd">
+  <h2 class="sec" id="rc-tbd">{cal.month} · Date TBD</h2>
+  <div class="rc-grid">
+    {cal.tbd.map((i) => (
+      <article class={`rc-card rc-${i.group}`} data-group={i.group}>
+        <div class="rc-pills"><span class="rc-pill">{i.kind}</span><span class="rc-badge rc-tbd-badge">Date TBD</span>{i.badges.map((b) => <span class="rc-badge">{b}</span>)}</div>
+        <h3>{i.title}</h3>
+        <p>{i.blurb}</p>
+        {i.href && <a class="rc-link" href={i.href}>Read PPR Coverage →</a>}
+      </article>
+    ))}
+  </div>
+</section>
+
+{cal.moved?.length > 0 && (
+  <section class="rc-block rc-moved" data-rc-block aria-labelledby="rc-moved">
+    <h2 class="sec" id="rc-moved">Moved Out of {cal.month.split(' ')[0]}</h2>
+    <ul class="rc-moved-list">
+      {cal.moved.map((m) => <li data-group={m.group}><b>{m.title}</b> <span>{m.note}</span>{m.href && <> <a href={m.href}>Read PPR Coverage →</a></>}</li>)}
+    </ul>
+  </section>
+)}
+
+<p class="small rc-foot">Release dates are current as of {cal.verified}. We'll update this page if anything moves. <a href="#rc-top">Back to top ↑</a></p>
+</Base>
+
+<script is:inline>
+(function () {
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.rc-filter'));
+  function apply(f) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filter === f ? 'true' : 'false'); });
+    document.querySelectorAll('[data-group]').forEach(function (el) { el.hidden = !(f === 'all' || el.dataset.group === f); });
+    document.querySelectorAll('[data-rc-day]').forEach(function (d) { d.hidden = !d.querySelector('[data-group]:not([hidden])'); });
+    document.querySelectorAll('[data-rc-block]').forEach(function (s) { s.hidden = !s.querySelector('[data-group]:not([hidden])'); });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.filter); }); });
+})();
+</script>
+
+<style>
+.rc-head{margin:22px 0 8px;padding:30px 32px 26px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#1c1220 0%,#0e0f16 55%,#101826 100%);position:relative;overflow:hidden}
+.rc-head:after{content:"";position:absolute;inset:0;background:radial-gradient(520px 220px at 90% 0%,rgba(255,92,43,.22),transparent 70%);pointer-events:none}
+.rc-head>*{position:relative;z-index:1}
+.rc-kicker{margin:0;color:var(--cyan);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.rc-head h1{font-size:clamp(1.9rem,4.6vw,3rem);margin:.2em 0 .25em;line-height:1.1}
+.rc-sub{margin:0;color:var(--mut);font-size:1.05rem}
+.rc-meta{margin:10px 0 0;color:var(--mut);font-size:.85rem}
+.rc-filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.rc-filter{background:#0a0c12cc;color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;transition:.15s}
+.rc-filter:hover{border-color:var(--acc)}
+.rc-filter[aria-pressed=true]{background:linear-gradient(180deg,#ff7a3d,#e8481a);border-color:rgba(255,200,150,.25);color:#fff}
+.rc-block h2.sec{margin-bottom:18px}
+[hidden]{display:none!important}
+
+.rc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc-grid-head{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rc-card{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;transition:border-color .2s}
+.rc-card:hover{border-color:#4a5163}
+.rc-card h3{margin:2px 0 0;font-size:1.08rem;line-height:1.3}
+.rc-card p{margin:0;color:var(--mut);font-size:.92rem;line-height:1.5}
+.rc-link{margin-top:auto;padding-top:6px;color:var(--acc);font-weight:700;font-size:.86rem;text-decoration:none}
+.rc-link:hover{text-decoration:underline}
+.rc-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rc-pill{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid currentColor}
+.rc-games .rc-pill{color:var(--acc2);background:rgba(255,138,61,.08)}
+.rc-theaters .rc-pill{color:#e8c36a;background:rgba(232,195,106,.08)}
+.rc-streaming .rc-pill{color:var(--cyan);background:rgba(45,226,230,.07)}
+.rc-events .rc-pill{color:#b9a3ff;background:rgba(185,163,255,.08)}
+.rc-badge{font-size:.72rem;color:var(--mut);padding:1px 8px;border-radius:999px;border:1px solid #2a2f3b;background:#0b0d13;white-space:nowrap}
+.rc-gp{color:#9be39b;border-color:rgba(120,200,120,.35)}
+.rc-tbd-badge{color:#ffd166;border-color:rgba(255,209,102,.4)}
+
+.rc-hl{flex-direction:row;gap:16px;align-items:flex-start;padding:18px}
+.rc-hl .rc-body{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.rc-hl-date{flex:0 0 auto;width:62px;text-align:center;border-radius:10px;padding:8px 0 7px;background:linear-gradient(180deg,#ff7a3d,#e8481a);color:#fff;line-height:1}
+.rc-hl-date b{display:block;font-size:1.45rem;font-weight:800}
+.rc-hl-date span{display:block;font-size:.68rem;letter-spacing:.16em;margin-top:4px;font-weight:700}
+
+.rc-day{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #1d212b}
+.rc-day:first-of-type{border-top:0;padding-top:4px}
+.rc-date{display:flex;flex-direction:column;align-items:flex-start;gap:6px;position:sticky;top:12px;align-self:start}
+.rc-date-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:74px;padding:8px 10px;border-radius:10px;background:#0a0c12;border:1px solid var(--line);box-shadow:inset 0 2px 0 var(--acc);line-height:1}
+.rc-date-badge small{font-size:.66rem;letter-spacing:.18em;color:var(--acc2);font-weight:700}
+.rc-date-badge b{font-size:1.35rem;font-weight:800;margin-top:4px;white-space:nowrap}
+.rc-dow{font-size:.8rem;color:var(--mut);padding-left:2px}
+
+.rc-moved-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rc-moved-list li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.93rem}
+.rc-moved-list li span{color:var(--mut)}
+.rc-moved-list li a{font-weight:600;white-space:nowrap}
+.rc-foot{color:var(--mut);margin-top:28px}
+
+@media(max-width:980px){.rc-grid,.rc-grid-head{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .rc-head{padding:22px 18px 20px;margin-top:14px}
+  .rc-day{grid-template-columns:1fr;gap:12px;padding:16px 0}
+  .rc-date{flex-direction:row;align-items:center;position:static;gap:10px}
+  .rc-date-badge{flex-direction:row;gap:6px;padding:6px 12px}
+  .rc-date-badge b{margin-top:0;font-size:1.1rem}
+}
+@media(max-width:600px){.rc-grid,.rc-grid-head{grid-template-columns:1fr}}
+</style>
