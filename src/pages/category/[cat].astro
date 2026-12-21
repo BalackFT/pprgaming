@@ -23,7 +23,7 @@ const guides = GUIDES[cat];
 {cat==="industry" && <figure class="sq42-banner"><img src="/images/banners/industry-news-banner.webp?v=2" alt="PPRGaming Industry News: News from Around the Gaming World" width="1792" height="718" fetchpriority="high" style="aspect-ratio:1792/718"/></figure>}
 {cat==="screen" && <figure class="sq42-banner"><img src="/images/banners/screens-banner.webp?v=2" alt="PPRGaming Screens: Our home for the sci-fi and fantasy movies and shows we cover. Trailers, release dates and casting news, and we stay out of spoilers." width="1792" height="718" fetchpriority="high" style="aspect-ratio:1792/718"/></figure>}
 <section class={(cat==="squadron-42"||cat==="star-citizen"||cat==="releases"||cat==="industry"||cat==="screen") ? "hero sr-only" : "hero"}><h1>{cat==="releases" ? "Recently Released Games" : cat==="industry" ? "Industry News" : name}</h1></section>
-{cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/release-date/">SQ42: Release Date and Confirmed Features</a></p>}
+{cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}
 {guides && <div class="cat-btns" role="group" aria-label="Guides">{guides.map(g=><Fragment set:html={g}/>)}</div>}
 {cat==="star-citizen" && <div class="sc-boxes"><a class="sc-box" href="/star-citizen/current-patch/"><span>Patch Watch</span></a><a class="sc-box" href="/star-citizen/funding/"><span>Funding</span></a></div>}
