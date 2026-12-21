@@ -10,9 +10,11 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-18T20:25:00-05:00';
-const UPDATED_TEXT = 'Dec 18, 2026';
+const UPDATED = '2026-12-21T17:50:00-05:00';
+const UPDATED_TEXT = 'Dec 21, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
+const ptu = tracker.status.ptu || { active: false, version: 'No active PTU build', note: '' };
+const hotfix = tracker.status.hotfix || null;
 const builds = tracker.builds.slice().sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 for (const b of builds) if (b.story && !posts.has(b.story)) throw new Error(`patch tracker: story "${b.story}" for build ${b.build} not found`);
 const latest = builds[0];
@@ -24,6 +26,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 LIVE and PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 21, 2026', 'Stale PTU build cleared: the PTU box and Status table now say there is no active PTU build, since RSI has posted no new PTU patch notes or PTU announcement since Alpha 5.0 went LIVE. Alpha 5.0 LIVE updated to build 13468618 from RSI\'s 5.0 LIVE Hotfix Central, which lists the HOTFIX channel as closed and DGS-only hotfix 13478997 canarying on select shards for testing. Sources now point to the 5.0 LIVE Hotfix Central thread.'],
   ['Dec 18, 2026', 'Alpha 5.0 is LIVE. RSI posted the Alpha 5.0 LIVE release notes on Spectrum Friday evening: VERSION 5.0.0-LIVE, Long Term Persistence preserved, starting aUEC 20,000. LIVE box, 5.0 block, Past Patch History and FAQ updated, and 4.10.3 moved to Previous. Formal launch celebration Tuesday, Dec 22.'],
   ['Dec 18, 2026', 'CIG says Alpha 5.0 moves to LIVE today, Friday, Dec 18, with the formal launch celebration on Tuesday, Dec 22. Roadmap row and FAQ updated. As of about 7:45 PM ET, Live is still 4.10.3 and no 5.0 Live deployment shows on RSI Status.'],
   ['Dec 17, 2026', 'Alpha 5.0 PTU Release Candidate 1, build 13459838 (Dec 17), added. Open to all backers. Live unchanged at 4.10.3.'],
@@ -45,16 +48,18 @@ const LOG = [
 ];
 const glance = [
   ['Live', tracker.status.live.version, tracker.status.live.note],
-  ['Last PTU build before Live', `Alpha 5.0${latest.label ? ' ' + latest.label : ''}, build ${latest.build}`, `Posted ${dayET(latest.published)}, ${timeET(latest.published)} ET. ${latest.audience}, US-only PTU channel.`],
+  ['PTU', ptu.active && ptu.build ? `${ptu.version}, build ${ptu.build}` : 'No active PTU build', ptu.note],
+  ...(hotfix ? [['LIVE Hotfixes', `Build ${hotfix.latestClient}, HOTFIX channel ${hotfix.channel}`, hotfix.note]] : []),
   ['Alpha 5.0 Live release', tracker.status.roadmap.label, tracker.status.roadmap.note],
 ];
 const SPEC = 'https://robertsspaceindustries.com/spectrum/community/SC/forum';
 const src = [
   { name: 'RSI Spectrum: Patch Notes forum (every 5.0 PTU build thread)', url: `${SPEC}/190048` },
-  { name: `RSI Spectrum: Alpha 5.0 PTU Patch Notes ${latest.build} (latest)`, url: latest.spectrum },
+  { name: 'RSI Spectrum: Alpha 5.0 LIVE Hotfix Central', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-live-hotfix-central` },
+  { name: 'RSI Spectrum: Alpha 5.0 LIVE Release Notes', url: `${SPEC}/190048/thread/star-citizen-alpha-5-0-live-release-notes` },
+  { name: `RSI Spectrum: Alpha 5.0 RC1 PTU Patch Notes ${latest.build} (last PTU build before Live)`, url: latest.spectrum },
   { name: 'RSI Comm-Link: Roadmap Roundup, December 2, 2026', url: 'https://robertsspaceindustries.com/en/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026' },
   { name: 'RSI Spectrum: Alpha 4.10.3 LIVE Release Notes', url: `${SPEC}/190048/thread/star-citizen-alpha-4-10-3-live-release-notes/9226201` },
-  { name: 'RSI Spectrum: 4.10.3 LIVE Hotfix Central (updated Nov 19, 2026)', url: `${SPEC}/190048/thread/star-citizen-alpha-4-10-live-hotfix-central` },
   { name: 'RSI Comm-Link: Star Citizen Alpha 4.10.3: Vanduul Incursion', url: 'https://robertsspaceindustries.com/en/comm-link/transmission/21420-Star-Citizen-Alpha-4103-Vanduul-Incursion' },
   { name: 'RSI Status (deployment history)', url: 'https://status.robertsspaceindustries.com/' },
   { name: 'RSI Roadmap: Release View', url: 'https://robertsspaceindustries.com/roadmap/release-view' },
@@ -75,25 +80,41 @@ const src = [
     <header class="pw-head">
       <p class="pw-kicker" id="pw-live-h">LIVE</p>
       <p class="pw-ver">{tracker.status.live.version}</p>
-      <p class="pw-sub">Live since Dec 18 · Launcher should show VERSION 5.0.0-LIVE</p>
+      <p class="pw-sub">Live since Dec 18 · Build {tracker.status.live.build || "13468618"} · Launcher should show VERSION 5.0.0-LIVE</p>
     </header>
     <ul class="pw-notes">
       <li>Alpha 5.0 reached the LIVE servers on Friday, December 18. RSI's LIVE notes say Long Term Persistence is preserved and the starting aUEC is 20,000.</li>
       <li>RSI's abridged notes list Genesis (Planet Tech V5), the new planet Nyx I, Starchitect and Points of Interest, Career Boards and Personal Contracts, Population Manager and ship weapon TTK changes.</li>
       <li>Also listed: 5 new ships and vehicles, new armor, weapons and clothing, backpack and inventory size adjustments, Starmap contract tracking, updated graphics and lighting, Arena Commander updates, Freight Elevator updates and large VR updates.</li>
       <li>RSI says 5.0 closes over 260 issues encountered in 4.10.3, 74 of them from Issue Council reports.</li>
-      <li>CIG plans to spend the weekend and Monday monitoring 5.0 on LIVE and fixing issues. The formal launch celebration starts Tuesday, December 22.</li>
+      <li>RSI's 5.0 LIVE Hotfix Central lists the latest LIVE client and DGS build as 13468618, with the HOTFIX channel currently closed.</li>
+      <li>On Dec 21, RSI said DGS-only hotfix 13478997 was starting to canary to some shards for testing, and would roll out to more shards if it validates overnight. RSI expects possible client-side and further server hotfixes later this week.</li>
+      <li>The formal launch celebration starts Tuesday, December 22.</li>
     </ul>
-    <p class="pw-more"><a href="#live-5-0">Full 5.0 Live notes ↓</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes" rel="noopener" target="_blank">RSI LIVE notes</a> · <a href="/news/star-citizen-alpha-5-0-moving-to-live-today-december-18-launch-celebration-december-22/">Our Live story</a></p>
+    <p class="pw-more"><a href="#live-5-0">Full 5.0 Live notes ↓</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes" rel="noopener" target="_blank">RSI LIVE notes</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central" rel="noopener" target="_blank">Hotfix Central</a> · <a href="/news/star-citizen-alpha-5-0-moving-to-live-today-december-18-launch-celebration-december-22/">Our Live story</a></p>
   </section>
   <section class="pw-box pw-ptu" aria-labelledby="pw-ptu-h">
     <header class="pw-head">
-      <p class="pw-kicker" id="pw-ptu-h">PTU · Last Build Before Live</p>
-      <p class="pw-ver">Alpha 5.0{latest.label ? ' ' + latest.label : ''} · build {latest.build}</p>
-      <p class="pw-sub">Posted {dayET(latest.published)}, {timeET(latest.published)} ET · {latest.audience} · US-only PTU channel</p>
+      <p class="pw-kicker" id="pw-ptu-h">PTU</p>
+      {ptu.active && ptu.build ? <>
+        <p class="pw-ver">{ptu.version} · build {ptu.build}</p>
+        {ptu.sub && <p class="pw-sub">{ptu.sub}</p>}
+      </> : <>
+        <p class="pw-ver">No Active PTU Build</p>
+        <p class="pw-sub">Checked against RSI Spectrum on {et(tracker.checked + 'T12:00:00Z', { month: 'short', day: 'numeric', year: 'numeric' })}</p>
+      </>}
     </header>
-    {latest.notes && <ul class="pw-notes">{latest.notes.map(n => <li>{n}</li>)}</ul>}
-    <p class="pw-more"><a href={'#notes-' + latest.build}>Build notes for {latest.build} ↓</a> · <a href="#builds">All {builds.length} PTU builds ↓</a> · <a href={latest.spectrum} rel="noopener" target="_blank">RSI notes</a></p>
+    {ptu.active && ptu.build ? <>
+      {ptu.notes && <ul class="pw-notes">{ptu.notes.map(n => <li>{n}</li>)}</ul>}
+      <p class="pw-more">{ptu.spectrum && <><a href={ptu.spectrum} rel="noopener" target="_blank">RSI notes</a> · </>}<a href="#builds">All {builds.length} PTU builds ↓</a></p>
+    </> : <>
+      <ul class="pw-notes">
+        <li>There is no PTU build on the test servers right now. RSI has posted no new PTU patch notes or PTU announcement since Alpha 5.0 went LIVE on December 18.</li>
+        <li>We'll add the next PTU build here when RSI announces it on Spectrum.</li>
+        <li>The last PTU build before 5.0 went Live was Alpha 5.0{latest.label ? ' ' + latest.label : ''}, build {latest.build}, posted {dayET(latest.published)}.</li>
+      </ul>
+      <p class="pw-more"><a href="#builds">All {builds.length} Alpha 5.0 PTU builds ↓</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048" rel="noopener" target="_blank">RSI Patch Notes forum</a></p>
+    </>}
   </section>
 </div>
 {hist.length > 0 && <section class="pw-box pw-history" aria-labelledby="pw-history-h">
@@ -194,6 +215,7 @@ const src = [
 <h2 id="faq">Quick Answers</h2>
 <ul>
   <li><b>What version is Star Citizen Live right now?</b> Alpha 5.0, live since December 18. The launcher should show VERSION 5.0.0-LIVE.</li>
+  <li><b>Is there a PTU build right now?</b> No. As of December 21, there is no active PTU build, and RSI has posted no new PTU patch notes or PTU announcement since Alpha 5.0 went LIVE.</li>
   <li><b>Is 5.0 out?</b> Yes. Alpha 5.0 went LIVE on Friday, December 18. CIG's formal launch celebration starts Tuesday, December 22.</li>
   <li><b>Was there a wipe?</b> No. RSI's 5.0 LIVE notes say Long Term Persistence is preserved.</li>
   <li><b>Where do I check live status?</b> <a href="https://status.robertsspaceindustries.com/" rel="noopener" target="_blank">RSI Status</a>.</li>
