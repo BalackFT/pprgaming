@@ -1,0 +1,462 @@
+---
+// Squadron 42 hub: "Everything We Know Before June 30, 2027". Visual card/badge layout matching /release-calendar/january-2027/.
+// /squadron-42/release-date/ (running release-date tracker) and /category/squadron-42/ (news list) stay as they are.
+import Base from '../../layouts/Base.astro';
+import { SITE, authorLd } from '../../site.js';
+
+const TITLE = 'Squadron 42: Everything We Know Before June 30, 2027';
+const DESC = 'Squadron 42 launches June 30, 2027 on PC via Steam and the RSI Platform with full VR support. Everything CIG has confirmed so far: release date, story, cast, gameplay, PC specs, and what is still unannounced.';
+const PATH = '/squadron-42/';
+const URL_ = SITE.url + PATH;
+const IMG = '/images/posts/squadron-42-release-date-june-30-2027.webp';
+const IMG_ALT = 'Space battle frame from the Squadron 42 release date trailer: red laser fire streaking past a large capital ship, with smaller ships and a cloud-covered planet on the right';
+const PUBLISHED = '2026-12-21T08:30:00-05:00';
+const MODIFIED = '2026-12-21T08:30:00-05:00';
+
+const SECTIONS = [
+  ['release-date', 'When Does Squadron 42 Release?'],
+  ['story-lore', 'What Is Squadron 42 (And How Does It Connect to Star Citizen)?'],
+  ['cast', 'Who Is in the Cast?'],
+  ['gameplay', 'How Long Is the Campaign and How Does It Play?'],
+  ['tech-specs', 'What Platforms, Editions, and PC Specs Are Confirmed?'],
+  ['confirmed', "What's Confirmed vs. Still Unannounced"],
+  ['road', 'The Road to Launch'],
+  ['latest-news', 'Latest PPRGaming Coverage'],
+  ['faq', 'Squadron 42 FAQ'],
+];
+const FAQ = [
+  { q: 'When Does Squadron 42 Come Out?', a: 'June 30, 2027, worldwide, announced by CIG on December 16, 2026.' },
+  { q: 'Is Squadron 42 a Star Citizen Spinoff?', a: "No. It was part of the original 2012 pitch. It's a standalone single-player campaign, and Star Citizen is set in the same universe." },
+  { q: 'Is Squadron 42 on PS5 or Xbox?', a: 'Not announced. CIG has confirmed a PC launch via Steam and the RSI Platform.' },
+  { q: 'Can I Pre-Order Squadron 42, and How Much Does It Cost?', a: "Not yet. As of December 21, 2026, CIG hasn't announced a price, pre-orders or editions, and Steam only offers wishlisting." },
+  { q: 'Does Squadron 42 Support VR?', a: 'Yes. CIG says it will have full VR support at launch.' },
+  { q: 'How Long Is Squadron 42?', a: 'More than 40 hours, according to Chris Roberts in Entertainment Weekly (December 2026).' },
+];
+const pageLd = {
+  '@context': 'https://schema.org', '@type': 'WebPage', '@id': URL_ + '#webpage',
+  url: URL_, name: TITLE, description: DESC,
+  isPartOf: { '@id': SITE.url + '/#website' },
+  primaryImageOfPage: { '@type': 'ImageObject', url: SITE.url + IMG, width: 1600, height: 900 },
+  datePublished: PUBLISHED, dateModified: MODIFIED,
+  author: authorLd,
+  publisher: { '@type': 'Organization', name: 'PPRGaming', url: SITE.url + '/', logo: { '@type': 'ImageObject', url: SITE.url + '/logo.png' } },
+  about: { '@type': 'VideoGame', name: 'Squadron 42', gamePlatform: 'PC', playMode: 'SinglePlayer', releaseDate: '2027-06-30',
+    publisher: { '@type': 'Organization', name: 'Roberts Space Industries' }, author: { '@type': 'Organization', name: 'Cloud Imperium Games' } },
+  hasPart: SECTIONS.map(([id, name]) => ({ '@type': 'WebPageElement', '@id': URL_ + '#' + id, url: URL_ + '#' + id, name })),
+};
+const crumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+  { '@type': 'ListItem', position: 2, name: 'Squadron 42', item: SITE.url + '/category/squadron-42/' },
+  { '@type': 'ListItem', position: 3, name: TITLE, item: URL_ },
+] };
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': URL_ + '#faq-schema', url: URL_ + '#faq',
+  mainEntity: FAQ.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+---
+<Base title={TITLE} description={DESC} image={IMG} imageAlt={IMG_ALT} imageWidth={1600} imageHeight={900} publishedTime={PUBLISHED} modifiedTime={MODIFIED} section="Squadron 42">
+<script type="application/ld+json" set:html={JSON.stringify(pageLd)}></script>
+<script type="application/ld+json" set:html={JSON.stringify(crumbLd)}></script>
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>
+
+<header class="sq-hero">
+  <div class="sq-hero-text">
+    <p class="rc-kicker">Squadron 42 Hub</p>
+    <h1>Squadron 42: Everything We Know Before June 30, 2027</h1>
+    <p class="sq-intro">Squadron 42 is Cloud Imperium Games' cinematic single-player campaign, and it was part of the original Star Citizen pitch back in 2012. CIG announced on December 16, 2026 that it launches worldwide on <b>June 30, 2027</b>, on PC via Steam and the RSI Platform, with full VR support at launch. This hub pulls together everything CIG has confirmed, and clearly marks what it hasn't.</p>
+    <p class="rc-meta">By <a href="/about/">Editor in Chief - Ron Carter Jr.</a> · Updated Dec 21, 2026</p>
+  </div>
+  <figure class="sq-hero-img">
+    <img src="/images/posts/squadron-42-release-date-june-30-2027.webp" alt="Space battle frame from the Squadron 42 release date trailer">
+    <figcaption>Image: Cloud Imperium Games, Official Release Date Trailer</figcaption>
+  </figure>
+</header>
+
+<section class="sq-glance" aria-label="At a Glance">
+  <div class="sq-stat sq-stat-hot"><span>Release Date</span><b>June 30, 2027</b><small data-sq-count="small">191 days to go</small></div>
+  <div class="sq-stat"><span>Developer</span><b>Cloud Imperium Games</b><small>Published by Roberts Space Industries</small></div>
+  <div class="sq-stat"><span>Format</span><b>Single-Player Campaign</b><small>Over 40 hours</small></div>
+  <div class="sq-stat"><span>Platforms</span><b>PC</b><small>Steam and RSI Platform · Console unannounced</small></div>
+</section>
+
+<div class="sq-jump" role="navigation" aria-label="Jump to a section">
+  <span class="sq-jump-label">Jump To</span>
+  <a href="#release-date">Release Date</a>
+  <a href="#story-lore">Story &amp; Lore</a>
+  <a href="#cast">Cast</a>
+  <a href="#gameplay">Gameplay</a>
+  <a href="#tech-specs">Tech &amp; Specs</a>
+  <a href="#confirmed">Confirmed vs. Unannounced</a>
+  <a href="#road">Road to Launch</a>
+  <a href="#latest-news">Latest News</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<!-- RELEASE DATE -->
+<section class="sq-sec" id="release-date">
+  <h2 class="sec">When Does Squadron 42 Release?</h2>
+  <div class="sq-date-row">
+    <div class="sq-bigdate"><small>LAUNCH</small><b>30</b><span>JUNE 2027</span></div>
+    <div class="sq-date-copy">
+      <p><b>June 30, 2027.</b> On Wednesday, December 16, 2026, the official @squadron_42 account posted "Suit up, rookie. Squadron 42 launches June 30, 2027." with a 30-second release date trailer. CIG's press release says the game launches worldwide that day on PC via Steam and the RSI Platform.</p>
+      <p class="sq-links"><a href="/squadron-42/release-date/">Release Date Tracker →</a> <a href="/news/squadron-42-release-date-june-30-2027/">Our Release Date Story →</a></p>
+    </div>
+  </div>
+  <div class="sq-grid sq-grid-4">
+    <div class="sq-mini"><span class="sq-mini-k">Announced</span><b>Dec 16, 2026</b><p>The news CIG promised at the end of its Manchester gameplay film.</p></div>
+    <div class="sq-mini"><span class="sq-mini-k">Where It Lands</span><b>Last Day of Q2 2027</b><p>The window Chris Roberts set in his August 2026 Letter from the Chairman.</p></div>
+    <div class="sq-mini"><span class="sq-mini-k">Launch Time</span><b class="sq-na">Not Announced Yet</b><p>CIG hasn't posted a global unlock time.</p></div>
+    <div class="sq-mini"><span class="sq-mini-k">Countdown</span><b data-sq-count="big">191 Days</b><p data-sq-count="note">As of December 21, 2026.</p></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="sq-sec" id="story-lore">
+  <h2 class="sec">What Is Squadron 42 (And How Does It Connect to Star Citizen)?</h2>
+  <div class="sq-grid sq-grid-3">
+    <article class="rc-card sq-card-accent">
+      <div class="rc-pills"><span class="rc-pill">Origins</span></div>
+      <h3>Part of the 2012 Pitch</h3>
+      <p>Squadron 42 was pitched alongside Star Citizen in the 2012 Kickstarter. It isn't a later spinoff or a "mode." It's a standalone single-player story game, and Star Citizen is set in the same universe.</p>
+    </article>
+    <article class="rc-card sq-card-accent">
+      <div class="rc-pills"><span class="rc-pill">The Setup</span><span class="rc-badge">Year 2945</span></div>
+      <h3>A Rookie in the UEE Navy</h3>
+      <p>The United Empire of Earth faces threats from outlaws and hostile alien forces. You play a rookie stationed aboard a massive capital ship, living and working alongside the crew, earning your rank and defining your legacy. CIG: players "don't simply watch the rise of a hero—they become one."</p>
+    </article>
+    <article class="rc-card sq-card-accent">
+      <div class="rc-pills"><span class="rc-pill">Roots</span><span class="rc-badge">Wing Commander</span></div>
+      <h3>Chris Roberts' Dream Sequel</h3>
+      <p>At the Manchester hands-on, Roberts called Squadron 42 "really very much the Wing Commander that I dreamed I could have made back when I was a 20-year-old kid," with the player as "the main character of the biggest summer blockbuster you've ever experienced."</p>
+    </article>
+  </div>
+  <div class="sq-vs">
+    <div><span class="rc-pill sq-p-orange">Squadron 42</span><b>The Story Campaign</b><p>Single-player, cinematic, with a beginning and an end.</p></div>
+    <div class="sq-vs-mid">Same Universe<br>Same Engine<br>Two Games</div>
+    <div><span class="rc-pill sq-p-cyan">Star Citizen</span><b>The Shared Online Universe</b><p>The persistent multiplayer universe set in Squadron 42's lore.</p></div>
+  </div>
+</section>
+
+<!-- CAST -->
+<section class="sq-sec" id="cast">
+  <h2 class="sec">Who Is in the Cast?</h2>
+  <p class="sq-lead">The whole cast was brought in through full performance capture. CIG's December 16 press release names Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys-Davies, Jonathan Bailey, Mark Strong, Alix Wilton Regan, Damson Idris, Liam Cunningham and Jane Perry, "among others." Chris Roberts told Entertainment Weekly the game has <b>about 300 speaking roles</b>.</p>
+  <div class="sq-cast">
+    <div class="sq-actor"><span class="sq-initials">MH</span><div><b>Mark Hamill</b><small>Lt. Cdr. Steve "Old Man" Colton</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">GO</span><div><b>Gary Oldman</b><small>Admiral Ernst Bishop</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">GA</span><div><b>Gillian Anderson</b><small>Captain Rachel MacLaren</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">HC</span><div><b>Henry Cavill</b><small>Ryan Enright</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">MS</span><div><b>Mark Strong</b><small>Captain Thomas Wade</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">LC</span><div><b>Liam Cunningham</b><small>Captain Noah White</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">JR</span><div><b>John Rhys-Davies</b><small>Randall Graves</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">AS</span><div><b>Andy Serkis</b><small>Thul'Oqquray</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">BM</span><div><b>Ben Mendelsohn</b><small>Julian Wexler</small></div></div>
+    <div class="sq-actor"><span class="sq-initials">JB</span><div><b>Jonathan Bailey</b><small>Commander Aaron Seetow</small></div></div>
+  </div>
+  <div class="sq-note"><span class="rc-pill sq-p-cyan">Languages</span> Full voice acting is in <b>English only</b>. Nine other languages get the interface and subtitles. <a href="/news/squadron-42-english-only-voice-acting-localization-backlash/">Read about the backlash →</a></div>
+</section>
+
+<!-- GAMEPLAY -->
+<section class="sq-sec" id="gameplay">
+  <h2 class="sec">How Long Is the Campaign and How Does It Play?</h2>
+  <div class="sq-length">
+    <div class="sq-length-badge"><b>40+</b><span>HOURS</span></div>
+    <p><b>More than 40 hours</b> of play, according to Chris Roberts in Entertainment Weekly (December 2026). CIG describes a campaign that moves between playable action and interactive cinematic sequences.</p>
+  </div>
+  <div class="sq-grid sq-grid-5">
+    <article class="rc-card"><div class="sq-ico">✦</div><h3>Space Combat</h3><p>Pilot combat ships and fight space battles.</p></article>
+    <article class="rc-card"><div class="sq-ico">✦</div><h3>On-Foot Combat</h3><p>Take the fight out of the cockpit and onto the ground.</p></article>
+    <article class="rc-card"><div class="sq-ico">✦</div><h3>Exploration</h3><p>Explore capital ships, space stations and frontier outposts.</p></article>
+    <article class="rc-card"><div class="sq-ico">✦</div><h3>Life Aboard Ship</h3><p>Live and work alongside the crew and earn your rank.</p></article>
+    <article class="rc-card"><div class="sq-ico">✦</div><h3>Your Choices</h3><p>Choices made when it matters shape your path and legacy.</p></article>
+  </div>
+  <div class="sq-manchestor sq-manc">
+    <div class="sq-manc-head"><span class="rc-pill sq-p-purple">Manchester Hands-On · Oct 9–11, 2026</span><h3>What Players Saw in Manchester</h3></div>
+    <div class="sq-grid sq-grid-3">
+      <div class="sq-mini"><span class="sq-mini-k">Who Played</span><b>About 140 Community Members</b><p>Invited to CIG's Manchester studio for the first hands-on.</p></div>
+      <div class="sq-mini"><span class="sq-mini-k">Play Time</span><b>5 Hours + 1 Hour</b><p>Five hours with the campaign, plus an extra hour in a story chapter aboard an adrift Xi'an ship.</p></div>
+      <div class="sq-mini"><span class="sq-mini-k">Inside CIG Film</span><b>Opening Aboard the UEES Stanton</b><p>Settling in, the weapon lockers, Captain Noah White's Odin system briefing, a hangar launch as Baron 2, and a patrol that turns into a fight.</p></div>
+    </div>
+    <p class="sq-links"><a href="/news/squadron-42-manchester-hands-on-event/">Manchester Hands-On Story →</a> <a href="/news/squadron-42-inside-cig-community-gameplay-event-manchester/">Inside CIG Video Story →</a></p>
+  </div>
+</section>
+
+<!-- TECH & SPECS -->
+<section class="sq-sec" id="tech-specs">
+  <h2 class="sec">What Platforms, Editions, and PC Specs Are Confirmed?</h2>
+  <div class="sq-grid sq-grid-4">
+    <div class="sq-mini"><span class="sq-mini-k">Platforms</span><b>PC</b><p>Via Steam and the RSI Platform. Console: <span class="sq-na">Not Announced Yet</span>.</p></div>
+    <div class="sq-mini"><span class="sq-mini-k">VR</span><b>Full VR at Launch</b><p>CIG: "At launch, Squadron 42 will also feature full virtual reality support." Headsets: <span class="sq-na">Not Announced Yet</span>.</p></div>
+    <div class="sq-mini"><span class="sq-mini-k">Price &amp; Pre-Orders</span><b class="sq-na">Not Announced Yet</b><p>As of Dec 21, 2026, Steam only offers wishlisting and shows no price. Editions aren't announced either.</p></div>
+    <div class="sq-mini"><span class="sq-mini-k">Presales</span><b>1 Million+ Copies</b><p>CIG says Squadron 42 passed one million presold copies. Existing owners get the M60's Agent Noir paint free in Star Citizen.</p></div>
+  </div>
+
+  <div class="sq-specs">
+    <div class="sq-specs-head">
+      <h3>Minimum PC Requirements</h3>
+      <span class="rc-badge">Steam · Checked Dec 21, 2026</span>
+    </div>
+    <div class="sq-spec-grid">
+      <div class="sq-spec"><span>OS</span><b>Windows 11</b><small>64-bit</small></div>
+      <div class="sq-spec"><span>Processor</span><b>6-Core CPU</b><small>AVX2 &amp; FMA3 · i5-10400 or Ryzen 5 3600</small></div>
+      <div class="sq-spec"><span>Memory</span><b>16 GB RAM</b><small>&nbsp;</small></div>
+      <div class="sq-spec"><span>Graphics</span><b>Vulkan 1.3 · 8 GB VRAM</b><small>RTX 2060 Super, RX 6600 or Arc A770</small></div>
+      <div class="sq-spec"><span>Storage</span><b>200 GB</b><small>SSD required</small></div>
+      <div class="sq-spec"><span>Recommended</span><b class="sq-na">Not Announced Yet</b><small>Steam's recommended column is blank</small></div>
+    </div>
+    <p class="sq-links"><a href="/news/squadron-42-steam-pc-system-requirements-windows-11-6-core-200gb-ssd/">System Requirements Story →</a> <a href="/news/origin-m60-qa-interceptor-tuning-distortion-armor-agent-noir-paint/">Origin M60 Q&amp;A Story →</a></p>
+  </div>
+
+  <h3 class="sq-sub">What Tech Powers It?</h3>
+  <div class="sq-grid sq-grid-4">
+    <article class="rc-card"><div class="rc-pills"><span class="rc-pill">Engine</span></div><h3>StarEngine</h3><p>CIG's own engine, shared with Star Citizen.</p></article>
+    <article class="rc-card"><div class="rc-pills"><span class="rc-pill">Performances</span></div><h3>Full Performance Capture</h3><p>Every cast member was captured in full performance capture.</p></article>
+    <article class="rc-card"><div class="rc-pills"><span class="rc-pill">VR</span></div><h3>Full VR at Launch</h3><p>Confirmed by CIG for launch day.</p></article>
+    <article class="rc-card"><div class="rc-pills"><span class="rc-pill">Music</span></div><h3>Orchestral Score</h3><p>By Geoff Zanelli. In early December 2026, the team was finishing the orchestral soundtrack at London's AIR Studios.</p></article>
+  </div>
+</section>
+
+<!-- CONFIRMED VS UNANNOUNCED -->
+<section class="sq-sec" id="confirmed">
+  <h2 class="sec">What's Confirmed vs. Still Unannounced</h2>
+  <div class="sq-two">
+    <div class="sq-col sq-col-yes">
+      <h3><span class="sq-dot sq-dot-yes">✓</span> Confirmed</h3>
+      <ul>
+        <li><b>Release Date</b><span>June 30, 2027, worldwide</span></li>
+        <li><b>Platform</b><span>PC via Steam and the RSI Platform</span></li>
+        <li><b>VR</b><span>Full VR support at launch</span></li>
+        <li><b>Minimum PC Specs</b><span>Windows 11, 6-core CPU, 16 GB RAM, 200 GB SSD</span></li>
+        <li><b>Voice Acting</b><span>English only, with subtitles in nine other languages</span></li>
+        <li><b>Campaign Length</b><span>More than 40 hours (Chris Roberts, EW, Dec 2026)</span></li>
+      </ul>
+    </div>
+    <div class="sq-col sq-col-no">
+      <h3><span class="sq-dot sq-dot-no">?</span> Not Announced Yet</h3>
+      <ul>
+        <li><b>Price</b><span>No price posted on Steam or RSI</span></li>
+        <li><b>Pre-Orders &amp; Editions</b><span>Steam is wishlist only</span></li>
+        <li><b>Recommended PC Specs</b><span>Steam's recommended column is blank</span></li>
+        <li><b>Console Versions</b><span>No PS5 or Xbox version announced</span></li>
+        <li><b>Launch Time &amp; VR Headsets</b><span>No unlock time or headset list</span></li>
+        <li><b>Linux &amp; Steam Deck</b><span>No official word</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ROAD -->
+<section class="sq-sec" id="road">
+  <h2 class="sec">The Road to Launch</h2>
+  <ol class="sq-time">
+    <li><span class="sq-tb"><small>OCT</small><b>2012</b></span><div><b>The Original Pitch</b><p>Star Citizen and Squadron 42 are pitched together on Kickstarter.</p></div></li>
+    <li><span class="sq-tb"><small>OCT</small><b>2023</b></span><div><b>Feature Complete</b><p>CitizenCon 2953: CIG says Squadron 42 is feature complete.</p></div></li>
+    <li><span class="sq-tb"><small>OCT</small><b>2024</b></span><div><b>Gameplay Reveal</b><p>CitizenCon 2954: the Official Gameplay Reveal, and a 2026 target.</p></div></li>
+    <li><span class="sq-tb"><small>AUG</small><b>2026</b></span><div><b>Moved to Q2 2027</b><p>Letter from the Chairman, Aug 27: CIG didn't want to launch "into the attention buzz saw of GTA6."</p></div></li>
+    <li><span class="sq-tb"><small>OCT</small><b>2026</b></span><div><b>Manchester Event</b><p>Oct 9–11: about 140 community members play. Oct 10: the Steam page opens for wishlists.</p></div></li>
+    <li><span class="sq-tb"><small>NOV</small><b>2026</b></span><div><b>Inside CIG Film</b><p>Nov 11: gameplay from attendees' sessions, ending with a promise of news on December 16.</p></div></li>
+    <li class="sq-time-hot"><span class="sq-tb"><small>DEC</small><b>2026</b></span><div><b>Release Date Announced</b><p>Dec 16: June 30, 2027, with full VR at launch. Dec 17: Steam's minimum PC specs are updated.</p></div></li>
+    <li class="sq-time-launch"><span class="sq-tb sq-tb-launch"><small>JUN</small><b>2027</b></span><div><b>Launch Day</b><p>June 30, 2027.</p></div></li>
+  </ol>
+</section>
+
+<!-- LATEST NEWS -->
+<section class="sq-sec" id="latest-news">
+  <h2 class="sec">Latest PPRGaming Coverage</h2>
+  <div class="sq-news">
+    <a class="sq-ncard" href="/news/origin-m60-qa-interceptor-tuning-distortion-armor-agent-noir-paint/"><div class="thumb"><img src="/images/posts/origin-m60-qa-interceptor-tuning-distortion-armor-agent-noir-paint.webp" alt=""></div><span class="tag">Star Citizen · Squadron 42</span><h3>Origin M60 Q&amp;A: CIG details its extreme interceptor tuning, the distortion armor caveat, and free Agent Noir paint for Squadron 42 owners</h3><time>Dec 18, 2026</time></a>
+    <a class="sq-ncard" href="/news/squadron-42-steam-pc-system-requirements-windows-11-6-core-200gb-ssd/"><div class="thumb"><img src="/images/posts/squadron-42-steam-pc-system-requirements-windows-11-6-core-200gb-ssd.webp" alt=""></div><span class="tag">Squadron 42</span><h3>Squadron 42's updated Steam PC specs call for Windows 11, a 6-core CPU, 16 GB of RAM and a 200 GB SSD</h3><time>Dec 17, 2026</time></a>
+    <a class="sq-ncard" href="/news/squadron-42-release-date-june-30-2027/"><div class="thumb"><img src="/images/posts/squadron-42-release-date-june-30-2027.webp" alt=""></div><span class="tag">Squadron 42</span><h3>Squadron 42 has a release date: June 30, 2027, with full VR support at launch</h3><time>Dec 16, 2026</time></a>
+    <a class="sq-ncard" href="/news/squadron-42-news-december-16-what-cig-has-confirmed/"><div class="thumb"><img src="/images/posts/squadron-42-news-december-16-what-cig-has-confirmed.webp" alt=""></div><span class="tag">Squadron 42</span><h3>Squadron 42 news is coming December 16, and this is what CIG has actually confirmed so far</h3><time>Dec 14, 2026</time></a>
+    <a class="sq-ncard" href="/news/squadron-42-inside-cig-community-gameplay-event-manchester/"><div class="thumb"><img src="/images/posts/squadron-42-inside-cig-community-gameplay-event-manchester.webp" alt=""></div><span class="tag">Squadron 42</span><h3>Squadron 42's new Inside CIG video looks back at the Manchester event with gameplay from the attendees' own sessions</h3><time>Nov 11, 2026</time></a>
+    <a class="sq-ncard" href="/news/squadron-42-manchester-hands-on-event/"><div class="thumb"><img src="/images/posts/squadron-42-manchester-hands-on-event.webp" alt=""></div><span class="tag">Squadron 42</span><h3>Squadron 42 hands-on: ~140 backers played for five hours in Manchester — still no release date</h3><time>Oct 15, 2026</time></a>
+  </div>
+  <div class="sq-more">
+    <span class="sq-jump-label">More Coverage</span>
+    <a href="/squadron-42/release-date/">SQ42 Release Date Tracker</a>
+    <a href="/news/squadron-42-english-only-voice-acting-localization-backlash/">English-Only Voice Acting Backlash</a>
+    <a href="/news/squadron-42-october-event-behind-the-scenes-video-delayed/">Behind-the-Scenes Video Delayed</a>
+    <a href="/news/star-citizen-daymar-rally-2957-january-23-sign-ups-squadron-42-event-film/">Daymar Rally and the SQ42 Event Film</a>
+    <a href="/category/squadron-42/">All Squadron 42 Stories</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sq-sec" id="faq">
+  <h2 class="sec">Squadron 42 FAQ</h2>
+  <div class="sq-grid sq-grid-3 sq-faq">
+    <div class="rc-card"><h3>When Does Squadron 42 Come Out?</h3><p>June 30, 2027, worldwide, announced by CIG on December 16, 2026.</p></div>
+    <div class="rc-card"><h3>Is Squadron 42 a Star Citizen Spinoff?</h3><p>No. It was part of the original 2012 pitch. It's a standalone single-player campaign, and Star Citizen is set in the same universe.</p></div>
+    <div class="rc-card"><h3>Is Squadron 42 on PS5 or Xbox?</h3><p>Not announced. CIG has confirmed a PC launch via Steam and the RSI Platform.</p></div>
+    <div class="rc-card"><h3>Can I Pre-Order Squadron 42, and How Much Does It Cost?</h3><p>Not yet. As of December 21, 2026, CIG hasn't announced a price, pre-orders or editions, and Steam only offers wishlisting.</p></div>
+    <div class="rc-card"><h3>Does Squadron 42 Support VR?</h3><p>Yes. CIG says it will have full VR support at launch.</p></div>
+    <div class="rc-card"><h3>How Long Is Squadron 42?</h3><p>More than 40 hours, according to Chris Roberts in Entertainment Weekly (December 2026).</p></div>
+  </div>
+</section>
+
+<p class="rc-foot sq-sources">Sources: CIG/RSI press release via Gematsu (Dec 16, 2026) · @squadron_42 on X · Squadron 42 Steam page, checked Dec 21, 2026 · Entertainment Weekly (Dec 16, 2026) · RSI Letter from the Chairman (Aug 27, 2026) · RSI This Week in Star Citizen (Oct 12, 2026) · Inside CIG: Community Gameplay Event (Nov 11, 2026).</p>
+</Base>
+
+<script is:inline>
+// Countdown to the June 30, 2027 launch, counted in calendar days in US Eastern time. The server-rendered text is the fallback.
+(function () {
+  var els = document.querySelectorAll('[data-sq-count]');
+  if (!els.length) return;
+  function etToday() {
+    var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).split('-');
+    var u = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    return { utc: u, label: new Date(u).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }) };
+  }
+  function update() {
+    var t = etToday();
+    var d = Math.round((Date.UTC(2027, 5, 30) - t.utc) / 86400000);
+    var txt = {
+      small: d > 1 ? d + ' days to go' : d === 1 ? '1 day to go' : d === 0 ? 'Launch day' : 'Out now',
+      big: d > 1 ? d + ' Days' : d === 1 ? '1 Day' : d === 0 ? 'Launch Day' : 'Out Now',
+      note: d > 0 ? 'As of ' + t.label + '.' : d === 0 ? 'Squadron 42 launches today, June 30, 2027.' : 'Squadron 42 launched June 30, 2027.'
+    };
+    els.forEach(function (el) { el.textContent = txt[el.getAttribute('data-sq-count')]; });
+  }
+  update();
+  setInterval(update, 60 * 60 * 1000);
+})();
+</script>
+
+<style>
+.sq-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;margin:22px 0 18px;padding:30px 32px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#1c1220 0%,#0e0f16 55%,#101826 100%);position:relative;overflow:hidden}
+.sq-hero:after{content:"";position:absolute;inset:0;background:radial-gradient(520px 260px at 92% 0%,rgba(255,92,43,.24),transparent 70%);pointer-events:none}
+.sq-hero>*{position:relative;z-index:1}
+.rc-kicker{margin:0;color:var(--cyan);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.sq-hero h1{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.2em 0 .35em;line-height:1.1}
+.sq-intro{margin:0;color:#c9c3bc;font-size:1.02rem;line-height:1.6}
+.sq-intro b{color:#fff}
+.rc-meta{margin:12px 0 0;color:var(--mut);font-size:.85rem}
+.sq-hero-img{margin:0}
+.sq-hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid #3a404c;display:block;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.sq-hero-img figcaption{font-size:.72rem;color:var(--mut);text-align:right;margin-top:6px}
+
+.sq-glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 16px}
+.sq-stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:3px;box-shadow:inset 0 2px 0 #2a2f3b}
+.sq-stat-hot{box-shadow:inset 0 3px 0 var(--acc);background:linear-gradient(180deg,#1d1310,#12141c)}
+.sq-stat span{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:700}
+.sq-stat b{font-size:1.25rem;line-height:1.2}
+.sq-stat small{color:var(--mut);font-size:.8rem}
+
+.sq-jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}
+.sq-jump-label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-right:4px}
+.sq-jump a,.sq-more a{color:var(--txt);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.86rem;font-weight:600;background:#0a0c12cc}
+.sq-jump a:hover,.sq-more a:hover{border-color:var(--acc);color:var(--acc2)}
+
+.sq-sec h2.sec{margin:38px 0 18px}
+.sq-lead{color:#c9c3bc;margin:-4px 0 16px;max-width:980px}
+.sq-lead b{color:#fff}
+.sq-grid{display:grid;gap:16px}
+.sq-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sq-grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sq-grid-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.rc-card{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.rc-card h3{margin:2px 0 0;font-size:1.06rem;line-height:1.3}
+.rc-card p{margin:0;color:var(--mut);font-size:.92rem;line-height:1.5}
+.sq-card-accent{border-top:3px solid var(--acc)}
+.rc-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rc-pill{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid currentColor;color:var(--acc2);background:rgba(255,138,61,.08);display:inline-block}
+.sq-p-orange{color:var(--acc2)}
+.sq-p-cyan{color:var(--cyan);background:rgba(45,226,230,.07)}
+.sq-p-purple{color:#b9a3ff;border-color:#b9a3ff;background:rgba(185,163,255,.08)}
+.rc-badge{font-size:.72rem;color:var(--mut);padding:1px 8px;border-radius:999px;border:1px solid #2a2f3b;background:#0b0d13;white-space:nowrap}
+.sq-na{color:#ffd166!important}
+
+.sq-date-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+.sq-bigdate{text-align:center;border-radius:12px;padding:14px 0 12px;background:linear-gradient(180deg,#ff7a3d,#e8481a);color:#fff;line-height:1;box-shadow:0 6px 20px rgba(232,72,26,.3)}
+.sq-bigdate small{display:block;font-size:.66rem;letter-spacing:.22em;font-weight:700;opacity:.9}
+.sq-bigdate b{display:block;font-size:3rem;font-weight:800;margin:6px 0 4px}
+.sq-bigdate span{display:block;font-size:.78rem;letter-spacing:.16em;font-weight:700}
+.sq-date-copy p{margin:0;color:#c9c3bc}
+.sq-date-copy b{color:#fff}
+.sq-links{margin:10px 0 0!important;display:flex;flex-wrap:wrap;gap:18px}
+.sq-links a{color:var(--acc);font-weight:700;font-size:.88rem;text-decoration:none}
+.sq-mini{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.sq-mini-k{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin-bottom:4px}
+.sq-mini b{display:block;font-size:1.02rem;line-height:1.3}
+.sq-mini p{margin:5px 0 0;color:var(--mut);font-size:.86rem;line-height:1.45}
+
+.sq-vs{display:grid;grid-template-columns:1fr 170px 1fr;gap:14px;align-items:stretch;margin-top:16px}
+.sq-vs>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.sq-vs b{display:block;margin-top:8px;font-size:1.05rem}
+.sq-vs p{margin:3px 0 0;color:var(--mut);font-size:.9rem}
+.sq-vs .sq-vs-mid{background:#0a0c12;border-style:dashed;border-color:#4a5160;text-align:center;font-weight:800;color:#fff;line-height:1.5;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+
+.sq-cast{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.sq-actor{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.sq-initials{flex:0 0 auto;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;color:#fff;background:linear-gradient(145deg,#2a3142,#141824);border:1px solid #3a404c;box-shadow:inset 0 0 0 2px rgba(255,138,61,.18)}
+.sq-actor b{display:block;font-size:.95rem;line-height:1.25}
+.sq-actor small{display:block;color:var(--mut);font-size:.8rem;line-height:1.3;margin-top:2px}
+.sq-note{margin-top:14px;background:#0a0c12;border:1px dashed #3a404c;border-radius:10px;padding:12px 16px;color:#c9c3bc;font-size:.93rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sq-note b{color:#fff}
+.sq-note a{font-weight:700;text-decoration:none}
+
+.sq-length{display:flex;align-items:center;gap:20px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:16px}
+.sq-length-badge{flex:0 0 auto;width:92px;text-align:center;border-radius:12px;padding:10px 0;background:linear-gradient(180deg,#ff7a3d,#e8481a);color:#fff;line-height:1}
+.sq-length-badge b{display:block;font-size:2rem;font-weight:800}
+.sq-length-badge span{display:block;font-size:.7rem;letter-spacing:.2em;font-weight:700;margin-top:4px}
+.sq-length p{margin:0;color:#c9c3bc}
+.sq-length b{color:#fff}
+.sq-ico{color:var(--acc2);font-size:1rem;line-height:1}
+.sq-manc{margin-top:16px;border:1px solid #3a3448;border-radius:12px;padding:18px 20px;background:linear-gradient(135deg,#16121f,#0f1018)}
+.sq-manc-head h3{margin:8px 0 14px;font-size:1.15rem}
+.sq-manc .sq-mini{background:#0c0d14}
+
+.sq-specs{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.sq-specs-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.sq-specs-head h3{margin:0;font-size:1.15rem}
+.sq-spec-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.sq-spec{background:#0a0c12;border:1px solid #2a2f3b;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:3px}
+.sq-spec span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:700}
+.sq-spec b{font-size:.98rem;line-height:1.25}
+.sq-spec small{color:var(--mut);font-size:.76rem;line-height:1.35}
+.sq-sub{margin:26px 0 14px;font-size:1.2rem}
+
+.sq-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sq-col{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.sq-col-yes{border-top:3px solid #5ccf7a}
+.sq-col-no{border-top:3px solid #ffd166}
+.sq-col h3{margin:0 0 12px;display:flex;align-items:center;gap:10px;font-size:1.15rem}
+.sq-dot{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:800}
+.sq-dot-yes{background:rgba(92,207,122,.15);color:#7ee29a;border:1px solid rgba(92,207,122,.4)}
+.sq-dot-no{background:rgba(255,209,102,.12);color:#ffd166;border:1px solid rgba(255,209,102,.4)}
+.sq-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sq-col li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:12px;background:#0a0c12;border:1px solid #232834;border-radius:9px;padding:9px 12px;font-size:.92rem}
+.sq-col li b{color:#fff}
+.sq-col li span{color:var(--mut)}
+
+.sq-time{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sq-time li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:14px;align-items:flex-start}
+.sq-tb{flex:0 0 auto;width:58px;text-align:center;border-radius:9px;padding:6px 0 6px;background:#0a0c12;border:1px solid var(--line);box-shadow:inset 0 2px 0 var(--acc);line-height:1}
+.sq-tb small{display:block;font-size:.62rem;letter-spacing:.18em;color:var(--acc2);font-weight:700}
+.sq-tb b{display:block;font-size:1.05rem;margin-top:4px}
+.sq-tb-launch{background:linear-gradient(180deg,#ff7a3d,#e8481a);border-color:transparent;box-shadow:none;color:#fff}
+.sq-tb-launch small{color:#fff}
+.sq-time li>div b{display:block;font-size:.98rem;line-height:1.3}
+.sq-time li>div p{margin:4px 0 0;color:var(--mut);font-size:.84rem;line-height:1.45}
+.sq-time-hot{border-color:#5a3a2a!important}
+.sq-time-launch{background:linear-gradient(135deg,#1f1410,#12141c)!important;border-color:#6a3a22!important}
+
+.sq-news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sq-ncard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:var(--txt)}
+.sq-ncard .thumb{margin:-18px -18px 14px;aspect-ratio:16/9;overflow:hidden;border-radius:12px 12px 0 0;background:#0b0c12}
+.sq-ncard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.sq-ncard h3{margin:.4em 0;font-size:1.08rem;line-height:1.3}
+.sq-ncard time{font-size:.8rem;color:var(--mut)}
+.sq-more{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.sq-sources{color:var(--mut);margin-top:30px;font-size:.85rem}
+@media(max-width:980px){.sq-grid-4,.sq-grid-5,.sq-cast,.sq-spec-grid,.sq-time,.sq-glance{grid-template-columns:repeat(2,minmax(0,1fr))}.sq-hero{grid-template-columns:1fr}}
+
+@media(max-width:700px){
+ .sq-hero{padding:22px 18px;margin-top:10px}
+ .sq-date-row{grid-template-columns:1fr;gap:14px}
+ .sq-bigdate{width:130px}
+ .sq-vs{grid-template-columns:1fr}
+ .sq-length{flex-direction:column;align-items:flex-start;gap:12px}
+ .sq-col li{grid-template-columns:1fr;gap:2px}
+ .sq-specs-head{flex-wrap:wrap}
+}
+@media(max-width:600px){.sq-grid-3,.sq-news,.sq-two{grid-template-columns:1fr}.sq-glance,.sq-grid-4,.sq-grid-5,.sq-cast,.sq-spec-grid,.sq-time{grid-template-columns:1fr}}
+</style>
