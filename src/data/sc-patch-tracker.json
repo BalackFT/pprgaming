@@ -5,7 +5,7 @@
     "live": {
       "version": "Alpha 5.0",
       "build": "13468618",
-      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. Latest LIVE client and DGS build is 13468618, with DGS hotfix 13478997 on select shards and further Dec 22 candidate fixes in testing."
+      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. Latest LIVE client and DGS build is 13468618. RSI's Dec 22 Hotfix Central update lists the HOTFIX channel as open, with client CL 13486822 on the HOTFIX channel and DGS hotfix 13486822 on select shards for testing."
     },
     "roadmap": {
       "label": "Live since Dec 18",
@@ -19,11 +19,11 @@
     },
     "hotfix": {
       "thread": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central",
-      "channel": "closed",
+      "channel": "open",
       "latestClient": "13468618",
       "latestDgs": "13468618",
-      "canaryDgs": "13478997",
-      "note": "Updated Dec 22 on RSI's Alpha 5.0 LIVE Hotfix Central: HOTFIX channel remains closed (LIVE client and DGS CL 13468618, canary DGS 13478997 on select shards), while CIG tests Dec 22 candidate Client/DGS/Hybrid fixes including Genesis performance improvements, a cargo-box client crash fix, 3 top DGS crash fixes plus a deadlock fix, Orison atmosphere exit speed, nested docking, Nyx Battaglia mission and Adagio salvage contract fixes."
+      "canaryDgs": "13486822",
+      "note": "Updated Dec 22 on RSI's Alpha 5.0 LIVE Hotfix Central: the HOTFIX channel is open. Latest LIVE client and DGS CL remain 13468618. Client CL 13486822 is on the HOTFIX channel, and DGS hotfix 13486822 is on select shards for testing. The Dec 22 hotfix lists a cargo-box client crash fix, further Genesis performance improvements, a Luminalia event loadout fix for low SQB G-resistance and missing crosshair or hitmarkers, 3 top DGS crash fixes plus a deadlock fix, Social AI staying in a cowering state after a forced respawn, nested docking undock failures, Orison atmosphere exit speed, the Nyx Battaglia data drive, and the Adagio salvage contract giving the same location each time. The Dec 21 DGS-only hotfix 13478997 had been canarying on select shards."
     }
   },
   "builds": [
