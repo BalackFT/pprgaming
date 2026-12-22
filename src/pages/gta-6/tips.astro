@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro'; import GuideToc from '../../components/GuideToc.astro';
-import { SITE, authorLd } from '../../site.js'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro';
+import { SITE, authorLd } from '../../site.js'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro'; import ExploreLinks from '../../components/ExploreLinks.astro';
 // GTA 6 tips page. Keep it spoiler-free and sourced: every tip needs at least one credible source published since launch (Nov 19, 2026).
 // No story, mission, ending, character-reveal or late-map content. No leaked-build content. No cheats or anything that risks a ban.
 // When you add or change a tip, bump UPDATED below (ET). Tips-page updates don't count toward the daily story cap.
@@ -83,5 +83,6 @@ const total = sections.reduce((n, s) => n + s.tips.length, 0);
 
 <p class="small">Got a tip we should know about? Send it through the <a href="/contact/">contact page</a>. We only add ones we can back up, and we keep the spoilers out. Looking for launch facts, sales numbers and the free poster and map? That's all on the <a href="/gta-6/">GTA 6 hub</a>.</p>
 <Ad unit="category"/>
+<ExploreLinks/>
 <Newsletter/>
 </Base>

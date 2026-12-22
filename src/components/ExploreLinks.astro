@@ -1,0 +1,12 @@
+---
+// Short site links line at the end of stories and guides, above the newsletter box (James approved Dec 22, 2026).
+// Helps readers who land on a story or guide find the homepage and the main sections.
+const links = [
+  { href: '/', label: 'Home' },
+  { href: '/guides/', label: 'Guides' },
+  { href: '/games/', label: 'Games We Cover' },
+  { href: '/star-citizen/current-patch/', label: 'Patch Watch' },
+];
+const here = Astro.url.pathname;
+---
+<div class="explore-links" role="navigation" aria-label="Explore PPRGaming" data-pagefind-ignore>{links.map((l, i) => <>{i > 0 && <span class="explore-sep" aria-hidden="true"> · </span>}{here === l.href ? <span aria-current="page">{l.label}</span> : <a href={l.href}>{l.label}</a>}</>)}</div>

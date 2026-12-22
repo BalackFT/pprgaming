@@ -1,8 +1,9 @@
 ---
 import { SITE } from '../site.js';
 import '../styles.css';
-const { title, description = SITE.desc, image, imageAlt, imageWidth, imageHeight, type = 'website', noindex = false, publishedTime, modifiedTime, section } = Astro.props;
-const t = title ? `${title} | ${SITE.name}` : `${SITE.name} — ${SITE.full}`;
+const { title, fullTitle, description = SITE.desc, image, imageAlt, imageWidth, imageHeight, type = 'website', noindex = false, publishedTime, modifiedTime, section } = Astro.props;
+// The homepage passes its full <title> (already includes the site name), so it is used as-is.
+const t = fullTitle ?? (title ? `${title} | ${SITE.name}` : `${SITE.name} — ${SITE.full}`);
 const ogImage = new URL(image || '/og.png', SITE.url);
 // Dimensions are only stated for our own 1200x630 cards (default or an explicit size); post covers keep their natural size.
 const ogW = image ? imageWidth : 1200; const ogH = image ? imageHeight : 630;
@@ -37,6 +38,8 @@ const bookHref = SITE.amazonTag
 </head><body>
 <header class="top"><div class="wrap nav">
 
+<a class="logo" href="/" aria-label="PPRGaming home"><img src="/logo-wordmark.webp" alt="PPRGaming" width="1200" height="459"/></a>
+
 <form class="nav-search" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Search" aria-label="Search PPRGaming" autocomplete="off" enterkeyhint="search"/><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
 <input type="checkbox" id="m" hidden/><label for="m" class="burger">☰</label>
 <nav>
@@ -56,7 +59,7 @@ const bookHref = SITE.amazonTag
 </nav></div></header>
 <main class="wrap" data-pagefind-body={indexed ? "" : undefined}><slot/></main>
 <footer class="foot"><div class="wrap">
-<p><strong>PPRGaming</strong> — {SITE.full}. Independent gaming news. Not affiliated with any game or gaming company.</p>
+<p><a class="foot-brand" href="/"><strong>PPRGaming</strong></a> — {SITE.full}. Independent gaming news. Not affiliated with any game or gaming company.</p>
 <p><a href="/contact/">Contact</a> · <a href="/editorial/">Editorial &amp; Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/rss.xml">RSS</a> · <a href={SITE.x}>X @PPRGamers</a></p>
 <p class="foot-book">New dark fantasy book: <a href={bookHref} target="_blank" rel="noopener sponsored">The Ashen Vampire by J.R. Carter</a></p>
 <p class="small">As an Amazon Associate I earn from qualifying purchases. © {new Date().getFullYear()} PPRGaming</p>

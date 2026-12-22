@@ -1,5 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro'; import Card from '../../components/Card.astro';
+import Base from '../../layouts/Base.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro'; import ExploreLinks from '../../components/ExploreLinks.astro'; import Card from '../../components/Card.astro';
 import { getCollection } from 'astro:content';
 import GuideToc from '../../components/GuideToc.astro'; import { CATEGORIES, SITE, MOD_SERIES, MOD_HUB, BYLINE, authorLd } from '../../site.js';
 import { gamesForPost, gameHref } from '../../games.js';
@@ -58,7 +58,7 @@ const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemLi
 <script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
 {itemListLd && <script type="application/ld+json" set:html={JSON.stringify(itemListLd)}></script>}
 <div class="layout"><article class={`post${isGuide ? ' guide-post' : ''}`}>
-<a class="tag" data-pagefind-ignore href={catHref}>{CATEGORIES[post.data.category] ?? post.data.category}</a>
+<p class="tag guide-crumbs" data-pagefind-ignore><a href="/">Home</a> · <a href={catHref}>{catName}</a></p>
 <h1>{post.data.title}</h1>
 <p class="meta" data-pagefind-meta={`date:${post.data.date.toISOString().slice(0,10)}`}><span data-pagefind-ignore>By <a href={BYLINE.url}>{BYLINE.display}</a> · {post.data.date.toLocaleDateString('en-US',{dateStyle:'long',timeZone:'America/New_York'})}</span></p>
 {(post.slug==='best-hotas-star-citizen' || isGuide) && post.data.updatedDate && <p class="small update-note" data-pagefind-ignore><em>{isGuide ? 'Last updated' : 'Updated'} {post.data.updatedDate.toLocaleDateString('en-US',{dateStyle:'long',timeZone:'America/New_York'})}</em></p>}
@@ -73,7 +73,7 @@ const crumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemLi
 {post.data.sources.length>0 && <div class="sources"><strong>Sources</strong><ul>{post.data.sources.map(s=><li><a href={s.url} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>}
 <section class="more-stories" data-pagefind-ignore><h2>More Stories</h2><div class="grid grid-sm">{more.map(p=><Card post={p} compact/>)}</div><p class="small"><a href="/news/">All news →</a>{hubs.map(h=><> · <a href={h.href}>{h.label} →</a></>)}</p></section>
 {isModSpotlight && <div class="ref series-link"><div><strong>Starfield Mod Spotlight</strong> is a weekly series. See every mod we've covered so far.</div><a class="btn" href={MOD_HUB}>More Mod Spotlights →</a></div>}
-<Ad unit="article-bottom"/><Newsletter/>
+<Ad unit="article-bottom"/><ExploreLinks/><Newsletter/>
 </article>
 <aside class="side" data-pagefind-ignore><Ad unit="sidebar" /><h3>Related</h3>{related.map(p=><Card post={p}/>)}</aside></div>
 </Base>
