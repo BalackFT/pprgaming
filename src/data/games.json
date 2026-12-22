@@ -322,5 +322,13 @@
         "url": "https://news.xbox.com/en-us/2025/07/03/helldivers-2-xbox-release-date-pre-order/"
       }
     ]
+  },
+  {
+    "slug": "roblox",
+    "name": "Roblox",
+    "developer": "Roblox Corporation",
+    "publisher": "Roblox Corporation",
+    "platforms": "PC, Mac, iOS, Android, PlayStation, Xbox",
+    "blurb": "Roblox Corporation's free-to-play online game platform and creation system. Our coverage tracks platform changes, financial results and player safety news."
   }
 ]

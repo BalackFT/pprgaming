@@ -7,6 +7,7 @@ description: "Roblox began rolling out pre-roll video ads on December 15 to a sm
 date: 2026-12-16T07:50:00-05:00
 category: industry
 tags: [roblox, ads, mobile, creators, industry]
+games: ["roblox"]
 starCitizen: false
 sources:
   - { name: "Roblox Developer Forum - Pre-Roll Ads: A New Way to Earn on Roblox (December 14, 2026)", url: "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249" }

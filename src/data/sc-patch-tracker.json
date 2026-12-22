@@ -5,11 +5,11 @@
     "live": {
       "version": "Alpha 5.0",
       "build": "13468618",
-      "note": "Live since Friday, Dec 18. RSI's 5.0 LIVE Hotfix Central lists the latest LIVE client and DGS build as 13468618, with the HOTFIX channel closed, and still shows DGS-only hotfix 13478997 on select shards for testing. Formal launch celebration Tuesday, Dec 22."
+      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. Latest LIVE client and DGS build is 13468618, with DGS hotfix 13478997 on select shards and further Dec 22 candidate fixes in testing."
     },
     "roadmap": {
       "label": "Live since Dec 18",
-      "note": "Alpha 5.0 reached the LIVE servers on Friday, December 18. CIG's formal launch celebration with trailers and announcements is Tuesday, December 22."
+      "note": "Alpha 5.0 reached the LIVE servers on Friday, December 18, with CIG's formal launch trailer, Nyx I guide and Alpha 5.0 Q&A released Tuesday, December 22."
     },
     "ptu": {
       "active": false,
@@ -23,7 +23,7 @@
       "latestClient": "13468618",
       "latestDgs": "13468618",
       "canaryDgs": "13478997",
-      "note": "RSI's Alpha 5.0 LIVE Hotfix Central still carries its Dec 21 status: the HOTFIX channel is currently closed, latest LIVE client CL 13468618 and latest LIVE DGS CL 13468618, with DGS hotfix 13478997 on select shards for testing. RSI says it expects possible client-side and further server hotfixes later this week."
+      "note": "Updated Dec 22 on RSI's Alpha 5.0 LIVE Hotfix Central: HOTFIX channel remains closed (LIVE client and DGS CL 13468618, canary DGS 13478997 on select shards), while CIG tests Dec 22 candidate Client/DGS/Hybrid fixes including Genesis performance improvements, a cargo-box client crash fix, 3 top DGS crash fixes plus a deadlock fix, Orison atmosphere exit speed, nested docking, Nyx Battaglia mission and Adagio salvage contract fixes."
     }
   },
   "builds": [

@@ -7,6 +7,7 @@ description: "Roblox's third-quarter 2026 results show revenue of $1.6 billion, 
 date: 2026-10-30T08:00:00-04:00
 category: industry
 tags: [roblox, earnings, ai, industry]
+games: ["roblox"]
 sources:
   - { name: "Roblox — Q3 2026 shareholder letter (SEC filing)", url: "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm" }
   - { name: "Roblox — Roblox Reports Third Quarter 2026 Financial Results", url: "https://ir.roblox.com/news/news-details/2026/Roblox-Reports-Third-Quarter-2026-Financial-Results/default.aspx" }

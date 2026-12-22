@@ -10,7 +10,7 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-22T07:50:00-05:00';
+const UPDATED = '2026-12-22T16:45:00-05:00';
 const UPDATED_TEXT = 'Dec 22, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const ptu = tracker.status.ptu || { active: false, version: 'No active PTU build', note: '' };
