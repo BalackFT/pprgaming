@@ -6,6 +6,7 @@ title: "Star Wars: Knights of the Old Republic Remake is drawing on KOTOR 2 and 
 description: "Saber Interactive's co-directors say the Knights of the Old Republic Remake is looking at everything released around the 2003 original, including Obsidian's KOTOR 2, and will bring in some of the sequel's smaller details. They haven't said which ones, and there's still no release date."
 date: 2026-12-21T07:51:00-05:00
 category: news
+games: ["star-wars-kotor-remake"]
 tags: [star wars knights of the old republic remake, kotor remake, kotor 2, saber interactive, lucasfilm games, star wars, obsidian]
 starCitizen: false
 sources:

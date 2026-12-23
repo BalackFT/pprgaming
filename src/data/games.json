@@ -330,5 +330,22 @@
     "publisher": "Roblox Corporation",
     "platforms": "PC, Mac, iOS, Android, PlayStation, Xbox",
     "blurb": "Roblox Corporation's free-to-play online game platform and creation system. Our coverage tracks platform changes, financial results and player safety news."
+  },
+  {
+    "slug": "star-wars-kotor-remake",
+    "name": "Star Wars: Knights of the Old Republic Remake",
+    "developer": "Mad Head Games and Saber Interactive",
+    "platforms": "PC, PS5, Xbox Series X/S, Switch 2",
+    "blurb": "Saber Interactive and Mad Head Games' single-player remake of BioWare's 2003 Star Wars RPG, made with Lucasfilm Games. We track its development updates, story changes and platform news.",
+    "sources": [
+      {
+        "name": "Star Wars: Knights of the Old Republic Remake official site",
+        "url": "https://starwarskotorremake.com/"
+      },
+      {
+        "name": "Eurogamer - Star Wars KOTOR Remake won't be a day one Game Pass game",
+        "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      }
+    ]
   }
 ]
