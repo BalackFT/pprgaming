@@ -70,6 +70,11 @@
       "date": "2026-12-21",
       "grossCents": 24779666,
       "source": "RSI crowdfund stats feed"
+    },
+    {
+      "date": "2026-12-22",
+      "grossCents": 120097312,
+      "source": "RSI crowdfund stats feed"
     }
   ],
   "snapshots": [
@@ -120,6 +125,13 @@
       "at": "2026-12-22T09:14:43-05:00",
       "funds": 109685207288,
       "fans": 6800754,
+      "source": "RSI crowdfund stats feed"
+    },
+    {
+      "date": "2026-12-23",
+      "at": "2026-12-23T09:10:42-05:00",
+      "funds": 109839446446,
+      "fans": 6801815,
       "source": "RSI crowdfund stats feed"
     }
   ],
