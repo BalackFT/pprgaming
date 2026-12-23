@@ -6,6 +6,7 @@ title: "Hollow Knight: Silksong's Sea of Sorrow sails in December 11, and it's f
 description: "Team Cherry used its Cherry Time! showcase to date Sea of Sorrow, the first big expansion for Hollow Knight: Silksong, for December 11 on every platform the game is on. It's free for anyone who owns Silksong. The studio also launched a Team Cherry Presents label with three games from other developers."
 date: 2026-11-28T12:40:00-05:00
 category: releases
+games: ["hollow-knight-silksong"]
 tags: [hollow knight silksong, team cherry, sea of sorrow, dlc, free update, release date, metroidvania]
 starCitizen: false
 author: "Ron Carter Jr."

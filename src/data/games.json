@@ -347,5 +347,23 @@
         "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
       }
     ]
+  },
+  {
+    "slug": "hollow-knight-silksong",
+    "name": "Hollow Knight: Silksong",
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "platforms": "PC, PS5, PS4, Xbox Series X/S, Xbox One, Switch, Switch 2",
+    "blurb": "Team Cherry's action-adventure sequel to Hollow Knight starring Hornet in the kingdom of Pharloom. We cover its free expansions, patches and post-launch updates.",
+    "sources": [
+      {
+        "name": "Team Cherry official blog",
+        "url": "https://www.teamcherry.com.au/blog"
+      },
+      {
+        "name": "Hollow Knight: Silksong on Steam",
+        "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+      }
+    ]
   }
 ]
