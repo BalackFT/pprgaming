@@ -4,7 +4,7 @@
 // Guides are "Article" (not NewsArticle) because they are updated in place, not dated news.
 import Base from '../layouts/Base.astro'; import Ad from './Ad.astro'; import Newsletter from './Newsletter.astro'; import ExploreLinks from './ExploreLinks.astro';
 import { SITE, authorLd } from '../site.js';
-const { title, description, path, published, modified, crumbs = [], section = 'Guides', image, imageAlt, imageWidth, imageHeight, keywords = [], sc = false, author, faq = [] } = Astro.props;
+const { title, description, path, published, modified, crumbs = [], section = 'Game Guides', image, imageAlt, imageWidth, imageHeight, keywords = [], sc = false, author, faq = [] } = Astro.props;
 const url = `${SITE.url}${path}`;
 const imgUrl = new URL(image || '/og.png', SITE.url).href;
 const ld = {

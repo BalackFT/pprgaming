@@ -51,7 +51,7 @@ A headset does two jobs in Star Citizen: it lets you hear what's going on around
 
 <div class="callout hotas-use">
 <p><strong>What I actually use</strong></p>
-<p>My headset is the Logitech G PRO X Wireless Lightspeed. It's wireless, like my mouse, so there's no cable in the way at the desk. The rest of my setup, the Logitech G X56 H.O.T.A.S., the Logitech G910 keyboard and the GravaStar Mercury X Pro mouse, is on our <a href="/gear/">Gear page</a>.</p>
+<p>My headset is the Logitech G PRO X Wireless Lightspeed. It's wireless, like my mouse, so there's no cable in the way at the desk. The rest of my setup, the Logitech G X56 H.O.T.A.S., the Logitech G910 keyboard and the GravaStar Mercury X Pro mouse, is on our <a href="/gear/">Gaming and Tech Gear page</a>.</p>
 <p><a class="btn" href="https://www.amazon.com/dp/B081PP4CB6?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
@@ -86,7 +86,7 @@ There are six wireless picks here, from a long-battery option up to premium head
 
 <h2 id="logitech-g-pro-x-wireless">Logitech G PRO X Wireless Lightspeed: The Headset I Use</h2>
 
-This is my headset, and it's listed on our [Gear page](/gear/) under "What I fly with." It connects over 2.4 GHz LIGHTSPEED wireless, and Logitech rates the battery at up to 20 hours at 50% volume. It uses 50 mm PRO-G drivers and supports DTS Headphone:X 2.0 surround, and the microphone uses Blue VO!CE filtering. The earcups have a mic mute, a rotary volume control and the power switch, and it comes with both leatherette and velour earpads.
+This is my headset, and it's listed on our [Gaming and Tech Gear page](/gear/) under "What I fly with." It connects over 2.4 GHz LIGHTSPEED wireless, and Logitech rates the battery at up to 20 hours at 50% volume. It uses 50 mm PRO-G drivers and supports DTS Headphone:X 2.0 surround, and the microphone uses Blue VO!CE filtering. The earcups have a mic mute, a rotary volume control and the power switch, and it comes with both leatherette and velour earpads.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B081PP4CB6?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Logitech G PRO X Wireless Lightspeed on Amazon →</a></p>
 
@@ -137,4 +137,4 @@ Prices and availability change, so check the listing for current details. If you
 - [Best HOTAS and flight sticks for Star Citizen](/news/best-hotas-star-citizen/)
 - [Best gaming mouse for Star Citizen](/news/best-gaming-mouse-star-citizen/)
 - [Best gaming keyboard for Star Citizen](/news/best-gaming-keyboard-star-citizen/)
-- [Our Gear page](/gear/)
+- [Our Gaming and Tech Gear page](/gear/)

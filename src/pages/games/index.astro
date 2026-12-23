@@ -26,13 +26,13 @@ const hubImg = {
 const hubs = rows.filter(r => r.g.hub);
 const pages = rows.filter(r => !r.g.hub).sort((a, b) => (b.newest ?? 0) - (a.newest ?? 0));
 const fmt = (d) => d ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
-const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Games We Cover', url: `${SITE.url}/games/`, isPartOf: { '@id': `${SITE.url}/#website` },
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Video Games', url: `${SITE.url}/games/`, isPartOf: { '@id': `${SITE.url}/#website` },
   mainEntity: { '@type': 'ItemList', itemListElement: rows.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.g.name, url: SITE.url + gameHref(r.g) })) } };
 ---
-<Base title="Games We Cover" description="Every game PPRGaming covers, with a short fact sheet and all of our stories on each one: Star Citizen, GTA 6, Starfield, Crimson Desert, Call of Duty, Fortnite and more.">
+<Base title="Video Games" description="Every game PPRGaming covers, with a short fact sheet and all of our stories on each one: Star Citizen, GTA 6, Starfield, Crimson Desert, Call of Duty, Fortnite and more.">
 <script type="application/ld+json" set:html={JSON.stringify(ld)}></script>
 <figure class="sq42-banner"><img src="/images/banners/games-we-cover-banner.webp?v=2" alt="PPRGaming Games We Cover: Each game below collects our stories on it, newest first. The big hubs have their own pages with guides and trackers." width="1792" height="718" fetchpriority="high" style="aspect-ratio:1792/718"/></figure>
-<section class="hero sr-only"><h1>Games We Cover</h1></section>
+<section class="hero sr-only"><h1>Video Games</h1></section>
 <h2 class="sec">Hubs</h2>
 <div class="grid games-grid" data-pagefind-ignore>{hubs.map(({ g, count }) => <a class="card game-card" href={gameHref(g)}><span class="tag">Hub</span><div class="hub-head">{hubImg[g.slug] && <img class="hub-thumb" src={hubImg[g.slug]} alt="" width="96" height="54" loading="lazy" decoding="async"/>}<h3>{g.name}</h3></div><p>{g.blurb}</p><span class="game-count">{count} stories · {g.hubLabel} →</span></a>)}</div>
 <h2 class="sec">More Games</h2>

@@ -49,7 +49,7 @@ The mouse doesn't get as much attention as the stick in Star Citizen, but it sti
 
 <div class="callout hotas-use">
 <p><strong>What I actually use</strong></p>
-<p>My current mouse is the GravaStar Mercury X Pro, which I switched to on December 8. Before that I flew with the Logitech G502 X PLUS. The rest of my setup, the Logitech G X56 H.O.T.A.S., the Logitech G910 keyboard and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gear page</a>.</p>
+<p>My current mouse is the GravaStar Mercury X Pro, which I switched to on December 8. Before that I flew with the Logitech G502 X PLUS. The rest of my setup, the Logitech G X56 H.O.T.A.S., the Logitech G910 keyboard and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gaming and Tech Gear page</a>.</p>
 <p><a class="btn" href="https://www.amazon.com/dp/B0DRJ8FC3B?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
@@ -88,13 +88,13 @@ There are five picks here, from a wired mouse with extra buttons up to a many-bu
 
 <h2 id="gravastar-mercury-x-pro">GravaStar Mercury X Pro: The Mouse I Use Now</h2>
 
-This is my current mouse, and it's listed on our [Gear page](/gear/) under "What I fly with." It's an ultralight mouse at 49 g, built on a magnesium-alloy frame with an open skeleton design. It uses the PAW3950 sensor, rated up to 32,000 DPI, and polls at up to 8,000 Hz with the included 8K dongle. It connects over 2.4 GHz wireless, Bluetooth 5.1 or USB-C wired, and GravaStar rates the battery at up to 110 hours depending on RGB use. It has customizable RGB lighting and 5 programmable buttons, and it can be configured on the mouse or through a web-based tool.
+This is my current mouse, and it's listed on our [Gaming and Tech Gear page](/gear/) under "What I fly with." It's an ultralight mouse at 49 g, built on a magnesium-alloy frame with an open skeleton design. It uses the PAW3950 sensor, rated up to 32,000 DPI, and polls at up to 8,000 Hz with the included 8K dongle. It connects over 2.4 GHz wireless, Bluetooth 5.1 or USB-C wired, and GravaStar rates the battery at up to 110 hours depending on RGB use. It has customizable RGB lighting and 5 programmable buttons, and it can be configured on the mouse or through a web-based tool.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B0DRJ8FC3B?tag=pprgaming-20" target="_blank" rel="noopener sponsored">GravaStar Mercury X Pro on Amazon →</a></p>
 
 <h2 id="logitech-g502-x-plus">Logitech G502 X PLUS: My Previous Mouse</h2>
 
-This is the mouse I flew with before switching to the GravaStar, and it's listed on our Gear page under Recommended as my previous mouse. It's the wireless, RGB version of the G502 X. Logitech lists LIGHTSPEED wireless, 11 buttons with 13 programmable controls, the HERO sensor with up to 25,600 DPI, a weight of 106 g, and a battery rated up to 500 hours in performance mode. It charges over USB-C and works with Logitech's POWERPLAY wireless charging mat. The scroll wheel switches between a free-spinning mode and a ratcheted mode and tilts left and right, and the thumb button can be turned around or swapped for a cover that extends the grip area.
+This is the mouse I flew with before switching to the GravaStar, and it's listed on our Gaming and Tech Gear page under Recommended as my previous mouse. It's the wireless, RGB version of the G502 X. Logitech lists LIGHTSPEED wireless, 11 buttons with 13 programmable controls, the HERO sensor with up to 25,600 DPI, a weight of 106 g, and a battery rated up to 500 hours in performance mode. It charges over USB-C and works with Logitech's POWERPLAY wireless charging mat. The scroll wheel switches between a free-spinning mode and a ratcheted mode and tilts left and right, and the thumb button can be turned around or swapped for a cover that extends the grip area.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B092CB69Q4?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Logitech G502 X PLUS on Amazon →</a></p>
 
@@ -132,4 +132,4 @@ Prices and availability on Amazon change, so check the listing for current detai
 - [Best HOTAS and flight sticks for Star Citizen](/news/best-hotas-star-citizen/)
 - [Best gaming keyboard for Star Citizen](/news/best-gaming-keyboard-star-citizen/)
 - [Best gaming headset for Star Citizen](/news/best-gaming-headset-star-citizen/)
-- [Our Gear page](/gear/)
+- [Our Gaming and Tech Gear page](/gear/)

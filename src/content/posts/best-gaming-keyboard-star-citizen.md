@@ -45,7 +45,7 @@ Star Citizen has a lot of keybinds. Between flying, mining, scanning, salvage, F
 
 <div class="callout hotas-use">
 <p><strong>What I actually use</strong></p>
-<p>My keyboard is the Logitech G910 Orion Spectrum. Star Citizen has a lot of keybinds between ships, mining and on-foot play, and the G910's nine G-keys give the ones that aren't on my stick somewhere to live. The rest of my setup, the Logitech G X56 H.O.T.A.S., the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gear page</a>.</p>
+<p>My keyboard is the Logitech G910 Orion Spectrum. Star Citizen has a lot of keybinds between ships, mining and on-foot play, and the G910's nine G-keys give the ones that aren't on my stick somewhere to live. The rest of my setup, the Logitech G X56 H.O.T.A.S., the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gaming and Tech Gear page</a>.</p>
 <p><a class="btn" href="https://www.amazon.com/dp/B01GAONOAC?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
@@ -79,7 +79,7 @@ There are four picks here, from a compact board that leaves room for a stick up 
 
 <h2 id="logitech-g910">Logitech G910 Orion Spectrum: The Keyboard I Use</h2>
 
-This is my keyboard, and it's listed on our [Gear page](/gear/) under "What I fly with." It's a full-size wired mechanical board with Logitech's Romer-G switches. Logitech lists nine G-keys, three M-keys for switching macro modes and an MR key for recording macros, plus dedicated media keys, a mute key, a volume wheel and a key that turns off the Windows key while you play. It has selectable-color backlighting and measures about 505 mm wide, so plan desk space for it next to a stick and throttle.
+This is my keyboard, and it's listed on our [Gaming and Tech Gear page](/gear/) under "What I fly with." It's a full-size wired mechanical board with Logitech's Romer-G switches. Logitech lists nine G-keys, three M-keys for switching macro modes and an MR key for recording macros, plus dedicated media keys, a mute key, a volume wheel and a key that turns off the Windows key while you play. It has selectable-color backlighting and measures about 505 mm wide, so plan desk space for it next to a stick and throttle.
 
 <p><a class="btn" href="https://www.amazon.com/dp/B01GAONOAC?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Logitech G910 Orion Spectrum on Amazon →</a></p>
 
@@ -116,4 +116,4 @@ Prices and availability on Amazon change, so check the listing for current detai
 - [Best HOTAS and flight sticks for Star Citizen](/news/best-hotas-star-citizen/)
 - [Best gaming mouse for Star Citizen](/news/best-gaming-mouse-star-citizen/)
 - [Best gaming headset for Star Citizen](/news/best-gaming-headset-star-citizen/)
-- [Our Gear page](/gear/)
+- [Our Gaming and Tech Gear page](/gear/)

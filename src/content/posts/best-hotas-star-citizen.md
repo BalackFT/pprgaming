@@ -51,7 +51,7 @@ If you're asking what the best HOTAS for Star Citizen is, the honest answer star
 
 <div class="callout hotas-use">
 <p><strong>What I actually use</strong></p>
-<p>I fly Star Citizen every day with the Logitech G X56 H.O.T.A.S., which has 7 metal toggles on the split throttle that can each be programmed differently depending on whether they're pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The toggles are handy for switching into mining, scanning or salvage modes, and in those modes the dials let me focus the beams to exact power and width. The rest of what I fly with, the Logitech G910 keyboard, the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gear page</a>.</p>
+<p>I fly Star Citizen every day with the Logitech G X56 H.O.T.A.S., which has 7 metal toggles on the split throttle that can each be programmed differently depending on whether they're pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The toggles are handy for switching into mining, scanning or salvage modes, and in those modes the dials let me focus the beams to exact power and width. The rest of what I fly with, the Logitech G910 keyboard, the GravaStar Mercury X Pro mouse and the Logitech G PRO X Wireless Lightspeed headset, is on our <a href="/gear/">Gaming and Tech Gear page</a>.</p>
 <p><a class="btn" href="https://www.amazon.com/dp/B079P6SSHP?tag=pprgaming-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a></p>
 </div>
 
@@ -96,7 +96,7 @@ There are six picks here: three HOTAS sets, two dual-stick setups and a premium 
 
 <h2 id="logitech-x56">Logitech G X56 H.O.T.A.S.: The One I Fly With</h2>
 
-This is the set I use in Star Citizen, and it's listed on our [Gear page](/gear/) under "What I fly with." The stick has a mini analog thumbstick, which gives you strafing on a HOTAS. The throttle is a split twin design with a friction adjuster and a throttle lock, and it has 7 metal toggles on it. Each toggle can be programmed differently depending on whether it's pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The stick uses Hall-effect sensors on its main axes, has a four-spring system so you can change how stiff it feels, and has RGB lighting. It connects over two USB ports.
+This is the set I use in Star Citizen, and it's listed on our [Gaming and Tech Gear page](/gear/) under "What I fly with." The stick has a mini analog thumbstick, which gives you strafing on a HOTAS. The throttle is a split twin design with a friction adjuster and a throttle lock, and it has 7 metal toggles on it. Each toggle can be programmed differently depending on whether it's pushed up or down, and the split throttle can be used to separate out thrust and power if you want. The stick uses Hall-effect sensors on its main axes, has a four-spring system so you can change how stiff it feels, and has RGB lighting. It connects over two USB ports.
 
 The toggles are handy for switching into mining, scanning or salvage modes. In those modes, the dials let me focus the beams to exact power and width, and they can be used to adjust other in-game needs too.
 
@@ -156,4 +156,4 @@ Prices and availability on Amazon change, so check the listing for current detai
 - [Best gaming mouse for Star Citizen](/news/best-gaming-mouse-star-citizen/)
 - [Best gaming keyboard for Star Citizen](/news/best-gaming-keyboard-star-citizen/)
 - [Best gaming headset for Star Citizen](/news/best-gaming-headset-star-citizen/)
-- [Our Gear page](/gear/)
+- [Our Gaming and Tech Gear page](/gear/)
