@@ -5,7 +5,7 @@ imageCredit: "Image: Gail Harvey / Canadian Film Centre, Wikimedia Commons (CC B
 title: "Breaking: Clint Eastwood, Oscar-winning actor and director, has died at 96"
 description: "Clint Eastwood died Tuesday, December 22, at his home in Carmel, California, a family spokesperson said. The star of the Dollars trilogy and Dirty Harry, and the Oscar-winning director of Unforgiven and Million Dollar Baby, was 96."
 date: 2026-12-22T21:10:00-05:00
-category: industry
+category: screen
 tags: [clint eastwood, obituary, breaking, unforgiven, dirty harry]
 starCitizen: false
 author: "Ron Carter Jr."
