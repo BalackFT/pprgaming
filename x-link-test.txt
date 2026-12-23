@@ -132,3 +132,4 @@
 2026-12-20 14:31 | normal | https://x.com/PPRGamers/status/2134733556475679143 | - | Iran Bans the Sale and Distribution of Grand Theft Auto VI Over Violence and Nudity
 2026-12-20 18:33 | normal | https://x.com/PPRGamers/status/2134794197076951324 | - | Helldivers 2 will fix Stratagem bouncing and Hellpod steering in a February 2027 update
 2026-12-20 22:28 | normal | https://x.com/PPRGamers/status/2134853267003941323 | - | Breaking: Lance Henriksen, Bishop in Aliens and Frank Black in Millennium, has died at 86
+2026-12-23 13:00 | normal | https://x.com/PPRGamers/status/2135797662523797526 | - | Star Citizen Alpha 5.0 opens its HOTFIX channel with build 13486822 for Genesis performance, cargo crashes and Orison exits
