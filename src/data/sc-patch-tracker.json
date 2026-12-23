@@ -1,11 +1,11 @@
 {
   "_readme": "Star Citizen patch tracker data (powers /star-citizen/current-patch/). To add a PTU build: add ONE object to 'builds' (order doesn't matter, the page sorts by 'published', newest first) and update 'status.ptu' and 'checked'. build = number from the Spectrum title; published = the Spectrum thread's datePublished (UTC ISO, the page shows it in ET); audience = the 'Audience:' line in the notes; summary = one line from the notes; spectrum = full thread URL; story = our news post slug (filename without .md) or null. The build fails if a story slug doesn't exist. See /workspace/pprgaming-notes/patch-tracker.md. Dec 12, 2026: each build can also carry 'notes' (short bullet facts, shown under 'Build notes' with an anchor #notes-<build>), and 'ptu4103' holds the older Alpha 4.10.3 PTU builds. These replace the separate per-build story posts, so set story to null for new builds and put the facts in notes. Dec 16, 2026: 'liveHistory' lists the main Star Citizen Live releases for the Past Patch History box on the Patch Watch page, newest first. Each entry: version = display name; date = the day it went Live in ET (YYYY-MM-DD), checked against RSI Status deployment posts, the RSI Spectrum Live release notes thread and the Star Citizen wiki; headline = one short line in our own words on what it brought; spectrum = RSI Spectrum Live release notes thread URL. Hotfix-only point releases (4.7.1, 4.7.2, 4.8.1 to 4.8.3) are left out. Add new Live releases at the top.",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "status": {
     "live": {
       "version": "Alpha 5.0",
-      "build": "13468618",
-      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. Latest LIVE client and DGS build is 13468618. RSI's Dec 22 Hotfix Central update lists the HOTFIX channel as open, with client CL 13486822 on the HOTFIX channel and DGS hotfix 13486822 on select shards for testing."
+      "build": "13486822",
+      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. RSI's Dec 23 Hotfix Central update lists the latest LIVE client CL as 13486822, with the client hotfix now on the LIVE channel and the HOTFIX channel closed. The latest LIVE DGS CL is still 13468618, with the 13486822 DGS hotfix on select shards for testing."
     },
     "roadmap": {
       "label": "Live since Dec 18",
@@ -19,11 +19,11 @@
     },
     "hotfix": {
       "thread": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central",
-      "channel": "open",
-      "latestClient": "13468618",
+      "channel": "closed",
+      "latestClient": "13486822",
       "latestDgs": "13468618",
       "canaryDgs": "13486822",
-      "note": "Updated Dec 22 on RSI's Alpha 5.0 LIVE Hotfix Central: the HOTFIX channel is open. Latest LIVE client and DGS CL remain 13468618. Client CL 13486822 is on the HOTFIX channel, and DGS hotfix 13486822 is on select shards for testing. The Dec 22 hotfix lists a cargo-box client crash fix, further Genesis performance improvements, a Luminalia event loadout fix for low SQB G-resistance and missing crosshair or hitmarkers, 3 top DGS crash fixes plus a deadlock fix, Social AI staying in a cowering state after a forced respawn, nested docking undock failures, Orison atmosphere exit speed, the Nyx Battaglia data drive, and the Adagio salvage contract giving the same location each time. The Dec 21 DGS-only hotfix 13478997 had been canarying on select shards."
+      "note": "Updated Dec 23 on RSI's Alpha 5.0 LIVE Hotfix Central: the HOTFIX channel is closed. Latest LIVE client CL is 13486822, now on the LIVE channel. Latest LIVE DGS CL is still 13468618, with the 13486822 DGS hotfix on select shards for testing. The client fixes listed: a cargo-box client crash fix, further Genesis performance improvements from Will Hain, and a Luminalia event loadout fix for low SQB G-resistance and missing crosshair or hitmarkers. Still in testing on the server side: 3 top DGS crash fixes plus a deadlock fix, Levski and service station social AI cowering after a forced respawn, and nested docking undock failures when the parent is landed. Client and server fixes listed: Orison atmosphere exit speed, the Nyx Battaglia data drive, and the Adagio salvage contract giving the same location each time."
     }
   },
   "builds": [

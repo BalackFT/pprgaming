@@ -10,8 +10,8 @@ import GuideLayout from '../../components/GuideLayout.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-22T17:40:00-05:00';
-const UPDATED_TEXT = 'Dec 22, 2026';
+const UPDATED = '2026-12-23T19:05:00-05:00';
+const UPDATED_TEXT = 'Dec 23, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const ptu = tracker.status.ptu || { active: false, version: 'No active PTU build', note: '' };
 const hotfix = tracker.status.hotfix || null;
@@ -26,6 +26,7 @@ const timeET = (iso) => et(iso, { hour: 'numeric', minute: '2-digit' });
 const TITLE = 'Star Citizen Patch Notes: Alpha 5.0 LIVE and PTU Build Tracker';
 const DESC = `Star Citizen patch notes tracker: all ${builds.length} Alpha 5.0 PTU builds, newest first, with dates, summaries and RSI's notes. Live is ${tracker.status.live.version}.`;
 const LOG = [
+  ['Dec 23, 2026', 'RSI\'s Alpha 5.0 LIVE Hotfix Central now lists the 13486822 client hotfix as on the LIVE channel, with the latest LIVE client CL at 13486822 and the HOTFIX channel closed. The latest LIVE DGS CL is still 13468618, with the 13486822 DGS hotfix on select shards for testing. Still no active PTU build.'],
   ['Dec 22, 2026', 'RSI\'s Alpha 5.0 LIVE Hotfix Central now lists the HOTFIX channel as open. Latest LIVE client and DGS CL stay 13468618, with client CL 13486822 on the HOTFIX channel and DGS hotfix 13486822 on select shards for testing. Still no active PTU build.'],
   ['Dec 22, 2026', 'Checked RSI Spectrum, the 5.0 LIVE Hotfix Central thread and RSI Status. Still no active PTU build, so the PTU side stays cleared. LIVE remains Alpha 5.0, client and DGS build 13468618, with the HOTFIX channel closed and DGS hotfix 13478997 still listed on select shards for testing. Today is the formal Alpha 5.0 launch celebration.'],
   ['Dec 21, 2026', 'Stale PTU build cleared: the PTU box and Status table now say there is no active PTU build, since RSI has posted no new PTU patch notes or PTU announcement since Alpha 5.0 went LIVE. Alpha 5.0 LIVE updated to build 13468618 from RSI\'s 5.0 LIVE Hotfix Central, which lists the HOTFIX channel as closed and DGS-only hotfix 13478997 canarying on select shards for testing. Sources now point to the 5.0 LIVE Hotfix Central thread.'],
@@ -89,8 +90,8 @@ const src = [
       <li>RSI's abridged notes list Genesis (Planet Tech V5), the new planet Nyx I, Starchitect and Points of Interest, Career Boards and Personal Contracts, Population Manager and ship weapon TTK changes.</li>
       <li>Also listed: 5 new ships and vehicles, new armor, weapons and clothing, backpack and inventory size adjustments, Starmap contract tracking, updated graphics and lighting, Arena Commander updates, Freight Elevator updates and large VR updates.</li>
       <li>RSI says 5.0 closes over 260 issues encountered in 4.10.3, 74 of them from Issue Council reports.</li>
-      <li>RSI's 5.0 LIVE Hotfix Central lists the latest LIVE client and DGS build as 13468618, with the HOTFIX channel currently open. Client CL 13486822 is on the HOTFIX channel.</li>
-      <li>On Dec 22, RSI listed DGS hotfix 13486822 on select shards for testing. The Dec 21 DGS-only hotfix 13478997 had been starting to canary to some shards.</li>
+      <li>RSI's 5.0 LIVE Hotfix Central update for Dec 23 lists the latest LIVE client CL as 13486822, with the client hotfix now on the LIVE channel and the HOTFIX channel currently closed.</li>
+      <li>The latest LIVE DGS CL is still listed as 13468618, with the 13486822 DGS hotfix on select shards for testing, so the server-side fixes are not fully live yet.</li>
       <li>The formal launch celebration starts Tuesday, December 22.</li>
     </ul>
     <p class="pw-more"><a href="#live-5-0">Full 5.0 Live notes ↓</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes" rel="noopener" target="_blank">RSI LIVE notes</a> · <a href="https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-hotfix-central" rel="noopener" target="_blank">Hotfix Central</a> · <a href="/news/star-citizen-alpha-5-0-moving-to-live-today-december-18-launch-celebration-december-22/">Our Live story</a></p>
