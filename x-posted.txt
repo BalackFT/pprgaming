@@ -617,3 +617,5 @@ https://pprgaming.com/news/star-citizen-alpha-5-0-hotfix-channel-opens-13486822-
 https://pprgaming.com/news/star-citizen-alpha-5-0-client-hotfix-13486822-now-on-live-genesis-performance-cargo-crash/ | Star Citizen Alpha 5.0 client hotfix 13486822 reaches LIVE with Genesis performance and cargo crash fixes | https://x.com/PPRGamers/status/2135887324399505433
 ROUNDUP 2026-12-23
 https://pprgaming.com/news/daily-roundup-2026-12-23/ | Roundup 2026-12-23 | https://x.com/PPRGamers/status/2135937821818994847
+SOTD 2026-12-24
+https://pprgaming.com/news/star-citizen-inside-cig-genesis-of-alpha-5-0-developers-planet-tech-v5-starchitect-population-manager-dynamic-server-mesh/ | CIG's new Inside CIG video goes behind Alpha 5.0, from Planet Tech V5 and Starchitect to the population manager and dynamic server meshing | https://x.com/PPRGamers/status/2136136419311780030
