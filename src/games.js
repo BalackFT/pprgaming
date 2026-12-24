@@ -5,7 +5,8 @@ import games from './data/games.json';
 export const GAMES = games;
 export const GAME_BY_SLUG = Object.fromEntries(games.map((g) => [g.slug, g]));
 export const gameHref = (g) => g.hub ?? `/games/${g.slug}/`;
-export const pageGames = () => games.filter((g) => !g.hub);
+// Hubs that point at the game's own /games/<slug>/ page (Crimson Desert, Mortal Online 2) are still built there.
+export const pageGames = () => games.filter((g) => !g.hub || g.hub === `/games/${g.slug}/`);
 // Games a story is tagged with (unknown slugs are ignored with a build warning, so a typo never breaks the deploy).
 export function gamesForPost(post) {
   return (post.data.games ?? []).map((s) => {

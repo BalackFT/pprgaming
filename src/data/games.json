@@ -37,6 +37,8 @@
   },
   {
     "slug": "crimson-desert",
+    "hub": "/games/crimson-desert/",
+    "hubLabel": "Crimson Desert Hub",
     "name": "Crimson Desert",
     "developer": "Pearl Abyss",
     "publisher": "Pearl Abyss",
@@ -67,6 +69,8 @@
   },
   {
     "slug": "mortal-online-2",
+    "hub": "/games/mortal-online-2/",
+    "hubLabel": "Mortal Online 2 Hub",
     "name": "Mortal Online 2",
     "developer": "Star Vault",
     "publisher": "Star Vault",

@@ -13,7 +13,8 @@ const hubCount = {
   'starfield': (p) => p.data.tags.some(t => t.toLowerCase() === 'starfield'),
 };
 const rows = GAMES.map((g) => {
-  const list = g.hub ? posts.filter(hubCount[g.slug] ?? (() => false)) : storiesFor(g.slug, posts);
+  // Hubs on their own /games/<slug>/ page count with storiesFor, the same way that page lists its stories.
+  const list = g.hub ? (hubCount[g.slug] ? posts.filter(hubCount[g.slug]) : storiesFor(g.slug, posts)) : storiesFor(g.slug, posts);
   const newest = list.reduce((a, p) => (!a || p.data.date > a ? p.data.date : a), null);
   return { g, count: list.length, newest };
 });
@@ -22,6 +23,8 @@ const hubImg = {
   'squadron-42': '/images/sq42/squadron-42-banner.webp',
   'gta-6': '/images/gta-6/gta-6-banner.webp',
   'starfield': '/images/posts/starfield-new-atlantis-a-living-capital-mod-spotlight.webp',
+  'crimson-desert': '/images/games/crimson-desert-hub-thumb.webp',
+  'mortal-online-2': '/images/games/mortal-online-2-hub-thumb.webp',
 };
 const hubs = rows.filter(r => r.g.hub);
 const pages = rows.filter(r => !r.g.hub).sort((a, b) => (b.newest ?? 0) - (a.newest ?? 0));
