@@ -1,0 +1,35 @@
+---
+image: "/images/posts/daily-roundup-2026-12-23-cover.webp"
+imageAlt: "PPRGaming Daily Roundup title card for December 23, 2026"
+title: "PPRGaming Daily Roundup – December 23, 2026"
+description: "Wednesday's roundup: CIG opens the Star Citizen 2026 Gameplay Survey with an Origin M80 poster reward and launches an Alpha 5.0 ship giveaway, Mortal Shell 2 crosses one million copies sold ahead of an early 2027 update, Final Fantasy VII Revelation adds customizable MAI guidance and map icon filters, and LEVEL-5 delays Inazuma Eleven RE past 2026."
+date: 2026-12-23T21:35:00-05:00
+category: news
+tags: [daily roundup, star citizen, spectrum, mortal shell 2, final fantasy vii revelation, square enix, inazuma eleven re, level-5]
+sources:
+  - { name: "RSI Spectrum — [Live Feedback] Star Citizen Gameplay Survey (Shark-CIG)", url: "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/live-feedback-star-citizen-gameplay-survey-2/9306806" }
+  - { name: "Star Citizen — @RobertsSpaceInd Alpha 5.0 Drake Corsair and Greycat MFC Giveaway", url: "https://x.com/RobertsSpaceInd/status/2135828008594227230" }
+  - { name: "Eurogamer — Mortal Shell 2 reaches one million copies sold ahead of early 2027 update", url: "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027" }
+  - { name: "Wccftech — Final Fantasy VII Revelation open-world markers and MAI guidance toned down", url: "https://wccftech.com/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix/" }
+  - { name: "Gematsu — Inazuma Eleven RE delayed to unannounced date", url: "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date" }
+---
+
+Hey everyone! Before we wrap up Wednesday, here are a few more gaming stories from today that are worth keeping on your radar—from a new *Star Citizen* player survey with an in-game reward to a big sales milestone for *Mortal Shell 2* and fresh updates on *Final Fantasy VII Revelation* and *Inazuma Eleven RE*.
+
+<h2 id="star-citizen-gameplay-survey-alpha-5-0-giveaway">Star Citizen: CIG Opens 2026 Gameplay Survey With an In-Game Poster Reward</h2>
+
+Cloud Imperium Games is asking *Star Citizen* players to weigh in directly on the state of the game. In a [Live Feedback thread on Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/live-feedback-star-citizen-gameplay-survey-2/9306806), Shark-CIG from the Player Experience Team announced the return of the *Star Citizen* 2026 Player Survey, covering how players spend their time in the 'verse, what they think of the game today, and where they want its long-term vision to head. The survey takes roughly 15 minutes, lets respondents skip questions they would rather pass on, and closes on January 15. Everyone who completes it will receive an Origin M80 in-game poster attributed directly to their account shortly after it wraps. Over on X, [@RobertsSpaceInd also launched](https://x.com/RobertsSpaceInd/status/2135828008594227230) an Alpha 5.0 giveaway for a Drake Corsair and a Greycat MFC—players can enter by following the account and commenting their favorite part of Alpha 5.0 through January 5.
+
+<h2 id="mortal-shell-2-surpasses-one-million-copies-sold">Mortal Shell 2 Surpasses One Million Copies Sold Ahead of Early 2027 Update</h2>
+
+Publisher Playstack and developer Cold Symmetry announced that *Mortal Shell 2* has crossed one million copies sold across PC, PlayStation 5, and Xbox Series X/S, [as reported by Eurogamer](https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027). Released in August, the Soulslike sequel hit the seven-figure mark in just four months—six times faster than the original *Mortal Shell*. Cold Symmetry called seeing a million players embrace the game so quickly "incredibly rewarding" and thanked the community for letting the studio keep building on its vision. Since launch, the team has rolled out balance and economy fixes alongside October's *Rotten Autumn* update, which added new dungeons, Tarstones, Shell cosmetics, a photo mode, and Nightmode lighting tweaks. Playstack also teased a "substantial update" planned for early 2027.
+
+<h2 id="final-fantasy-vii-revelation-customizable-mai-guidance-map-filters">Final Fantasy VII Revelation Adds Customizable MAI Guidance and Map Icon Filters</h2>
+
+Square Enix is dialing back the open-world hand-holding in *Final Fantasy VII Revelation* after listening to feedback from Gamescom 2026. Speaking with Game Informer, [as covered by Wccftech](https://wccftech.com/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix/), trilogy director Naoki Hamaguchi confirmed that while MAI's core role as an exploration operator remains intact, players will get an expanded set of options to control how often she chimes in and how much information pops up when new content unlocks. The team is also adding a filtering function for navigation map icons so players can focus on the activities they actually care about without getting buried in markers. Hamaguchi noted that some players want minimal guidance to discover things organically while others prefer faster direction, and the new settings are meant to support both playstyles.
+
+<h2 id="level-5-delays-inazuma-eleven-re-past-2026">LEVEL-5 Delays Inazuma Eleven RE Past 2026 With No New Release Window</h2>
+
+*Inazuma Eleven RE* will miss its planned 2026 release window, with LEVEL-5 pushing the football RPG remake to an unannounced date, [Gematsu reports](https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date). In a statement to fans, the studio explained that it is currently reviewing various aspects of the game—including potential changes to its design and features—in order to deliver a more satisfying experience. Because that review is still underway, LEVEL-5 has not locked in a new release timeframe yet and said it will share an update once one is confirmed. The studio apologized for the inconvenience to players waiting on the remake, which remains planned for PlayStation 5, Switch 2, Switch, and PC via Steam.
+
+**PPR take:** If you've been putting hours into *Star Citizen* Alpha 5.0, taking 15 minutes for CIG's player survey is worth it—it's a direct line to the Player Experience team while 5.0 is fresh in your head, and you get an Origin M80 poster for your hangar out of the deal. Might as well toss a comment on the Corsair and Greycat MFC giveaway while you're at it. Huge congrats to Cold Symmetry on hitting a million copies with *Mortal Shell 2* in four months; sticking with post-launch fixes clearly paid off. I'm also glad Square Enix is letting players turn down the open-world noise in *Final Fantasy VII Revelation*—giving people control over map clutter and chatter should be standard in big RPGs by now. And on *Inazuma Eleven RE*, a delay with no date stings, but if LEVEL-5 thinks the design needs more work, I'd rather they take the time than ship it half-baked.
