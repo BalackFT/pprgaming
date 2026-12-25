@@ -139,3 +139,4 @@
 2026-12-25 09:30 | normal | https://x.com/PPRGamers/status/2136469567744495738 | - | Starfield mod spotlight: Starlight adds real-time ray-traced reflections, shadows and lighting in an experimental beta
 2026-12-25 10:20 | normal | https://x.com/PPRGamers/status/2136482220042825744 | - | Star Citizen Alpha 5.0 Q&A: Devs Answer Guild Hall, Nyx I, Ground Vehicle and Crafting Questions
 2026-12-25 13:00 | normal | https://x.com/PPRGamers/status/2136522403777741088 | - | Hollow Knight: Silksong's second free expansion, Steelslayer, launches in 2027 with Steel Assassin Sharpe
+2026-12-25 13:10 | normal | https://x.com/PPRGamers/status/2136524947229155427 | - | CIG Graphics Lead Confirms NVIDIA and AMD Frame Generation for Squadron 42, Coming to Star Citizen After Launch
