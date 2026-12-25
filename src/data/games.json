@@ -369,5 +369,23 @@
         "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
       }
     ]
+  },
+  {
+    "slug": "path-of-exile-2",
+    "name": "Path of Exile 2",
+    "developer": "Grinding Gear Games",
+    "publisher": "Grinding Gear Games",
+    "releaseDate": "December 11, 2026",
+    "blurb": "Grinding Gear Games' free-to-play action RPG sequel set in Wraeclast. We cover its 1.0 launch, challenge leagues, faction events and major updates.",
+    "sources": [
+      {
+        "name": "Path of Exile 2 on Steam",
+        "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+      },
+      {
+        "name": "Path of Exile official forums",
+        "url": "https://www.pathofexile.com/forum/view-thread/4012710"
+      }
+    ]
   }
 ]

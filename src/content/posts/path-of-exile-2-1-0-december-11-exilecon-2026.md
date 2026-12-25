@@ -8,6 +8,7 @@ date: 2026-11-07T12:51:00-05:00
 author: "Ron Carter Jr."
 category: releases
 tags: [path of exile 2, path of exile, grinding gear games, exilecon, free to play, arpg]
+games: ["path-of-exile-2"]
 starCitizen: false
 sources:
   - { name: "Path of Exile forums — ExileCon 2026 Announcements (Natalia_GGG)", url: "https://www.pathofexile.com/forum/view-thread/4012710" }
