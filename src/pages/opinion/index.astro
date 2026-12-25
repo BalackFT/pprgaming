@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro'; import Card from '../../components/Card.astro'; import Ad from '../../components/Ad.astro'; import Newsletter from '../../components/Newsletter.astro';
+import { getCollection } from 'astro:content';
+// Opinion hub (Dec 25, 2026): standalone signed Opinion columns, filed as category: opinion.
+const posts = (await getCollection('posts', p => !p.data.draft && p.data.category === 'opinion')).sort((a,b)=>b.data.date-a.data.date);
+---
+<Base title="Opinion" image="/images/banners/opinion-banner.webp" imageWidth={1792} imageHeight={718} imageAlt="PPRGaming Opinion: Signed Opinion Columns from the Perpetual Realm" description="PPRGaming Opinion: standalone signed opinion columns from Ron Carter Jr., editor in chief, written from real playtime. Opinion, clearly labeled, separate from straight news reporting.">
+<figure class="sq42-banner"><img src="/images/banners/opinion-banner.webp?v=1" alt="PPRGaming Opinion: Signed Opinion Columns from the Perpetual Realm" width="1792" height="718" fetchpriority="high" style="aspect-ratio:1792/718"/></figure>
+<section class="hero sr-only" id="opinion"><h1>Opinion</h1></section>
+
+{posts.length>0 ? <><h2 class="sec">Latest Opinion Columns</h2><div class="grid">{posts.map(p=><Card post={p}/>)}</div></> : <p>No Opinion columns yet, check back soon.</p>}
+<Ad unit="category"/>
+<Newsletter/>
+</Base>
+<style>
+.sq42-banner{margin:22px 0 22px;max-width:100%}
+.sq42-banner img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1792/718;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.sq42-banner{margin-top:14px}.sq42-banner img{border-radius:10px}}
+</style>

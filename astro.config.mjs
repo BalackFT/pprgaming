@@ -25,6 +25,7 @@ const gtaDates = [];
 const gameDates = new Map(); // game slug -> story dates (frontmatter `games: [...]`)
 const allGameDates = [];
 const screenDates = [];
+const opinionDates = [];
 const modDates = [];
 for (const f of fs.readdirSync(POSTS_DIR).filter((f) => /\.mdx?$/.test(f))) {
   const fm = frontmatter(path.join(POSTS_DIR, f));
@@ -33,6 +34,7 @@ for (const f of fs.readdirSync(POSTS_DIR).filter((f) => /\.mdx?$/.test(f))) {
   const date = toDate(field(fm, 'updatedDate')) || toDate(field(fm, 'pubDate')) || toDate(field(fm, 'date'));
   if (date && (gtaTags.test(fm) || /^title:.*\b(gta\s?(6|vi)|grand theft auto\s?(6|vi))\b/im.test(fm))) gtaDates.push(date);
   if (date && field(fm, 'series') === 'starfield-mod-spotlight') modDates.push(date);
+  if (date && field(fm, 'category') === 'opinion') opinionDates.push(date);
   if (date && (field(fm, 'category') === 'screen' || /^tags:.*\bscreen\b/im.test(fm))) screenDates.push(date);
   if (date) { const gm = fm.match(/^games:\s*\[(.*)\]/m); if (gm) for (const sl of gm[1].split(',').map((x) => x.replace(/["'\s]/g, '')).filter(Boolean)) { (gameDates.get(sl) ?? gameDates.set(sl, []).get(sl)).push(date); allGameDates.push(date); } }
   if (date) posts.set(f.replace(/\.mdx?$/, ''), { date, category: field(fm, 'category') });
@@ -69,6 +71,7 @@ function lastmodFor(url) {
   if (p === '/gta-6/') return newest(gtaDates);
   if (p === '/starfield/mod-spotlights/') return newest(modDates) || gitDate('src/pages/starfield/mod-spotlights.astro');
   if (p === '/screen/') return newest(screenDates) || gitDate('src/pages/screen/index.astro');
+  if (p === '/opinion/') return newest(opinionDates) || gitDate('src/pages/opinion/index.astro');
   if ((m = p.match(/^\/category\/([^/]+)\/$/))) return newest(allPosts.filter((x) => x.category === m[1]).map((x) => x.date));
   if (p === '/screenshots/') return newestShot;
   if ((m = p.match(/^\/([^/]+)\/$/)) && STATIC[m[1]]) return gitDate(...STATIC[m[1]]);
