@@ -7,6 +7,7 @@ description: "Path of Exile 2's free 1.0 launch peaked at 573,331 Steam players 
 date: 2026-12-13T12:38:00-05:00
 category: news
 tags: [path of exile 2, grinding gear games, free to play, steam, arpg, pc gaming]
+games: ["path-of-exile-2"]
 sources:
   - { name: "SteamDB / Steam Dashboard - Path of Exile 2 hits its highest Steam player count ever", url: "https://steamdb.com/en/steam/path-of-exile-2-steam-record" }
   - { name: "GamesRadar+ - Path of Exile 2's 1.0 launch reaches almost 630,000 concurrent players", url: "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game/" }

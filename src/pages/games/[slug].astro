@@ -14,9 +14,10 @@ const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', it
   { '@type': 'ListItem', position: 2, name: 'Video Games', item: SITE.url + '/games/' },
   { '@type': 'ListItem', position: 3, name: g.name, item: url },
 ] };
+// Optional seoTitle / seoDescription on a games.json entry override the generated <title> and meta description.
 const desc = `${g.name} news and coverage from PPRGaming: ${posts.length} ${posts.length === 1 ? 'story' : 'stories'}, newest first. ${g.blurb}`;
 ---
-<Base title={`${g.name} News and Coverage`} description={desc.length > 300 ? desc.slice(0, 297).replace(/\s+\S*$/, '') + '…' : desc} image={latest?.data.image} imageAlt={latest?.data.imageAlt}>
+<Base title={g.seoTitle || `${g.name} News and Coverage`} description={g.seoDescription || (desc.length > 300 ? desc.slice(0, 297).replace(/\s+\S*$/, '') + '…' : desc)} image={latest?.data.image} imageAlt={latest?.data.imageAlt}>
 <script type="application/ld+json" set:html={JSON.stringify(crumbs)}></script>
 <p class="tag guide-crumbs"><a href="/">Home</a> · <a href="/games/">Video Games</a></p>
 <section class="hero"><h1>{g.name}</h1></section>
