@@ -128,19 +128,6 @@
       "blurb": "The PC Early Access launch, delayed from October while the team reworked systems like bow combat."
     },
     {
-      "id": "dark-heresy-beta-closes",
-      "sort": 7,
-      "day": "7",
-      "dow": "Thursday",
-      "group": "events",
-      "kind": "Event",
-      "title": "Dark Heresy Founders Beta Closes",
-      "badges": [
-        "Beta"
-      ],
-      "blurb": "The founders beta for Warhammer 40,000: Dark Heresy closes, three weeks before launch."
-    },
-    {
       "id": "metroid-ravenous-direct",
       "sort": 7,
       "day": "7",
@@ -735,22 +722,6 @@
       "href": "/news/nintendo-indie-world-october-2026-witchbrook-date-city-of-none-slime-rancher-2/"
     },
     {
-      "id": "dark-heresy",
-      "sort": 28,
-      "day": "28",
-      "dow": "Thursday",
-      "group": "games",
-      "kind": "Game",
-      "title": "Warhammer 40,000: Dark Heresy",
-      "badges": [
-        "PC",
-        "PS5",
-        "Xbox Series X|S"
-      ],
-      "blurb": "Owlcat Games' Inquisition cRPG has you leading a warband of zealots and outcasts through the Calixis Sector.",
-      "href": "/news/warhammer-40000-dark-heresy-release-date-january-28-2027/"
-    },
-    {
       "id": "tropico-7",
       "sort": 28,
       "day": "28",
@@ -922,6 +893,18 @@
       "group": "games",
       "note": "Still only dated for “early 2027,” with no exact day.",
       "href": "/news/shenmue-3-enhanced-delayed-early-2027/"
+    },
+    {
+      "title": "Warhammer 40,000: Dark Heresy",
+      "group": "games",
+      "note": "Delayed from January 28 to February 25, 2027.",
+      "href": "/news/warhammer-40000-dark-heresy-delayed-february-25-2027-owlcat/"
+    },
+    {
+      "title": "Dark Heresy Founders Beta Closes",
+      "group": "events",
+      "note": "Moved from January 7 to February 11, 2027.",
+      "href": "/news/warhammer-40000-dark-heresy-delayed-february-25-2027-owlcat/"
     }
   ]
 }

@@ -7,6 +7,7 @@ description: "Owlcat Games has dated its next Warhammer 40,000 cRPG for January 
 date: 2026-11-09T16:50:00-05:00
 category: news
 tags: [warhammer 40000, dark heresy, owlcat games, crpg, games workshop, release date, ps5, xbox series x, pc]
+games: ["warhammer-40000-dark-heresy"]
 starCitizen: false
 sources:
   - { name: "Owlcat Games - Dark Heresy release date news post", url: "https://darkheresy.owlcat.games/news/en/29" }

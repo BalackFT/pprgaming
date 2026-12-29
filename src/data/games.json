@@ -389,5 +389,28 @@
         "url": "https://www.pathofexile.com/forum/view-thread/4012710"
       }
     ]
+  },
+  {
+    "slug": "warhammer-40000-dark-heresy",
+    "name": "Warhammer 40,000: Dark Heresy",
+    "developer": "Owlcat Games",
+    "publisher": "Owlcat Games",
+    "platforms": "PC, PS5 and Xbox Series X|S (Nintendo Switch 2 version to follow)",
+    "released": "Coming February 25, 2027",
+    "blurb": "Owlcat Games' party-based, story-driven Warhammer 40,000 cRPG, in which players take on the role of an acolyte of the Inquisition.",
+    "sources": [
+      {
+        "name": "Warhammer 40,000: Dark Heresy on Steam",
+        "url": "https://store.steampowered.com/app/3710600/"
+      },
+      {
+        "name": "Owlcat Games: Dark Heresy Release Date Update",
+        "url": "https://store.steampowered.com/news/app/3710600/view/448834719639932116"
+      },
+      {
+        "name": "Games Press: Dark Heresy original launch announcement",
+        "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launches-on-January-28th-2027"
+      }
+    ]
   }
 ]
