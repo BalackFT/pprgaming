@@ -16,11 +16,11 @@ That is all that is needed. The story page then shows a "More <Game> coverage â†
 
 Current game pages: 007-first-light, arc-raiders, call-of-duty-modern-warfare-4, crimson-desert, elder-scrolls-vi, fortnite, gran-turismo-7, mortal-kombat, mortal-online-2, overwatch, persona, phantom-blade-zero, resident-evil, runescape, world-of-warcraft. Existing hubs (star-citizen, squadron-42, gta-6, starfield) appear on `/games/` and link to their hubs; they do not get a second page, and their stories do not need the field.
 
-**Adding a new game:** when a game gets its 3rd story (or James asks for it), add an entry to `src/data/games.json`: `slug`, `name`, `developer`, `publisher`, `platforms`, `released` (any of these may be left out if unsure), a one or two sentence neutral `blurb`, and `sources` (official pages) for the facts. Only state verifiable facts, no spoilers, nothing you are unsure about. Then set `games: ["<slug>"]` on its stories (back-fill older ones too).
+**Adding a new game:** when a game has 2 or more stories (James, Dec 16, 2026) or James asks for it, add an entry to `src/data/games.json`: `slug`, `name`, `developer`, `publisher`, `platforms`, `released` (any of these may be left out if unsure), a one or two sentence neutral `blurb`, and `sources` (official pages) for the facts. Only state verifiable facts, no spoilers, nothing you are unsure about. Then set `games: ["<slug>"]` on its stories (back-fill older ones too).
 
 ## Byline
 
-Every story, guide and the Daily Roundup shows **Editor in Chief - Ron Carter Jr.** (linked to /about/), and article JSON-LD uses a Person author (Ron Carter Jr., Editor in Chief, url /about/) with PPRGaming as the Organization publisher. This is set once in `src/site.js` (`BYLINE`, `authorLd`); the frontmatter `author` field is no longer displayed, so stories do not need it. "Backer since 2013" stays only on the About page.
+Every story, guide and the Daily Roundup shows **Editor in Chief - Ron Carter Jr.** (linked to /about/), and article JSON-LD uses a Person author (Ron Carter Jr., Editor in Chief, url /about/) with PPRGaming as the Organization publisher. This is set once in `src/site.js` (`BYLINE`, `authorLd`); the frontmatter `author` field is no longer displayed, so stories do not need it. "I've been backing Star Citizen since 2013." stays on the Star Citizen Beginner's Guide (James, Dec 25, 2026); it was removed from the About page on Dec 16, 2026 and stays off the homepage.
 
 ## Site search
 
@@ -43,7 +43,7 @@ All three fields are optional. Posts without an image get a gradient placeholder
 
 ## Screenshot of the Day
 
-Shots live in `src/content/shots/` as YAML files (one per shot). The newest `date` shows in the Star Citizen Hub on the homepage; all shots appear newest-first at `/screenshots/`.
+Shots live in `src/content/shots/` as YAML files (one per shot). All shots appear newest-first at `/screenshots/`. Screenshot of the Day stays off the homepage (since Dec 12, 2026).
 
 **Community shot from X (embedded, never re-hosted):** create `src/content/shots/YYYY-MM-DD-handle.yaml`:
 ```yaml
