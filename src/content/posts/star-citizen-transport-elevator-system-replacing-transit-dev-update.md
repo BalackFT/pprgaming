@@ -27,10 +27,10 @@ Transit is the older system that runs elevators and trams in most of the game. I
 
 He also explained why the rollout has been slow. Transport is more flexible than Transit, which he called "very rigid, partly why it failed," but that flexibility makes it harder for content teams to set up. CIG is working with design to streamline that setup, and he said it isn't as simple as swapping one manager for another, because some old setups need to be rebuilt. He described Transit as "a product of its time" that wasn't compatible with a lot of the game's newer tech.
 
-## Where it is on Nyx I, and what's left out
+## Where It Is on Nyx I, and What's Left Out
 
 Asked where Transport runs on Nyx I, he [said](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/transport-system-question/9336803) it's in the command buildings in compound tiles, though he wasn't sure of the player-facing names. He also confirmed that space stations are the exception to new content using Transport. Stations are a special modular system, so they'll need to be done together in one pass, likely alongside other station improvements CIG intends to make. He gave no date for that, and he noted he "cannot speak for the content teams."
 
-## PPR's Take
+## The PPR Take
 
 Look, this is a dev answering a player on a forum, not a roadmap card, so I'm not holding my breath on a date. But it's the most straight-up answer we've had on elevators in a long time. A CIG dev saying out loud that the old system "continues to plague us" and that Transit will be "fully replaced" tells me they know exactly how much pain this causes us. The part that matters most for players is stations. That's where most of us ride elevators every single day, and it's the one place that has to wait for a bigger pass. So the next time a door opens into the void at a station, you know why. Until then, Area18, Orison and the new Nyx I bases should be the safer rides. I'll take it.
