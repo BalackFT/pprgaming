@@ -40,6 +40,7 @@ Every post on @PPRGamers (news drips, breaking posts, SOTD, replies, the Roundup
   - For site stories built from his play sessions (and any long-form take), follow this arc: lived-in setup, specifics he actually gave (times, who helped, what broke), honest about the failure, upbeat verdict. Never invent session details. His typos ("a 11:30am", "Orsion"), don't copy them.
 
 ### Punctuation
+- **Replies: vary it (James, Dec 30, 2026: "you don't have to use the .... every time or always mention 'as a 2013 backer'. Please vary the responses").** In reply drafts, use the dot run in only one or two per batch, and drop the 2013-backer line unless it truly fits.
 - **The dot run is his signature hinge:** setup, dots, then payoff. Four dots is the most common, but the length varies with the pause: "..", "...", "....", "....." and "......". No space before the dots and usually none after. One run per post is typical.
   - "Its the opposite of the M80....and I'm digging it!"
   - "Check your video driver.....sometimes if its new it causes this issue."
