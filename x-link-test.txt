@@ -180,3 +180,4 @@
 2026-12-31 12:38 | normal | https://x.com/PPRGamers/status/2138691287473586260 | - | Thank you for 2026: PPRGaming looks back on the year and ahead to 2027
 2026-12-31 13:02 | normal | https://x.com/PPRGamers/status/2138697378102132807 | - | Arkheron servers go dark today after 35 days in Early Access, with refunds promised
 2026-12-31 15:42 | breaking | https://x.com/PPRGamers/status/2138737577767403648 | - | Breaking: Caroline Thompson, screenwriter of Edward Scissorhands and The Nightmare Before Christmas, has died at 70
+2026-12-31 17:05 | normal | https://x.com/PPRGamers/status/2138758349034561993 | - | OtherSide Entertainment releases Thick as Thieves as open source, Steam version stays unchanged
