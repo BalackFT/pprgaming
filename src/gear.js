@@ -9,6 +9,11 @@ export const MY_GEAR = [
     blurb: 'My current mouse....an ultralight 49 g magnesium-alloy mouse with an open skeleton frame. It uses the PAW3950 sensor (up to 32,000 DPI), polls at up to 8000 Hz with the included 8K dongle, and connects over 2.4 GHz wireless, Bluetooth 5.1 or USB-C wired, with up to 110 hours of battery. It has customizable GLOWSYNC RGB and 5 programmable buttons.' },
   { cat: 'Headset', name: 'Logitech G PRO X Wireless Lightspeed (Black)', asin: 'B081PP4CB6',
     blurb: 'LIGHTSPEED wireless with 20+ hours of battery, 50 mm PRO-G drivers and DTS Headphone:X 2.0 virtual surround to help you tell where ships and gunfire are coming from. The Blue VO!CE mic filter keeps party and org comms clear, and with no cable you can lean back or step away from the desk mid-flight.' },
+  { cat: 'Desktop controls', name: 'Elgato Stream Deck +', asin: 'B0BJL8SJ59',
+    blurb: 'I use my Stream Deck + for Star Citizen. It has eight customizable LCD keys, a touch strip and four dials.',
+    image: { src: '/images/gear/elgato-stream-deck-plus.webp', width: 1600, height: 1245,
+      alt: "Black Elgato Stream Deck + on a desk, with eight LCD keys showing Star Citizen data including Health 87.7, Oxygen 100% and Breath Air OK, above a touch strip and four dials." },
+    app: { name: 'StarDeck', url: 'https://marketplace.elgato.com/product/stardeck-ec239717-dbbe-4025-8c21-82dfd967f738' } },
 ];
 export const RECOMMENDED = [
   { group: 'HOTAS & Flight Sticks', items: [
