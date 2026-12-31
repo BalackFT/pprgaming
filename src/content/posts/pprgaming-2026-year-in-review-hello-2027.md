@@ -1,6 +1,6 @@
 ---
-image: "/images/posts/pprgaming-2026-year-in-review-hello-2027.webp"
-imageAlt: "PPRGaming New Year's title card reading Thank You, 2026, Hello, 2027, with simple fireworks on a dark blue background"
+image: "/images/posts/pprgaming-2026-year-in-review-hello-2027-logo.webp"
+imageAlt: "PPRGaming New Year's cover with the PPRGaming logo, the tagline Independent Gaming News and Entertainment, and Thank You, 2026, Hello, 2027 with fireworks"
 imageCredit: "Image: PPRGaming"
 title: "Thank you for 2026: PPRGaming looks back on the year and ahead to 2027"
 description: "PPRGaming thanks its readers, looks back on Star Citizen Alpha 5.0, Squadron 42, GTA 6, Crimson Desert and Star Trek in 2026, and shares what we're watching in 2027."
