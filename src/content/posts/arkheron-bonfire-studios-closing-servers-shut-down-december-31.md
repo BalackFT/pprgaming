@@ -7,6 +7,7 @@ description: "Ten days after Arkheron's Early Access launch, Bonfire Studios, th
 date: 2026-12-07T21:50:00-05:00
 category: industry
 tags: [arkheron, bonfire studios, rob pardo, studio closure, early access, live service]
+games: ["arkheron"]
 starCitizen: false
 sources:
   - { name: "Bonfire Studios - A Farewell to the Arkheron Community", url: "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/" }

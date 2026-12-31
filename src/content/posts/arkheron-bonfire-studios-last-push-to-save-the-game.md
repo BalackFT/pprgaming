@@ -7,6 +7,7 @@ description: "Two days after announcing it was closing, Bonfire Studios posted a
 date: 2026-12-10T17:45:00-05:00
 category: industry
 tags: [arkheron, bonfire studios, rob pardo, studio closure, free to play, early access]
+games: ["arkheron"]
 starCitizen: false
 sources:
   - { name: "Arkheron on YouTube - 3 Days to FIGHT for Arkheron (December 9, 2026)", url: "https://www.youtube.com/watch?v=g-o-IUExD0o" }
