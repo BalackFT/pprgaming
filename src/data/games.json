@@ -412,5 +412,28 @@
         "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launches-on-January-28th-2027"
       }
     ]
+  },
+  {
+    "slug": "arkheron",
+    "name": "Arkheron",
+    "developer": "Bonfire Studios",
+    "publisher": "Bonfire Studios",
+    "platforms": "PC, PS5 and Xbox Series X|S",
+    "released": "November 27, 2026 (Early Access)",
+    "blurb": "Bonfire Studios' team-based PvP game, in which players climb the Tower using abilities granted by the items they find. Bonfire set its servers to shut down on December 31, 2026.",
+    "sources": [
+      {
+        "name": "Arkheron official website",
+        "url": "https://www.arkheron.com/en_US/"
+      },
+      {
+        "name": "Arkheron on Steam",
+        "url": "https://store.steampowered.com/app/3333850/Arkheron/"
+      },
+      {
+        "name": "Bonfire Studios - A Farewell to the Arkheron Community",
+        "url": "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+      }
+    ]
   }
 ]
