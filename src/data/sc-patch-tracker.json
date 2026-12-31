@@ -5,7 +5,7 @@
     "live": {
       "version": "Alpha 5.0",
       "build": "13486822",
-      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. Server-side hotfix rollout in progress: RSI Status announced at 10:09 PM ET on Dec 30 (03:09 UTC on Dec 31) that deployment of a server-side hotfix to the LIVE environment had begun. RSI's Dec 23 Hotfix Central update lists the latest LIVE client CL as 13486822, with the client hotfix on the LIVE channel and the HOTFIX channel closed. That update listed the latest LIVE DGS CL as 13468618, with the 13486822 DGS hotfix on select shards for testing."
+      "note": "Live since Friday, Dec 18. Official launch trailer and Nyx I Q&A dropped Tuesday, Dec 22. Server-side hotfix rollout complete: RSI Status said at 3:17 PM ET on Dec 31 (20:17 UTC) that deployment of the server-side hotfix was complete in all regions and the team would continue to monitor. RSI had announced the start of the rollout at 10:09 PM ET on Dec 30 (03:09 UTC on Dec 31). RSI's Dec 23 Hotfix Central update lists the latest LIVE client CL as 13486822, with the client hotfix on the LIVE channel and the HOTFIX channel closed. That update listed the latest LIVE DGS CL as 13468618, with the 13486822 DGS hotfix on select shards for testing."
     },
     "roadmap": {
       "label": "Live since Dec 18",
@@ -23,11 +23,12 @@
       "latestClient": "13486822",
       "latestDgs": "13468618",
       "canaryDgs": "13486822",
-      "note": "Server-side hotfix rollout in progress: RSI Status announced at 10:09 PM ET on Dec 30 (03:09 UTC on Dec 31) that deployment of a server-side hotfix to the LIVE environment had begun. RSI said servers would be updated in stages across all regions and shards were expected to remain online. Some players may experience brief interruptions or disconnections, possibly more than once. RSI expected the rollout to take several hours and said it would post an update when it was complete. The notice gave no build number or list of fixes. Earlier update, Dec 23, on RSI's Alpha 5.0 LIVE Hotfix Central: the HOTFIX channel is closed. Latest LIVE client CL is 13486822, on the LIVE channel. Latest LIVE DGS CL was 13468618, with the 13486822 DGS hotfix on select shards for testing. The client fixes listed: a cargo-box client crash fix, further Genesis performance improvements from Will Hain, and a Luminalia event loadout fix for low SQB G-resistance and missing crosshair or hitmarkers. Server-side fixes listed as in testing on Dec 23: 3 top DGS crash fixes plus a deadlock fix, Levski and service station social AI cowering after a forced respawn, and nested docking undock failures when the parent is landed. Client and server fixes listed: Orison atmosphere exit speed, the Nyx Battaglia data drive, and the Adagio salvage contract giving the same location each time.",
+      "note": "Server-side hotfix rollout complete: RSI Status said at 3:17 PM ET on Dec 31 (20:17 UTC) that deployment of the server-side hotfix was complete in all regions and the team would continue to monitor. RSI had announced the start of the rollout at 10:09 PM ET on Dec 30 (03:09 UTC on Dec 31). The notice gave no build number or list of fixes. Earlier update, Dec 23, on RSI's Alpha 5.0 LIVE Hotfix Central: the HOTFIX channel is closed. Latest LIVE client CL is 13486822, on the LIVE channel. Latest LIVE DGS CL was 13468618, with the 13486822 DGS hotfix on select shards for testing. The client fixes listed: a cargo-box client crash fix, further Genesis performance improvements from Will Hain, and a Luminalia event loadout fix for low SQB G-resistance and missing crosshair or hitmarkers. Server-side fixes listed as in testing on Dec 23: 3 top DGS crash fixes plus a deadlock fix, Levski and service station social AI cowering after a forced respawn, and nested docking undock failures when the parent is landed. Client and server fixes listed: Orison atmosphere exit speed, the Nyx Battaglia data drive, and the Adagio salvage contract giving the same location each time.",
       "rollout": {
         "started": "2026-12-31T03:09:00+00:00",
         "source": "https://status.robertsspaceindustries.com/issues/2026-12-31_live-service-maintenance/index.html",
-        "status": "in progress"
+        "status": "complete",
+        "completed": "2026-12-31T20:17:00+00:00"
       }
     }
   },

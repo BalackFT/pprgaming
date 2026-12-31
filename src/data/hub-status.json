@@ -4,8 +4,8 @@
   "starCitizen": [
     {
       "value": "Alpha 5.0",
-      "note": "Live since Dec 18, Long Term Persistence preserved. A server-side hotfix began rolling out to LIVE in stages on Dec 31 (03:09 UTC), with shards expected to stay online",
-      "url": "https://status.robertsspaceindustries.com/"
+      "note": "Live since Dec 18, Long Term Persistence preserved. A server-side hotfix finished rolling out to LIVE in all regions on Dec 31 at 20:17 UTC (3:17 PM ET), and RSI said it would continue to monitor",
+      "url": "https://status.robertsspaceindustries.com/issues/2026-12-31_live-service-maintenance/index.html"
     },
     {
       "value": "No active PTU build",

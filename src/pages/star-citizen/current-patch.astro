@@ -12,7 +12,7 @@ import GuideToc from '../../components/GuideToc.astro';
 import { getCollection } from 'astro:content';
 import tracker from '../../data/sc-patch-tracker.json';
 const PUBLISHED = '2026-11-25T14:00:00-05:00';
-const UPDATED = '2026-12-31T09:04:00-05:00';
+const UPDATED = '2026-12-31T16:30:28-05:00';
 const UPDATED_TEXT = 'Dec 31, 2026';
 const posts = new Set((await getCollection('posts')).map(p => p.id.replace(/\.mdx?$/, '')));
 const ptu = tracker.status.ptu || { active: false, version: 'No active PTU build', note: '' };
@@ -29,6 +29,7 @@ const liveVer = tracker.status.live.version;
 const TITLE = `Star Citizen Patch Notes: Current Patch and ${liveVer}`;
 const DESC = `Star Citizen patch notes for the current patch, ${liveVer}: what's new in ${liveVer.replace(/^Alpha /, '')}, the latest LIVE hotfix, PTU status and links to RSI's official patch notes.`;
 const LOG = [
+  ['Dec 31, 2026', 'RSI Status said the LIVE server-side hotfix deployment was complete in all regions at 3:17 PM ET (20:17 UTC), and that the team would continue to monitor. No new build number was given. Still no active PTU build.'],
   ['Dec 31, 2026', 'RSI Status announced at 10:09 PM ET on Dec 30 that a server-side hotfix had begun rolling out to LIVE in stages across all regions. No new build number was given. Still no active PTU build.'],
   ['Dec 28, 2026', 'Page reorganized so the current patch, the Alpha 5.0 patch notes summary and the latest hotfix come first, ahead of the older PTU builds. Added the official Comm-Link notes and a FAQ. Checked RSI Spectrum and RSI Status: LIVE is still Alpha 5.0 on client build 13486822, and there is no active PTU build.'],
   ['Dec 23, 2026', 'RSI\'s Alpha 5.0 LIVE Hotfix Central now lists the 13486822 client hotfix as on the LIVE channel, with the latest LIVE client CL at 13486822 and the HOTFIX channel closed. The latest LIVE DGS CL is still 13468618, with the 13486822 DGS hotfix on select shards for testing. Still no active PTU build.'],
@@ -67,7 +68,7 @@ const ptuOn = ptu.active && ptu.build;
 const FAQ = [
   { q: 'What Is the Current Star Citizen Patch?', a: `The current Star Citizen patch is ${liveVer}${liveVer === 'Alpha 5.0' ? ': New Horizons, which has been on the LIVE servers since December 18, 2026' : ''}.${tracker.status.live.build ? ` The latest LIVE client build is ${tracker.status.live.build}.` : ''}` },
   { q: 'Where Can I Find the Star Citizen Alpha 5.0 Patch Notes?', a: "RSI publishes the full Alpha 5.0 LIVE patch notes on its Comm-Link site and a shorter version on Spectrum. This page summarizes them and links to both." },
-  ...(hotfix ? [{ q: 'What Is the Latest Star Citizen Hotfix?', a: `The latest LIVE client build listed in RSI's Hotfix Central is ${hotfix.latestClient}, and the latest LIVE server (DGS) build is ${hotfix.latestDgs}. The HOTFIX channel is ${hotfix.channel}. Server-side hotfix rollout in progress. RSI Status announced at 10:09 PM ET on Dec 30 (03:09 UTC on Dec 31) that deployment of a server-side hotfix to the LIVE environment had begun.` }] : []),
+  ...(hotfix ? [{ q: 'What Is the Latest Star Citizen Hotfix?', a: `The latest LIVE client build listed in RSI's Hotfix Central is ${hotfix.latestClient}, and the latest LIVE server (DGS) build is ${hotfix.latestDgs}. The HOTFIX channel is ${hotfix.channel}. Server-side hotfix rollout complete. RSI Status announced at 3:17 PM ET on Dec 31 (20:17 UTC) that deployment of the server-side hotfix was complete in all regions and the team would continue to monitor.` }] : []),
   { q: 'Is There a Star Citizen PTU Build Right Now?', a: ptuOn ? `Yes. ${ptu.version}, build ${ptu.build}, is on the PTU.` : 'No. There is no active PTU build right now, and RSI has posted no new PTU patch notes or PTU announcement since Alpha 5.0 went LIVE.' },
   { q: 'Did Star Citizen Alpha 5.0 Wipe?', a: "No. RSI's Alpha 5.0 LIVE notes say Long Term Persistence is preserved, so 5.0 did not come with a wipe." },
   { q: 'What Is the Next Star Citizen Patch?', a: "RSI's roadmap lists Alpha 5.1 as tentative for Q1 2027, and Nyx II and Nyx III moved to 5.1." },
@@ -121,7 +122,7 @@ const src = [
       <li>Also listed: 5 new ships and vehicles, new armor, weapons and clothing, backpack and inventory size adjustments, Starmap contract tracking, updated graphics and lighting, Arena Commander updates, Freight Elevator updates and large VR updates.</li>
       <li>RSI says 5.0 closes over 260 issues encountered in 4.10.3, 74 of them from Issue Council reports.</li>
       <li>RSI's 5.0 LIVE Hotfix Central update for Dec 23 lists the latest LIVE client CL as 13486822, with the client hotfix now on the LIVE channel and the HOTFIX channel currently closed.</li>
-      <li><b>Server-side hotfix rollout in progress:</b> <a href="https://status.robertsspaceindustries.com/issues/2026-12-31_live-service-maintenance/index.html" rel="noopener" target="_blank">RSI Status</a> announced at 10:09 PM ET on Dec 30 that a server-side hotfix had begun rolling out to LIVE in stages across all regions, with shards expected to remain online.</li>
+      <li><b>Server-side hotfix rollout complete:</b> <a href="https://status.robertsspaceindustries.com/issues/2026-12-31_live-service-maintenance/index.html" rel="noopener" target="_blank">RSI Status</a> said at 3:17 PM ET on Dec 31 that deployment of the server-side hotfix, which began at 10:09 PM ET on Dec 30, was complete in all regions and the team would continue to monitor.</li>
       <li>That Dec 23 Hotfix Central update listed the latest LIVE DGS CL as 13468618, with the 13486822 DGS hotfix on select shards for testing.</li>
       <li>CIG held the official launch celebration on Tuesday, December 22, under the name Alpha 5.0: New Horizons.</li>
     </ul>
