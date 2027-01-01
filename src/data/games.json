@@ -459,5 +459,20 @@
         "url": "https://www.skyblivion.com/press/"
       }
     ]
+  },
+  {
+    "slug": "wardogs",
+    "name": "WARDOGS",
+    "developer": "BULKHEAD",
+    "publisher": "Team17",
+    "platforms": "PC",
+    "released": "September 10, 2026 (Steam)",
+    "blurb": "A tactical first-person shooter from BULKHEAD in which 100 players on three teams fight over a control zone on a destructible battlefield.",
+    "sources": [
+      {
+        "name": "WARDOGS on Steam",
+        "url": "https://store.steampowered.com/app/1867240/WARDOGS/"
+      }
+    ]
   }
 ]

@@ -8,6 +8,7 @@ date: 2026-11-09T07:40:00-05:00
 author: "Ron Carter Jr."
 category: news
 tags: [wardogs, bulkhead, season 3, sabatulo, anti-cheat, bans, fps]
+games: ["wardogs"]
 starCitizen: false
 sources:
   - { name: "BULKHEAD on YouTube - WARDOGS | Road to Season 03", url: "https://www.youtube.com/watch?v=h9RtmPSqnAg" }
