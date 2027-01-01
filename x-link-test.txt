@@ -182,3 +182,4 @@
 2026-12-31 15:42 | breaking | https://x.com/PPRGamers/status/2138737577767403648 | - | Breaking: Caroline Thompson, screenwriter of Edward Scissorhands and The Nightmare Before Christmas, has died at 70
 2026-12-31 17:05 | normal | https://x.com/PPRGamers/status/2138758349034561993 | - | OtherSide Entertainment releases Thick as Thieves as open source, Steam version stays unchanged
 2026-12-31 18:35 | normal | https://x.com/PPRGamers/status/2138781015191499007 | - | We Live in Nanjing premieres worldwide on Netflix, Youku and Viki as a 12-episode sci-fi drama
+2026-12-31 21:06 | normal | https://x.com/PPRGamers/status/2138819133944758604 | - | Starfield modder Frederik Wessberg shows Seamless Flight and 3D Planets, with continuous flights from orbit to the surface
