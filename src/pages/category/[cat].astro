@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro'; import Card from '../../components/Card.astro'; import Ad from '../../components/Ad.astro';
+import SquadronCountdown from '../../components/SquadronCountdown.astro';
 import { getCollection } from 'astro:content'; import { CATEGORIES } from '../../site.js';
 export function getStaticPaths(){ return Object.keys(CATEGORIES).map(cat=>({params:{cat}})); }
 const CAT_DESC = {
@@ -26,6 +27,7 @@ const guides = GUIDES[cat];
 {cat==="opinion" && <figure class="sq42-banner"><img src="/images/banners/opinion-banner.webp?v=1" alt="PPRGaming Opinion: Signed Opinion Columns from the Perpetual Realm" width="1792" height="718" fetchpriority="high" style="aspect-ratio:1792/718"/></figure>}
 {cat==="screen" && <figure class="sq42-banner"><img src="/images/banners/screens-banner.webp?v=2" alt="PPRGaming Screens: Our home for the sci-fi and fantasy movies and shows we cover. Trailers, release dates and casting news, and we stay out of spoilers." width="1792" height="718" fetchpriority="high" style="aspect-ratio:1792/718"/></figure>}
 <section class={(cat==="squadron-42"||cat==="star-citizen"||cat==="releases"||cat==="industry"||cat==="screen"||cat==="opinion") ? "hero sr-only" : "hero"}><h1>{cat==="releases" ? "New Releases" : cat==="industry" ? "Industry News" : name}</h1></section>
+{cat==="squadron-42" && <SquadronCountdown/>}
 {cat==="squadron-42" && <p class="sq42-link"><a class="btn" href="/squadron-42/">SQ42: Release Date and Confirmed Features</a></p>}
 {cat==="opinion" && <div class="callout cyan guide-box"><p><b>Opinion:</b> standalone signed Opinion columns live on the <a href="/opinion/">Opinion</a> page.</p></div>}
 {cat==="screen" && <div class="callout cyan guide-box"><p><b>Screen Hub:</b> teasers, release dates and casting news for select sci-fi and fantasy movies and shows live on the <a href="/screen/">Screen</a> page.</p></div>}

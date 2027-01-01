@@ -1,0 +1,114 @@
+---
+import games from '../data/games.json';
+
+interface Release {
+  date: string;
+  officialUrl: string;
+  officialLabel: string;
+  storyUrl?: string;
+}
+const game = games.find(g => g.slug === 'squadron-42') as { name: string; release?: Release } | undefined;
+if (!game?.release) throw new Error('Missing Squadron 42 release data in games.json');
+const release = game.release;
+
+// CIG has not announced a time of day. Count down to the start of the release date in US Eastern time.
+const midnightUtc = Date.parse(release.date + 'T00:00:00Z');
+function etOffset(ts: number) {
+  const p: Record<string, string> = {};
+  for (const part of new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date(ts))) p[part.type] = part.value;
+  return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second) - Math.floor(ts / 1000) * 1000;
+}
+let target = midnightUtc - etOffset(midnightUtc);
+target = midnightUtc - etOffset(target);
+
+const now = new Date();
+const etDay = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
+}).format(now);
+const daysLeft = Math.max(0, Math.round((midnightUtc - Date.parse(etDay + 'T00:00:00Z')) / 86400000));
+const dateLabel = new Date(midnightUtc).toLocaleDateString('en-US', {
+  timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric'
+});
+const builtLabel = new Date(etDay + 'T00:00:00Z').toLocaleDateString('en-US', {
+  timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric'
+});
+const done = now.getTime() >= target;
+const units = [['days', 'Days'], ['hours', 'Hours'], ['minutes', 'Minutes'], ['seconds', 'Seconds']];
+---
+<section class="release-countdown" id="release-countdown" aria-labelledby="release-countdown-title" data-target={new Date(target).toISOString()}>
+  <div class="rcd-head">
+    <h2 id="release-countdown-title">Release Countdown</h2>
+    <p class="rcd-date">Launches <time datetime={release.date}>{dateLabel}</time></p>
+  </div>
+  <div class="rcd-clock" role="timer" aria-live="off" aria-label={`Countdown to the Squadron 42 launch on ${dateLabel}`} hidden>
+    {units.map(([key, label]) => <div class="rcd-unit"><b data-unit={key}>00</b> <span>{label}</span></div>)}
+  </div>
+  <p class="rcd-fallback" hidden={done}>{daysLeft} {daysLeft === 1 ? 'day' : 'days'} left as of {builtLabel}.</p>
+  <p class="rcd-done" aria-live="off" hidden={!done}>Squadron 42 is out now</p>
+  <div class="rcd-links">
+    <a href={release.officialUrl}>{release.officialLabel} →</a>
+    {release.storyUrl && <a href={release.storyUrl}>Our Release Date Story →</a>}
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.release-countdown[data-target]').forEach(box => {
+    const target = Date.parse(box.dataset.target || '');
+    const clock = box.querySelector<HTMLElement>('.rcd-clock');
+    const fallback = box.querySelector<HTMLElement>('.rcd-fallback');
+    const done = box.querySelector<HTMLElement>('.rcd-done');
+    if (!clock || !fallback || !done || !Number.isFinite(target)) return;
+    const values = ['days', 'hours', 'minutes', 'seconds'].map(k => box.querySelector<HTMLElement>(`[data-unit="${k}"]`)!);
+    let timer: ReturnType<typeof setInterval> | undefined;
+    function tick() {
+      const remaining = target - Date.now();
+      fallback!.hidden = true;
+      if (remaining <= 0) {
+        clock!.hidden = true;
+        done!.hidden = false;
+        if (timer) clearInterval(timer);
+        document.removeEventListener('visibilitychange', tick);
+        return;
+      }
+      const s = Math.floor(remaining / 1000);
+      const parts = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
+      parts.forEach((n, i) => { values[i].textContent = String(n).padStart(2, '0'); });
+      done!.hidden = true;
+      clock!.hidden = false;
+    }
+    tick();
+    if (target > Date.now()) {
+      timer = setInterval(tick, 1000);
+      document.addEventListener('visibilitychange', tick);
+    }
+  });
+</script>
+
+<style>
+.release-countdown{margin:0 0 20px;padding:24px 28px;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;background:var(--panel);background:linear-gradient(135deg,#1c1220 0%,#0e0f16 55%,#101826 100%)}
+.rcd-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:16px}
+.rcd-head h2{margin:0;padding:0;font-size:1.5rem;line-height:1.25}
+.rcd-date{margin:0;font-weight:700;color:var(--acc2)}
+.rcd-clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.release-countdown [hidden]{display:none!important}
+.rcd-unit{min-width:0;text-align:center;padding:12px 4px 10px;background:#0a0c12;border:1px solid var(--line);border-radius:10px}
+.rcd-unit b{display:block;font-size:clamp(1.6rem,4.5vw,3rem);line-height:1.15;color:var(--cyan);font-variant-numeric:tabular-nums;text-shadow:0 0 18px rgba(45,226,230,.35)}
+.rcd-unit span{display:block;color:var(--mut);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-top:3px}
+.rcd-fallback{margin:0;padding:14px 0;color:var(--txt)}
+.rcd-done{margin:0;padding:18px 0;font-size:clamp(1.5rem,4vw,2.4rem);font-weight:800;line-height:1.2;color:var(--cyan)}
+.rcd-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px;font-size:.92rem;font-weight:600;line-height:1.4}
+.rcd-links a{overflow-wrap:anywhere}
+.rcd-links a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:2px}
+@media(max-width:620px){
+ .release-countdown{padding:18px 12px;border-radius:10px}
+ .rcd-head{margin-bottom:14px}
+ .rcd-head h2{font-size:1.25rem}
+ .rcd-clock{gap:6px}
+ .rcd-unit{padding:10px 2px 8px;border-radius:8px}
+ .rcd-unit span{font-size:.62rem;letter-spacing:.02em}
+ .rcd-links{flex-direction:column;gap:10px}
+}
+</style>

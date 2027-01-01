@@ -13,6 +13,12 @@
     "name": "Squadron 42",
     "hub": "/category/squadron-42/",
     "hubLabel": "Squadron 42 coverage",
+    "release": {
+      "date": "2027-06-30",
+      "officialUrl": "https://x.com/squadron_42/status/2133233231436943674",
+      "officialLabel": "Official @squadron_42 announcement (Dec 16, 2026)",
+      "storyUrl": "/news/squadron-42-release-date-june-30-2027/"
+    },
     "developer": "Cloud Imperium Games",
     "platforms": "PC",
     "blurb": "The single-player game from Cloud Imperium Games, set in the Star Citizen universe. Our coverage sticks to what has actually been shown."
