@@ -441,5 +441,23 @@
         "url": "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
       }
     ]
+  },
+  {
+    "slug": "skyblivion",
+    "name": "Skyblivion",
+    "developer": "TESRenewal",
+    "platforms": "PC",
+    "released": "March 20, 2027 (scheduled)",
+    "blurb": "A free fan-made remake of The Elder Scrolls IV: Oblivion built inside Skyrim Special Edition by the volunteer TESRenewal modding group.",
+    "sources": [
+      {
+        "name": "Skyblivion official website",
+        "url": "https://www.skyblivion.com/"
+      },
+      {
+        "name": "Skyblivion press kit",
+        "url": "https://www.skyblivion.com/press/"
+      }
+    ]
   }
 ]

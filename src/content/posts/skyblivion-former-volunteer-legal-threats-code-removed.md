@@ -7,6 +7,7 @@ description: "The Skyblivion team says a former volunteer is threatening legal a
 date: 2026-11-01T07:52:00-05:00
 category: industry
 tags: [skyblivion, oblivion, the elder scrolls, mods, bethesda]
+games: ["skyblivion"]
 sources:
   - { name: "GamesRadar+ — Fan-made Oblivion remake Skyblivion runs into trouble as a former modder is attempting to sue", url: "https://www.gamesradar.com/games/the-elder-scrolls/fan-made-oblivion-remake-skyblivion-runs-into-trouble-as-a-former-modder-is-attempting-to-sue-the-14-year-old-elder-scrolls-project/" }
   - { name: "Polygon — Skyblivion's biggest legal challenge yet is not coming from Bethesda", url: "https://www.polygon.com/skyblivion-legal-threats-former-volunteer/" }
