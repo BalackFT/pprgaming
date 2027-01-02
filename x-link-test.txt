@@ -190,3 +190,4 @@
 2027-01-01 17:05 | normal | https://x.com/PPRGamers/status/2139120803891347811 | - | Netflix starts streaming Guillermo del Toro's extended Frankenstein: The Reborn Cut with director's commentary
 2027-01-01 18:38 | normal | https://x.com/PPRGamers/status/2139144149702246584 | - | WARDOGS developer BULKHEAD starts banning griefers for team killing, sabotage and hijacking spawn vehicles
 2027-01-01 21:05 | normal | https://x.com/PPRGamers/status/2139181153986679113 | - | Lucasfilm kicks off Star Wars' 50th anniversary with Ewan McGregor tribute and a new documentary coming May 4
+2027-01-02 08:05 | normal | https://x.com/PPRGamers/status/2139347240153907542 | - | StarCraft: Ghost, Blizzard's canceled stealth game, is now playable in a browser thanks to a fan restoration
